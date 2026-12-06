@@ -33,6 +33,7 @@
     "verify:module1": "node --experimental-strip-types scripts/verify-module-1-exam.mjs",
     "verify:atlas": "node scripts/verify-atlas.mjs",
     "build:lesson1-translations": "node scripts/build-lesson-1-translations.mjs",
+    "verify:ai-restoration": "node --experimental-strip-types scripts/verify-ai-restoration.mjs",
     "verify:translation-checks": "node --experimental-strip-types scripts/verify-translation-checks.mjs",
     "verify:feedback": "node --experimental-strip-types scripts/verify-feedback.mjs",
     "build:lesson1-exercises": "node scripts/build-lesson-1-exercises.mjs",
@@ -54,5 +55,8 @@
     "verify:vocabulary": "node scripts/verify-vocabulary.mjs",
     "sync:audited-readings": "node scripts/sync-audited-readings.mjs",
     "verify:audited-readings:live": "node scripts/verify-audited-readings-live.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.1"
   }
 }

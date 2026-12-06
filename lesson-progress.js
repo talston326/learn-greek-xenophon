@@ -124,12 +124,12 @@
     }
   }
 
-  async function recordActivityResult({ lessonSlug, activityType, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId }) {
+  async function recordActivityResult({ lessonSlug, activityType, activityMode, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId }) {
     let savedRevisionedQuiz = null;
     if (["lesson-quiz", "module-exam"].includes(activityType) && activityRevision) {
       try {
         savedRevisionedQuiz = await postProgress({
-          action: "activity_passed", lessonSlug, activityType, activityRevision,
+          action: "activity_passed", lessonSlug, activityType, activityMode, activityRevision,
           score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId
         });
       } catch (error) {
@@ -180,6 +180,7 @@
         action: "activity_passed",
         lessonSlug,
         activityType,
+        activityMode,
         activityRevision,
         score,
         passed,

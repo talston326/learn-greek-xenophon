@@ -8495,3 +8495,9 @@
 .admin-row-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; align-items: center; }.admin-row-heading h3 { margin-top: 0; }
 .admin-choice, .admin-token { display: grid; grid-template-columns: minmax(8rem, .5fr) minmax(0, 1fr) auto; align-items: center; gap: .65rem; margin-bottom: .7rem; }.admin-choice input[type=radio] { accent-color: #73000a; }
 @media(max-width:600px) { .admin-page-heading,.admin-card { padding: 1rem; }.admin-choice,.admin-token { grid-template-columns: 1fr; }.admin-actions > .primary-button,.admin-actions > .secondary-button { max-width: 100%; }.admin-counts { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+/* Administrator AI accounting tables */
+.ai-usage-table { overflow-x: auto; max-width: 100%; }
+.ai-usage-table table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.ai-usage-table th, .ai-usage-table td { text-align: right; padding: .7rem; border-bottom: 1px solid #ddd; white-space: nowrap; }
+.ai-usage-table th:first-child, .ai-usage-table td:first-child { text-align: left; }

@@ -1297,6 +1297,7 @@ const ROLE_DASHBOARDS = {
       ["✏️", "Exercises", "#"],
       ["📊", "Gradebook", "#"],
       ["🗂️", "Course Content", "course-content.html"],
+      ["📈", "AI Usage & Costs", "ai-usage.html"],
       ["⚙️", "Site Settings", "site-settings.html"]
     ]
   },

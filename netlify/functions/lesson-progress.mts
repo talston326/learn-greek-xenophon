@@ -1,3 +1,4 @@
+import {withLessonOneAI} from './_shared/lesson-1-ai.mts';
 import {readSitePolicy} from './_shared/site-policy.mts';
 import {
   buildCourseUser,
@@ -7,7 +8,6 @@ import {
   normalizeEmail,
 } from "./_shared/course-auth.mts";
 import { scoreAssessment } from "./_shared/assessment-scoring.mts";
-import translationBank from '../../content/lesson-1-translations.json' with { type: 'json' };
 
 type LessonProgressRequest = {
   email?: string;
@@ -17,6 +17,7 @@ type LessonProgressRequest = {
   segmentTitle?: string;
   page?: number;
   activityType?: string;
+  activityMode?: string;
   activityRevision?: string;
   score?: number;
   pointsEarned?: number;
@@ -221,19 +222,18 @@ export default async (request: Request) => {
       let categoryScores = Array.isArray(body.categoryScores) ? body.categoryScores : [];
 
       if (lessonSlug === 'lesson-1' && ['grammar-exercises', 'lesson-quiz'].includes(body.activityType || '')) {
-        const activityRows = await client.query(`SELECT content->'activities'->$2 AS activity FROM public.lesson_content_overrides WHERE lesson_id = $1`, [lesson.id, body.activityType]);
-        const activity = activityRows.rows[0]?.activity;
-        // Support the local pilot before publishing its additive question migration.
-        if (activity && !activity.translationRevision && body.translationCheckId) {
-          activity.questions = [...activity.questions, ...translationBank.activities[body.activityType as 'grammar-exercises' | 'lesson-quiz']];
-          activity.translationRevision = translationBank.revision;
-          if (body.activityType === 'lesson-quiz') activity.revision = translationBank.revision;
-        }
-        if (activity?.translationRevision) {
+        const activityRows = await client.query(`SELECT COALESCE((SELECT b.content->'value'->$2 FROM public.lesson_segments s
+          JOIN public.lesson_content_blocks b ON b.segment_id=s.id WHERE s.lesson_id=$1
+          AND b.content->>'source'='lesson_publish' AND b.content->>'kind'='activities'
+          AND b.content->'value' ? $2 ORDER BY s.sort_order DESC,b.sort_order DESC LIMIT 1),
+          content->'activities'->$2) AS activity FROM public.lesson_content_overrides WHERE lesson_id=$1`, [lesson.id, body.activityType]);
+        const activity = withLessonOneAI({[body.activityType]:activityRows.rows[0]?.activity},policy.translationEnabled)[body.activityType];
+        const existingMode=body.activityType==='grammar-exercises' && body.activityMode && activity?.modes?.some((m:any)=>m.type===body.activityMode);
+        if (activity?.translationRevision && !existingMode) {
           if (body.activityType === 'lesson-quiz' && body.activityRevision !== activity.revision) {
             await client.query('ROLLBACK'); return jsonResponse({ error: 'Reload the current Lesson 1 quiz.' }, 400);
           }
-          const receipt = await client.query(`SELECT answers, results FROM public.translation_checks WHERE id::text = $1 AND user_id = $2 AND activity_type = $3 AND revision = $4 AND status = 'complete'`, [body.translationCheckId || '', user.user_id, body.activityType, activity.translationRevision]);
+          const receipt = await client.query(`SELECT answers, results FROM public.translation_checks WHERE id::text = $1 AND user_id = $2 AND activity_type = $3 AND revision = $4 AND course_id=$5 AND status = 'complete'`, [body.translationCheckId || '', user.user_id, body.activityType, activity.translationRevision,user.course_id]);
           const checked = receipt.rows[0];
           try {
             if (!checked) throw new Error('Check your translations before submitting.');

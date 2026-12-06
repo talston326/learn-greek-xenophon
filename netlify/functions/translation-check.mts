@@ -1,3 +1,4 @@
+import {TRANSLATION_MODEL,TRANSLATION_PRICING,tokenUsage} from './_shared/ai-usage.mts';
 import {readSitePolicy} from './_shared/site-policy.mts';
 import {authenticatedCourseUser} from './_shared/admin-access.mts';
 import bank from '../../content/lesson-1-translations.json' with { type: 'json' };
@@ -27,6 +28,7 @@ export default async (request: Request) => {
   if (!connection) return respond({ error: 'Translation checking is temporarily unavailable.' }, 503);
   const client = createDatabaseClient(connection);
   let checkId: string | undefined;
+  let failureCode='check-unavailable';
   try {
     await client.connect();
     const user=await authenticatedCourseUser(client,email,body.password);
@@ -58,17 +60,24 @@ export default async (request: Request) => {
           questionId: { type: 'string' }, meaningCorrect: { type: 'boolean' }, feedback: { type: 'string' }, correctedGreek: { type: 'string' }
         } } }
     } };
+    await client.query("UPDATE public.translation_checks SET model=$2, provider_started_at=now(), pricing_snapshot=$3::jsonb WHERE id=$1",[checkId,TRANSLATION_MODEL,JSON.stringify(TRANSLATION_PRICING)]);
     const response = await fetch('https://api.openai.com/v1/responses', {
       method: 'POST', signal: AbortSignal.timeout(25000),
       headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'gpt-4.1-mini-2025-04-14', store: false, temperature: 0, max_output_tokens: 3500,
+      body: JSON.stringify({ model: TRANSLATION_MODEL, store: false, reasoning:{effort:'none'}, service_tier:'default', max_output_tokens: 3500,
         instructions: TRANSLATION_INSTRUCTIONS + '\nAdditional instructor guidelines (apply consistently with the rubric above):\n' + policy.translationGuidelines, input: JSON.stringify({ activity: activityType, exercises: normalized.map(a => {
           const q = questions.find(q => q.id === a.questionId)!;
           return { questionId: q.id, direction: q.direction, prompt: q.prompt, referenceGreek: q.greek, referenceEnglish: q.english, objective: q.objective, studentAnswer: a.text };
         }) }), text: { format: { type: 'json_schema', name: 'translation_checks', strict: true, schema } } })
     });
-    if (!response.ok) throw new Error(`provider-${response.status}`);
+    await client.query('UPDATE public.translation_checks SET provider_http_status=$2, provider_request_id=$3 WHERE id=$1',[checkId,response.status,response.headers.get('x-request-id')]);
+    if (!response.ok) {failureCode=`provider-${response.status}`;throw new Error(failureCode);}
     const data = await response.json();
+    const providerUsage=tokenUsage(data);
+    // Account for billed output even if later parsing or grading rejects it.
+    await client.query(`UPDATE public.translation_checks SET provider_response_id=$2,
+      input_tokens=$3,cached_input_tokens=$4,cache_write_tokens=$5,output_tokens=$6,estimated_usd=$7 WHERE id=$1`,
+      [checkId,typeof data.id==='string'?data.id:null,providerUsage?.input??null,providerUsage?.cached??null,providerUsage?.written??null,providerUsage?.output??null,providerUsage?.estimatedUsd??null]);
     const text = data.output?.flatMap((o: any) => o.content || []).filter((c: any) => c.type === 'output_text').map((c: any) => c.text).join('');
     const evaluations = JSON.parse(text || '{}').results;
     if (data.status !== 'completed' || !Array.isArray(evaluations) || evaluations.length !== normalized.length ||
@@ -81,7 +90,7 @@ export default async (request: Request) => {
     return respond({ checkId, results });
   } catch (error) {
     await client.query('ROLLBACK').catch(() => {});
-    if (checkId) await client.query("UPDATE public.translation_checks SET status = 'failed' WHERE id = $1", [checkId]).catch(() => {});
+    if (checkId) await client.query("UPDATE public.translation_checks SET status = 'failed', error_code=$2 WHERE id = $1", [checkId,failureCode]).catch(() => {});
     // Never log provider payloads, student answers, credentials, or environment values.
     console.error('Translation check failed:', error instanceof Error && /^provider-\d+$/.test(error.message) ? error.message : 'check unavailable');
     return respond({ error: activityType === 'lesson-quiz'

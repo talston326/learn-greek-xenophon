@@ -1,3 +1,4 @@
+import {withLessonOneAI,publicActivities} from './_shared/lesson-1-ai.mts';
 import {readSitePolicy} from './_shared/site-policy.mts';
 import {vocabularyByLesson} from '../../content/vocabulary/reconciled.mjs';
 import {
@@ -330,13 +331,7 @@ export default async (request: Request) => {
       grammar: publishedBlocks.get("grammar") || undefined,
       culture: publishedBlocks.get("culture") || undefined,
       enrichment: publishedBlocks.get("enrichment") || undefined,
-      activities: isRecord(activities) ? Object.fromEntries(Object.entries(activities).map(([key, activity]) => [key,
-        isRecord(activity) && Array.isArray(activity.questions) ? { ...activity, questions: activity.questions.map(question => {
-          if (!isRecord(question) || question.type !== 'translation') return question;
-          const { greek, english, ...publicQuestion } = question;
-          return publicQuestion;
-        }) } : activity
-      ])) : activities,
+      activities: publicActivities(activities),
     });
     const lessonNumber = Number(lesson.slug.slice('lesson-'.length));
     if (Number.isInteger(lessonNumber) && vocabularyByLesson[lessonNumber]) {
@@ -344,6 +339,7 @@ export default async (request: Request) => {
     }
 
     const policy=await readSitePolicy(client,lesson.course_id);
+    if(lesson.slug==='lesson-1')assembled.activities=publicActivities(withLessonOneAI(assembled.activities,policy.translationEnabled));
     if(isRecord(assembled.activities))for(const [key,activity] of Object.entries(assembled.activities)){
       if(isRecord(activity) && activity.threshold == null && ['grammar-exercises','lesson-quiz'].includes(key))activity.threshold=key==='lesson-quiz'?policy.quizPassingScore:policy.grammarPassingScore;
     }

@@ -864,7 +864,7 @@
 
       await window.xenophonLessonProgress?.recordActivityResult({
         lessonSlug: lesson.id,
-        activityType,
+        activityType, activityMode:mode.type,
         activityRevision: lesson.activities?.[activityType]?.revision,
         score,
         passed
@@ -887,7 +887,7 @@
         bindModes: bindGrammarExerciseModeControls, shuffle: shuffleItems,
         threshold: lesson.activities['grammar-exercises'].threshold || 80, returnTo,
         recordResult: ({score, passed}) => window.xenophonLessonProgress?.recordActivityResult({
-          lessonSlug: lesson.id, activityType, activityRevision: lesson.activities[activityType].revision, score, passed
+          lessonSlug: lesson.id, activityType, activityMode:mode.type, activityRevision: lesson.activities[activityType].revision, score, passed
         })
       });
       return;
