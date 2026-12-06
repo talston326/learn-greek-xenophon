@@ -1,6 +1,6 @@
 # Lesson 1 AI feedback and usage reporting
 
-Prepared December 6, 2026. The approved accounting migration has been applied; see the release record for publication and live verification status.
+Published and live-verified December 6, 2026. See `docs/releases/ai-translation-2026-12-06.json` for the deployment and verification record.
 
 ## Behavior
 
@@ -31,7 +31,7 @@ The report is course-specific. For all activity in the OpenAI project, billing a
 - Read-only production schema check confirmed `translation_checks` and `course_site_settings` with the expected original columns.
 - Netlify metadata confirmed `OPENAI_API_KEY` was updated December 6, remains secret, has Functions scope, and has production, preview, branch, and development values. Its value was neither displayed nor validated through an API request.
 
-## Release sequence
+## Release sequence (completed)
 
 1. Confirm permission to publish. Record the existing production deploy ID and current source revision for rollback.
 2. Use the existing database credential securely to apply **only** `db/migrations/0049_ai_translation_usage.sql`. Do not rerun `db:migrate`, `0041`, `0043`, the sentence-bank generator, or old content-publication scripts; they can replay older authored content.
@@ -45,3 +45,13 @@ If a published application change needs reverting, revert the relevant source co
 ## Local development
 
 The replacement value has been entered in Netlify's development contexts. Use Netlify's local function runtime (`netlify dev`) for `Netlify.env.get` and the routes. Live local checks use real credits and whichever database is configured: use an isolated development database for test data. Automated checks require no provider key and use no live database. `npm ci` installs the test-only PGlite dependency; `npm run verify:ai-restoration` then runs offline.
+
+## Production verification
+
+Production deploy `6b15f2465adc6b2a3ebf1cd8` was published at 23:40 UTC (6:40 p.m. Eastern) on December 6. GitHub application commit: `5afde3b`. All four changed server functions are deployed. Published JavaScript matches the tested build exactly; Netlify adds its hosting comment and normalizes a link in the HTML.
+
+The live Lesson 1 API returns 300 practice, 16 mixed grammar, and 19 quiz questions. Removing the added pilot questions reproduces every pre-release question in the original order, and all other lesson fields and grammar modes match the pre-release snapshot. All 48 stored lesson overrides and 301 content blocks also match their pre-migration fingerprints after verification.
+
+One provider request checked two correct translations, one in each direction, including Greek with accents omitted and breathings preserved. Both passed. Its 644 input and 123 output tokens produced an estimated cost of $0.0001259. The identical repeated request reused the same receipt and made no second provider request. The live reporting endpoint rejected a non-administrator and returned reconciled daily/monthly totals for the authorized test administrator. The temporary test account was archived, its credentials and roles removed, and its cost receipt retained for accounting. No quiz grades or learner progress were submitted.
+
+The replacement key was validated by this successful live provider request. Its expiration setting remains managed in OpenAI Platform; the connection here could not independently inspect the user-created key's expiration metadata.

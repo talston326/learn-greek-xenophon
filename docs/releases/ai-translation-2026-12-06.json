@@ -1,0 +1,37 @@
+{
+  "verifiedAt": "2026-12-06T23:40:57.864Z",
+  "beforeDeploy": "6af3865db2c1dd610097d192",
+  "counts": {
+    "topic-practice": 300,
+    "grammar-exercises": 16,
+    "lesson-quiz": 19
+  },
+  "contentPreserved": true,
+  "translationHTTP": 200,
+  "cacheReused": true,
+  "nonAdminDenied": true,
+  "reportingHTTP": 200,
+  "dailyMonthlyReconciled": true,
+  "receipt": {
+    "id": "9a1cd7b9-a6e6-4cf4-a90d-6678c91ee8f9",
+    "model": "gpt-6-luna",
+    "inputTokens": 644,
+    "cachedInputTokens": 0,
+    "outputTokens": 123,
+    "estimatedUSD": 0.0001259,
+    "reservedUSD": 0.01,
+    "providerHTTP": 200
+  },
+  "testAccountArchived": true,
+  "deployment": "6b15f2465adc6b2a3ebf1cd8",
+  "site": "https://learn-greek-xenophon.netlify.app",
+  "applicationCommit": "5afde3b",
+  "accountingMigration": "0049_ai_translation_usage.sql",
+  "allSavedLessonContentUnchanged": true,
+  "testAccountAccessRemoved": true,
+  "publishedScriptsMatchTestedBuild": true,
+  "htmlProcessing": "Netlify hosting comment and link normalization",
+  "apiProviderRequests": 1,
+  "sentencesChecked": 2,
+  "quizGradesOrLearnerProgressSubmitted": false
+}
