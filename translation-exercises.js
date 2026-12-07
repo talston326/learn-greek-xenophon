@@ -14,22 +14,37 @@
       <p class="translation-feedback" data-translation-feedback aria-live="polite"></p>
     </div>`;
   }
-  async function check(activityType, revision, answers) {
+  async function check(activityType, revision, answers, lessonSlug) {
     const session = window.xenophonAuth?.readSession();
     if (!session?.email) throw new Error('Sign in to check translations.');
-    const response = await fetch('/api/translation-check', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ lessonSlug: 'lesson-1', activityType, revision, email: session.email,
-        password: window.xenophonAuth.readVisiblePassword(session.email), answers }) });
-    const data = await response.json().catch(() => ({}));
-    if (!response.ok) throw new Error(data.error || 'Translation checking is unavailable. Your answers have been kept.');
-    if (!data.checkId || !Array.isArray(data.results) || data.results.length !== answers.length ||
-        answers.some(a => !data.results.some(r => r.questionId === a.questionId && typeof r.passed === 'boolean'))) throw new Error('The checker returned incomplete feedback. Please try again.');
-    return data;
+    lessonSlug ||= new URLSearchParams(window.location.search).get('lesson') || '1';
+    if (/^\d+$/.test(lessonSlug)) lessonSlug = `lesson-${lessonSlug}`;
+    // Two bounded batches keep sixteen sentences within the request timeout.
+    const chunks = [];
+    for (let i = 0; i < answers.length; i += 8) chunks.push(answers.slice(i, i + 8));
+    if (!chunks.length || chunks.length > 2) throw new Error('Check up to sixteen sentences at a time.');
+    const batches = await Promise.allSettled(chunks.map(async batch => {
+      const response = await fetch('/api/translation-check', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ lessonSlug, activityType, revision, email: session.email,
+          password: window.xenophonAuth.readVisiblePassword(session.email), answers: batch }) });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || 'Translation checking is unavailable. Your answers have been kept.');
+      if (!data.checkId || !Array.isArray(data.results) || data.results.length !== batch.length ||
+          new Set(data.results.map(r => r.questionId)).size !== batch.length ||
+          batch.some(a => !data.results.some(r => r.questionId === a.questionId && typeof r.passed === 'boolean'))) throw new Error('The checker returned incomplete feedback. Please try again.');
+      return data;
+    }));
+    const failure = batches.find(batch => batch.status === 'rejected');
+    if (failure) throw failure.reason;
+    const values = batches.map(batch => batch.value);
+    return { checkId: values.length === 1 ? values[0].checkId : undefined,
+      checkIds: values.map(data => data.checkId), results: values.flatMap(data => data.results) };
   }
+
   function feedback(element, result) {
     element.textContent = [result.passed ? 'Pass.' : 'Revise.', result.feedback,
       ...(result.spellingCorrections || []).map(c => `Suggested spelling correction: ${c}`),
-      ...(result.breathingErrors || []), ...(result.accentCorrections || []).map(c => `Accent correction: ${c}`),
+      ...(result.breathingErrors || []), ...(result.accentCorrections || []).map(c => `Correct placement: ${c}`),
       ...(result.modelAnswer ? [`Model answer: ${result.modelAnswer}`] : [])].join(' ');
     element.classList.toggle('is-correct', result.passed);
     element.classList.toggle('is-wrong', !result.passed);

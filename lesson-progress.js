@@ -124,13 +124,13 @@
     }
   }
 
-  async function recordActivityResult({ lessonSlug, activityType, activityMode, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId }) {
+  async function recordActivityResult({ lessonSlug, activityType, activityMode, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds }) {
     let savedRevisionedQuiz = null;
-    if (["lesson-quiz", "module-exam"].includes(activityType) && activityRevision) {
+    if (["lesson-quiz", "module-exam"].includes(activityType) && activityRevision || (activityType === "grammar-exercises" && (translationCheckId || translationCheckIds?.length))) {
       try {
         savedRevisionedQuiz = await postProgress({
           action: "activity_passed", lessonSlug, activityType, activityMode, activityRevision,
-          score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId
+          score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds
         });
       } catch (error) {
         console.warn("The final quiz result could not be saved.", error);
@@ -162,6 +162,10 @@
         const completed = new Set(progress.completedExercises[lessonSlug] || []);
         completed.add("grammar-exercises");
         progress.completedExercises[lessonSlug] = Array.from(completed);
+        if(activityRevision) {
+          progress.completedExerciseRevisions ||= {};
+          progress.completedExerciseRevisions[lessonSlug] = Array.from(new Set([...(progress.completedExerciseRevisions[lessonSlug] || []),activityRevision]));
+        }
       }
 
       if (passed && ["lesson-quiz", "module-exam"].includes(activityType)) {
@@ -188,7 +192,7 @@
         pointsPossible,
         categoryScores,
         answers,
-        translationCheckId
+        translationCheckId, translationCheckIds
       });
     } catch (error) {
       console.warn("Using local activity progress fallback.", error);
@@ -257,6 +261,10 @@
       );
     }
 
+    if(activityType==='grammar-exercises' && activityRevision) {
+      return (progress.completedLessons || []).includes(lessonSlug) ||
+        (progress.completedExerciseRevisions?.[lessonSlug] || []).includes(activityRevision);
+    }
     return Boolean((progress.completedExercises?.[lessonSlug] || []).includes(activityType));
   }
 

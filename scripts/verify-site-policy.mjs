@@ -21,7 +21,7 @@ globalThis.fetch=async(url,options)=>{
 const email='tpalston@email.sc.edu';
 const invoke=async(handler,body)=>{const r=await handler(new Request('https://internal/api/test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}));return {status:r.status,data:await r.json()};};
 const q=bank.activities['topic-practice'].find(q=>q.direction==='greek-english');
-const body={email,password:'xenophon',lessonSlug:'lesson-1',revision:bank.revision,activityType:'topic-practice',answers:[{questionId:q.id,text:q.english}]};
+const body={email,password:'xenophon',lessonSlug:'lesson-1',revision:bank.revision+'-rough-v2',activityType:'topic-practice',answers:[{questionId:q.id,text:q.english}]};
 try{
   policy.registrationOpen=false;assert.equal((await invoke(registration,{firstName:'Test',lastName:'Policy',email:'policy-qa@example.invalid',password:'xenophon'})).status,403);
   policy.feedbackEnabled=false;assert.equal((await invoke(feedback,{action:'submit',accountEmail:email,password:'xenophon',submissionId:randomUUID(),name:'Test',email,kind:'Other',page:'/test',message:'Policy test'})).status,403);

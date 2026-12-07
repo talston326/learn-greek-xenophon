@@ -10,7 +10,7 @@ export function withLessonOneAI(activities:any, enabled:boolean) {
     const ids=new Set(activity.questions.map((q:any)=>q.id));
     const extra=additions.filter(q=>!ids.has(q.id));
     output[kind]={...activity, authoritative:true,
-      questions:[...activity.questions,...extra], translationRevision:bank.revision};
+      questions:[...activity.questions,...extra], translationRevision:bank.revision+'-rough-v2'};
     if(kind==='topic-practice') output[kind].translationPerDirection=2;
     if(kind==='lesson-quiz') {
       output[kind].revision=activity.revision || bank.revision;

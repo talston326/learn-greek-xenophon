@@ -14,7 +14,7 @@ const houseQuestion = bank.activities['topic-practice'].find(q => q.id === 'less
 const misspelled = gradeTranslation(houseQuestion,'ὁ Ξενωφων βλἑπει τον οἴκον.',{meaningCorrect:true,feedback:'Correct.',correctedGreek:houseQuestion.greek});
 assert.equal(misspelled.passed,false);
 assert.ok(misspelled.spellingCorrections.some(c => c.includes('Ξενωφων')),'A changed letter produces revision feedback, not a service error');
-assert.ok(misspelled.breathingErrors.some(c => c.includes('βλἑπει')),'Misplaced breathing is still checked alongside spelling');
+assert.ok(misspelled.accentCorrections.some(c => c.includes('βλἑπει')),'Smooth breathing placement is shown alongside spelling');
 const marksOnly = gradeTranslation(houseQuestion,'ὁ Ξενοφων βλέπει τον οἴκον.',{meaningCorrect:true,feedback:'',correctedGreek:houseQuestion.greek});
 assert.equal(marksOnly.passed,true);
 assert.ok(marksOnly.accentCorrections.length);

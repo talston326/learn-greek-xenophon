@@ -1,4 +1,4 @@
-import {withLessonOneAI} from './_shared/lesson-1-ai.mts';
+import {withLessonAI,translationBank,verifiedTranslations} from './_shared/lesson-translations.mts';
 import {readSitePolicy} from './_shared/site-policy.mts';
 import {
   buildCourseUser,
@@ -25,6 +25,7 @@ type LessonProgressRequest = {
   categoryScores?: Array<Record<string, unknown>>;
   answers?: Array<{ questionId?: string; choiceText?: string; text?: string }>;
   translationCheckId?: string;
+  translationCheckIds?: string[];
   passed?: boolean;
   nextLessonSlug?: string;
   advanceToNext?: boolean;
@@ -221,23 +222,26 @@ export default async (request: Request) => {
       let passed = Boolean(body.passed);
       let categoryScores = Array.isArray(body.categoryScores) ? body.categoryScores : [];
 
-      if (lessonSlug === 'lesson-1' && ['grammar-exercises', 'lesson-quiz'].includes(body.activityType || '')) {
+      if ((lessonSlug === 'lesson-1' && ['grammar-exercises', 'lesson-quiz'].includes(body.activityType || '')) || (translationBank(lessonSlug) && body.activityType === 'grammar-exercises')) {
         const activityRows = await client.query(`SELECT COALESCE((SELECT b.content->'value'->$2 FROM public.lesson_segments s
           JOIN public.lesson_content_blocks b ON b.segment_id=s.id WHERE s.lesson_id=$1
           AND b.content->>'source'='lesson_publish' AND b.content->>'kind'='activities'
           AND b.content->'value' ? $2 ORDER BY s.sort_order DESC,b.sort_order DESC LIMIT 1),
-          content->'activities'->$2) AS activity FROM public.lesson_content_overrides WHERE lesson_id=$1`, [lesson.id, body.activityType]);
-        const activity = withLessonOneAI({[body.activityType]:activityRows.rows[0]?.activity},policy.translationEnabled)[body.activityType];
-        const existingMode=body.activityType==='grammar-exercises' && body.activityMode && activity?.modes?.some((m:any)=>m.type===body.activityMode);
+          (SELECT content->'activities'->$2 FROM public.lesson_content_overrides WHERE lesson_id=$1)) AS activity`, [lesson.id, body.activityType]);
+        const activity = withLessonAI(lessonSlug,{[body.activityType]:activityRows.rows[0]?.activity},policy.translationEnabled)[body.activityType];
+        const existingMode=!activity?.requiredTranslations && body.activityType==='grammar-exercises' && body.activityMode && activity?.modes?.some((m:any)=>m.type===body.activityMode);
         if (activity?.translationRevision && !existingMode) {
-          if (body.activityType === 'lesson-quiz' && body.activityRevision !== activity.revision) {
-            await client.query('ROLLBACK'); return jsonResponse({ error: 'Reload the current Lesson 1 quiz.' }, 400);
+          if ((body.activityType === 'lesson-quiz' || activity.requiredTranslations) && (body.activityRevision !== activity.revision || (activity.requiredTranslations && body.activityMode))) {
+            await client.query('ROLLBACK'); return jsonResponse({ error: 'Use the current required Grammar Exercises or quiz.' }, 400);
           }
-          const receipt = await client.query(`SELECT answers, results FROM public.translation_checks WHERE id::text = $1 AND user_id = $2 AND activity_type = $3 AND revision = $4 AND course_id=$5 AND status = 'complete'`, [body.translationCheckId || '', user.user_id, body.activityType, activity.translationRevision,user.course_id]);
-          const checked = receipt.rows[0];
+          const checkIds=body.translationCheckIds || (body.translationCheckId ? [body.translationCheckId] : []);
+          if(!Array.isArray(checkIds) || checkIds.length<1 || checkIds.length>2 || new Set(checkIds).size!==checkIds.length || checkIds.some(id=>typeof id!=='string')) {
+            await client.query('ROLLBACK');return jsonResponse({error:'Check all translations before submitting.'},400);
+          }
+          const receipt = await client.query(`SELECT answers, results FROM public.translation_checks WHERE id::text = ANY($1::text[]) AND user_id = $2 AND activity_type = $3 AND revision = $4 AND course_id=$5 AND status = 'complete'`, [checkIds, user.user_id, body.activityType, activity.translationRevision,user.course_id]);
           try {
-            if (!checked) throw new Error('Check your translations before submitting.');
-            const translations = checked.results.map((r: any) => ({ questionId: r.questionId, passed: r.passed, text: checked.answers.find((a: any) => a.questionId === r.questionId)?.text }));
+            if(receipt.rows.length!==checkIds.length)throw new Error('Check your translations before submitting.');
+            const translations=verifiedTranslations(receipt.rows,activity.questions,body.answers || []);
             const graded = scoreAssessment({ ...activity, threshold: activity.threshold ?? (body.activityType === 'lesson-quiz' ? policy.quizPassingScore : policy.grammarPassingScore) }, body.answers || [], translations);
             ({ score, passed, pointsEarned, pointsPossible, categoryScores } = graded);
             examResult = { score, passed, pointsEarned, pointsPossible };
@@ -367,6 +371,21 @@ export default async (request: Request) => {
       if (requestedNextNumber >= 13 && !(await mayEnterModuleTwo(client, user.user_id, user.course_id))) {
         await client.query('ROLLBACK');
         return jsonResponse({ error: 'Pass the Module 1 exam with at least 70% before unlocking Module 2.' }, 403);
+      }
+      const requiredGrammar=translationBank(lessonSlug);
+      if(lessonSlug!=='lesson-1' && requiredGrammar) {
+        const grammarGate=await client.query(`SELECT 1 WHERE EXISTS (
+          SELECT 1 FROM public.lesson_progress WHERE user_id=$1 AND lesson_id=$2 AND status='completed'
+        ) OR EXISTS (
+          SELECT 1 FROM public.activity_events WHERE user_id=$1 AND course_id=$3
+          AND event_type='exercise_completed' AND metadata->>'lessonSlug'=$4
+          AND metadata->>'activityType'='grammar-exercises' AND metadata->>'activityRevision'=$5
+          AND metadata->>'passed'='true' AND (metadata->>'score')::numeric >= $6
+        )`,[user.user_id,lesson.id,user.course_id,lessonSlug,requiredGrammar.revision,policy.grammarPassingScore]);
+        const staff=await client.query("SELECT 1 FROM public.user_roles WHERE user_id=$1 AND role_id IN ('administrator','professor') LIMIT 1",[user.user_id]);
+        if(!grammarGate.rowCount && !staff.rowCount) {
+          await client.query('ROLLBACK');return jsonResponse({error:'Complete the current Grammar Exercises, including all sixteen translations, before completing this lesson.'},403);
+        }
       }
       const quizRequirement = await client.query(
         `SELECT content->'activities'->'lesson-quiz'->>'revision' AS revision,

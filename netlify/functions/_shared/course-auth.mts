@@ -301,6 +301,7 @@ export async function buildProgress(
   const completedExercises = buildCompletedExercises(completedLessons);
   const passedQuizzes = new Set(completedLessons);
   const passedQuizRevisions: Record<string, string[]> = {};
+  const completedExerciseRevisions: Record<string, string[]> = {};
 
   gateActivityResult.rows.forEach((row) => {
     if (!row.lesson_slug || !row.activity_type) {
@@ -318,6 +319,10 @@ export async function buildProgress(
       return;
     }
 
+    if(row.activity_type==='grammar-exercises' && row.activity_revision) {
+      completedExerciseRevisions[row.lesson_slug] ||= [];
+      completedExerciseRevisions[row.lesson_slug].push(row.activity_revision);
+    }
     completedExercises[row.lesson_slug] ||= [];
     if (!completedExercises[row.lesson_slug].includes(row.activity_type)) {
       completedExercises[row.lesson_slug].push(row.activity_type);
@@ -385,6 +390,7 @@ export async function buildProgress(
     passedQuizzes: Array.from(passedQuizzes),
     passedQuizRevisions,
     completedExercises,
+    completedExerciseRevisions,
     completedLessonsCount: displayCompletedLessonsCount,
     totalLessonsCount,
     completionPercent: displayCompletionPercent,

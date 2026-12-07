@@ -1,7 +1,7 @@
 import {TRANSLATION_MODEL,TRANSLATION_PRICING,tokenUsage} from './_shared/ai-usage.mts';
 import {readSitePolicy} from './_shared/site-policy.mts';
 import {authenticatedCourseUser} from './_shared/admin-access.mts';
-import bank from '../../content/lesson-1-translations.json' with { type: 'json' };
+import {translationBank} from './_shared/lesson-translations.mts';
 import { createDatabaseClient, getConnectionString, normalizeEmail } from './_shared/course-auth.mts';
 import { gradeTranslation, TRANSLATION_INSTRUCTIONS } from './_shared/translation-rubric.mts';
 
@@ -13,14 +13,15 @@ export default async (request: Request) => {
   let body;
   try { body = await request.json(); } catch { return respond({ error: 'Invalid request.' }, 400); }
   const activityType = body?.activityType;
-  const questions = bank.activities[activityType as keyof typeof bank.activities];
+  const bank = translationBank(body?.lessonSlug);
+  const questions = bank?.activities[activityType];
   const email = normalizeEmail(body?.email);
   const answers = body?.answers;
-  if (body?.lessonSlug !== 'lesson-1' || body?.revision !== bank.revision || !Array.isArray(questions) || !email || typeof body.password !== 'string' ||
+  if (!bank || body?.revision !== bank.revision || !Array.isArray(questions) || !email || typeof body.password !== 'string' ||
       !Array.isArray(answers) || !answers.length || answers.length > 10 ||
       new Set(answers.map(a => a?.questionId)).size !== answers.length ||
       answers.some(a => typeof a?.text !== 'string' || !a.text.trim() || a.text.length > 600 || !questions.some(q => q.id === a.questionId))) {
-    return respond({ error: 'Use the current Lesson 1 translation exercises and answer every translation in 600 characters or fewer.' }, 400);
+    return respond({ error: 'Use the current lesson translation exercises and answer every translation in 600 characters or fewer.' }, 400);
   }
   const key = (globalThis as any).Netlify?.env.get('OPENAI_API_KEY');
   if (!key) return respond({ error: 'Translation checking is not configured yet. Your answers have been kept.' }, 503);

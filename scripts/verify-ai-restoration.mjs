@@ -64,7 +64,7 @@ globalThis.fetch=async(url,options)=>{
 };
 const invoke=async(handler,body)=>{const r=await handler(new Request('https://offline/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}));return {status:r.status,data:await r.json()};};
 const q=bank.activities['topic-practice'].find(q=>q.direction==='greek-english');
-const answer={email:'qa@example.invalid',password:'test-password',lessonSlug:'lesson-1',activityType:'topic-practice',revision:bank.revision,answers:[{questionId:q.id,text:q.english}]};
+const answer={email:'qa@example.invalid',password:'test-password',lessonSlug:'lesson-1',activityType:'topic-practice',revision:bank.revision+'-rough-v2',answers:[{questionId:q.id,text:q.english}]};
 const reportBody={activeRole:'administrator',accountEmail:'qa@example.invalid',password:'test-password',from:'2026-11-01',to:'2026-12-31'};
 try{
   policy.translationEnabled=false;assert.equal((await invoke(translation,answer)).status,403);assert.equal(providerCalls,0);

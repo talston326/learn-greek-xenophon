@@ -1732,6 +1732,12 @@
   }
 
   function getGateState() {
+    const requiredGrammar = lesson.activities?.['grammar-exercises'];
+    if (page.template === 'grammar' && requiredGrammar?.requiredTranslations && !isStaffView() &&
+        !window.xenophonLessonProgress?.isActivityPassed(lesson.id, 'grammar-exercises', requiredGrammar.threshold || 80, requiredGrammar.revision)) {
+      return {type:'grammar-exercises',threshold:requiredGrammar.threshold || 80,revision:requiredGrammar.revision,
+        message:'Complete all Grammar Exercises, including eight sentences in each translation direction, before continuing.'};
+    }
     if (page.page === lesson.pages.length && page.template === "grammar" && lesson.activities?.["lesson-quiz"]?.required && !isStaffView()) {
       const quiz = lesson.activities["lesson-quiz"];
       const threshold = quiz.threshold || 80;
@@ -1743,7 +1749,7 @@
     }
     if (page.template === "grammar" && lesson.activities?.["grammar-exercises"]?.required && !isStaffView()) {
       const threshold = lesson.activities["grammar-exercises"].threshold || 80;
-      return { type: "grammar-exercises", threshold, message: `Complete all Grammar Exercises with ${threshold}% or higher to continue.` };
+      return { type: "grammar-exercises", threshold, revision: lesson.activities["grammar-exercises"].requiredTranslations ? lesson.activities["grammar-exercises"].revision : undefined, message: `Complete all Grammar Exercises with ${threshold}% or higher to continue.` };
     }
     if (hasOpenLessonAccess()) {
       return null;

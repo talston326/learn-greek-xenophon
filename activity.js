@@ -631,10 +631,10 @@
     return [
       {
         type: "multiple-choice",
-        title: (activity.questions || []).some(q => q.type === 'translation') ? "Mixed Exercises" : "Multiple Choice",
+        title: activity.requiredTranslations ? "Required Exercises" : (activity.questions || []).some(q => q.type === 'translation') ? "Mixed Exercises" : "Multiple Choice",
         questions: activity.questions || []
       },
-      ...(activity.modes || [])
+      ...(activity.modes || []).map(mode => activity.requiredTranslations ? {...mode,title:`${mode.title} (practice)`} : mode)
     ];
   }
 
@@ -864,7 +864,7 @@
 
       await window.xenophonLessonProgress?.recordActivityResult({
         lessonSlug: lesson.id,
-        activityType, activityMode:mode.type,
+        activityType: lesson.activities?.[activityType]?.requiredTranslations ? 'grammar-mode-practice' : activityType, activityMode:mode.type,
         activityRevision: lesson.activities?.[activityType]?.revision,
         score,
         passed
@@ -887,7 +887,7 @@
         bindModes: bindGrammarExerciseModeControls, shuffle: shuffleItems,
         threshold: lesson.activities['grammar-exercises'].threshold || 80, returnTo,
         recordResult: ({score, passed}) => window.xenophonLessonProgress?.recordActivityResult({
-          lessonSlug: lesson.id, activityType, activityMode:mode.type, activityRevision: lesson.activities[activityType].revision, score, passed
+          lessonSlug: lesson.id, activityType: lesson.activities?.[activityType]?.requiredTranslations ? 'grammar-mode-practice' : activityType, activityMode:mode.type, activityRevision: lesson.activities[activityType].revision, score, passed
         })
       });
       return;
@@ -973,6 +973,7 @@
       }
       let translationResults = [];
       let translationCheckId;
+      let translationCheckIds;
       const controls = [...form.querySelectorAll('input, textarea, button')];
       const disabledBefore = controls.map(c => c.disabled);
       form.dataset.checking = 'true';
@@ -984,7 +985,7 @@
         try {
           const data = await window.xenophonTranslationExercises.check(activityType, lesson.activities[activityType].translationRevision,
             questions.flatMap((q, i) => q.type === 'translation' ? [{ questionId: q.id, text: form.querySelector(`[name="question-${i}"]`).value }] : []));
-          translationResults = data.results; translationCheckId = data.checkId;
+          translationResults = data.results; translationCheckId = data.checkId; translationCheckIds = data.checkIds;
         } catch (error) { if (result) result.textContent = error.message; return; }
       }
       let correct = 0;
@@ -1039,10 +1040,10 @@
         pointsPossible,
         categoryScores,
         answers,
-        translationCheckId
+        translationCheckId, translationCheckIds
       });
-      if (["lesson-quiz", "module-exam"].includes(activityType) && activity.revision && !savedResult) {
-        if (result) result.textContent = "The quiz result could not be saved. Please submit again when connected.";
+      if ((translationQuestions.length || (["lesson-quiz", "module-exam"].includes(activityType) && activity.revision)) && !savedResult) {
+        if (result) result.textContent = "Your result could not be saved. Your answers are still here; submit again when connected.";
         return;
       }
       revealQuizFeedback(form, questions, translationResults);
@@ -1051,6 +1052,7 @@
       const scoredPercent = serverScored ? Number(savedResult.score) : score;
       const scoredPassed = serverScored ? Boolean(savedResult.passed) : passed;
       const scoredPoints = serverScored ? Number(savedResult.pointsEarned) : pointsEarned;
+      const scoredPossible = serverScored ? Number(savedResult.pointsPossible) : pointsPossible;
       if (scoredPassed && activityType === "lesson-quiz") {
         const savedCompletion = await window.xenophonLessonProgress?.completeLesson({
           lessonSlug: lesson.id,
@@ -1070,10 +1072,10 @@
         const nextHref = activity.isModuleExam ? "module-2-andreia.html" : lesson.id === "lesson-12" && activityType === "lesson-quiz" ? "module-1-review.html" : escapeHtml(returnTo);
         const nextLabel = activity.isModuleExam ? "Continue to Module 2" : lesson.id === "lesson-12" && activityType === "lesson-quiz" ? "Continue to Module 1 Review" : "Return to Lesson";
         result.innerHTML = activityType === "module-review-practice"
-          ? `Practice score: ${scoredPercent}% (${scoredPoints}/${pointsPossible}). Review every answer below. <a class="secondary-button" href="${escapeHtml(window.location.pathname + window.location.search)}">Try Exercises Again</a>`
+          ? `Practice score: ${scoredPercent}% (${scoredPoints}/${scoredPossible}). Review every answer below. <a class="secondary-button" href="${escapeHtml(window.location.pathname + window.location.search)}">Try Exercises Again</a>`
           : scoredPassed
-          ? `Passed with ${scoredPercent}% (${scoredPoints}/${pointsPossible} points). Review every answer below. <a class="primary-button" href="${nextHref}">${nextLabel}</a>${retakeLink}${categoryFeedback}`
-          : `Score: ${scoredPercent}% (${scoredPoints}/${pointsPossible} points). Review every answer below.${activity.isModuleExam ? ` You need 28/40 (70%) to enter Module 2.${retakeLink}` : ` Try again to reach ${threshold || 80}%.`}${categoryFeedback}`;
+          ? `Passed with ${scoredPercent}% (${scoredPoints}/${scoredPossible} points). Review every answer below. <a class="primary-button" href="${nextHref}">${nextLabel}</a>${retakeLink}${categoryFeedback}`
+          : `Score: ${scoredPercent}% (${scoredPoints}/${scoredPossible} points). Review every answer below.${activity.isModuleExam ? ` You need 28/40 (70%) to enter Module 2.${retakeLink}` : ` Try again to reach ${threshold || 80}%.`}${categoryFeedback}`;
       }
       if (activity.isModuleExam || activityType === "module-review-practice") {
         form.querySelectorAll('input[type="radio"], button[type="submit"]').forEach(control => { control.disabled = true; });

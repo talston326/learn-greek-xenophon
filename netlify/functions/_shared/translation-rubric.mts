@@ -4,8 +4,8 @@ Judge meaning, vocabulary, morphology (person, number, case, gender, tense), and
 Accept accurate alternative translations, synonyms, valid Greek word order, and natural English present-simple or present-progressive wording.
 Do not accept reversed subject/object, omitted required meaning, invented words, or incorrect grammatical forms.
 For English-to-Greek, evaluate meaning and grammar independently of acute, grave, and circumflex accents and smooth/rough breathing marks: the server enforces orthography separately.
-An accent error alone must NEVER make meaningCorrect false. If an accent distinguishes words, use the intended meaning and sentence context.
-For Greek-to-English, no Greek accent requirements apply to the English answer.
+An accent error alone must NEVER make meaningCorrect false. Ordinary accents and smooth breathing are corrected without failing a correct answer; rough breathing is required by the server. If an accent distinguishes words, use the intended meaning and sentence context.
+For Greek-to-English, no Greek accent requirements apply to the English answer. Reference English may contain contextual pronouns from the reading: accept a faithful standalone translation of the actual Greek prompt without requiring contextual details that the Greek does not express.
 For English-to-Greek, return correctedGreek with EXACTLY the student's Greek letters and word order, correcting ONLY accent/breathing placement (NFC). Never replace, add, or remove words or letters in correctedGreek. If the grammar is wrong, keep its letters anyway; explain the grammatical error in feedback.
 For Greek-to-English, correctedGreek must be empty. For EVERY English-to-Greek answer, correctedGreek MUST contain the Greek sentence, even if it is already completely correct. Never return empty correctedGreek for an English-to-Greek answer.
 Give brief, supportive feedback in English, using beginner terminology. For practice/grammar wrong answers, provide a useful hint without revealing a full model answer. For quiz, explain the error after submission.
@@ -17,8 +17,7 @@ export function greekTokens(text: string) {
 export function letters(text: string) {
   return text.normalize('NFD').toLowerCase().replace(/[\u0300\u0301\u0342\u0313\u0314]/g, '').replace(/ς/g, 'σ');
 }
-function breathing(text: string) { return text.normalize('NFD').match(/[\u0313\u0314]/g)?.join('') || ''; }
-function accents(text: string) { return text.normalize('NFD').match(/[\u0300\u0301\u0342]/g)?.join('') || ''; }
+function roughPlacement(text: string) { return text.normalize('NFD').toLowerCase().replace(/[\u0300\u0301\u0342\u0313]/g, '').replace(/ς/g, 'σ'); }
 
 export function checkGreekOrthography(answer: string, correctedGreek: string, referenceGreek: string) {
   const actual = greekTokens(answer);
@@ -32,17 +31,14 @@ export function checkGreekOrthography(answer: string, correctedGreek: string, re
   actual.forEach((word, i) => {
     const reference = references.find(ref => letters(ref) === letters(word));
     const target = reference || corrected[i];
-    // Greek words beginning with a vowel or rho need a breathing; detect even if AI forgets it.
-    const initial = word.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()[0];
-    const required = /[αεηιουωρ]/.test(initial);
-    const breathingPlacement = (token: string) => token.normalize('NFD').replace(/[\u0300\u0301\u0342]/g,'').toLowerCase().replace(/ς/g,'σ');
-    if ((required && !breathing(word)) || breathing(word) !== breathing(target) || breathingPlacement(word) !== breathingPlacement(target)) {
-      breathingErrors.push(`${word.normalize('NFC')} → ${target.normalize('NFC')} (correct breathing required)`);
+    // Only rough breathing affects the pass decision. Keep its position on the
+    // correct letter; smooth breathing and ordinary accents remain corrections.
+    if (roughPlacement(word) !== roughPlacement(target)) {
+      breathingErrors.push(`${word.normalize('NFC')} → ${target.normalize('NFC')} (correct rough breathing required)`);
     }
     // Use the model's same-order accentuation, allowing grave/acute changes with context.
     const accentTarget = corrected[i];
-    if (accents(word) !== accents(accentTarget) ||
-        word.replace(/[\u0313\u0314]/g, '').toLowerCase() !== accentTarget.replace(/[\u0313\u0314]/g, '').toLowerCase()) {
+    if (word.normalize('NFD').toLowerCase() !== accentTarget.normalize('NFD').toLowerCase()) {
       accentCorrections.push(`${word.normalize('NFC')} → ${accentTarget.normalize('NFC')}`);
     }
   });
@@ -63,7 +59,9 @@ export function gradeTranslation(question: { id: string; direction: string; gree
   });
   const referenceMatch = greekAnswer && actualTokens.length === referenceTokens.length && alignedReference.every(Boolean);
   const exactReferenceMatch = referenceMatch && actualTokens.every((word,i) => letters(word) === letters(referenceTokens[i]));
-  if (referenceMatch) correctedGreek = alignedReference.join(' ');
+  const modelTokens = greekTokens(correctedGreek);
+  const usableModelMarks = actualTokens.length === modelTokens.length && actualTokens.every((word,i)=>letters(word)===letters(modelTokens[i]));
+  if (referenceMatch && (exactReferenceMatch || !usableModelMarks)) correctedGreek = alignedReference.join(' ');
   const meaningCorrect = (evaluation.meaningCorrect || (question.direction === 'english-greek' && exactReferenceMatch)) && (question.direction !== 'english-greek' || greekAnswer);
   const spellingCorrections: string[] = [];
   if (question.direction === 'english-greek' && greekAnswer && meaningCorrect && !referenceMatch) {
@@ -83,15 +81,17 @@ export function gradeTranslation(question: { id: string; direction: string; gree
         ...(quiz ? { modelAnswer: question.greek } : {}) };
     }
   }
-  const marks = question.direction === 'english-greek' && greekAnswer && meaningCorrect
+  const correctionTokens = greekTokens(correctedGreek);
+  const canShowMarks = actualTokens.length === correctionTokens.length && actualTokens.every((word,i)=>letters(word)===letters(correctionTokens[i]));
+  const marks = question.direction === 'english-greek' && greekAnswer && canShowMarks
     ? checkGreekOrthography(answer, correctedGreek, question.greek)
     : { breathingErrors: [], accentCorrections: [] };
   const passed = meaningCorrect && marks.breathingErrors.length === 0 && spellingCorrections.length === 0;
   let feedback = passed
-    ? marks.accentCorrections.length ? 'Your translation is correct and passes. Please correct the accents listed below.' : 'Your translation is correct and passes.'
+    ? marks.accentCorrections.length ? 'Your translation is correct and passes. Please review the corrected accent and breathing placement below.' : 'Your translation is correct and passes.'
     : !meaningCorrect ? question.direction === 'english-greek' && !greekAnswer ? 'Enter your answer in Ancient Greek letters.' : evaluation.feedback
     : spellingCorrections.length ? 'Check the suggested spelling corrections below. Letter errors affect correctness; ordinary accent errors alone do not. Also review any breathing corrections listed.'
-    : 'Your translation is correct, but the breathing marks need correction before it can pass.';
+    : 'Your translation is correct, but the rough breathing needs correction before it can pass.';
   const plain = (text: string) => text.toLowerCase().replace(/[\p{P}\p{S}]/gu,'').replace(/\s+/g,' ').trim();
   if (!quiz && !passed && (plain(feedback).includes(plain(question.english)) || plain(feedback).includes(plain(question.greek)))) {
     feedback = `Check the sentence's subject, verb, and object. ${question.objective || 'Review the meaning and grammatical forms, then try again.'}`;
