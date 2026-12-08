@@ -12,7 +12,7 @@ import bank from '../content/grammar-translations.json' with {type:'json'};
 
 assert.equal(Object.keys(bank.lessons).length,47);
 for(let n=2;n<=48;n++) {
-  const slug=`lesson-${n}`,current=translationBank(slug),questions=current.activities['grammar-exercises'];
+  const slug=`lesson-${n}`,current=translationBank(slug),questions=Object.values(current.activities)[0];
   assert.equal(questions.length,16,slug);
   assert.equal(new Set(questions.map(q=>q.id)).size,16);
   assert.equal(new Set(questions.map(q=>q.greek.toLowerCase().replace(/\p{P}/gu,''))).size,16);
@@ -30,8 +30,8 @@ for(let n=2;n<=48;n++) {
   assert.deepEqual(withLessonAI(slug,view,true),view,'Overlay is idempotent');
   assert.equal(view['grammar-exercises'].required,true);assert.equal(view['grammar-exercises'].requireAllAnswers,true);
   // A pause must not remove required exercises and silently unlock the lesson.
-  assert.equal(withLessonAI(slug,original,false)['grammar-exercises'].requiredTranslations,true);
-  for(const q of publicActivities(view)['grammar-exercises'].questions.filter(q=>q.type==='translation')) {
+  assert.equal(withLessonAI(slug,original,false)[n===2?'translation-practice':'grammar-exercises'].required,true);
+  for(const q of Object.values(publicActivities(view)).flatMap(a=>a.questions||[]).filter(q=>q.type==='translation')) {
     assert.equal(q.greek,undefined);assert.equal(q.english,undefined);
   }
 }
@@ -73,7 +73,7 @@ pg.Client.prototype.query=async function(sql,args=[]) {
   if(sql.startsWith('SELECT version'))return {rows:[{version:1}]};
   if(sql.includes('pg_advisory_xact_lock'))return {rows:[]};
   if(sql.includes('SELECT l.id, l.title'))return {rows:[{id:lesson,title:'Lesson 2',sort_order:2,module_sort_order:1}]};
-  if(sql.includes('FROM public.user_roles'))return {rows:[],rowCount:0};
+  if(sql.includes('FROM public.user_roles'))return sql.includes('user_id = $1') ? {rows:[{}],rowCount:1} : {rows:[],rowCount:0};
   if(sql.includes('SELECT id, email::text AS email, name'))return {rows:[]};
   return db.query(sql,args);
 };
@@ -85,15 +85,15 @@ globalThis.fetch=async(url,options)=>{
 };
 const invoke=async(handler,body)=>{const r=await handler(new Request('https://offline/api',{method:'POST',body:JSON.stringify(body)}));return {status:r.status,data:await r.json()};};
 try {
-  const current=translationBank('lesson-2'),questions=current.activities['grammar-exercises'];
+  const current=translationBank('lesson-3'),questions=Object.values(current.activities)[0];
   const answers=questions.map(q=>({questionId:q.id,text:q.direction==='english-greek'?q.greek:q.english}));
-  const request={lessonSlug:'lesson-2',email:'qa@example.invalid',password:'password',activityType:'grammar-exercises',revision:current.revision};
+  const request={lessonSlug:'lesson-3',email:'qa@example.invalid',password:'password',activityType:'grammar-exercises',revision:current.revision};
   const receipts=[];
   for(const batch of [answers.slice(0,8),answers.slice(8)]) {
     const response=await invoke(checking,{...request,answers:batch});assert.equal(response.status,200);receipts.push(response.data.checkId);
   }
   assert.equal(calls,2);assert.equal((await invoke(checking,{...request,answers:answers.slice(0,8)})).status,200);assert.equal(calls,2,'Unchanged answers use the cache');
-  assert.equal((await invoke(checking,{...request,lessonSlug:'lesson-3',answers:answers.slice(0,8)})).status,400);
+  assert.equal((await invoke(checking,{...request,lessonSlug:'lesson-4',answers:answers.slice(0,8)})).status,400);
   assert.equal((await invoke(checking,{...request,password:'wrong',answers:answers.slice(0,8)})).status,401);
   const submission={...request,action:'activity_passed',activityRevision:current.revision,translationCheckIds:receipts,answers:[{questionId:'mc',choiceText:'A'},...answers],score:0,passed:false};
   const submit=body=>invoke(progressHandler,{...submission,...body});
@@ -105,11 +105,11 @@ try {
   assert.equal((await submit({answers:submission.answers.slice(0,-1)})).status,400);
   assert.equal((await submit({answers:submission.answers.map((a,i)=>i===1?{...a,text:a.text+' changed'}:a)})).status,400);
   activeCourse=otherCourse;assert.equal((await submit({})).status,400,'Other-course receipts cannot satisfy the gate');activeCourse=course;
-  assert.equal((await invoke(progressHandler,{action:'complete_lesson',lessonSlug:'lesson-2',email:request.email})).status,403,'Quiz/completion cannot bypass the grammar requirement');
+  assert.equal((await invoke(progressHandler,{action:'complete_lesson',lessonSlug:'lesson-3',email:request.email})).status,403,'Quiz/completion cannot bypass the grammar requirement');
   const good=await submit({});assert.equal(good.status,200);assert.equal(good.data.score,100);assert.equal(good.data.passed,true,'Server recomputes rather than trusts client scores');
-  assert.equal((await invoke(progressHandler,{action:'complete_lesson',lessonSlug:'lesson-2',email:request.email})).status,200);
+  assert.equal((await invoke(progressHandler,{action:'complete_lesson',lessonSlug:'lesson-3',email:request.email})).status,200);
   await db.exec("DELETE FROM activity_events WHERE event_type='exercise_completed'");
-  assert.equal((await invoke(progressHandler,{action:'complete_lesson',lessonSlug:'lesson-2',email:request.email})).status,200,'Already completed lessons remain completed');
+  assert.equal((await invoke(progressHandler,{action:'complete_lesson',lessonSlug:'lesson-3',email:request.email})).status,200,'Already completed lessons remain completed');
   const rows=(await db.query("SELECT answers,results FROM translation_checks WHERE id::text=ANY($1::text[])",[receipts])).rows;
   assert.equal(verifiedTranslations(rows,questions,answers).length,16);
   assert.throws(()=>verifiedTranslations([rows[0],rows[0]],questions,answers));

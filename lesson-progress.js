@@ -126,7 +126,7 @@
 
   async function recordActivityResult({ lessonSlug, activityType, activityMode, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds }) {
     let savedRevisionedQuiz = null;
-    if (["lesson-quiz", "module-exam"].includes(activityType) && activityRevision || (activityType === "grammar-exercises" && (translationCheckId || translationCheckIds?.length))) {
+    if (["lesson-quiz", "module-exam", "translation-practice"].includes(activityType) && activityRevision || (lessonSlug === "lesson-2" && activityType === "grammar-exercises" && activityRevision) || (activityType === "grammar-exercises" && (translationCheckId || translationCheckIds?.length))) {
       try {
         savedRevisionedQuiz = await postProgress({
           action: "activity_passed", lessonSlug, activityType, activityMode, activityRevision,
@@ -157,10 +157,10 @@
     });
 
     updateSessionProgress((progress) => {
-      if (passed && activityType === "grammar-exercises") {
+      if (passed && ["grammar-exercises", "translation-practice"].includes(activityType)) {
         progress.completedExercises ||= {};
         const completed = new Set(progress.completedExercises[lessonSlug] || []);
-        completed.add("grammar-exercises");
+        completed.add(activityType);
         progress.completedExercises[lessonSlug] = Array.from(completed);
         if(activityRevision) {
           progress.completedExerciseRevisions ||= {};
@@ -243,7 +243,7 @@
     return readLessonFallback(lessonSlug)?.gates?.[activityType] || null;
   }
 
-  function isActivityPassed(lessonSlug, activityType, threshold = 80, activityRevision) {
+  function isActivityPassed(lessonSlug, activityType, threshold = 80, activityRevision, legacyRevision) {
     const result = getActivityResult(lessonSlug, activityType);
     if (result?.passed && Number(result.score || 0) >= threshold && (!activityRevision || result.activityRevision === activityRevision)) {
       return true;
@@ -261,7 +261,9 @@
       );
     }
 
-    if(activityType==='grammar-exercises' && activityRevision) {
+    if(lessonSlug==='lesson-2' && legacyRevision && ((progress.completedExerciseRevisions?.[lessonSlug] || []).includes(legacyRevision) ||
+      (getActivityResult(lessonSlug,'grammar-exercises')?.passed && getActivityResult(lessonSlug,'grammar-exercises')?.activityRevision===legacyRevision))) return true;
+    if(['grammar-exercises','translation-practice'].includes(activityType) && activityRevision) {
       return (progress.completedLessons || []).includes(lessonSlug) ||
         (progress.completedExerciseRevisions?.[lessonSlug] || []).includes(activityRevision);
     }

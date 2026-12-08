@@ -8501,3 +8501,13 @@
 .ai-usage-table table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
 .ai-usage-table th, .ai-usage-table td { text-align: right; padding: .7rem; border-bottom: 1px solid #ddd; white-space: nowrap; }
 .ai-usage-table th:first-child, .ai-usage-table td:first-child { text-align: left; }
+
+/* Lesson 2 single-sentence pilot. */
+.translation-practice-card { max-width: 55rem; margin: 0 auto; }
+.translation-practice-card fieldset { min-width: 0; }
+.translation-previous { background: #f5f7f3; border-left: 4px solid #41684b; padding: .8rem 1rem; margin-bottom: 1.2rem; overflow-wrap: anywhere; }
+.translation-previous h2 { font-size: 1rem; margin: 0 0 .4rem; }
+.translation-previous p { margin: .4rem 0; }
+.translation-review { margin-top: 1.5rem; }
+.translation-review summary { cursor: pointer; font-weight: bold; }
+.translation-completion-note { padding: .6rem 1rem; background: #f8f4e9; }

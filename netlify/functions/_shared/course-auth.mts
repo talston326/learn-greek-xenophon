@@ -1,4 +1,5 @@
 import "dotenv/config";
+import {PILOT_SLUG,PILOT_GRAMMAR_REVISION,PILOT_PRACTICE_REVISION,PILOT_LEGACY_REVISION} from "./translation-pilot.mts";
 import achievementTools from "../../../achievement-catalog.js";
 import pg from "pg";
 
@@ -319,7 +320,13 @@ export async function buildProgress(
       return;
     }
 
-    if(row.activity_type==='grammar-exercises' && row.activity_revision) {
+    if(row.lesson_slug===PILOT_SLUG && row.activity_type==='grammar-exercises' && row.activity_revision===PILOT_LEGACY_REVISION) {
+      completedExercises[PILOT_SLUG] ||= [];
+      if(!completedExercises[PILOT_SLUG].includes('translation-practice'))completedExercises[PILOT_SLUG].push('translation-practice');
+      completedExerciseRevisions[PILOT_SLUG] ||= [];
+      completedExerciseRevisions[PILOT_SLUG].push(PILOT_GRAMMAR_REVISION,PILOT_PRACTICE_REVISION);
+    }
+    if(['grammar-exercises','translation-practice'].includes(row.activity_type) && row.activity_revision) {
       completedExerciseRevisions[row.lesson_slug] ||= [];
       completedExerciseRevisions[row.lesson_slug].push(row.activity_revision);
     }

@@ -29,6 +29,8 @@ export function reportRange(from:unknown,to:unknown) {
 }
 
 export const USAGE_AGGREGATES=`count(*)::int AS requests,
+  count(*) FILTER (WHERE provider_started_at IS NOT NULL)::int AS ai_requests,
+  count(*) FILTER (WHERE model='answer-key')::int AS answer_key_checks,
   COALESCE(sum(jsonb_array_length(answers)),0)::int AS sentences,
   count(*) FILTER (WHERE status='complete')::int AS completed,
   count(*) FILTER (WHERE status='failed')::int AS failed,

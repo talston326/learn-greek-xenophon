@@ -751,6 +751,12 @@
         ${activity?.instructions ? `<p>${escapeHtml(activity.instructions)}</p>` : ""}
         <p class="gate-message" data-gate-message="grammar-exercises">${hasOpenLessonAccess() && !activity?.required ? "Open access is enabled during build testing; you may continue without passing this activity." : ""}</p>
       </section>
+      ${lesson.activities?.['translation-practice'] ? `<section class="lesson-section gate-panel" aria-labelledby="translation-practice-heading">
+        <div class="lesson-section__header"><h2 id="translation-practice-heading">Translation practice</h2>
+          <a class="primary-button" href="${activityUrl('translation-practice',2)}">Translation practice</a></div>
+        <p>Eight English-to-Greek and eight Greek-to-English sentences, one at a time. Press Enter to check your answer and continue. Your checked sentences are saved.</p>
+        <p class="gate-message" data-gate-message="translation-practice"></p>
+      </section>` : ''}
     `;
   }
 
@@ -1732,6 +1738,16 @@
   }
 
   function getGateState() {
+    const pilotPractice = lesson.activities?.['translation-practice'];
+    if (page.template === 'grammar' && pilotPractice?.required && !isStaffView()) {
+      for (const kind of ['grammar-exercises','translation-practice']) {
+        const activity = lesson.activities[kind];
+        if (!window.xenophonLessonProgress?.isActivityPassed(lesson.id,kind,activity.threshold || 80,activity.revision,activity.legacyCompletionRevision)) {
+          return {type:kind,threshold:activity.threshold || 80,revision:activity.revision,legacyRevision:activity.legacyCompletionRevision,
+            message:kind==='translation-practice' ? 'Complete Translation practice with eight sentences in each direction before continuing.' : 'Complete Grammar Exercises before continuing.'};
+        }
+      }
+    }
     const requiredGrammar = lesson.activities?.['grammar-exercises'];
     if (page.template === 'grammar' && requiredGrammar?.requiredTranslations && !isStaffView() &&
         !window.xenophonLessonProgress?.isActivityPassed(lesson.id, 'grammar-exercises', requiredGrammar.threshold || 80, requiredGrammar.revision)) {
@@ -1882,7 +1898,7 @@
     }
 
     const result = window.xenophonLessonProgress?.getActivityResult(lesson.id, gate.type);
-    const passed = window.xenophonLessonProgress?.isActivityPassed(lesson.id, gate.type, gate.threshold, gate.revision);
+    const passed = window.xenophonLessonProgress?.isActivityPassed(lesson.id, gate.type, gate.threshold, gate.revision, gate.legacyRevision);
     const nextLink = shell.querySelector(`[data-required-gate="${gate.type}"]`);
     const message = shell.querySelector(`[data-gate-message="${gate.type}"]`);
 

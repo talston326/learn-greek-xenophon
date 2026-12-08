@@ -341,7 +341,7 @@ export default async (request: Request) => {
     const policy=await readSitePolicy(client,lesson.course_id);
     assembled.activities=publicActivities(withLessonAI(lesson.slug,assembled.activities,policy.translationEnabled));
     if(isRecord(assembled.activities))for(const [key,activity] of Object.entries(assembled.activities)){
-      if(isRecord(activity) && activity.threshold == null && ['grammar-exercises','lesson-quiz'].includes(key))activity.threshold=key==='lesson-quiz'?policy.quizPassingScore:policy.grammarPassingScore;
+      if(isRecord(activity) && activity.threshold == null && ['grammar-exercises','lesson-quiz','translation-practice'].includes(key))activity.threshold=key==='lesson-quiz'?policy.quizPassingScore:policy.grammarPassingScore;
     }
     return jsonResponse({
       ok: true,

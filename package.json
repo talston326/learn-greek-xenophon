@@ -34,6 +34,7 @@
     "verify:atlas": "node scripts/verify-atlas.mjs",
     "build:lesson1-translations": "node scripts/build-lesson-1-translations.mjs",
     "verify:ai-restoration": "node --experimental-strip-types scripts/verify-ai-restoration.mjs",
+    "verify:lesson2-practice": "node --experimental-strip-types scripts/verify-lesson-2-practice.mjs",
     "verify:required-translations": "node --experimental-strip-types scripts/verify-required-translations.mjs",
     "verify:translation-checks": "node --experimental-strip-types scripts/verify-translation-checks.mjs",
     "verify:feedback": "node --experimental-strip-types scripts/verify-feedback.mjs",

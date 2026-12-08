@@ -1,3 +1,4 @@
+import {PILOT_SLUG,PILOT_GRAMMAR_REVISION,PILOT_PRACTICE_REVISION,hasLegacyPilotCompletion} from './_shared/translation-pilot.mts';
 import {withLessonAI,translationBank,verifiedTranslations} from './_shared/lesson-translations.mts';
 import {readSitePolicy} from './_shared/site-policy.mts';
 import {
@@ -41,7 +42,7 @@ function eventTypeForActivity(activityType?: string) {
     return "quiz_passed";
   }
 
-  if (activityType === "grammar-exercises" || activityType === "topic-practice") {
+  if (activityType === "grammar-exercises" || activityType === "topic-practice" || activityType === "translation-practice") {
     return "exercise_completed";
   }
 
@@ -222,7 +223,33 @@ export default async (request: Request) => {
       let passed = Boolean(body.passed);
       let categoryScores = Array.isArray(body.categoryScores) ? body.categoryScores : [];
 
-      if ((lessonSlug === 'lesson-1' && ['grammar-exercises', 'lesson-quiz'].includes(body.activityType || '')) || (translationBank(lessonSlug) && body.activityType === 'grammar-exercises')) {
+      if(lessonSlug===PILOT_SLUG && ['grammar-exercises','translation-practice'].includes(body.activityType || '')) {
+        const kind=body.activityType!;
+        const activityRows=await client.query(`SELECT COALESCE((SELECT b.content->'value'->$2 FROM public.lesson_segments s
+          JOIN public.lesson_content_blocks b ON b.segment_id=s.id WHERE s.lesson_id=$1
+          AND b.content->>'source'='lesson_publish' AND b.content->>'kind'='activities'
+          AND b.content->'value' ? $2 ORDER BY s.sort_order DESC,b.sort_order DESC LIMIT 1),
+          (SELECT content->'activities'->$2 FROM public.lesson_content_overrides WHERE lesson_id=$1)) AS activity`,[lesson.id,'grammar-exercises']);
+        const activity=withLessonAI(PILOT_SLUG,{'grammar-exercises':activityRows.rows[0]?.activity},policy.translationEnabled)[kind];
+        if(body.activityMode || body.activityRevision!==activity.revision) {
+          await client.query('ROLLBACK');return jsonResponse({error:'Reload the current Lesson 2 exercises.'},400);
+        }
+        try {
+          let verified:any[]=[];
+          if(kind==='translation-practice') {
+            const ids=body.translationCheckIds;
+            if(!Array.isArray(ids) || ids.length!==16 || new Set(ids).size!==16 || ids.some(id=>typeof id!=='string'))throw new Error('Check all sixteen practice sentences before finishing.');
+            const rows=await client.query(`SELECT answers,results FROM public.translation_checks WHERE id::text=ANY($1::text[])
+              AND user_id=$2 AND course_id=$3 AND activity_type='translation-practice' AND revision=$4 AND status='complete'`,[ids,user.user_id,user.course_id,PILOT_PRACTICE_REVISION]);
+            if(rows.rows.length!==ids.length)throw new Error('Check your translations before finishing.');
+            verified=verifiedTranslations(rows.rows,activity.questions,body.answers || []);
+          }
+          const graded=scoreAssessment({...activity,threshold:activity.threshold ?? policy.grammarPassingScore},body.answers || [],verified);
+          ({score,passed,pointsEarned,pointsPossible,categoryScores}=graded);examResult={score,passed,pointsEarned,pointsPossible};
+        }catch(error){await client.query('ROLLBACK');return jsonResponse({error:error instanceof Error?error.message:'Invalid practice results.'},400);}
+      }
+
+      if ((lessonSlug === 'lesson-1' && ['grammar-exercises', 'lesson-quiz'].includes(body.activityType || '')) || (lessonSlug!==PILOT_SLUG && translationBank(lessonSlug) && body.activityType === 'grammar-exercises')) {
         const activityRows = await client.query(`SELECT COALESCE((SELECT b.content->'value'->$2 FROM public.lesson_segments s
           JOIN public.lesson_content_blocks b ON b.segment_id=s.id WHERE s.lesson_id=$1
           AND b.content->>'source'='lesson_publish' AND b.content->>'kind'='activities'
@@ -320,6 +347,7 @@ export default async (request: Request) => {
             pointsEarned,
             pointsPossible,
             categoryScores,
+            ...(lessonSlug===PILOT_SLUG && body.activityType==='translation-practice' ? {translationCheckIds:body.translationCheckIds} : {}),
           }),
         ]
       );
@@ -373,7 +401,19 @@ export default async (request: Request) => {
         return jsonResponse({ error: 'Pass the Module 1 exam with at least 70% before unlocking Module 2.' }, 403);
       }
       const requiredGrammar=translationBank(lessonSlug);
-      if(lessonSlug!=='lesson-1' && requiredGrammar) {
+      if(lessonSlug===PILOT_SLUG) {
+        const staff=await client.query("SELECT 1 FROM public.user_roles WHERE user_id=$1 AND role_id IN ('administrator','professor') LIMIT 1",[user.user_id]);
+        if(!staff.rowCount && !await hasLegacyPilotCompletion(client,user.user_id,user.course_id)) {
+          const gates=await client.query(`SELECT DISTINCT metadata->>'activityType' AS kind FROM public.activity_events
+            WHERE user_id=$1 AND course_id=$2 AND event_type='exercise_completed' AND metadata->>'lessonSlug'=$3
+            AND metadata->>'passed'='true' AND (metadata->>'score')::numeric >= $6
+            AND ((metadata->>'activityType'='grammar-exercises' AND metadata->>'activityRevision'=$4)
+              OR (metadata->>'activityType'='translation-practice' AND metadata->>'activityRevision'=$5))`,
+            [user.user_id,user.course_id,PILOT_SLUG,PILOT_GRAMMAR_REVISION,PILOT_PRACTICE_REVISION,policy.grammarPassingScore]);
+          if(gates.rows.length!==2){await client.query('ROLLBACK');return jsonResponse({error:'Complete Grammar Exercises and Translation practice before completing Lesson 2.'},403);}
+        }
+      }
+      if(lessonSlug!=='lesson-1' && lessonSlug!==PILOT_SLUG && requiredGrammar) {
         const grammarGate=await client.query(`SELECT 1 WHERE EXISTS (
           SELECT 1 FROM public.lesson_progress WHERE user_id=$1 AND lesson_id=$2 AND status='completed'
         ) OR EXISTS (

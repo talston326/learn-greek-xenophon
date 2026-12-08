@@ -1,3 +1,5 @@
+import {quickTranslation} from './_shared/answer-key.mts';
+import {PILOT_SLUG} from './_shared/translation-pilot.mts';
 import {TRANSLATION_MODEL,TRANSLATION_PRICING,tokenUsage} from './_shared/ai-usage.mts';
 import {readSitePolicy} from './_shared/site-policy.mts';
 import {authenticatedCourseUser} from './_shared/admin-access.mts';
@@ -17,14 +19,15 @@ export default async (request: Request) => {
   const questions = bank?.activities[activityType];
   const email = normalizeEmail(body?.email);
   const answers = body?.answers;
+  const pilot=body?.lessonSlug===PILOT_SLUG && activityType==='translation-practice';
   if (!bank || body?.revision !== bank.revision || !Array.isArray(questions) || !email || typeof body.password !== 'string' ||
-      !Array.isArray(answers) || !answers.length || answers.length > 10 ||
+      !Array.isArray(answers) || !answers.length || answers.length > 10 || (pilot && answers.length!==1) ||
       new Set(answers.map(a => a?.questionId)).size !== answers.length ||
       answers.some(a => typeof a?.text !== 'string' || !a.text.trim() || a.text.length > 600 || !questions.some(q => q.id === a.questionId))) {
     return respond({ error: 'Use the current lesson translation exercises and answer every translation in 600 characters or fewer.' }, 400);
   }
   const key = (globalThis as any).Netlify?.env.get('OPENAI_API_KEY');
-  if (!key) return respond({ error: 'Translation checking is not configured yet. Your answers have been kept.' }, 503);
+  if (!key && !pilot) return respond({ error: 'Translation checking is not configured yet. Your answers have been kept.' }, 503);
   const connection = getConnectionString();
   if (!connection) return respond({ error: 'Translation checking is temporarily unavailable.' }, 503);
   const client = createDatabaseClient(connection);
@@ -41,20 +44,24 @@ export default async (request: Request) => {
     const normalized = answers.map(a => ({ questionId: a.questionId, text: a.text.trim().normalize('NFC') })).sort((a,b) => a.questionId.localeCompare(b.questionId));
     const cached = await client.query(`SELECT id, results FROM public.translation_checks WHERE user_id = $1 AND activity_type = $2 AND revision = $3 AND answers = $4::jsonb AND policy_version=$5 AND course_id=$6 AND status = 'complete' ORDER BY created_at DESC LIMIT 1`, [userId, activityType, bank.revision, JSON.stringify(normalized),policyVersion,user.course_id]);
     if (cached.rows.length) return respond({ checkId: cached.rows[0].id, results: cached.rows[0].results });
+    const quick=pilot ? quickTranslation(questions[0] && questions.find(q=>q.id===normalized[0].questionId),normalized[0].text) : null;
+    if(!quick && !key)return respond({error:'AI translation checking is not configured. Your answer has been kept.'},503);
     await client.query('BEGIN');
     await client.query("SELECT pg_advisory_xact_lock(hashtext($1))",['translation-budget-'+user.course_id]);
     const usage = await client.query(`SELECT
       COALESCE(sum(jsonb_array_length(answers)) FILTER (WHERE user_id = $1 AND created_at >= date_trunc('day', now() AT TIME ZONE 'UTC') AT TIME ZONE 'UTC'),0) AS user_checks,
       COALESCE(sum(reserved_usd),0) AS monthly_reserved
       FROM public.translation_checks WHERE course_id=$2 AND created_at >= date_trunc('month',now() AT TIME ZONE 'UTC') AT TIME ZONE 'UTC'`, [userId,user.course_id]);
-    const reserve = normalized.length * 0.005;
-    if (Number(usage.rows[0].user_checks) + normalized.length > policy.translationDailyLimit || Number(usage.rows[0].monthly_reserved) + reserve > policy.translationMonthlyLimit) {
+    const reserve = quick ? 0 : normalized.length * 0.005;
+    if (Number(usage.rows[0].user_checks) + normalized.length > policy.translationDailyLimit || (reserve>0 && Number(usage.rows[0].monthly_reserved) + reserve > policy.translationMonthlyLimit)) {
       await client.query('ROLLBACK');
       return respond({ error: 'The translation-checking limit has been reached. Your answers are still here; ask your instructor about further checks.' }, 429);
     }
     const inserted = await client.query(`INSERT INTO public.translation_checks (user_id, activity_type, revision, answers, reserved_usd,course_id,policy_version) VALUES ($1,$2,$3,$4::jsonb,$5,$6,$7) RETURNING id`, [userId, activityType, bank.revision, JSON.stringify(normalized), reserve,user.course_id,policyVersion]);
     checkId = inserted.rows[0].id;
+    if(quick)await client.query(`UPDATE public.translation_checks SET status='complete',results=$2::jsonb,model='answer-key',input_tokens=0,cached_input_tokens=0,cache_write_tokens=0,output_tokens=0,estimated_usd=0 WHERE id=$1`,[checkId,JSON.stringify([quick])]);
     await client.query('COMMIT');
+    if(quick)return respond({checkId,results:[quick]});
     const schema = { type: 'object', additionalProperties: false, required: ['results'], properties: {
       results: { type: 'array', items: { type: 'object', additionalProperties: false,
         required: ['questionId','meaningCorrect','feedback','correctedGreek'], properties: {
@@ -65,7 +72,7 @@ export default async (request: Request) => {
     const response = await fetch('https://api.openai.com/v1/responses', {
       method: 'POST', signal: AbortSignal.timeout(25000),
       headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: TRANSLATION_MODEL, store: false, reasoning:{effort:'none'}, service_tier:'default', max_output_tokens: 3500,
+      body: JSON.stringify({ model: TRANSLATION_MODEL, store: false, reasoning:{effort:'none'}, service_tier:'default', max_output_tokens: pilot ? 800 : 3500,
         instructions: TRANSLATION_INSTRUCTIONS + '\nAdditional instructor guidelines (apply consistently with the rubric above):\n' + policy.translationGuidelines, input: JSON.stringify({ activity: activityType, exercises: normalized.map(a => {
           const q = questions.find(q => q.id === a.questionId)!;
           return { questionId: q.id, direction: q.direction, prompt: q.prompt, referenceGreek: q.greek, referenceEnglish: q.english, objective: q.objective, studentAnswer: a.text };

@@ -864,7 +864,7 @@
 
       await window.xenophonLessonProgress?.recordActivityResult({
         lessonSlug: lesson.id,
-        activityType: lesson.activities?.[activityType]?.requiredTranslations ? 'grammar-mode-practice' : activityType, activityMode:mode.type,
+        activityType: (lesson.activities?.[activityType]?.requiredTranslations || lesson.activities?.[activityType]?.requiredMainExercises) ? 'grammar-mode-practice' : activityType, activityMode:mode.type,
         activityRevision: lesson.activities?.[activityType]?.revision,
         score,
         passed
@@ -887,7 +887,7 @@
         bindModes: bindGrammarExerciseModeControls, shuffle: shuffleItems,
         threshold: lesson.activities['grammar-exercises'].threshold || 80, returnTo,
         recordResult: ({score, passed}) => window.xenophonLessonProgress?.recordActivityResult({
-          lessonSlug: lesson.id, activityType: lesson.activities?.[activityType]?.requiredTranslations ? 'grammar-mode-practice' : activityType, activityMode:mode.type, activityRevision: lesson.activities[activityType].revision, score, passed
+          lessonSlug: lesson.id, activityType: (lesson.activities?.[activityType]?.requiredTranslations || lesson.activities?.[activityType]?.requiredMainExercises) ? 'grammar-mode-practice' : activityType, activityMode:mode.type, activityRevision: lesson.activities[activityType].revision, score, passed
         })
       });
       return;
@@ -1025,7 +1025,7 @@
         percent: Math.round((stats.correct / stats.total) * 100)
       }));
 
-      const answers = (translationQuestions.length || activity.isModuleExam || (lesson.id === "lesson-12" && activityType === "lesson-quiz")) ? questions.map((question, questionIndex) => {
+      const answers = (activity.requiredMainExercises || translationQuestions.length || activity.isModuleExam || (lesson.id === "lesson-12" && activityType === "lesson-quiz")) ? questions.map((question, questionIndex) => {
         if (question.type === 'translation') return { questionId: question.id, text: form.querySelector(`[name="question-${questionIndex}"]`).value.trim().normalize('NFC') };
         const selected = form.querySelector(`input[name="question-${questionIndex}"]:checked`);
         return { questionId: question.id, choiceText: question.choices[Number(selected.value)].text };
@@ -1042,13 +1042,13 @@
         answers,
         translationCheckId, translationCheckIds
       });
-      if ((translationQuestions.length || (["lesson-quiz", "module-exam"].includes(activityType) && activity.revision)) && !savedResult) {
+      if ((activity.requiredMainExercises || translationQuestions.length || (["lesson-quiz", "module-exam"].includes(activityType) && activity.revision)) && !savedResult) {
         if (result) result.textContent = "Your result could not be saved. Your answers are still here; submit again when connected.";
         return;
       }
       revealQuizFeedback(form, questions, translationResults);
 
-      const serverScored = activity.isModuleExam || (lesson.id === "lesson-12" && activityType === "lesson-quiz") || (translationQuestions.length && Boolean(savedResult));
+      const serverScored = activity.requiredMainExercises || activity.isModuleExam || (lesson.id === "lesson-12" && activityType === "lesson-quiz") || (translationQuestions.length && Boolean(savedResult));
       const scoredPercent = serverScored ? Number(savedResult.score) : score;
       const scoredPassed = serverScored ? Boolean(savedResult.passed) : passed;
       const scoredPoints = serverScored ? Number(savedResult.pointsEarned) : pointsEarned;
@@ -1145,6 +1145,10 @@
       return;
     }
 
+    if (activityType === 'translation-practice' && lesson.id === 'lesson-2' && lesson.activities?.[activityType]) {
+      await window.xenophonTranslationPractice.render({shell,activity:lesson.activities[activityType],lessonSlug:lesson.id,returnTo,renderShell});
+      return;
+    }
     if (activityType === "grammar-exercises") {
       renderGrammarExercises();
       return;
