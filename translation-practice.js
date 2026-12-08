@@ -91,7 +91,7 @@
         <p>${entries.size} of ${questions.length} checked · ${right} passed · ${saved ? Number(savedResult.score) : score}%</p>
         <p>You need ${Number(activity.threshold) || 80}% after checking all sixteen sentences. Accent-only corrections do not lower your score.</p>
         <p data-practice-save-status role="status">${escape(message)}</p>
-        <div class="activity-submit-row">${failed.length ? `<button type="button" class="primary-button" data-retry-sentences>Retry ${failed.length} sentence${failed.length === 1 ? '' : 's'}</button>` : ''}
+        <div class="activity-submit-row">${failed.length ? `<button type="button" class="primary-button" data-retry-sentences ${message === 'Saving your practice result…' ? 'disabled' : ''}>Retry ${failed.length} sentence${failed.length === 1 ? '' : 's'}</button>` : ''}
           ${!saved ? `<button type="button" class="secondary-button" data-save-practice ${message === 'Saving your practice result…' ? 'disabled' : ''}>Save result</button>` : ''}
           <a class="secondary-button" href="${escape(returnTo)}">Return to lesson</a></div>
         <details class="translation-review"><summary>Review your checked sentences</summary>${questions.filter(q=>entries.has(q.id)).map(q=>`<section class="quiz-question"><h3>${escape(q.prompt)}</h3><p>${escape(entries.get(q.id).text)}</p><p data-review-result="${escape(q.id)}"></p></section>`).join('')}</details>
