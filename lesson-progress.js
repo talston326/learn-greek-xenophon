@@ -124,13 +124,13 @@
     }
   }
 
-  async function recordActivityResult({ lessonSlug, activityType, activityMode, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds }) {
+  async function recordActivityResult({ lessonSlug, activityType, activityMode, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds, answerStateVersion, answerAttemptId }) {
     let savedRevisionedQuiz = null;
     if (["lesson-quiz", "module-exam", "translation-practice"].includes(activityType) && activityRevision || (lessonSlug === "lesson-2" && activityType === "grammar-exercises" && activityRevision) || (activityType === "grammar-exercises" && (translationCheckId || translationCheckIds?.length))) {
       try {
         savedRevisionedQuiz = await postProgress({
           action: "activity_passed", lessonSlug, activityType, activityMode, activityRevision,
-          score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds
+          score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds, answerStateVersion, answerAttemptId
         });
       } catch (error) {
         console.warn("The final quiz result could not be saved.", error);
@@ -192,7 +192,7 @@
         pointsPossible,
         categoryScores,
         answers,
-        translationCheckId, translationCheckIds
+        translationCheckId, translationCheckIds, answerStateVersion, answerAttemptId
       });
     } catch (error) {
       console.warn("Using local activity progress fallback.", error);
@@ -261,6 +261,7 @@
       );
     }
 
+    if(lessonSlug==='lesson-2' && activityType==='translation-practice' && (progress.completedExerciseRevisions?.[lessonSlug] || []).includes('lesson-2-translation-practice-v1'))return true;
     if(lessonSlug==='lesson-2' && legacyRevision && ((progress.completedExerciseRevisions?.[lessonSlug] || []).includes(legacyRevision) ||
       (getActivityResult(lessonSlug,'grammar-exercises')?.passed && getActivityResult(lessonSlug,'grammar-exercises')?.activityRevision===legacyRevision))) return true;
     if(['grammar-exercises','translation-practice'].includes(activityType) && activityRevision) {

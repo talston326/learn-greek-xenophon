@@ -14,7 +14,7 @@
       <p class="translation-feedback" data-translation-feedback aria-live="polite"></p>
     </div>`;
   }
-  async function check(activityType, revision, answers, lessonSlug) {
+  async function check(activityType, revision, answers, lessonSlug, options = {}) {
     const session = window.xenophonAuth?.readSession();
     if (!session?.email) throw new Error('Sign in to check translations.');
     lessonSlug ||= new URLSearchParams(window.location.search).get('lesson') || '1';
@@ -26,7 +26,7 @@
     const batches = await Promise.allSettled(chunks.map(async batch => {
       const response = await fetch('/api/translation-check', { method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ lessonSlug, activityType, revision, email: session.email,
-          password: window.xenophonAuth.readVisiblePassword(session.email), answers: batch }) });
+          password: window.xenophonAuth.readVisiblePassword(session.email), answers: batch, ...(options.answerToken ? {answerToken: options.answerToken,answerAttemptId:options.answerAttemptId} : {}) }) });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(data.error || 'Translation checking is unavailable. Your answers have been kept.');
       if (!data.checkId || !Array.isArray(data.results) || data.results.length !== batch.length ||
@@ -38,7 +38,7 @@
     if (failure) throw failure.reason;
     const values = batches.map(batch => batch.value);
     return { checkId: values.length === 1 ? values[0].checkId : undefined,
-      checkIds: values.map(data => data.checkId), results: values.flatMap(data => data.results) };
+      answerAttemptId: values.length === 1 ? values[0].answerAttemptId : undefined, answerStateVersion: values.length === 1 ? values[0].answerStateVersion : undefined, checkIds: values.map(data => data.checkId), results: values.flatMap(data => data.results) };
   }
 
   function feedback(element, result) {

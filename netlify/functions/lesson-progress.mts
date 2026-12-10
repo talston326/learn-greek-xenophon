@@ -1,3 +1,4 @@
+import {lockList,assertCurrentList,CURRENT_LIST_GRADE} from './_shared/translation-list-state.mts';
 import {PILOT_SLUG,PILOT_GRAMMAR_REVISION,PILOT_PRACTICE_REVISION,hasLegacyPilotCompletion} from './_shared/translation-pilot.mts';
 import {withLessonAI,translationBank,verifiedTranslations} from './_shared/lesson-translations.mts';
 import {readSitePolicy} from './_shared/site-policy.mts';
@@ -27,6 +28,8 @@ type LessonProgressRequest = {
   answers?: Array<{ questionId?: string; choiceText?: string; text?: string }>;
   translationCheckId?: string;
   translationCheckIds?: string[];
+  answerStateVersion?: number;
+  answerAttemptId?: string;
   passed?: boolean;
   nextLessonSlug?: string;
   advanceToNext?: boolean;
@@ -151,6 +154,8 @@ export default async (request: Request) => {
     }
 
     let segmentId: string | null = null;
+    let pilotAttemptId:string|undefined;
+    let pilotStateVersion:number|undefined;
     let examResult: { score: number; passed: boolean; pointsEarned: number; pointsPossible: number } | null = null;
 
     // Module 2 and later require the current Module 1 exam for learners.
@@ -237,8 +242,11 @@ export default async (request: Request) => {
         try {
           let verified:any[]=[];
           if(kind==='translation-practice') {
+            const state=await lockList(client,user.user_id,user.course_id);
+            pilotStateVersion=state.metadata.version;pilotAttemptId=state.metadata.attemptId;
             const ids=body.translationCheckIds;
             if(!Array.isArray(ids) || ids.length!==16 || new Set(ids).size!==16 || ids.some(id=>typeof id!=='string'))throw new Error('Check all sixteen practice sentences before finishing.');
+            assertCurrentList(state,activity.questions,body.answers || [],ids,body.answerAttemptId!);
             const rows=await client.query(`SELECT answers,results FROM public.translation_checks WHERE id::text=ANY($1::text[])
               AND user_id=$2 AND course_id=$3 AND activity_type='translation-practice' AND revision=$4 AND status='complete'`,[ids,user.user_id,user.course_id,PILOT_PRACTICE_REVISION]);
             if(rows.rows.length!==ids.length)throw new Error('Check your translations before finishing.');
@@ -347,7 +355,7 @@ export default async (request: Request) => {
             pointsEarned,
             pointsPossible,
             categoryScores,
-            ...(lessonSlug===PILOT_SLUG && body.activityType==='translation-practice' ? {translationCheckIds:body.translationCheckIds} : {}),
+            ...(lessonSlug===PILOT_SLUG && body.activityType==='translation-practice' ? {translationCheckIds:body.translationCheckIds,answerStateVersion:pilotStateVersion,answerAttemptId:pilotAttemptId} : {}),
           }),
         ]
       );
@@ -408,7 +416,7 @@ export default async (request: Request) => {
             WHERE user_id=$1 AND course_id=$2 AND event_type='exercise_completed' AND metadata->>'lessonSlug'=$3
             AND metadata->>'passed'='true' AND (metadata->>'score')::numeric >= $6
             AND ((metadata->>'activityType'='grammar-exercises' AND metadata->>'activityRevision'=$4)
-              OR (metadata->>'activityType'='translation-practice' AND metadata->>'activityRevision'=$5))`,
+              OR (metadata->>'activityType'='translation-practice' AND metadata->>'activityRevision'=$5 AND ${CURRENT_LIST_GRADE}))`,
             [user.user_id,user.course_id,PILOT_SLUG,PILOT_GRAMMAR_REVISION,PILOT_PRACTICE_REVISION,policy.grammarPassingScore]);
           if(gates.rows.length!==2){await client.query('ROLLBACK');return jsonResponse({error:'Complete Grammar Exercises and Translation practice before completing Lesson 2.'},403);}
         }

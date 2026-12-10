@@ -8,7 +8,7 @@ export type TranslationQuestion = {id:string;type:string;direction:string;prompt
 export function translationBank(slug: string): {revision:string;activities:Record<string,TranslationQuestion[]>} | null {
   if(slug==='lesson-1')return {...first, revision:first.revision+'-rough-v2'};
   const lesson=(required.lessons as Record<string,any>)[slug];
-  if(slug===PILOT_SLUG && lesson)return {revision:PILOT_PRACTICE_REVISION,activities:{'translation-practice':lesson.questions}};
+  if(slug===PILOT_SLUG && lesson)return {revision:PILOT_PRACTICE_REVISION,activities:{'translation-practice':[...lesson.questions].sort((a,b)=>Number(a.direction==='english-greek')-Number(b.direction==='english-greek'))}};
   return lesson ? {revision:lesson.revision,activities:{'grammar-exercises':lesson.questions}} : null;
 }
 // Additive presentation only: existing published text, questions, and modes stay intact.
@@ -25,9 +25,9 @@ export function withLessonAI(slug:string, activities:any, enabled:boolean) {
       'grammar-exercises':{...original,authoritative:true,required:true,requireAllAnswers:true,requiredMainExercises:true,
         revision:PILOT_GRAMMAR_REVISION,legacyCompletionRevision:PILOT_LEGACY_REVISION,
         questions:(activity.questions || []).filter((q:any)=>!ids.has(q.id))},
-      'translation-practice':{title:'Translation practice',authoritative:true,required:true,oneSentenceAtATime:true,
+      'translation-practice':{title:'Translation Exercises',authoritative:true,required:true,expandingList:true,
         revision:PILOT_PRACTICE_REVISION,translationRevision:PILOT_PRACTICE_REVISION,legacyCompletionRevision:PILOT_LEGACY_REVISION,
-        instructions:'Translate one sentence at a time. Press Enter to check and continue. Complete eight sentences in each direction. Accent corrections are shown without lowering your score; rough breathing must be correct.',
+        instructions:'',
         questions:practice}};
   }
   const additions=bank.activities['grammar-exercises'];

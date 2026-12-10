@@ -752,9 +752,8 @@
         <p class="gate-message" data-gate-message="grammar-exercises">${hasOpenLessonAccess() && !activity?.required ? "Open access is enabled during build testing; you may continue without passing this activity." : ""}</p>
       </section>
       ${lesson.activities?.['translation-practice'] ? `<section class="lesson-section gate-panel" aria-labelledby="translation-practice-heading">
-        <div class="lesson-section__header"><h2 id="translation-practice-heading">Translation practice</h2>
-          <a class="primary-button" href="${activityUrl('translation-practice',2)}">Translation practice</a></div>
-        <p>Eight English-to-Greek and eight Greek-to-English sentences, one at a time. Press Enter to check your answer and continue. Your checked sentences are saved.</p>
+        <div class="lesson-section__header"><h2 id="translation-practice-heading">Translation Exercises</h2>
+          </div><div data-inline-translation-exercises></div>
         <p class="gate-message" data-gate-message="translation-practice"></p>
       </section>` : ''}
     `;
@@ -1744,7 +1743,7 @@
         const activity = lesson.activities[kind];
         if (!window.xenophonLessonProgress?.isActivityPassed(lesson.id,kind,activity.threshold || 80,activity.revision,activity.legacyCompletionRevision)) {
           return {type:kind,threshold:activity.threshold || 80,revision:activity.revision,legacyRevision:activity.legacyCompletionRevision,
-            message:kind==='translation-practice' ? 'Complete Translation practice with eight sentences in each direction before continuing.' : 'Complete Grammar Exercises before continuing.'};
+            message:kind==='translation-practice' ? 'Complete Translation Exercises with eight sentences in each direction before continuing.' : 'Complete Grammar Exercises before continuing.'};
         }
       }
     }
@@ -1837,6 +1836,7 @@
   }
 
   function render() {
+    shell.querySelector('[data-inline-translation-exercises]')?.translationListDispose?.();
     if (!lesson || !page) {
       shell.innerHTML = `
         <section class="lesson-section">
@@ -1871,6 +1871,8 @@
 
     if (!isEditMode) {
       updateGateControls();
+      const translationShell=shell.querySelector('[data-inline-translation-exercises]');
+      if(translationShell && lesson.id==='lesson-2')window.xenophonTranslationPractice?.render({shell:translationShell,activity:lesson.activities['translation-practice'],lessonSlug:lesson.id,renderShell:html=>{translationShell.innerHTML=html;}});
       bindVocabularyAudio();
       bindLessonNavigation();
       window.xenophonReadingTranslation?.bind(shell, lesson);
@@ -1891,6 +1893,7 @@
     });
   }
 
+  document.addEventListener('translation-exercises-state-changed',()=>updateGateControls());
   function updateGateControls() {
     const gate = getGateState();
     if (!gate) {

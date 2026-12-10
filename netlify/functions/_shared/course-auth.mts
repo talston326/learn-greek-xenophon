@@ -1,5 +1,6 @@
 import "dotenv/config";
-import {PILOT_SLUG,PILOT_GRAMMAR_REVISION,PILOT_PRACTICE_REVISION,PILOT_LEGACY_REVISION} from "./translation-pilot.mts";
+import {CURRENT_LIST_GRADE,STATE_KIND} from "./translation-list-state.mts";
+import {PILOT_SLUG,PILOT_GRAMMAR_REVISION,PILOT_PRACTICE_REVISION,PILOT_LEGACY_REVISION,PILOT_PREVIOUS_REVISION} from "./translation-pilot.mts";
 import achievementTools from "../../../achievement-catalog.js";
 import pg from "pg";
 
@@ -189,6 +190,7 @@ export async function buildProgress(
       FROM public.activity_events
       WHERE user_id = $1
         AND course_id = $2
+        AND metadata->>'kind' IS DISTINCT FROM '${STATE_KIND}'
       ORDER BY occurred_at DESC
       LIMIT 5
     `,
@@ -206,6 +208,7 @@ export async function buildProgress(
         AND course_id = $2
         AND event_type IN ('exercise_completed', 'quiz_passed')
         AND metadata->>'passed' = 'true'
+        AND (metadata->>'activityRevision' IS DISTINCT FROM '${PILOT_PRACTICE_REVISION}' OR metadata->>'activityType' IS DISTINCT FROM 'translation-practice' OR ${CURRENT_LIST_GRADE})
     `,
     [userId, courseId]
   );
@@ -320,7 +323,7 @@ export async function buildProgress(
       return;
     }
 
-    if(row.lesson_slug===PILOT_SLUG && row.activity_type==='grammar-exercises' && row.activity_revision===PILOT_LEGACY_REVISION) {
+    if(row.lesson_slug===PILOT_SLUG && ((row.activity_type==='grammar-exercises' && row.activity_revision===PILOT_LEGACY_REVISION) || (row.activity_type==='translation-practice' && row.activity_revision===PILOT_PREVIOUS_REVISION))) {
       completedExercises[PILOT_SLUG] ||= [];
       if(!completedExercises[PILOT_SLUG].includes('translation-practice'))completedExercises[PILOT_SLUG].push('translation-practice');
       completedExerciseRevisions[PILOT_SLUG] ||= [];

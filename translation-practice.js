@@ -1,123 +1,153 @@
 (function () {
-  const escape = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#039;');
-  const receiptKey = entries => entries.map(e => e.checkId).sort().join('|');
-  function keepBest(entries, entry) {
-    const previous = entries.get(entry.questionId);
-    if (!previous?.result.passed || entry.result.passed) entries.set(entry.questionId, entry);
-  }
-  async function render({shell, activity, lessonSlug, returnTo, renderShell}) {
-    const questions = activity.questions || [], session = window.xenophonAuth?.readSession();
-    if (!session?.email) { renderShell('<p>Sign in to start Translation practice.</p>'); return; }
-    const draftKey = `xenophon-translation-draft:${session.email}:${session.course?.id || ''}:${lessonSlug}:${activity.revision}`;
-    const entries = new Map();
-    let queue = [], index = 0, checking = false, previous, legacyComplete = false, savedResult, savedKey = '', saving = false;
-    const completed = () => questions.every(q => entries.has(q.id));
-    const allEntries = () => questions.map(q => entries.get(q.id)).filter(Boolean);
-    const stats = () => {
-      const right = allEntries().filter(e => e.result.passed).length;
-      return {right, score:Math.round(right / questions.length * 100)};
-    };
-    const banner = () => legacyComplete ? '<p class="translation-completion-note">Your previously earned completion credit is preserved. You can use this practice for review.</p>' : '';
-    function readDraft() { try { return JSON.parse(window.localStorage.getItem(draftKey) || 'null'); } catch { return null; } }
-    function storeDraft(q, text) { try { window.localStorage.setItem(draftKey, JSON.stringify({questionId:q.id,text})); } catch {} }
-    function clearDraft() { try { window.localStorage.removeItem(draftKey); } catch {} }
-    function showCard() {
-      const question = questions.find(q => q.id === queue[index]);
-      if (!question) { showSummary(); return; }
-      renderShell(`<section class="translation-practice-card" aria-label="Translation practice">
-        ${banner()}
-        <p class="eyebrow">Sentence ${questions.findIndex(q=>q.id===question.id) + 1} of ${questions.length} · ${question.direction === 'english-greek' ? 'English → Greek' : 'Greek → English'}</p>
-        <p class="muted">${entries.size} of ${questions.length} sentences checked · ${stats().right} passed</p>
-        ${previous ? '<section class="translation-previous" aria-label="Previous result"><h2>Previous result</h2><p data-previous-answer></p><p data-previous-feedback role="status"></p></section>' : ''}
-        <form data-translation-practice-form><fieldset class="quiz-question"><legend>${escape(question.prompt)}</legend>
-          ${window.xenophonTranslationExercises.render(question, 0, true)}
-        </fieldset><div class="activity-submit-row"><button class="primary-button" type="submit">Check &amp; continue</button></div>
-        <p data-check-status role="status"></p></form>
-        <p class="muted">Each checked sentence is saved. You can stop and return later.</p>
-        <a class="secondary-button" href="${escape(returnTo)}">Stop practice and return to lesson</a>
-      </section>`);
-      if (previous) {
-        shell.querySelector('[data-previous-answer]').textContent = previous.text;
-        window.xenophonTranslationExercises.feedback(shell.querySelector('[data-previous-feedback]'), previous.result);
+  const escape=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#039;');
+  async function render({shell,activity,lessonSlug,renderShell}) {
+    shell.translationListDispose?.();
+    const controller=new AbortController(),signal=controller.signal;
+    let disposed=false;
+    shell.translationListDispose=()=>{disposed=true;controller.abort();};
+    const session=window.xenophonAuth?.readSession(),questions=[...(activity.questions||[])].sort((a,b)=>Number(a.direction==='english-greek')-Number(b.direction==='english-greek'));
+    if(!session?.email){renderShell('<p>Sign in to use Translation Exercises.</p>');return;}
+    const auth={email:session.email,password:window.xenophonAuth.readVisiblePassword(session.email),lessonSlug,revision:activity.revision};
+    const draftKey=`translation-list:${session.email}:${session.course?.id||''}:${activity.revision}`;
+    let drafts={};try{drafts=JSON.parse(window.localStorage.getItem(draftKey)||'{}');}catch{}
+    const keepDrafts=()=>{try{window.localStorage.setItem(draftKey,JSON.stringify(drafts));}catch{}};
+    let attemptId='',restartBusy=false,restartError='',stateVersion=0,revealed=0,reviewEpoch=0,savedResult,savedKey='',saving=false,saveError='',legacyComplete=false;
+    const rows=[],groups=new Map();
+    const textOf=row=>row.input.value.trim().normalize('NFC');
+    const valid=row=>row.entry && row.entry.text===textOf(row) && row.entry.token===row.token;
+    const allValid=()=>rows.length===16 && rows.every(valid);
+    const key=()=>`${stateVersion}:`+rows.map(row=>valid(row)?row.entry.checkId:'dirty').join('|');
+    const token=()=>window.crypto.randomUUID();
+    async function request(body){
+      const response=await fetch('/api/translation-practice-progress',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...auth,answerAttemptId:attemptId,...body})});
+      const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(data.error||'Could not save your answer. Try again.');return data;
+    }
+    function persist(row){
+      if(row.entry)return Promise.resolve();
+      clearTimeout(row.timer);
+      row.persisting=row.persisting.catch(()=>{}).then(async()=>{
+        const text=textOf(row),currentToken=row.token;
+        if(row.serverToken===currentToken && row.serverText===text)return;
+        const data=await request({action:'draft',questionId:row.question.id,text,token:currentToken,previousToken:row.serverToken});
+        row.serverToken=currentToken;row.serverText=text;stateVersion=Math.max(stateVersion,data.answerStateVersion);
+      });return row.persisting;
+    }
+    function feedback(row,result){
+      row.item.querySelector('[data-greek-keyboard-trigger]')?.setAttribute('disabled','');
+      row.input.dataset.greekKeyboardAutoshow='false';
+      const breathing=(result.breathingErrors||[]).map(v=>v.replace(/\s*\(correct.*$/u,''));
+      const accents=(result.accentCorrections||[]).filter(v=>!breathing.includes(v));
+      row.feedback.innerHTML=`<strong class="${result.passed?'is-correct':'is-wrong'}">${result.passed?'✓ Correct':'✕ Incorrect'}</strong>`+
+        (!result.passed?`<p>${escape(result.feedback.trim().split(/\s+/u).slice(0,25).join(' '))}</p><p>Corrected translation: <span ${row.question.direction==='english-greek'?'class="greek-text" lang="grc"':''}>${escape(result.correctedTranslation||'')}</span></p>`:'')+
+        (breathing.length?`<p class="translation-marks">Breathing: ${escape(breathing.join('; '))}</p>`:'')+
+        (accents.length?`<p class="translation-marks">Accents: ${escape(accents.join('; '))}</p>`:'');
+    }
+    function update(){
+      if(disposed)return;
+      for(const [direction,group] of groups){const count=rows.filter(row=>row.question.direction===direction&&valid(row)).length;group.progress.textContent=`${direction==='greek-english'?'Greek to English':'English to Greek'}: ${count} of 8`;}
+      const footer=shell.querySelector('[data-list-completion]');
+      if(!footer)return;
+      if(!allValid()){
+        const count=rows.filter(valid).length;
+        footer.textContent=rows.length===16?`${count} of 16 sentences checked.`:'';
+        return;
       }
-      const form = shell.querySelector('form'), input = form.querySelector('textarea'), button = form.querySelector('button[type="submit"]'), status = form.querySelector('[data-check-status]');
-      const draft = readDraft();
-      input.value = draft?.questionId === question.id ? draft.text : entries.get(question.id)?.text || '';
-      const currentFeedback = form.querySelector('[data-translation-feedback]');
-      if (entries.has(question.id)) window.xenophonTranslationExercises.feedback(currentFeedback, entries.get(question.id).result);
-      input.addEventListener('input', () => {storeDraft(question, input.value);currentFeedback.textContent = '';});
-      input.addEventListener('keydown', event => {
-        if (event.key !== 'Enter' || event.shiftKey || event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
-        event.preventDefault();
-        if (!event.repeat && !checking) form.requestSubmit();
+      if(savedKey===key() && savedResult){
+        footer.textContent=`All 16 sentences checked. Grade: ${Number(savedResult.score)}%. ${savedResult.passed?'Passing grade recorded.':`You need ${Number(activity.threshold)||80}%. Review the answers below before starting another attempt.`}`;
+      }else if(saveError){footer.innerHTML=`<span>${escape(saveError)}</span> <button type="button" class="secondary-button" data-retry-grade>Retry saving grade</button>`;footer.querySelector('button').addEventListener('click',()=>{saveError='';saveGrade();});}
+      else footer.textContent='All 16 sentences checked. Recording your grade…';
+      const restart=document.createElement('button');restart.type='button';restart.className='secondary-button';restart.textContent='Start Over';restart.disabled=restartBusy||savedKey!==key();restart.dataset.startOver='';
+      footer.append(document.createElement('br'),restart);
+      const note=document.createElement('span');note.className='translation-restart-note';note.textContent=restartError || 'Starting over keeps previously recorded attempts and grades.';footer.append(note);
+      restart.addEventListener('click',async()=>{
+        if(restartBusy||!window.confirm('Clear this attempt and begin all 16 sentences again?'))return;
+        restartBusy=true;restart.disabled=true;
+        try{await request({action:'restart'});drafts={};keepDrafts();if(!disposed)await render({shell,activity,lessonSlug,renderShell});}
+        catch{restartError='Could not start a new attempt. Your current attempt is kept. Try again.';}
+        finally{restartBusy=false;if(!disposed)update();}
       });
-      form.addEventListener('submit', async event => {
-        event.preventDefault();
-        if (checking || !input.value.trim() || !form.reportValidity()) return;
-        checking = true; input.readOnly = true; button.disabled = true; form.setAttribute('aria-busy','true');status.textContent = 'Checking your translation…';
-        const text = input.value.trim().normalize('NFC');storeDraft(question, text);
-        try {
-          const data = await window.xenophonTranslationExercises.check('translation-practice', activity.translationRevision, [{questionId:question.id,text}], lessonSlug);
-          const entry = {questionId:question.id,checkId:data.checkId || data.checkIds[0],text,result:data.results[0]};
-          keepBest(entries, entry); previous = entry; clearDraft(); index++;
-          checking = false;
-          if (index < queue.length) showCard(); else await finishRound();
-        } catch (error) {
-          status.textContent = error.message || 'Could not check this sentence. Your answer is still here; try again.';
-        } finally { checking = false; input.readOnly = false; button.disabled = false; form.removeAttribute('aria-busy'); }
-      });
-      input.focus();
     }
-    async function saveResult() {
-      const current = allEntries();
-      if (!completed() || savedKey === receiptKey(current) || saving) return;
-      saving = true;
-      try {
-        const data = await window.xenophonLessonProgress.recordActivityResult({lessonSlug,activityType:'translation-practice',activityRevision:activity.revision,
-          answers:current.map(e=>({questionId:e.questionId,text:e.text})),translationCheckIds:current.map(e=>e.checkId)});
-        if (!data) throw new Error('Your sentence checks are saved, but the final result could not be saved. Try saving again.');
-        savedResult = data; savedKey = receiptKey(current);
-      } finally { saving = false; }
+    async function saveGrade(){
+      if(disposed||!allValid()||saving||savedKey===key())return;
+      saving=true;const snapshot=key();saveError='';update();
+      try{
+        const result=await window.xenophonLessonProgress.recordActivityResult({lessonSlug,activityType:'translation-practice',activityRevision:activity.revision,answerStateVersion:stateVersion,answerAttemptId:attemptId,
+          answers:rows.map(row=>({questionId:row.question.id,text:row.entry.text})),translationCheckIds:rows.map(row=>row.entry.checkId)});
+        if(!result)throw new Error('Your answers are saved, but the grade could not be recorded. Try again.');
+        if(!disposed&&snapshot===key()&&allValid()){savedResult=result;savedKey=snapshot;document.dispatchEvent(new Event('translation-exercises-state-changed'));}
+      }catch(error){if(snapshot===key())saveError=error.message;}
+      finally{saving=false;update();if(!disposed&&allValid()&&snapshot!==key())saveGrade();}
     }
-    async function finishRound() {
-      showSummary('Saving your practice result…');
-      try { await saveResult(); showSummary(); } catch (error) { showSummary(error.message); }
-    }
-    function showSummary(message = '') {
-      const {right,score} = stats(), failed = questions.filter(q => entries.has(q.id) && !entries.get(q.id).result.passed);
-      const saved = savedKey === receiptKey(allEntries()), passed = saved && savedResult?.passed;
-      renderShell(`<section class="translation-practice-card" aria-label="Translation practice results">
-        ${banner()}<h2>${saved ? passed ? 'Translation practice passed' : 'Review and retry' : 'Your sentence checks are saved'}</h2>
-        <p>${entries.size} of ${questions.length} checked · ${right} passed · ${saved ? Number(savedResult.score) : score}%</p>
-        <p>You need ${Number(activity.threshold) || 80}% after checking all sixteen sentences. Accent-only corrections do not lower your score.</p>
-        <p data-practice-save-status role="status">${escape(message)}</p>
-        <div class="activity-submit-row">${failed.length ? `<button type="button" class="primary-button" data-retry-sentences ${message === 'Saving your practice result…' ? 'disabled' : ''}>Retry ${failed.length} sentence${failed.length === 1 ? '' : 's'}</button>` : ''}
-          ${!saved ? `<button type="button" class="secondary-button" data-save-practice ${message === 'Saving your practice result…' ? 'disabled' : ''}>Save result</button>` : ''}
-          <a class="secondary-button" href="${escape(returnTo)}">Return to lesson</a></div>
-        <details class="translation-review"><summary>Review your checked sentences</summary>${questions.filter(q=>entries.has(q.id)).map(q=>`<section class="quiz-question"><h3>${escape(q.prompt)}</h3><p>${escape(entries.get(q.id).text)}</p><p data-review-result="${escape(q.id)}"></p></section>`).join('')}</details>
-      </section>`);
-      for (const question of questions) {
-        const el = shell.querySelector(`[data-review-result="${question.id}"]`);
-        if (el) window.xenophonTranslationExercises.feedback(el, entries.get(question.id).result);
+    function appendQuestion(index,entry){
+      if(disposed||index>=16||index!==rows.length)return;
+      const question=questions[index],direction=question.direction;
+      let group=groups.get(direction);
+      if(!group){
+        const section=document.createElement('section');section.className='translation-direction';
+        section.innerHTML=`<h3>${direction==='greek-english'?'Translate Greek to English:':'Translate English to Greek:'}</h3><p class="muted translation-list-progress" aria-live="polite"></p><ol class="translation-sentence-list"></ol>`;
+        shell.querySelector('[data-expanding-translations]').append(section);group={list:section.querySelector('ol'),progress:section.querySelector('p')};groups.set(direction,group);
       }
-      shell.querySelector('[data-retry-sentences]')?.addEventListener('click', () => {queue = failed.map(q=>q.id);index = 0;previous = undefined;showCard();});
-      shell.querySelector('[data-save-practice]')?.addEventListener('click', async event => {event.currentTarget.disabled = true;await finishRound();});
+      const item=document.createElement('li'),inputId=`translation-list-${index}`,greek=direction==='english-greek';
+      item.className='translation-list-item';item.dataset.questionId=question.id;
+      item.innerHTML=`<form><fieldset class="quiz-question"><legend>${escape(question.prompt.replace(/^Translate into (?:English|Ancient Greek):\s*/u,''))}</legend>
+        ${greek?`<button class="secondary-button translation-keyboard-button" type="button" data-greek-keyboard-target="${inputId}" data-greek-keyboard-trigger>Greek Keyboard</button>`:''}
+        <textarea id="${inputId}" aria-label="Sentence ${index+1} ${greek?'Greek':'English'} translation" rows="2" maxlength="600" required lang="${greek?'grc':'en'}" class="${greek?'greek-input':''}" spellcheck="false" autocomplete="off" enterkeyhint="send"></textarea>
+        <button class="primary-button" type="submit">Check</button><div class="translation-inline-feedback" aria-live="polite"></div></fieldset></form>`;
+      group.list.append(item);
+      const row={question,item,input:item.querySelector('textarea'),button:item.querySelector('button[type=submit]'),feedback:item.querySelector('[aria-live]'),token:entry?.token||token(),serverToken:entry?.token||null,serverText:entry?.text||'',persisting:Promise.resolve(),checking:false,timer:null,entry:entry?.result?entry:null};
+      row.input.value=entry?.text||'';rows.push(row);revealed=rows.length;
+      if(row.entry){feedback(row,row.entry.result);row.input.readOnly=true;row.button.disabled=true;delete drafts[question.id];keepDrafts();}
+      const local=drafts[question.id];
+      if(!row.entry && local && (local.text!==row.serverText||local.token!==row.serverToken)){
+        row.input.value=local.text;row.token=local.token;row.entry=null;row.timer=setTimeout(()=>persist(row).catch(()=>{}),250);
+      }
+      row.input.addEventListener('input',()=>{
+        if(row.entry||row.checking){row.input.value=row.entry?.text ?? row.checkingText;return;}
+        row.token=token();savedResult=undefined;savedKey='';saveError='';
+        drafts[question.id]={text:row.input.value,token:row.token};keepDrafts();row.feedback.textContent='';
+        update();
+        clearTimeout(row.timer);row.timer=setTimeout(()=>persist(row).catch(()=>{}),350);
+      });
+      row.input.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.shiftKey&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&!event.isComposing){event.preventDefault();if(!event.repeat&&!row.checking)row.item.querySelector('form').requestSubmit();}});
+      row.item.querySelector('form').addEventListener('submit',async event=>{
+        event.preventDefault();if(row.checking||row.entry)return;
+        if(!textOf(row)){row.feedback.textContent='Enter an answer first.';return;}
+        row.checkingText=row.input.value;row.checking=true;row.input.readOnly=true;row.button.disabled=true;row.item.querySelector('[data-greek-keyboard-trigger]')?.setAttribute('disabled','');row.item.setAttribute('aria-busy','true');row.feedback.textContent='Checking…';
+        const epoch=reviewEpoch,wasLast=index===rows.length-1,text=textOf(row),currentToken=row.token;
+        try{
+          await persist(row);
+          const response=await window.xenophonTranslationExercises.check('translation-practice',activity.translationRevision,[{questionId:question.id,text}],lessonSlug,{answerToken:currentToken,answerAttemptId:attemptId});
+          if(disposed)return;
+          if(textOf(row)!==text||row.token!==currentToken||!Number.isSafeInteger(response.answerStateVersion))throw new Error('Your answer changed. Check it again.');
+          stateVersion=Math.max(stateVersion,response.answerStateVersion);
+          row.entry={questionId:question.id,text,token:currentToken,checkId:response.checkId,result:response.results[0]};
+          feedback(row,row.entry.result);delete drafts[question.id];keepDrafts();
+          if(index===rows.length-1&&rows.length<16){
+            appendQuestion(rows.length);update();
+            const active=document.activeElement;
+            if(wasLast&&epoch===reviewEpoch&&(active===row.input||active===row.button||active===document.body)){
+              const next=rows[index+1].input;next.focus({preventScroll:true});next.scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+            }
+          }
+          update();await saveGrade();
+        }catch(error){if(!disposed){row.entry=null;row.feedback.textContent='Could not check this answer. Your text is kept. Try Check again.';update();}}
+        finally{row.checking=false;row.input.readOnly=Boolean(row.entry);row.button.disabled=Boolean(row.entry);if(!row.entry)row.item.querySelector('[data-greek-keyboard-trigger]')?.removeAttribute('disabled');row.item.removeAttribute('aria-busy');}
+      });
     }
-    renderShell('<p role="status">Loading your saved Translation practice…</p>');
-    try {
-      const response = await fetch('/api/translation-practice-progress', {method:'POST',headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({lessonSlug,revision:activity.revision,email:session.email,password:window.xenophonAuth.readVisiblePassword(session.email)})});
-      const data = await response.json();
-      if (!response.ok) throw new Error(data.error || 'Could not load saved practice.');
-      for (const entry of data.entries || []) if (questions.some(q=>q.id===entry.questionId)) keepBest(entries, entry);
-      legacyComplete = Boolean(data.legacyComplete);
-      savedResult = data.savedResult; savedKey = data.savedResult?.translationCheckIds?.slice().sort().join('|') || '';
-      queue = questions.filter(q=>!entries.has(q.id)).map(q=>q.id);index = 0;
-      if (queue.length) showCard(); else await finishRound();
-    } catch (error) {
-      renderShell(`<p role="alert">${escape(error.message)} Your saved answers have been kept.</p><button type="button" class="primary-button" data-reload-practice>Try again</button>`);
-      shell.querySelector('[data-reload-practice]')?.addEventListener('click',()=>render({shell,activity,lessonSlug,returnTo,renderShell}));
-    }
+    renderShell('<div role="status">Loading Translation Exercises…</div>');
+    try{
+      const data=await request({});if(disposed)return;
+      attemptId=data.answerAttemptId;stateVersion=data.answerStateVersion;legacyComplete=Boolean(data.legacyComplete);savedResult=data.savedResult;
+      renderShell('<div class="translation-expanded-list" data-expanding-translations></div><p class="translation-list-completion" data-list-completion role="status"></p><p class="muted" data-legacy-credit></p>');
+      const count=Math.max(1,Math.min(16,Number(data.revealed)||1));
+      for(let i=0;i<count;i++)appendQuestion(i,(data.entries||[]).find(e=>e.questionId===questions[i].id));
+      if(legacyComplete)shell.querySelector('[data-legacy-credit]').textContent='Previously earned completion credit is preserved.';
+      if(allValid()&&savedResult?.answerStateVersion===stateVersion)savedKey=key();
+      update();await saveGrade();
+      const reviewing=()=>{reviewEpoch++;};
+      window.addEventListener('wheel',reviewing,{passive:true,signal});window.addEventListener('touchstart',reviewing,{passive:true,signal});
+      shell.addEventListener('pointerdown',event=>{if(!event.target.closest('form')?.querySelector('textarea')?.readOnly)reviewEpoch++;},{signal});
+    }catch(error){if(!disposed){renderShell('<p role="alert">Could not load saved exercises. Your answers are kept.</p><button type="button" class="primary-button" data-retry-list>Try again</button>');shell.querySelector('button').addEventListener('click',()=>render({shell,activity,lessonSlug,renderShell}));}}
   }
-  window.xenophonTranslationPractice = {render,keepBest,receiptKey};
+  window.xenophonTranslationPractice={render};
 }());

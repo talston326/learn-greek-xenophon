@@ -8511,3 +8511,22 @@
 .translation-review { margin-top: 1.5rem; }
 .translation-review summary { cursor: pointer; font-weight: bold; }
 .translation-completion-note { padding: .6rem 1rem; background: #f8f4e9; }
+
+/* Lesson 2 expanding Translation Exercises; prior answers remain in the DOM. */
+.translation-expanded-list { max-width: 56rem; margin-inline: auto; }
+.translation-sentence-list { list-style: none; padding: 0; margin: 0; }
+.translation-list-item { margin-block: 1rem; min-width: 0; }
+.translation-list-item fieldset { min-width: 0; }
+.translation-list-item textarea { display: block; width: 100%; box-sizing: border-box; margin-block: .6rem; padding: .7rem; min-height: 5rem; font: inherit; resize: vertical; }
+.translation-list-item legend { overflow-wrap: anywhere; max-width: 100%; }
+.translation-inline-feedback { margin-top: .65rem; overflow-wrap: anywhere; }
+.translation-inline-feedback p { margin: .35rem 0; }
+.translation-inline-feedback .is-correct { color: #176738; }
+.translation-inline-feedback .is-wrong { color: #8d1824; }
+.translation-marks,.translation-list-progress { font-size: .9em; }
+.translation-direction + .translation-direction { margin-top: 2rem; }
+.translation-list-completion { margin-top: 1rem; font-weight: bold; }
+@media(max-width:600px) { .translation-list-item fieldset { padding: .8rem; } .translation-list-item button { max-width:100%; } }
+
+.translation-list-item textarea[readonly] { background: #f6f5f1; color: inherit; cursor: default; }
+.translation-restart-note { display:block; font-size:.85em; font-weight:normal; margin-top:.5rem; }
