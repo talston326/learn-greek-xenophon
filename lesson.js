@@ -753,7 +753,7 @@
       </section>
       ${lesson.activities?.['translation-practice'] ? `<section class="lesson-section gate-panel" aria-labelledby="translation-practice-heading">
         <div class="lesson-section__header"><h2 id="translation-practice-heading">Translation Exercises</h2>
-          </div><div data-inline-translation-exercises></div>
+          <a class="primary-button" href="${activityUrl('translation-practice',2)}">Translation Exercises</a></div>
         <p class="gate-message" data-gate-message="translation-practice"></p>
       </section>` : ''}
     `;
@@ -1836,7 +1836,6 @@
   }
 
   function render() {
-    shell.querySelector('[data-inline-translation-exercises]')?.translationListDispose?.();
     if (!lesson || !page) {
       shell.innerHTML = `
         <section class="lesson-section">
@@ -1871,8 +1870,6 @@
 
     if (!isEditMode) {
       updateGateControls();
-      const translationShell=shell.querySelector('[data-inline-translation-exercises]');
-      if(translationShell && lesson.id==='lesson-2')window.xenophonTranslationPractice?.render({shell:translationShell,activity:lesson.activities['translation-practice'],lessonSlug:lesson.id,renderShell:html=>{translationShell.innerHTML=html;}});
       bindVocabularyAudio();
       bindLessonNavigation();
       window.xenophonReadingTranslation?.bind(shell, lesson);
@@ -1893,7 +1890,6 @@
     });
   }
 
-  document.addEventListener('translation-exercises-state-changed',()=>updateGateControls());
   function updateGateControls() {
     const gate = getGateState();
     if (!gate) {

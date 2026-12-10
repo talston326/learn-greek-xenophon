@@ -2,6 +2,7 @@
   const escape=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#039;');
   async function render({shell,activity,lessonSlug,renderShell}) {
     shell.translationListDispose?.();
+    window.xenophonGreekKeyboard?.close?.();
     const controller=new AbortController(),signal=controller.signal;
     let disposed=false;
     shell.translationListDispose=()=>{disposed=true;controller.abort();};
@@ -91,7 +92,7 @@
       item.className='translation-list-item';item.dataset.questionId=question.id;
       item.innerHTML=`<form><fieldset class="quiz-question"><legend>${escape(question.prompt.replace(/^Translate into (?:English|Ancient Greek):\s*/u,''))}</legend>
         ${greek?`<button class="secondary-button translation-keyboard-button" type="button" data-greek-keyboard-target="${inputId}" data-greek-keyboard-trigger>Greek Keyboard</button>`:''}
-        <textarea id="${inputId}" aria-label="Sentence ${index+1} ${greek?'Greek':'English'} translation" rows="2" maxlength="600" required lang="${greek?'grc':'en'}" class="${greek?'greek-input':''}" spellcheck="false" autocomplete="off" enterkeyhint="send"></textarea>
+        <textarea id="${inputId}" aria-label="Sentence ${index+1} ${greek?'Greek':'English'} translation" rows="2" maxlength="600" required lang="${greek?'grc':'en'}" class="${greek?'greek-input':''}" data-greek-keyboard-autoshow="false" spellcheck="false" autocomplete="off" enterkeyhint="send"></textarea>
         <button class="primary-button" type="submit">Check</button><div class="translation-inline-feedback" aria-live="polite"></div></fieldset></form>`;
       group.list.append(item);
       const row={question,item,input:item.querySelector('textarea'),button:item.querySelector('button[type=submit]'),feedback:item.querySelector('[aria-live]'),token:entry?.token||token(),serverToken:entry?.token||null,serverText:entry?.text||'',persisting:Promise.resolve(),checking:false,timer:null,entry:entry?.result?entry:null};
@@ -118,6 +119,7 @@
           await persist(row);
           const response=await window.xenophonTranslationExercises.check('translation-practice',activity.translationRevision,[{questionId:question.id,text}],lessonSlug,{answerToken:currentToken,answerAttemptId:attemptId});
           if(disposed)return;
+          window.xenophonGreekKeyboard?.close?.();
           if(textOf(row)!==text||row.token!==currentToken||!Number.isSafeInteger(response.answerStateVersion))throw new Error('Your answer changed. Check it again.');
           stateVersion=Math.max(stateVersion,response.answerStateVersion);
           row.entry={questionId:question.id,text,token:currentToken,checkId:response.checkId,result:response.results[0]};
@@ -126,12 +128,12 @@
             appendQuestion(rows.length);update();
             const active=document.activeElement;
             if(wasLast&&epoch===reviewEpoch&&(active===row.input||active===row.button||active===document.body)){
-              const next=rows[index+1].input;next.focus({preventScroll:true});next.scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+              const next=rows[index+1].input;next.focus({preventScroll:true});row.feedback.scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
             }
           }
           update();await saveGrade();
         }catch(error){if(!disposed){row.entry=null;row.feedback.textContent='Could not check this answer. Your text is kept. Try Check again.';update();}}
-        finally{row.checking=false;row.input.readOnly=Boolean(row.entry);row.button.disabled=Boolean(row.entry);if(!row.entry)row.item.querySelector('[data-greek-keyboard-trigger]')?.removeAttribute('disabled');row.item.removeAttribute('aria-busy');}
+        finally{if(!disposed)window.xenophonGreekKeyboard?.close?.();row.checking=false;row.input.readOnly=Boolean(row.entry);row.button.disabled=Boolean(row.entry);if(!row.entry)row.item.querySelector('[data-greek-keyboard-trigger]')?.removeAttribute('disabled');row.item.removeAttribute('aria-busy');}
       });
     }
     renderShell('<div role="status">Loading Translation Exercises…</div>');
