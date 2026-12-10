@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-10",
+  "scope": "Lesson 2 only; review preview; no production publication",
+  "sourceBranch": "lesson2-translation-exercises-list-pilot",
+  "sourceCommit": "29af01a3b4879ad9eaf4d0187181f3475899a29a",
+  "preview": {
+    "deployId": "6b1afa9664a30d340338ada3",
+    "url": "https://6b1afa9664a30d340338ada3--learn-greek-xenophon.netlify.app",
+    "state": "ready",
+    "context": "deploy-preview"
+  },
+  "productionDeployUnchanged": "6b15ffc08259e28899eccd12",
+  "behavior": [
+    "Translation Exercises immediately after Grammar Exercises in Language Study",
+    "Existing 8 Greek-to-English then 8 English-to-Greek sentences; expanding list",
+    "Successful verified checks lock original answers whether correct or incorrect",
+    "Technical errors preserve editable text and do not reveal the next sentence",
+    "Start Over appears after all 16, requires confirmation, and waits for grade recording",
+    "Restart inserts a new attempt checkpoint and retains earlier checkpoints, receipts and grades",
+    "Ordinary accent errors pass with corrections; rough breathing errors fail",
+    "Conservative answer-key check with AI fallback; pilot output allowance 700 tokens"
+  ],
+  "localChecks": {
+    "passed": [
+      "verify:lesson2-practice",
+      "verify:required-translations",
+      "verify:translation-checks",
+      "verify:ai-restoration",
+      "git diff --check",
+      "node --check translation-practice.js"
+    ],
+    "browser": [
+      "Full 16-sentence sequence using isolated PGlite and simulated provider",
+      "Blank guard; Enter; Shift+Enter; technical error and retry",
+      "Correct, incorrect and rough-breathing results become read-only",
+      "Existing Greek keyboard input; disabled completed-sentence keyboard controls",
+      "Saved answers and feedback restored on reload",
+      "Start Over exact confirmation, cancellation and successful reset",
+      "Inline section placement after Grammar Exercises",
+      "Desktop and 390px layout; no horizontal overflow; green/red text labels"
+    ],
+    "serverTests": [
+      "16 checked with six failures records 63%, fails completion gate",
+      "Restart rejected until all16 checked and grade saved",
+      "Completed-answer draft edits and different-text checks rejected",
+      "Restart retains old checkpoint and grade; subsequent passing attempt retained",
+      "Previously earned course completion preserved; late old-attempt responses rejected"
+    ]
+  },
+  "hostedContentChecks": {
+    "unchangedLessons": 47,
+    "originalLesson2Questions": 14,
+    "practiceSentences": 16
+  },
+  "hostedFunctionalChecks": {
+    "lesson": 2,
+    "originalGrammarQuestions": 14,
+    "practiceSentences": 16,
+    "answerKeyChecks": 14,
+    "aiChecks": 2,
+    "accentCorrections": true,
+    "roughBreathingEnforced": true,
+    "readOnlyServerEnforced": true,
+    "resumeVerified": true,
+    "grade": 88,
+    "restartPreservesAttemptAndGrade": true,
+    "quickMs": {
+      "median": 461,
+      "max": 529
+    },
+    "aiMs": [
+      3299,
+      1445
+    ],
+    "usage": [
+      {
+        "model": "answer-key",
+        "checks": 14,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": "0.0000000000"
+      },
+      {
+        "model": "gpt-6-luna",
+        "checks": 2,
+        "input_tokens": 1349,
+        "output_tokens": 101,
+        "estimated_usd": "0.0001854000"
+      }
+    ]
+  },
+  "hostedCheckNote": "The full real-provider sequence ran on deploy 6b1af9d3790f593ae8aec790. Backend source unchanged in final preview; final hosted content, assets, CSS and endpoint authentication checked again. Temporary QA access and activity records removed; usage receipts retained. Existing completed lesson rows unchanged.",
+  "preserved": [
+    "All existing translation prompts and reference answers",
+    "All14 original Lesson2 grammar questions",
+    "All other47 lesson API payloads",
+    "Previously recorded completions and grades",
+    "Authentication, usage limits, server receipts and grade thresholds"
+  ],
+  "reviewInstructions": "Log in with the existing course account, then open Lesson2 > Language Study > Translation Exercises. No production deploy or other-lesson rollout is authorized."
+}
