@@ -7880,6 +7880,23 @@
         grid-template-columns: 1fr;
         gap: 4px;
       }
+      .greek-reading {
+        grid-template-columns: minmax(0, 1fr);
+        min-width: 0;
+      }
+      .reading-paragraph {
+        min-width: 0;
+      }
+      .reading-gloss div {
+        display: block;
+        min-width: 0;
+        max-width: 100%;
+      }
+      .reading-gloss dt,
+      .reading-gloss dd {
+        display: inline;
+        overflow-wrap: anywhere;
+      }
       .vocab-document {
         grid-template-columns: 1fr;
         row-gap: 12px;

@@ -1314,5 +1314,25 @@
       "https://cld.bbaw.de/lemma/grc/βουλεύω"
     ],
     "batch": "follow-up alternatives"
+  },
+  {
+    "id": "R06",
+    "title": "Prevent mobile reading/gloss clipping",
+    "scope": "Reading pages at mobile widths",
+    "classification": "Rendering / necessary release fix",
+    "status": "Corrected and validated locally; production follow-up pending",
+    "decision": "Within the existing max-width 640px rules, constrain the reading track and let Greek/English gloss pairs flow and wrap. Preserve font sizes, text and scoring.",
+    "evidence": [
+      "At a 390px viewport, Lesson 40’s reading grid extended to x=421.08px and was clipped by an ancestor; the document-level overflow test did not detect it."
+    ],
+    "changed_locations": [
+      "styles.css",
+      "scripts/verify-classical-attic-browser.mjs"
+    ],
+    "validation": [
+      "release/production/mobile-review/browser/results.json",
+      "release/production/mobile-wrapping-fix.json"
+    ],
+    "necessity": "Necessary rendering correction; no Greek or scoring change"
   }
 ]

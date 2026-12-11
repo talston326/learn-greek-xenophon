@@ -1,0 +1,22 @@
+{
+  "id": "6b1b41a59686713b93ae93fb",
+  "siteId": "be94eba7-c4f0-4c37-bd3e-e8e1701dea09",
+  "state": "ready",
+  "commit": "c5e6e388240ff7df4c16663867e1b47229f85827",
+  "branch": "main",
+  "context": "production",
+  "url": "https://learn-greek-xenophon.netlify.app",
+  "adminURL": "https://app.netlify.com/projects/learn-greek-xenophon",
+  "publishedAt": "2026-12-11T00:20:38.129Z",
+  "error": null,
+  "functions": [
+    {
+      "name": "lesson-content",
+      "digest": "1e5d99413b531d5176d98f79c0c46d2bfa22eda55c875c9d988b652971c897ec"
+    },
+    {
+      "name": "translation-check",
+      "digest": "5712e63c7f5deecaf356f62c86462aac316119565c7da996084f06804777025f"
+    }
+  ]
+}

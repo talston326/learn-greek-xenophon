@@ -20,7 +20,11 @@ The actual revised local API was then run against the migrated branch for every 
 
 ## Deployment status
 
-At this preparation checkpoint, production migrations and the Git push are the next steps. Apply additive schema 0050 before the new function code; apply guarded content 0051 in the approved release window. Publish through the existing Netlify Git integration, then verify the production database, APIs and rendered lessons. The final production readback and deployment receipt will be added after those actions complete.
+The linguistic release `c5e6e388240ff7df4c16663867e1b47229f85827` was pushed to `main` and published by Netlify as deploy `6b1b41a59686713b93ae93fb`. Both production migrations pass exact readback for all 114 rows, with 28 archived prior versions and all 42 stable table projections unchanged.
+
+The [live verification](live-verification.json) passes all 48 lesson APIs, nine exact JavaScript/CSS assets, three processed HTML pages and six private-source exclusions. HTML comparison preserves visible text and structure while allowing Netlify’s hosting comment, attribute order and pretty-URL rewrites. All 812 private translation references remain hidden. The [live browser checks](browser/results.json) pass the 21 affected lesson pages, all 12 revised passages, both exercise prompts and Apology reader modes.
+
+A subsequent visual inspection found mobile gloss clipping that the document-level overflow check missed. [R06](mobile-wrapping-fix.json) constrains the reading grid and wraps gloss pairs within the existing mobile breakpoint, preserving font sizes and all Greek. The stronger local regression passes element bounds for every one of the 48 lesson readings. The CSS/browser-test follow-up is ready to publish; it requires no database migration.
 
 Detailed pre-release artifacts remain in the [review release](../attic-alternatives/review.md). Earlier review packages and screenshots remain local archival evidence; the repository retains the source, SQL and textual validation records needed for the release.
 

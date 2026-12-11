@@ -1,0 +1,17 @@
+{
+  "id": "R06",
+  "classification": "Necessary rendering correction discovered during production validation",
+  "finding": "At a 390px viewport, Lesson 40\u2019s reading grid extended to x=421.08px and was clipped by an ancestor; the document-level overflow test did not detect it.",
+  "cause": "Long gloss pairs imposed a flex minimum width on the reading grid.",
+  "change": "Within the existing max-width 640px rules, constrain the reading track and let Greek/English gloss pairs flow and wrap. Preserve font sizes, text and scoring.",
+  "files": [
+    "styles.css",
+    "scripts/verify-classical-attic-browser.mjs"
+  ],
+  "validation": {
+    "all48MobileReadingBounds": "passed",
+    "glossContrast": "passed; 6.42:1 and 5.95:1 unchanged",
+    "apologyInspectors": 2000
+  },
+  "databaseChanges": false
+}

@@ -1,0 +1,410 @@
+{
+  "status": "passed",
+  "commit": "c5e6e388240ff7df4c16663867e1b47229f85827",
+  "base": "https://learn-greek-xenophon.netlify.app",
+  "lessons": [
+    {
+      "lesson": 1,
+      "source": "canonical_database",
+      "version": 24,
+      "status": "passed"
+    },
+    {
+      "lesson": 2,
+      "source": "canonical_database",
+      "version": 8,
+      "status": "passed"
+    },
+    {
+      "lesson": 3,
+      "source": "canonical_database",
+      "version": 13,
+      "status": "passed"
+    },
+    {
+      "lesson": 4,
+      "source": "canonical_database",
+      "version": 25,
+      "status": "passed"
+    },
+    {
+      "lesson": 5,
+      "source": "canonical_database",
+      "version": 5,
+      "status": "passed"
+    },
+    {
+      "lesson": 6,
+      "source": "canonical_database",
+      "version": 5,
+      "status": "passed"
+    },
+    {
+      "lesson": 7,
+      "source": "canonical_database",
+      "version": 4,
+      "status": "passed"
+    },
+    {
+      "lesson": 8,
+      "source": "canonical_database",
+      "version": 7,
+      "status": "passed"
+    },
+    {
+      "lesson": 9,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 10,
+      "source": "canonical_database",
+      "version": 4,
+      "status": "passed"
+    },
+    {
+      "lesson": 11,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 12,
+      "source": "canonical_database",
+      "version": 4,
+      "status": "passed"
+    },
+    {
+      "lesson": 13,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 14,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 15,
+      "source": "canonical_database",
+      "version": 1,
+      "status": "passed"
+    },
+    {
+      "lesson": 16,
+      "source": "canonical_database",
+      "version": 1,
+      "status": "passed"
+    },
+    {
+      "lesson": 17,
+      "source": "canonical_database",
+      "version": 1,
+      "status": "passed"
+    },
+    {
+      "lesson": 18,
+      "source": "canonical_database",
+      "version": 1,
+      "status": "passed"
+    },
+    {
+      "lesson": 19,
+      "source": "canonical_database",
+      "version": 1,
+      "status": "passed"
+    },
+    {
+      "lesson": 20,
+      "source": "canonical_database",
+      "version": 1,
+      "status": "passed"
+    },
+    {
+      "lesson": 21,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 22,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 23,
+      "source": "canonical_database",
+      "version": 1,
+      "status": "passed"
+    },
+    {
+      "lesson": 24,
+      "source": "canonical_database",
+      "version": 1,
+      "status": "passed"
+    },
+    {
+      "lesson": 25,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 26,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 27,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 28,
+      "source": "canonical_database",
+      "version": 4,
+      "status": "passed"
+    },
+    {
+      "lesson": 29,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 30,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 31,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 32,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 33,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 34,
+      "source": "canonical_database",
+      "version": 4,
+      "status": "passed"
+    },
+    {
+      "lesson": 35,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 36,
+      "source": "canonical_database",
+      "version": 4,
+      "status": "passed"
+    },
+    {
+      "lesson": 37,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 38,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 39,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 40,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 41,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 42,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 43,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 44,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 45,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 46,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 47,
+      "source": "canonical_database",
+      "version": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 48,
+      "source": "canonical_database",
+      "version": 3,
+      "status": "passed"
+    }
+  ],
+  "assets": [
+    {
+      "file": "index.html",
+      "sha256": "f4259a36cb1919522f5064015213a59916a67bc6989d6ee0e8897381b3b5ab0d",
+      "localSha256": "19ff79ab7839f291bcac1e28a6c6a49413b2ffcb4d38477082043dd8d403a226",
+      "validation": "HTML structure, attributes and visible text match after documented Netlify processing",
+      "status": "passed",
+      "canonicalSha256": "af6da87459ac1f905018ff43b57b1189d0b28b2bdfd6a536a022cb3699041966",
+      "normalization": "Ignore non-rendered comments/formatting, sort attributes, and normalize Netlify pretty-URL rewrites; preserve all tags, attributes and visible text"
+    },
+    {
+      "file": "lesson-data.js",
+      "sha256": "05506dad29baf648db6c46f01c09b0687a74f1605bc9620c2dc06113ab0803aa",
+      "validation": "exact bytes",
+      "status": "passed"
+    },
+    {
+      "file": "vocabulary-data.js",
+      "sha256": "94b718f587ffda61134c63500d3717d962f22d6d06931780bd7a5c5ce27154e6",
+      "validation": "exact bytes",
+      "status": "passed"
+    },
+    {
+      "file": "principal-parts-data.js",
+      "sha256": "324d5ac83bfa53aab3c24842be61f6e402388804bcce6f4b3544b91fb87be2a4",
+      "validation": "exact bytes",
+      "status": "passed"
+    },
+    {
+      "file": "forms-data.js",
+      "sha256": "1d15bd739214d4813aed4ea41a91423b389942363b5f9ecf66f1ec8bc8a6d8b6",
+      "validation": "exact bytes",
+      "status": "passed"
+    },
+    {
+      "file": "script.js",
+      "sha256": "36227b72a07f1449b78f34483150a210de2ab5c4059af50ad769fb66be0a5fc6",
+      "validation": "exact bytes",
+      "status": "passed"
+    },
+    {
+      "file": "styles.css",
+      "sha256": "ef3f4809fca06bef7aa610d18d5855cb59da2a426963f0fb04d5a87cdbef0d7f",
+      "validation": "exact bytes",
+      "status": "passed"
+    },
+    {
+      "file": "apology-reader.html",
+      "sha256": "08d516c7fbea4d1edb006fda4ac9cc170c0ffabe656c20adab43e90ef84ac698",
+      "localSha256": "215fc3177d02dacf9e62a1a1c8228345270fb4b2f78563a60c3255c71ced5409",
+      "validation": "HTML structure, attributes and visible text match after documented Netlify processing",
+      "status": "passed",
+      "canonicalSha256": "0b5fcf92ad8b9d095fd8ebbce142bc166e9ad43c78112d1dc1f1b29e447996af",
+      "normalization": "Ignore non-rendered comments/formatting, sort attributes, and normalize Netlify pretty-URL rewrites; preserve all tags, attributes and visible text"
+    },
+    {
+      "file": "apology-reader.js",
+      "sha256": "18801b5d87eaedd2ddd919ba63830a7685620489a20fa4855ae759f0e96401ef",
+      "validation": "exact bytes",
+      "status": "passed"
+    },
+    {
+      "file": "apology-reader-data.js",
+      "sha256": "7bfe614ea58aa210c31ba0d82d6c0c8f4d00ba433691d88608806bdcadac1e9e",
+      "validation": "exact bytes",
+      "status": "passed"
+    },
+    {
+      "file": "apology-reading-order-data.js",
+      "sha256": "9e7468e5ab4f47ef7c2330360cdc2182baf8c75c2948d32512a586a87ea53f61",
+      "validation": "exact bytes",
+      "status": "passed"
+    },
+    {
+      "file": "course-introduction.html",
+      "sha256": "8d3075086679d7a2d42c65f135d44e03979ff322abfabec5be1dd11d764666cd",
+      "localSha256": "b130fc5d309ba7a9f3a12a297ba29a9308d8bbb5b43b83f83a89ed48693bb78c",
+      "validation": "HTML structure, attributes and visible text match after documented Netlify processing",
+      "status": "passed",
+      "canonicalSha256": "7e857ba10800ea71d28193a8ff80091e463372a9f5af3e2674eb91ce7bd5540a",
+      "normalization": "Ignore non-rendered comments/formatting, sort attributes, and normalize Netlify pretty-URL rewrites; preserve all tags, attributes and visible text"
+    }
+  ],
+  "privatePaths": [
+    {
+      "path": "/content/grammar-translations.json",
+      "status": 404
+    },
+    {
+      "path": "/content/lesson-1-translations.json",
+      "status": 404
+    },
+    {
+      "path": "/db/migrations/0050_translation_content_cache_version.sql",
+      "status": 404
+    },
+    {
+      "path": "/db/migrations/0051_reviewed_classical_attic_content.sql",
+      "status": 404
+    },
+    {
+      "path": "/docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/database-row-plan.json",
+      "status": 404
+    },
+    {
+      "path": "/scripts/verify-classical-attic-linguistics.mjs",
+      "status": 404
+    }
+  ],
+  "errors": [],
+  "timestamp": "2026-12-11T00:25:38.175Z",
+  "apiReadbackTimestamp": "2026-12-11T00:23:56.019Z",
+  "apiReusedFromPriorPassedReadback": true,
+  "privateReferencesHidden": 812,
+  "externalWrites": 0
+}
