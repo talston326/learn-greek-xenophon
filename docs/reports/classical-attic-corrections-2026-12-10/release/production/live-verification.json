@@ -1,6 +1,7 @@
 {
   "status": "passed",
-  "commit": "c5e6e388240ff7df4c16663867e1b47229f85827",
+  "commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5",
+  "contentCommit": "c5e6e388240ff7df4c16663867e1b47229f85827",
   "base": "https://learn-greek-xenophon.netlify.app",
   "lessons": [
     {
@@ -333,12 +334,6 @@
       "status": "passed"
     },
     {
-      "file": "styles.css",
-      "sha256": "ef3f4809fca06bef7aa610d18d5855cb59da2a426963f0fb04d5a87cdbef0d7f",
-      "validation": "exact bytes",
-      "status": "passed"
-    },
-    {
       "file": "apology-reader.html",
       "sha256": "08d516c7fbea4d1edb006fda4ac9cc170c0ffabe656c20adab43e90ef84ac698",
       "localSha256": "215fc3177d02dacf9e62a1a1c8228345270fb4b2f78563a60c3255c71ced5409",
@@ -373,6 +368,12 @@
       "status": "passed",
       "canonicalSha256": "7e857ba10800ea71d28193a8ff80091e463372a9f5af3e2674eb91ce7bd5540a",
       "normalization": "Ignore non-rendered comments/formatting, sort attributes, and normalize Netlify pretty-URL rewrites; preserve all tags, attributes and visible text"
+    },
+    {
+      "file": "styles.css",
+      "sha256": "a2edab4d53ae6b41aaacd88080045a981e0e85ad55c8abd4cb4d2a7cdb3d30e2",
+      "validation": "exact bytes",
+      "status": "passed"
     }
   ],
   "privatePaths": [
@@ -402,9 +403,14 @@
     }
   ],
   "errors": [],
-  "timestamp": "2026-12-11T00:25:38.175Z",
-  "apiReadbackTimestamp": "2026-12-11T00:23:56.019Z",
+  "timestamp": "2026-12-11T00:31:54.862Z",
+  "apiReadbackTimestamp": "2026-12-11T00:25:38.175Z",
   "apiReusedFromPriorPassedReadback": true,
+  "followupAPIReadback": [
+    21,
+    40,
+    48
+  ],
   "privateReferencesHidden": 812,
   "externalWrites": 0
 }

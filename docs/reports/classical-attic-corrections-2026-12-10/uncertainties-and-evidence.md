@@ -1,3 +1,5 @@
+> The replacements are now [released and production-verified](release/production/README.md). Historical lexical dating questions remain distinct from the corrected course wording.
+
 # Remaining usage questions and evidence
 
 Reviewed December 10, 2026. An unsuccessful search is not proof that an ancient use is impossible. Earlier uncertainties and their current dispositions are identified here so they cannot disappear behind a completion claim.

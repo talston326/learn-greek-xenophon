@@ -13,5 +13,51 @@
     "glossContrast": "passed; 6.42:1 and 5.95:1 unchanged",
     "apologyInspectors": 2000
   },
-  "databaseChanges": false
+  "databaseChanges": false,
+  "productionStatus": "Published and live bounds verified for all seven affected lessons",
+  "productionCommit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5",
+  "productionBounds": [
+    {
+      "lesson": 21,
+      "readingRight": 355,
+      "containerRight": 355,
+      "clipped": 0
+    },
+    {
+      "lesson": 22,
+      "readingRight": 355,
+      "containerRight": 355,
+      "clipped": 0
+    },
+    {
+      "lesson": 40,
+      "readingRight": 355,
+      "containerRight": 355,
+      "clipped": 0
+    },
+    {
+      "lesson": 41,
+      "readingRight": 355,
+      "containerRight": 355,
+      "clipped": 0
+    },
+    {
+      "lesson": 42,
+      "readingRight": 355,
+      "containerRight": 355,
+      "clipped": 0
+    },
+    {
+      "lesson": 47,
+      "readingRight": 355,
+      "containerRight": 355,
+      "clipped": 0
+    },
+    {
+      "lesson": 48,
+      "readingRight": 355,
+      "containerRight": 355,
+      "clipped": 0
+    }
+  ]
 }

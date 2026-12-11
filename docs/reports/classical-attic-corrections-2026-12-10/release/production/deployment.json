@@ -1,13 +1,13 @@
 {
-  "id": "6b1b41a59686713b93ae93fb",
+  "id": "6b1b4418f4d36aa8a0b6ece0",
   "siteId": "be94eba7-c4f0-4c37-bd3e-e8e1701dea09",
   "state": "ready",
-  "commit": "c5e6e388240ff7df4c16663867e1b47229f85827",
+  "commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5",
   "branch": "main",
   "context": "production",
   "url": "https://learn-greek-xenophon.netlify.app",
   "adminURL": "https://app.netlify.com/projects/learn-greek-xenophon",
-  "publishedAt": "2026-12-11T00:20:38.129Z",
+  "publishedAt": "2026-12-11T00:30:49.932Z",
   "error": null,
   "functions": [
     {
@@ -18,5 +18,6 @@
       "name": "translation-check",
       "digest": "5712e63c7f5deecaf356f62c86462aac316119565c7da996084f06804777025f"
     }
-  ]
+  ],
+  "linguisticFunctionDigestsUnchanged": true
 }

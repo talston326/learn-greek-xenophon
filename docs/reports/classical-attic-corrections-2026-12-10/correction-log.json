@@ -18,7 +18,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "L2/L3 source readings and teaching tables → lesson-data.js, reconciled vocabulary/flashcards, required translations, overrides, relational reading/gloss/vocabulary rows. Search every form and feedback occurrence; retain intentional wrong choices with explicit explanations.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Normalize the specific φυλάττω family in composed prose/models and active lexical data. No blanket σσ replacement or quotation normalization.",
     "changed_locations": [
       "content/grammar-translations.json",
@@ -39,7 +39,9 @@
     "additional_evidence": [
       "https://www.ccel.org/s/smyth/grammar/html/smyth_1d_uni.htm"
     ],
-    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A02",
@@ -60,7 +62,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "build-lesson-7.mjs, content/lessons/lesson-7.json, lesson-data.js, current override/readings, relevant gloss and model copies.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Use nominative Δημήτηρ in the composed lesson. Authentic accusative Δήμητρα remains legitimate.",
     "changed_locations": [
       "content/lessons/lesson-7.json",
@@ -78,7 +80,9 @@
     "additional_evidence": [
       "https://cld.bbaw.de/lemma/grc/Δημήτηρ"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A03",
@@ -99,7 +103,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Reference data, practice pools and any six-part completeness assumptions; display an em dash with a period note, not an invented replacement.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Remove ἐγενήθην from the core Classical paradigm; explain the period limitation. Preserve ἐγενόμην and γεγένημαι.",
     "changed_locations": [],
     "validation": [
@@ -112,7 +116,9 @@
     "additional_evidence": [
       "https://grammars.alpheios.net/smyth/xhtml/ppg.html"
     ],
-    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A04",
@@ -135,7 +141,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "principal-parts-data.js and dynamically generated reference/practice displays; no global ban on the root βλέπ-.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Leave the restricted Classical βλέπω perfect/passive slots empty, with a period note. Preserve attested Classical βλέψομαι and ἔβλεψα.",
     "changed_locations": [],
     "validation": [
@@ -148,7 +154,9 @@
     "additional_evidence": [
       "https://cld.bbaw.de/lemma/grc/βλέπω"
     ],
-    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A05",
@@ -169,7 +177,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Private model bank, source-generator example if present, grading revision and accepted-model cache.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Use ἀπεκρίναντο for the composed answering sentence; retain documented ancient variants and actual passive separation senses.",
     "changed_locations": [
       "content/grammar-translations.json",
@@ -186,7 +194,9 @@
     "additional_evidence": [
       "https://cld.bbaw.de/lemma/grc/ἀποκρίνω"
     ],
-    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A06",
@@ -207,7 +217,7 @@
     "confidence": "High for conservative course choice",
     "status": "Confirmed",
     "synchronization": "Module 3 reading/vocabulary generator, lesson 34 JSON/root fallback, override/reading, glosses and flashcards; replace the noun vocabulary item with the phrase as supported reading, retaining stable identifiers where feasible.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Conservative period choice under the authoring standard: recast the later προσοχή wording as τὸν νοῦν προσέχομεν, gloss and vocabulary synchronized. This is not a claim that the original was morphologically impossible Greek.",
     "changed_locations": [
       "content/lessons/lesson-34.json",
@@ -226,7 +236,9 @@
     "additional_evidence": [
       "https://cld.bbaw.de/lemma/grc/προσοχή"
     ],
-    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A07",
@@ -247,7 +259,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Both the principal-part cell and prose note, plus generated practice using that cell; check that κεῖμαι is not relabeled morphologically perfect.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct the false τίθημι principal part to τέθειμαι; explain the frequent state function of the morphologically present κεῖμαι.",
     "changed_locations": [
       "principal-parts-data.js"
@@ -262,7 +274,9 @@
     "additional_evidence": [
       "https://grammars.alpheios.net/smyth/xhtml/ppt.html"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A08",
@@ -284,7 +298,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Source vocabulary, root/generated lists, flashcards and relational dictionary_form; preserve record IDs.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct Delphi gender/article and dictionary citation to οἱ Δελφοί.",
     "changed_locations": [
       "content/lessons/lesson-11.json",
@@ -300,7 +314,9 @@
     ],
     "batch": 3,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A09",
@@ -322,7 +338,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "reading-form-overrides.json plus reconciler identity rules → reconciled.json/.mjs, vocabulary-data.js; update any flashcard/DB copies without altering the correct reading. Add a focused iota-subscript identity check.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Separate κοινή from κοινῇ in reading matching; preserve iota-subscript identity. Required κοινῇ moves to Lesson 48, where it actually occurs. Valid raw supplemental Lesson 44 adverb practice is retained.",
     "changed_locations": [
       "content/vocabulary/reading-form-overrides.json",
@@ -339,7 +355,9 @@
     ],
     "batch": 1,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A10",
@@ -369,7 +387,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Edit the owning lexical/context overrides rather than only the generated output; regenerate all three vocabulary outputs, then align flashcards, reading glosses and database glossary fields. Retain correct dictionary citation forms.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct all nine contextual form translations. Broad dictionary lemma meanings remain separate from inflected reading translations.",
     "changed_locations": [
       "content/vocabulary/reading-form-overrides.json",
@@ -386,7 +404,9 @@
     ],
     "batch": 3,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A11",
@@ -405,7 +425,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Add the lexical part-of-speech override in the reconciler; regenerate vocabulary outputs. Check other indeclinables by lemma, not a blanket ending rule.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Classify ἐκεῖ/ἔξω as adverbs.",
     "changed_locations": [
       "lesson-data.js",
@@ -420,7 +440,9 @@
     ],
     "batch": 3,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A12",
@@ -441,7 +463,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Lesson 2 reading source, all model/gloss copies, override and relational reading. Do not change datives after different verbs such as λέγω or παρακελεύομαι.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Use accusative τοὺς δούλους with κελεύει and correct the case gloss.",
     "changed_locations": [
       "content/grammar-translations.json",
@@ -459,7 +481,9 @@
     "additional_evidence": [
       "https://services.perseids.org/sg/body.1_div1.4_div2.21.html"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A13",
@@ -480,7 +504,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Early-lesson generators, readings, grammar tables/examples/checks, model banks, feedback and DB copies. Use genitive forms with correct accents; changing με to enclitic μου requires attention to the preceding word’s accent, so the proposed emphatic ἐμοῦ avoids silently creating a new accent error.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Use genitive for listening to the person in these composed examples. Preserve legitimate accusative constructions and reporting/hearsay distinctions.",
     "changed_locations": [
       "content/grammar-translations.json",
@@ -506,7 +530,9 @@
       "https://services.perseids.org/sg/body.1_div1.4_div2.22.html",
       "https://cld.bbaw.de/lemma/grc/ἀκούω"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A14",
@@ -527,7 +553,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "scripts/module4/readings.mjs, lesson 43 structured/root content and production override/reading; synchronize any full-reading translation exemplar.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct the accusative subject of the infinitive with impersonal δεῖ. Preserve later published additions to the paragraph.",
     "changed_locations": [
       "content/lessons/lesson-43.json",
@@ -545,7 +571,9 @@
     "additional_evidence": [
       "https://services.perseids.org/sg/body.1_div1.4_div2.21.html"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A15",
@@ -566,7 +594,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "scripts/module4/readings.mjs, lesson 46 JSON/root, override and relational reading; update full-reading model and gloss for the changed phrase.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct the genitive complement of δεῖται to πλείονος ἀποδείξεως.",
     "changed_locations": [
       "content/lessons/lesson-46.json",
@@ -584,7 +612,9 @@
     "additional_evidence": [
       "https://services.perseids.org/sg/body.1_div1.4_div2.18.html"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A16",
@@ -605,7 +635,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Module 4 reading source → all active reading copies, full-reading reference and gloss for προτάσεις / ὠφελοῦσιν.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct τίνα αἱ προτάσεις ὠφελοῦσιν and its gloss; no impossible passive relation retained.",
     "changed_locations": [
       "content/lessons/lesson-41.json",
@@ -621,7 +651,9 @@
     ],
     "batch": 2,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A17",
@@ -642,7 +674,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Reading source, inflected display / lemma / dictionary citation, flashcards, model answers and DB copies; do not replace valid Προξένου.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct nominative Πρόξενος, preserving genitive Προξένου.",
     "changed_locations": [
       "content/lessons/lesson-10.json",
@@ -658,7 +690,9 @@
     ],
     "batch": 3,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A18",
@@ -680,7 +714,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Lesson 9 grammar generator, summary/check/feedback copies and current grammar content block as well as override.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Explain that both λύομεν and λύουσι are accented on the antepenult; final ι is short.",
     "changed_locations": [
       "content/lessons/lesson-9.json",
@@ -698,7 +732,9 @@
     "additional_evidence": [
       "https://ccel.org/s/smyth/grammar/html/smyth_1f_uni.htm"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A19",
@@ -719,7 +755,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Owning grammar source, generated explanations/summary/feedback and published grammar block. Preserve already-correct πέπεισμαι.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct πέπεισμαι and its copies; preserve valid σ before consonants in other stems.",
     "changed_locations": [
       "content/lessons/lesson-45.json",
@@ -735,7 +771,9 @@
     ],
     "batch": 3,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A20",
@@ -757,7 +795,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Private translation model and source example if any, rubric/cache revision. Add separate singular/plural exception checks.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct singular connected imperative ἰδὲ; preserve plural ἴδετε.",
     "changed_locations": [
       "content/grammar-translations.json",
@@ -774,7 +812,9 @@
     "additional_evidence": [
       "https://dcc.dickinson.edu/grammar/age/2nd-person-singular-active-%CE%B5"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A21",
@@ -796,7 +836,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Reference labels / headings only, plus any generated matching titles; retain isolated article paradigm forms.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Use grave τὸ before an ordinary following word. Isolated citation τό remains acute.",
     "changed_locations": [
       "forms-data.js",
@@ -814,7 +854,9 @@
     "additional_evidence": [
       "https://ccel.org/s/smyth/grammar/html/smyth_1f_uni.htm"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A22",
@@ -835,7 +877,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Visible bitmap and accessible alt text must agree. A later image edit is necessary; this review does not change either. Recheck attribution and English wording together.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Replace the malformed displayed bitmap quotation with accessible HTML containing the full governing clause of Memorabilia 4.2.25. Old image files remain historical assets; B13 removes their mockup reuse.",
     "changed_locations": [
       "course-introduction.html (B13)",
@@ -852,7 +894,9 @@
     "additional_evidence": [
       "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0032/tlg002/tlg0032.tlg002.perseus-grc2.xml"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A23",
@@ -871,7 +915,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Prompt and explanation together, in root script and build copy. Verify every distractor against the revised wording.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Ask which diphthong begins παιδεία, making αι uniquely correct while acknowledging later ει.",
     "changed_locations": [
       "script.js"
@@ -884,7 +928,9 @@
     ],
     "batch": 3,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A24",
@@ -903,7 +949,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Correct the template and resulting word-study blocks / feedback in lessons 37–48. Affected mixed sets include 39–41, 43–46 and 48; do not declare every set etymologically related.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Remove the false generic shared-root claim. Distinguish conceptual comparison from etymology.",
     "changed_locations": [
       "content/lessons/lesson-37.json",
@@ -930,7 +976,9 @@
     ],
     "batch": 3,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A25",
@@ -951,7 +999,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "The parser-to-display mapping and reader notes, not the ancient surface text; preserve original source features separately for provenance. Audit all 33 labels, not just the four examples.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct all 33 imported perfect labels and normalize remaining aorist/imperfect feature displays without imposing past time on infinitives/subjunctives/imperatives.",
     "changed_locations": [
       "apology-reader-data.js",
@@ -970,7 +1018,9 @@
     "additional_evidence": [
       "https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.20.html"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A26",
@@ -992,7 +1042,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Word record lemma, gloss, morphology and related-word links if lemma-based. Preserve γειναμένοις in the text.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct γειναμένοις to lemma γείνομαι; contextual sense their parents (the young people’s), not the listeners’ parents.",
     "changed_locations": [
       "apology-reader-data.js",
@@ -1010,7 +1060,9 @@
     "additional_evidence": [
       "https://grammars.alpheios.net/smyth/xhtml/ppg.html"
     ],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A27",
@@ -1031,7 +1083,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Contextual gloss only; leave legitimate “of us” entries and the ancient text intact.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Correct ἡμῶν to of us/the two of us in §29.",
     "changed_locations": [
       "apology-reader-data.js",
@@ -1047,7 +1099,9 @@
     ],
     "batch": 4,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A28",
@@ -1074,7 +1128,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Only the specified contextual records. Retain legitimate other senses in other contexts; do not globally replace a lemma’s gloss. Consider linking comparative κρεῖττον to κρείττων while retaining historical stem provenance.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Review all contextual Apology glosses, not only audit examples. Final continuation diff: 425 changed word records, mixing necessary corrections with optional clearer glosses; 5 section English translations changed. All ancient Greek surfaces preserved.",
     "changed_locations": [
       "apology-reader-data.js",
@@ -1090,7 +1144,9 @@
     ],
     "batch": 4,
     "additional_evidence": [],
-    "necessity": "Necessary wrong-sense/morphology corrections plus optional contextual English clarifications; see final Apology diff."
+    "necessity": "Necessary wrong-sense/morphology corrections plus optional contextual English clarifications; see final Apology diff.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A29",
@@ -1111,7 +1167,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Private banks + base/list rubrics + exact-match policy tests + revision/cache identity. Keep valid alternative Attic answers acceptable; preserve student answers/attempts and existing accent-tolerance rules.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Add Classical Attic/alternative-answer instructions to shared grading rubric. Preserve scoring functions and activity revisions; hash private content plus instructions for cache validity, retain old checks and grades.",
     "changed_locations": [
       "db/migrations/0050_translation_content_cache_version.sql",
@@ -1127,7 +1183,9 @@
     ],
     "batch": 1,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "A30",
@@ -1146,7 +1204,7 @@
     "confidence": "High",
     "status": "Confirmed",
     "synchronization": "Lesson 11 vocabulary-practice source and copied Module I review item, key/feedback, lesson 12 published activities; preserve question IDs and version the assessment.",
-    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "correction_status": "Corrected, deployed and production-verified; historical learner records and scoring preserved",
     "decision": "Remove overlapping motion gloss distractors and synchronize source-generated affected copies, including cumulative review/exam reuse. Generator overlap filtering necessarily selects a few additional valid distractors; all are reviewed and keys/IDs stay fixed.",
     "changed_locations": [
       "content/lessons/lesson-11.json",
@@ -1165,7 +1223,9 @@
     ],
     "batch": 3,
     "additional_evidence": [],
-    "necessity": "Necessary accuracy correction"
+    "necessity": "Necessary accuracy correction",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "U01",
@@ -1202,7 +1262,9 @@
       "https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.20.html (§1869)"
     ],
     "batch": 5,
-    "necessity": "Research disposition; not a confirmed error"
+    "necessity": "Research disposition; not a confirmed error",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "U02",
@@ -1223,7 +1285,7 @@
     "confidence": "Medium",
     "status": "Resolved by conservative editorial replacement",
     "synchronization": "",
-    "correction_status": "Replaced and locally verified in revised release; not deployed",
+    "correction_status": "Evidenced conservative replacement deployed and production-verified",
     "decision": "Replace with Classical διαφέρει without the unestablished πρὸς complement; retain the articular infinitive.",
     "changed_locations": [
       "scripts/module4/readings.mjs",
@@ -1241,7 +1303,9 @@
     "additional_evidence": [
       "https://scriptura.si/works/xenophon-economics/20/",
       "https://cld.bbaw.de/lemma/grc/διαφέρω"
-    ]
+    ],
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "U03",
@@ -1260,7 +1324,7 @@
     "confidence": "Open",
     "status": "Resolved by conservative editorial replacement",
     "synchronization": "",
-    "correction_status": "Replaced and locally verified in revised release; not deployed",
+    "correction_status": "Evidenced conservative replacement deployed and production-verified",
     "decision": "Replace all ten reading occurrences with the articular present active participle, checking the governing case.",
     "changed_locations": [
       "scripts/module4/readings.mjs",
@@ -1278,7 +1342,9 @@
       "https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.16.html"
     ],
     "batch": 5,
-    "necessity": "User-directed conservative Classical Attic editorial choice; absence of early evidence does not prove the old form universally erroneous."
+    "necessity": "User-directed conservative Classical Attic editorial choice; absence of early evidence does not prove the old form universally erroneous.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "R04",
@@ -1289,7 +1355,7 @@
     "proposed": "ἐβουλεύοντο / πάλιν βουλεύεσθαι; literal τὰ δῶρα ἔλαβον in the second-aorist exercise",
     "status": "Resolved by conservative editorial replacement",
     "necessity": "User-directed evidenced alternative; not a categorical disproof of the old idiom",
-    "correction_status": "Replaced and locally verified in revised release; not deployed",
+    "correction_status": "Evidenced conservative replacement deployed and production-verified",
     "decision": "Use Xenophon’s imperfect middle with explicit support; preserve the aorist teaching objective through a literal gift-taking example. Synchronize word study, exercise feedback, private model, vocabulary and prepared relational rows.",
     "changed_locations": [
       "scripts/build-module2-21-24.mjs",
@@ -1313,14 +1379,16 @@
       "https://www.tha.de/~harsch/graeca/Chronologia/S_ante04/Xenophon/xen_ana2.html (2.3.21)",
       "https://cld.bbaw.de/lemma/grc/βουλεύω"
     ],
-    "batch": "follow-up alternatives"
+    "batch": "follow-up alternatives",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "R06",
     "title": "Prevent mobile reading/gloss clipping",
     "scope": "Reading pages at mobile widths",
     "classification": "Rendering / necessary release fix",
-    "status": "Corrected and validated locally; production follow-up pending",
+    "status": "Corrected, deployed and live bounds verified",
     "decision": "Within the existing max-width 640px rules, constrain the reading track and let Greek/English gloss pairs flow and wrap. Preserve font sizes, text and scoring.",
     "evidence": [
       "At a 390px viewport, Lesson 40’s reading grid extended to x=421.08px and was clipped by an ancestor; the document-level overflow test did not detect it."
@@ -1333,6 +1401,8 @@
       "release/production/mobile-review/browser/results.json",
       "release/production/mobile-wrapping-fix.json"
     ],
-    "necessity": "Necessary rendering correction; no Greek or scoring change"
+    "necessity": "Necessary rendering correction; no Greek or scoring change",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   }
 ]

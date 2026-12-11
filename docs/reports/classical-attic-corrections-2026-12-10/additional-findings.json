@@ -8,7 +8,9 @@
     "evidence": "Smyth §§2112a–b, 2145, https://services.perseids.org/sg/body.1_div1.4_div2.22.html",
     "confidence": "High",
     "status": "Corrected in grammar authoring source and structured data; assembly/regression/DB synchronization pending",
-    "relationship": "Extends A13 with a separately checked participial construction; no blanket accusative replacement."
+    "relationship": "Extends A13 with a separately checked participial construction; no blanket accusative replacement.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B02",
@@ -33,7 +35,9 @@
         "path": "scripts/build-lesson-7.mjs",
         "occurrences": 1
       }
-    ]
+    ],
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B03",
@@ -58,7 +62,9 @@
         "path": "scripts/build-lesson-8.mjs",
         "occurrences": 1
       }
-    ]
+    ],
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B04",
@@ -83,7 +89,9 @@
         "path": "scripts/build-lesson-9.mjs",
         "occurrences": 1
       }
-    ]
+    ],
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B05",
@@ -108,7 +116,9 @@
         "path": "scripts/build-lesson-5-practice.mjs",
         "occurrences": 1
       }
-    ]
+    ],
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B06",
@@ -138,7 +148,9 @@
         "path": "scripts/build-lesson-10.mjs",
         "occurrences": 3
       }
-    ]
+    ],
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B07",
@@ -159,7 +171,9 @@
       "scripts/module4/readings.mjs",
       "scripts/module3/readings.mjs"
     ],
-    "status": "Applied locally; database patch and validation pending"
+    "status": "Applied locally; database patch and validation pending",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B08",
@@ -168,7 +182,9 @@
     "before": "agreement used as a false distractor for truce, agreement, and conversely",
     "after": "Exclude overlapping comma/semicolon gloss alternatives in the generator; regenerate choices while retaining question IDs and correct keys.",
     "evidence": "σπονδαί and συμφωνία both admit agreement in these taught definitions.",
-    "status": "Source corrected; regeneration and release tests pending"
+    "status": "Source corrected; regeneration and release tests pending",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B09",
@@ -176,7 +192,9 @@
     "scope": "Apology §§2–34 annotations, context notes, links and §4/24 translation; §1 self-links",
     "evidence": "Marchant 1921 Greek preserved and read in context; LSJ and Smyth resolve morphology and contextual senses.",
     "details": "See apology-annotation-changes.json and apology-link-changes.json. Some replacements expand a correct lemma gloss into a contextual translation; these are clarity improvements rather than grammatical errors. Misidentified case/person/tense/voice/lemma and wrong dictionary senses are necessary corrections.",
-    "status": "All 2,000 token annotations and all 34 translations/study phrase groups reviewed; final surface/ID/link regression pending"
+    "status": "All 2,000 token annotations and all 34 translations/study phrase groups reviewed; final surface/ID/link regression pending",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B10",
@@ -184,7 +202,9 @@
     "scope": "Lesson 47 finite verb gloss; Lesson 10 pronoun sequence prompts",
     "before": "ἀτιμάζομεν = dishonor; pronoun sequence questions ask What does … mean? while offering partial answers",
     "after": "ἀτιμάζομεν = we dishonor; explicitly request all three pronoun meanings in order.",
-    "status": "Active local content/source corrected; release checks pending"
+    "status": "Active local content/source corrected; release checks pending",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B11",
@@ -194,7 +214,9 @@
     "before": "Xenophon writes. \nὁ Ξενοφῶν is nominative because Xenophon is the subject.",
     "after": "Xenophon rejoices. \nὁ Ξενοφῶν is nominative because Xenophon is the subject.",
     "evidence": "χαίρω = rejoice, be glad; same lesson vocabulary and all other occurrences agree.",
-    "status": "Corrected in guarded override/block release plan."
+    "status": "Corrected in guarded override/block release plan.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B12",
@@ -204,7 +226,9 @@
     "before": "every verb in the reading is third person singular",
     "after": "most verbs are third person singular; direct speech also includes ποιεῖς in καλῶς ποιεῖς",
     "evidence": "Current Lesson 1 reading contains καλῶς ποιεῖς, ὦ παῖ, already glossed as “You are doing well, boy.” The published grammar already says most.",
-    "status": "Corrected in fallback; published grammar retained."
+    "status": "Corrected in fallback; published grammar retained.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   },
   {
     "id": "B13",
@@ -213,6 +237,8 @@
     "scope": "course-introduction.html",
     "before": "Student dashboard mockup embeds the malformed quotation also covered by A22.",
     "after": "Replace active mockup with an accessible Open the Dashboard link; retain original binary as historical material.",
-    "status": "Corrected; no raster image edited."
+    "status": "Corrected; no raster image edited.",
+    "production_status": "Released; production readback and rendering checks passed",
+    "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
   }
 ]

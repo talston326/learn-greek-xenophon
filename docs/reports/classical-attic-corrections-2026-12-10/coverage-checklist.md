@@ -21,6 +21,7 @@ December 10, 2026. Textual review and local correction preparation are complete 
 - [x] Resolve U02/U03/R04 by separately evidenced editorial alternatives; review all affected readings, exercises, glosses, feedback, private model and vocabulary. See [current release](release/attic-alternatives/review.md).
 - [x] Review the initial patch, check production drift and rehearse the initial 96-row candidate on an isolated Neon branch; retain that evidence as historical.
 - [x] Rebuild the revised 114-row candidate, rehearse locally and prepare its source patch for review; leave Neon unchanged in this follow-up.
-- [ ] Review/approve the revised release, refresh production drift and rehearse its changed SQL on a fresh isolated branch before any approved deployment/writes. Verify production afterward.
+- [x] Revised release approved; fresh production drift check and Neon rehearsal passed; migrations applied and commits pushed/published. Production database, APIs and rendered corrections verified.
+- [x] Fix mobile gloss clipping found during live visual inspection; all 48 mobile readings pass container-bound regression and all seven affected lessons pass live readback.
 
-No production deployment, production database write, learner record edit or historical migration rewrite has been performed. The prior isolated Neon rehearsal is documented separately; this follow-up makes no Neon writes.
+The user approved production release on December 10, 2026. The 114-row correction migration and additive schema migration are applied, with 28 prior override versions archived. No learner submissions, attempts or grades were changed; historical migrations are preserved. See [production release](release/production/README.md).
