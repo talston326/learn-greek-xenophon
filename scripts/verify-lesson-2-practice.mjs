@@ -19,7 +19,7 @@ assert.equal(quickTranslation(q,q.greek.replace('ἐν','οὐκ ἐν')),null,'
 assert.equal(quickTranslation(q,q.greek.split(' ').reverse().join(' ')),null,'Reordered Greek requires AI meaning judgment');
 assert.equal(quickTranslation(q,q.greek.replace(/\u1ff7/g,'ω')),null,'Iota subscript cannot be ignored');
 assert.equal(quickTranslation(questions[0],questions[0].english.replace('He','She')),null);
-for(let n=3;n<=48;n++){const out=withLessonAI(`lesson-${n}`,{'grammar-exercises':{questions:[]}},true);assert.equal(out['translation-practice'],undefined);assert.equal(out['grammar-exercises'].questions.length,16);}
+for(let n=3;n<=48;n++){const out=withLessonAI(`lesson-${n}`,{'grammar-exercises':{questions:[]}},true);assert.equal(out['translation-practice'].questions.length,16);assert.equal(out['grammar-exercises'].questions.length,0);}
 
 const db=new PGlite(),course='11111111-1111-4111-8111-111111111111',user='22222222-2222-4222-8222-222222222222',oldUser='33333333-3333-4333-8333-333333333333',lesson='44444444-4444-4444-8444-444444444444',module='55555555-5555-4555-8555-555555555555';
 await db.exec(`CREATE TABLE translation_checks(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),user_id uuid,course_id uuid,activity_type text,revision text,answers jsonb,results jsonb,status text DEFAULT 'pending',reserved_usd numeric,created_at timestamptz DEFAULT now(),policy_version integer);

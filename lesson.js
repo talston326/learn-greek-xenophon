@@ -1737,8 +1737,8 @@
   }
 
   function getGateState() {
-    const pilotPractice = lesson.activities?.['translation-practice'];
-    if (page.template === 'grammar' && pilotPractice?.required && !isStaffView()) {
+    const translationPractice = lesson.activities?.['translation-practice'];
+    if (page.template === 'grammar' && translationPractice?.required && !isStaffView()) {
       for (const kind of ['grammar-exercises','translation-practice']) {
         const activity = lesson.activities[kind];
         if (!window.xenophonLessonProgress?.isActivityPassed(lesson.id,kind,activity.threshold || 80,activity.revision,activity.legacyCompletionRevision)) {

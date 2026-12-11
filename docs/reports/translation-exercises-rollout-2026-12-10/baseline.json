@@ -1,0 +1,20 @@
+{
+  "baseCommit": "cc5e5f6158768e62f9ae7a10edf852b2d54ae3b6",
+  "scope": "Extend the existing Lesson 2 Translation Exercises flow to Lessons 3\u201348; Lesson 1 is unchanged",
+  "files": {
+    "content/grammar-translations.json": "e3d65ce3a8d4ccd43afdd9d3d9b78674fe833a4177b0270f8b099a8e2bb7d194",
+    "content/lesson-1-translations.json": "ee0896350d594c4a1b1da0979c0d67894dfc2717e206d1124d29491d8d8ea92c",
+    "lesson-data.js": "05506dad29baf648db6c46f01c09b0687a74f1605bc9620c2dc06113ab0803aa",
+    "content/vocabulary/reconciled.json": "2eef40d5297f0fe76fbea107e496badb018bcb7e1ab30740611d642e14d7be74",
+    "netlify/functions/_shared/translation-rubric.mts": "809df74c4bbd8fba0767bd27fb1d5f6565e5b858431ef217513fc79e2d2c5641",
+    "netlify/functions/_shared/assessment-scoring.mts": "82a30471741d841dc0f561570eff681147a3e148328d512b3e7e2f762f72a660",
+    "translation-practice.js": "94e2017909ba95b6328f14fce4084d3280fe525b3ba9467c426f536fe37b72f1",
+    "netlify/functions/_shared/translation-pilot.mts": "a528ca269d97a0805be2ab0746506556749e544d264eb942b06c7c820ef362ba"
+  },
+  "lesson2Identifiers": {
+    "practiceRevision": "lesson-2-translation-list-v2",
+    "grammarRevision": "lesson-2-grammar-separate-v1",
+    "stateKind": "lesson2-translation-list-state"
+  },
+  "productionDataMigrationRequired": false
+}

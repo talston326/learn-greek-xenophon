@@ -1,7 +1,7 @@
 import {gradeTranslation,TRANSLATION_INSTRUCTIONS} from './translation-rubric.mts';
 export const LIST_INSTRUCTIONS=TRANSLATION_INSTRUCTIONS.replace(
  'For practice/grammar wrong answers, provide a useful hint without revealing a full model answer. For quiz, explain the error after submission.',
- 'For this Lesson 2 exercise, explain an incorrect answer in one short sentence of at most 25 words. The server supplies a corrected reference translation. For a correct answer, use only Correct.'
+ 'For this translation exercise, explain an incorrect answer in one short sentence of at most 25 words. The server supplies a corrected reference translation. For a correct answer, use only Correct.'
 );
 export function gradeListTranslation(question:any,answer:string,evaluation:any){
  const result=gradeTranslation(question,answer,evaluation);

@@ -59,7 +59,9 @@
     "verify:audited-readings:live": "node scripts/verify-audited-readings-live.mjs",
     "verify:attic": "node --experimental-strip-types scripts/verify-classical-attic-linguistics.mjs && node --experimental-strip-types scripts/verify-classical-attic-release.mjs",
     "verify:attic:browser": "node --experimental-strip-types scripts/verify-classical-attic-browser.mjs",
-    "db:migrate:attic": "node db/run-sql.mjs db/migrations/0050_translation_content_cache_version.sql && node db/run-sql.mjs db/migrations/0051_reviewed_classical_attic_content.sql"
+    "db:migrate:attic": "node db/run-sql.mjs db/migrations/0050_translation_content_cache_version.sql && node db/run-sql.mjs db/migrations/0051_reviewed_classical_attic_content.sql",
+    "verify:translation-practice-rollout": "node --experimental-strip-types scripts/verify-translation-practice-rollout.mjs",
+    "verify:translation-practice-browser": "node scripts/verify-translation-practice-browser.mjs"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.6.1"

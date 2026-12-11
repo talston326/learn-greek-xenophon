@@ -1,0 +1,201 @@
+{
+  "status": "passed",
+  "branch": "br-jolly-base-amr3pw6r",
+  "readOnlyEnforced": true,
+  "migrationsRequired": false,
+  "lessons": [
+    {
+      "lesson": 1,
+      "status": "passed"
+    },
+    {
+      "lesson": 2,
+      "status": "passed"
+    },
+    {
+      "lesson": 3,
+      "status": "passed"
+    },
+    {
+      "lesson": 4,
+      "status": "passed"
+    },
+    {
+      "lesson": 5,
+      "status": "passed"
+    },
+    {
+      "lesson": 6,
+      "status": "passed"
+    },
+    {
+      "lesson": 7,
+      "status": "passed"
+    },
+    {
+      "lesson": 8,
+      "status": "passed"
+    },
+    {
+      "lesson": 9,
+      "status": "passed"
+    },
+    {
+      "lesson": 10,
+      "status": "passed"
+    },
+    {
+      "lesson": 11,
+      "status": "passed"
+    },
+    {
+      "lesson": 12,
+      "status": "passed"
+    },
+    {
+      "lesson": 13,
+      "status": "passed"
+    },
+    {
+      "lesson": 14,
+      "status": "passed"
+    },
+    {
+      "lesson": 15,
+      "status": "passed"
+    },
+    {
+      "lesson": 16,
+      "status": "passed"
+    },
+    {
+      "lesson": 17,
+      "status": "passed"
+    },
+    {
+      "lesson": 18,
+      "status": "passed"
+    },
+    {
+      "lesson": 19,
+      "status": "passed"
+    },
+    {
+      "lesson": 20,
+      "status": "passed"
+    },
+    {
+      "lesson": 21,
+      "status": "passed"
+    },
+    {
+      "lesson": 22,
+      "status": "passed"
+    },
+    {
+      "lesson": 23,
+      "status": "passed"
+    },
+    {
+      "lesson": 24,
+      "status": "passed"
+    },
+    {
+      "lesson": 25,
+      "status": "passed"
+    },
+    {
+      "lesson": 26,
+      "status": "passed"
+    },
+    {
+      "lesson": 27,
+      "status": "passed"
+    },
+    {
+      "lesson": 28,
+      "status": "passed"
+    },
+    {
+      "lesson": 29,
+      "status": "passed"
+    },
+    {
+      "lesson": 30,
+      "status": "passed"
+    },
+    {
+      "lesson": 31,
+      "status": "passed"
+    },
+    {
+      "lesson": 32,
+      "status": "passed"
+    },
+    {
+      "lesson": 33,
+      "status": "passed"
+    },
+    {
+      "lesson": 34,
+      "status": "passed"
+    },
+    {
+      "lesson": 35,
+      "status": "passed"
+    },
+    {
+      "lesson": 36,
+      "status": "passed"
+    },
+    {
+      "lesson": 37,
+      "status": "passed"
+    },
+    {
+      "lesson": 38,
+      "status": "passed"
+    },
+    {
+      "lesson": 39,
+      "status": "passed"
+    },
+    {
+      "lesson": 40,
+      "status": "passed"
+    },
+    {
+      "lesson": 41,
+      "status": "passed"
+    },
+    {
+      "lesson": 42,
+      "status": "passed"
+    },
+    {
+      "lesson": 43,
+      "status": "passed"
+    },
+    {
+      "lesson": 44,
+      "status": "passed"
+    },
+    {
+      "lesson": 45,
+      "status": "passed"
+    },
+    {
+      "lesson": 46,
+      "status": "passed"
+    },
+    {
+      "lesson": 47,
+      "status": "passed"
+    },
+    {
+      "lesson": 48,
+      "status": "passed"
+    }
+  ],
+  "privateQuestions": 812
+}

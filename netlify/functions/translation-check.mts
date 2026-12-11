@@ -1,7 +1,7 @@
 import {LIST_INSTRUCTIONS,gradeListTranslation} from './_shared/translation-list-rubric.mts';
 import {attachListReceipt,verifyListAnswer} from './_shared/translation-list-state.mts';
 import {quickTranslation} from './_shared/answer-key.mts';
-import {PILOT_SLUG} from './_shared/translation-pilot.mts';
+import {translationPracticePolicy} from './_shared/translation-practice-policy.mts';
 import {TRANSLATION_MODEL,TRANSLATION_PRICING,tokenUsage} from './_shared/ai-usage.mts';
 import {readSitePolicy} from './_shared/site-policy.mts';
 import {authenticatedCourseUser} from './_shared/admin-access.mts';
@@ -22,16 +22,17 @@ export default async (request: Request) => {
   const questions = bank?.activities[activityType];
   const email = normalizeEmail(body?.email);
   const answers = body?.answers;
-  const pilot=body?.lessonSlug===PILOT_SLUG && activityType==='translation-practice';
-  const contentVersion=translationContentVersion(questions || [], pilot ? LIST_INSTRUCTIONS : TRANSLATION_INSTRUCTIONS);
+  const listPolicy=activityType==='translation-practice'?translationPracticePolicy(body?.lessonSlug):null;
+  const list=Boolean(listPolicy);
+  const contentVersion=translationContentVersion(questions || [], list ? LIST_INSTRUCTIONS : TRANSLATION_INSTRUCTIONS);
   if (!bank || body?.revision !== bank.revision || !Array.isArray(questions) || !email || typeof body.password !== 'string' ||
-      !Array.isArray(answers) || !answers.length || answers.length > 10 || (pilot && (answers.length!==1 || typeof body.answerAttemptId!=='string' || typeof body.answerToken!=='string' || !/^[a-zA-Z0-9-]{1,80}$/.test(body.answerToken))) ||
+      !Array.isArray(answers) || !answers.length || answers.length > 10 || (list && (answers.length!==1 || typeof body.answerAttemptId!=='string' || typeof body.answerToken!=='string' || !/^[a-zA-Z0-9-]{1,80}$/.test(body.answerToken))) ||
       new Set(answers.map(a => a?.questionId)).size !== answers.length ||
       answers.some(a => typeof a?.text !== 'string' || !a.text.trim() || a.text.length > 600 || !questions.some(q => q.id === a.questionId))) {
     return respond({ error: 'Use the current lesson translation exercises and answer every translation in 600 characters or fewer.' }, 400);
   }
   const key = (globalThis as any).Netlify?.env.get('OPENAI_API_KEY');
-  if (!key && !pilot) return respond({ error: 'Translation checking is not configured yet. Your answers have been kept.' }, 503);
+  if (!key && !list) return respond({ error: 'Translation checking is not configured yet. Your answers have been kept.' }, 503);
   const connection = getConnectionString();
   if (!connection) return respond({ error: 'Translation checking is temporarily unavailable.' }, 503);
   const client = createDatabaseClient(connection);
@@ -46,15 +47,15 @@ export default async (request: Request) => {
     if(!policy.translationEnabled)return respond({error:'AI translation checking is currently paused. Your answers have been kept.'},403);
     const policyVersion=(await client.query('SELECT version FROM public.course_site_settings WHERE course_id=$1',[user.course_id])).rows[0].version;
     const normalized = answers.map(a => ({ questionId: a.questionId, text: a.text.trim().normalize('NFC') })).sort((a,b) => a.questionId.localeCompare(b.questionId));
-    if(pilot && !await verifyListAnswer(client,userId,user.course_id,normalized[0].questionId,normalized[0].text,body.answerToken,body.answerAttemptId))return respond({error:'Your answer changed. Check the current text again.'},409);
+    if(list && !await verifyListAnswer(client,userId,user.course_id,normalized[0].questionId,normalized[0].text,body.answerToken,body.answerAttemptId,listPolicy!))return respond({error:'Your answer changed. Check the current text again.'},409);
     const deliver=async(id:string,results:any[])=>{
-      if(!pilot)return respond({checkId:id,results});
-      const version=await attachListReceipt(client,userId,user.course_id,normalized[0].questionId,normalized[0].text,body.answerToken,id,questions.findIndex(q=>q.id===normalized[0].questionId),body.answerAttemptId);
+      if(!list)return respond({checkId:id,results});
+      const version=await attachListReceipt(client,userId,user.course_id,normalized[0].questionId,normalized[0].text,body.answerToken,id,questions.findIndex(q=>q.id===normalized[0].questionId),body.answerAttemptId,listPolicy!);
       return version===null?respond({error:'Your answer changed. Check the current text again.'},409):respond({checkId:id,results,answerStateVersion:version,answerAttemptId:body.answerAttemptId});
     };
     const cached = await client.query(`SELECT id, results FROM public.translation_checks WHERE user_id = $1 AND activity_type = $2 AND revision = $3 AND answers = $4::jsonb AND policy_version=$5 AND course_id=$6 AND content_version=$7 AND status = 'complete' ORDER BY created_at DESC LIMIT 1`, [userId, activityType, bank.revision, JSON.stringify(normalized),policyVersion,user.course_id,contentVersion]);
     if (cached.rows.length) return await deliver(cached.rows[0].id,cached.rows[0].results);
-    const quickRaw=pilot ? quickTranslation(questions.find(q=>q.id===normalized[0].questionId),normalized[0].text) : null;
+    const quickRaw=list ? quickTranslation(questions.find(q=>q.id===normalized[0].questionId),normalized[0].text) : null;
     const quick=quickRaw ? {...quickRaw,feedback:quickRaw.passed?'Correct':quickRaw.breathingErrors.length?'Add or correct the rough breathing shown below.':quickRaw.feedback,...(!quickRaw.passed?{correctedTranslation:questions.find(q=>q.id===normalized[0].questionId)!.greek}:{})} : null;
     if(!quick && !key)return respond({error:'AI translation checking is not configured. Your answer has been kept.'},503);
     await client.query('BEGIN');
@@ -83,8 +84,8 @@ export default async (request: Request) => {
     const response = await fetch('https://api.openai.com/v1/responses', {
       method: 'POST', signal: AbortSignal.timeout(25000),
       headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: TRANSLATION_MODEL, store: false, reasoning:{effort:'none'}, service_tier:'default', max_output_tokens: pilot ? 700 : 3500,
-        instructions: (pilot ? LIST_INSTRUCTIONS : TRANSLATION_INSTRUCTIONS) + '\nAdditional instructor guidelines (apply consistently with the rubric above):\n' + policy.translationGuidelines, input: JSON.stringify({ activity: activityType, exercises: normalized.map(a => {
+      body: JSON.stringify({ model: TRANSLATION_MODEL, store: false, reasoning:{effort:'none'}, service_tier:'default', max_output_tokens: list ? 700 : 3500,
+        instructions: (list ? LIST_INSTRUCTIONS : TRANSLATION_INSTRUCTIONS) + '\nAdditional instructor guidelines (apply consistently with the rubric above):\n' + policy.translationGuidelines, input: JSON.stringify({ activity: activityType, exercises: normalized.map(a => {
           const q = questions.find(q => q.id === a.questionId)!;
           return { questionId: q.id, direction: q.direction, prompt: q.prompt, referenceGreek: q.greek, referenceEnglish: q.english, objective: q.objective, studentAnswer: a.text };
         }) }), text: { format: { type: 'json_schema', name: 'translation_checks', strict: true, schema } } })
@@ -104,7 +105,7 @@ export default async (request: Request) => {
         normalized.some(a => !evaluations.some(e => e.questionId === a.questionId && typeof e.meaningCorrect === 'boolean' && typeof e.feedback === 'string' && typeof e.correctedGreek === 'string'))) {
       throw new Error('Invalid provider result');
     }
-    const results = normalized.map(a => (pilot ? gradeListTranslation : gradeTranslation)(questions.find(q => q.id === a.questionId)!, a.text, evaluations.find(e => e.questionId === a.questionId), activityType === 'lesson-quiz'));
+    const results = normalized.map(a => (list ? gradeListTranslation : gradeTranslation)(questions.find(q => q.id === a.questionId)!, a.text, evaluations.find(e => e.questionId === a.questionId), activityType === 'lesson-quiz'));
     await client.query("UPDATE public.translation_checks SET status = 'complete', results = $2::jsonb WHERE id = $1", [checkId, JSON.stringify(results)]);
     return await deliver(checkId!,results);
   } catch (error) {

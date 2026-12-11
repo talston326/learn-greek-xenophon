@@ -1145,7 +1145,7 @@
       return;
     }
 
-    if (activityType === 'translation-practice' && lesson.id === 'lesson-2' && lesson.activities?.[activityType]) {
+    if (activityType === 'translation-practice' && lesson.activities?.[activityType]?.expandingList) {
       await window.xenophonTranslationPractice.render({shell,activity:lesson.activities[activityType],lessonSlug:lesson.id,returnTo,renderShell});
       return;
     }

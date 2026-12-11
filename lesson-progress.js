@@ -126,7 +126,7 @@
 
   async function recordActivityResult({ lessonSlug, activityType, activityMode, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds, answerStateVersion, answerAttemptId }) {
     let savedRevisionedQuiz = null;
-    if (["lesson-quiz", "module-exam", "translation-practice"].includes(activityType) && activityRevision || (lessonSlug === "lesson-2" && activityType === "grammar-exercises" && activityRevision) || (activityType === "grammar-exercises" && (translationCheckId || translationCheckIds?.length))) {
+    if (["lesson-quiz", "module-exam", "translation-practice"].includes(activityType) && activityRevision || (activityType === "grammar-exercises" && activityRevision === `${lessonSlug}-grammar-separate-v1`) || (activityType === "grammar-exercises" && (translationCheckId || translationCheckIds?.length))) {
       try {
         savedRevisionedQuiz = await postProgress({
           action: "activity_passed", lessonSlug, activityType, activityMode, activityRevision,
@@ -262,7 +262,7 @@
     }
 
     if(lessonSlug==='lesson-2' && activityType==='translation-practice' && (progress.completedExerciseRevisions?.[lessonSlug] || []).includes('lesson-2-translation-practice-v1'))return true;
-    if(lessonSlug==='lesson-2' && legacyRevision && ((progress.completedExerciseRevisions?.[lessonSlug] || []).includes(legacyRevision) ||
+    if(['grammar-exercises','translation-practice'].includes(activityType) && legacyRevision && ((progress.completedExerciseRevisions?.[lessonSlug] || []).includes(legacyRevision) ||
       (getActivityResult(lessonSlug,'grammar-exercises')?.passed && getActivityResult(lessonSlug,'grammar-exercises')?.activityRevision===legacyRevision))) return true;
     if(['grammar-exercises','translation-practice'].includes(activityType) && activityRevision) {
       return (progress.completedLessons || []).includes(lessonSlug) ||
