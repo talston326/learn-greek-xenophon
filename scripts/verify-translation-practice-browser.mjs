@@ -33,11 +33,12 @@ await ctx.route('**/api/**',async route=>{
  }
  return route.fulfill({json:{ok:true}});
 });
+const lessonNumbers=live?[3,4,13,24,48]:Array.from({length:46},(_,i)=>i+3);
 const page=await ctx.newPage();page.on('pageerror',e=>report.errors.push(e.message));
 const list=()=>page.locator('.translation-list-item'),textarea=i=>list().nth(i).locator('textarea');
 const open=async n=>{await page.goto(`${base}/activity.html?lesson=${n}&type=translation-practice`);await list().first().waitFor();};
 try{
- for(let n=3;n<=48;n++){
+ for(const n of lessonNumbers){
   await page.goto(`${base}/lesson.html?lesson=${n}&page=2`);await page.locator('#translation-practice-heading').waitFor();assert.equal(await page.locator('a.primary-button[href*="type=translation-practice"]').count(),1);
   await open(n);assert.equal(await list().count(),1);assert.equal(await page.locator('[data-start-over]').count(),0);assert.equal(await page.locator('[data-greek-keyboard-trigger]').count(),0);
   await textarea(0).fill('draft '+n);await page.waitForFunction(()=>!document.querySelector('textarea').readOnly);await page.waitForTimeout(450);await page.reload();await list().first().waitFor();assert.equal(await textarea(0).inputValue(),'draft '+n);
@@ -58,7 +59,7 @@ try{
   const attempt=states.get(slug).answerAttemptId;page.once('dialog',d=>d.accept());await page.locator('[data-start-over]').click();await page.waitForFunction(()=>document.querySelectorAll('.translation-list-item').length===1);assert.notEqual(states.get(slug).answerAttemptId,attempt);assert.equal(history.at(-1).entries.length,16);assert.equal(history.at(-1).savedResult.score,94);report.fullAttempts.push(n);
  }
  await page.setViewportSize({width:390,height:844});for(const n of [3,24,48]){await open(n);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);await page.screenshot({path:`${out}/${live?'live-':''}lesson-${n}-mobile.png`});report.mobile.push(n);}
- assert.deepEqual(report.errors,[]);assert.equal(report.lessons.length,46);report.status='passed';report.validation='Actual dist HTML/JS/CSS (production GETs in live mode), assembled lesson API, synthetic checkpoint/check/grade requests intercepted; no production learner writes';
+ assert.deepEqual(report.errors,[]);assert.equal(report.lessons.length,lessonNumbers.length);report.status='passed';report.validation='Actual dist HTML/JS/CSS (production GETs in live mode), assembled lesson API, synthetic checkpoint/check/grade requests intercepted; no production learner writes';
 }catch(error){report.status='failed';report.failure=error.message;report.url=page.url();report.body=(await page.locator('body').innerText()).slice(-4000);await page.screenshot({path:out+'/failure.png'});throw error;}
 finally{fs.writeFileSync(out+`/${live?'live-':''}results.json`,JSON.stringify(report,null,2)+'\n');await browser.close();}
-console.log('Browser passed all 46 lessons, four complete/resume/restart attempts, and three mobile layouts.');
+console.log(`Browser passed ${report.lessons.length} lessons, four complete/resume/restart attempts, and three mobile layouts.`);

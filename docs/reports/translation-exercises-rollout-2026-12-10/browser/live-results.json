@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "live": true,
+  "lessons": [
+    3,
+    4,
+    13,
+    24,
+    48
+  ],
+  "fullAttempts": [
+    3,
+    4,
+    13,
+    48
+  ],
+  "mobile": [
+    3,
+    24,
+    48
+  ],
+  "errors": [],
+  "productionWrites": 0,
+  "validation": "Actual dist HTML/JS/CSS (production GETs in live mode), assembled lesson API, synthetic checkpoint/check/grade requests intercepted; no production learner writes"
+}

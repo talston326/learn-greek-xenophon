@@ -1,0 +1,10 @@
+{
+  "runtimeCommit": "ba956bad10ae503387f97da6506151536fdfe57b",
+  "parentCommit": "cc5e5f6158768e62f9ae7a10edf852b2d54ae3b6",
+  "deploymentId": "6b1b4e17290bcbd7c8d23cad",
+  "site": "https://learn-greek-xenophon.netlify.app",
+  "state": "ready",
+  "publishedAtUTC": "2026-12-11T01:13:34.372Z",
+  "migrationRequired": false,
+  "productionDataWrites": 0
+}

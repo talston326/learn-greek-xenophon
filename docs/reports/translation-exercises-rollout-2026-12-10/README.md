@@ -23,4 +23,13 @@ Extend the approved Lesson 2 experience to Lessons 3–48. Each has its own Tran
 
 ## Release
 
-Runtime deployment and live verification pending at preparation. Deployment will use the existing main-branch Netlify workflow. Live API/assets and browser verification will be recorded in this directory after publication. No database migration is needed.
+Published through the existing main-branch Netlify workflow:
+
+- Runtime commit: `ba956bad10ae503387f97da6506151536fdfe57b`.
+- Production deploy: `6b1b4e17290bcbd7c8d23cad`, published December 10 at 8:13 p.m. America/New_York (`2026-12-11T01:13:34.372Z`).
+- [Course](https://learn-greek-xenophon.netlify.app), [Lesson 3 Translation Exercises](https://learn-greek-xenophon.netlify.app/activity.html?lesson=3&type=translation-practice).
+- `live-verification.json`: all 48 live lesson responses exactly match the validated isolated-branch responses; six runtime JS/CSS files match the assembled bytes; four private source paths return 404.
+- `browser/live-results.json`: five representative live lessons (3, 4, 13, 24, 48), four complete/resume/restart interactions and three mobile layouts pass without JavaScript errors. Production HTML/assets and lesson GET responses are real; all synthetic learner writes and checking responses are intercepted. The live Lesson 48 mobile screenshot was visually inspected.
+- No production database migration, data rewrite, synthetic learner records or provider calls were needed. No release steps remain for this rollout.
+
+The browser verification script runs all 46 pages locally, and a bounded representative set when using `TRANSLATION_BROWSER_BASE=https://learn-greek-xenophon.netlify.app`. This avoids repeated production GETs after all-lesson API and exact-asset verification.

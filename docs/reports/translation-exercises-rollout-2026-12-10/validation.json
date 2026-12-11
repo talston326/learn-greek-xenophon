@@ -13,8 +13,11 @@
     "visualInspection": [
       "Lesson 3 complete desktop",
       "Lesson 48 initial mobile"
-    ]
+    ],
+    "liveAPI": "48 exact lesson responses, six JS/CSS assets, four private-source exclusions",
+    "liveBrowser": "five representative lesson pages; four full attempts and resume/restart; three mobile layouts; learner writes intercepted"
   },
   "productionDataWrites": 0,
-  "migrationRequired": false
+  "migrationRequired": false,
+  "releaseStatus": "published and live-verified"
 }
