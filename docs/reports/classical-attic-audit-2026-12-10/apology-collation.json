@@ -1,0 +1,216 @@
+[
+  {
+    "section": 1,
+    "sourceTokens": 67,
+    "readerTokens": 67,
+    "differences": []
+  },
+  {
+    "section": 2,
+    "sourceTokens": 35,
+    "readerTokens": 35,
+    "differences": []
+  },
+  {
+    "section": 3,
+    "sourceTokens": 39,
+    "readerTokens": 39,
+    "differences": []
+  },
+  {
+    "section": 4,
+    "sourceTokens": 49,
+    "readerTokens": 49,
+    "differences": []
+  },
+  {
+    "section": 5,
+    "sourceTokens": 62,
+    "readerTokens": 62,
+    "differences": []
+  },
+  {
+    "section": 6,
+    "sourceTokens": 45,
+    "readerTokens": 45,
+    "differences": []
+  },
+  {
+    "section": 7,
+    "sourceTokens": 88,
+    "readerTokens": 88,
+    "differences": []
+  },
+  {
+    "section": 8,
+    "sourceTokens": 54,
+    "readerTokens": 54,
+    "differences": []
+  },
+  {
+    "section": 9,
+    "sourceTokens": 50,
+    "readerTokens": 50,
+    "differences": []
+  },
+  {
+    "section": 10,
+    "sourceTokens": 31,
+    "readerTokens": 31,
+    "differences": [
+      [
+        "replace",
+        [
+          "οὕτως"
+        ],
+        [
+          "Οὕτως"
+        ]
+      ]
+    ]
+  },
+  {
+    "section": 11,
+    "sourceTokens": 46,
+    "readerTokens": 46,
+    "differences": []
+  },
+  {
+    "section": 12,
+    "sourceTokens": 60,
+    "readerTokens": 60,
+    "differences": []
+  },
+  {
+    "section": 13,
+    "sourceTokens": 90,
+    "readerTokens": 90,
+    "differences": []
+  },
+  {
+    "section": 14,
+    "sourceTokens": 68,
+    "readerTokens": 68,
+    "differences": []
+  },
+  {
+    "section": 15,
+    "sourceTokens": 77,
+    "readerTokens": 77,
+    "differences": []
+  },
+  {
+    "section": 16,
+    "sourceTokens": 66,
+    "readerTokens": 66,
+    "differences": []
+  },
+  {
+    "section": 17,
+    "sourceTokens": 64,
+    "readerTokens": 64,
+    "differences": []
+  },
+  {
+    "section": 18,
+    "sourceTokens": 70,
+    "readerTokens": 70,
+    "differences": []
+  },
+  {
+    "section": 19,
+    "sourceTokens": 55,
+    "readerTokens": 55,
+    "differences": []
+  },
+  {
+    "section": 20,
+    "sourceTokens": 99,
+    "readerTokens": 99,
+    "differences": []
+  },
+  {
+    "section": 21,
+    "sourceTokens": 46,
+    "readerTokens": 46,
+    "differences": []
+  },
+  {
+    "section": 22,
+    "sourceTokens": 45,
+    "readerTokens": 45,
+    "differences": []
+  },
+  {
+    "section": 23,
+    "sourceTokens": 72,
+    "readerTokens": 72,
+    "differences": []
+  },
+  {
+    "section": 24,
+    "sourceTokens": 75,
+    "readerTokens": 75,
+    "differences": []
+  },
+  {
+    "section": 25,
+    "sourceTokens": 50,
+    "readerTokens": 50,
+    "differences": []
+  },
+  {
+    "section": 26,
+    "sourceTokens": 76,
+    "readerTokens": 76,
+    "differences": []
+  },
+  {
+    "section": 27,
+    "sourceTokens": 78,
+    "readerTokens": 78,
+    "differences": []
+  },
+  {
+    "section": 28,
+    "sourceTokens": 50,
+    "readerTokens": 50,
+    "differences": []
+  },
+  {
+    "section": 29,
+    "sourceTokens": 64,
+    "readerTokens": 64,
+    "differences": []
+  },
+  {
+    "section": 30,
+    "sourceTokens": 69,
+    "readerTokens": 69,
+    "differences": []
+  },
+  {
+    "section": 31,
+    "sourceTokens": 49,
+    "readerTokens": 49,
+    "differences": []
+  },
+  {
+    "section": 32,
+    "sourceTokens": 37,
+    "readerTokens": 37,
+    "differences": []
+  },
+  {
+    "section": 33,
+    "sourceTokens": 36,
+    "readerTokens": 36,
+    "differences": []
+  },
+  {
+    "section": 34,
+    "sourceTokens": 38,
+    "readerTokens": 38,
+    "differences": []
+  }
+]

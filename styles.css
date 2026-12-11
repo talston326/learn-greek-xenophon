@@ -8530,3 +8530,9 @@
 
 .translation-list-item textarea[readonly] { background: #f6f5f1; color: inherit; cursor: default; }
 .translation-restart-note { display:block; font-size:.85em; font-weight:normal; margin-top:.5rem; }
+
+/* The complete ancient quotation remains selectable and accessible. */
+.classical-quotation { margin: 0; padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid var(--border, #bca678); border-radius: 1rem; background: #f5eddd; color: #29251f; }
+.classical-quotation blockquote { margin: 0; }
+.classical-quotation .greek-text { font-size: clamp(1.25rem, 2.4vw, 1.8rem); line-height: 1.6; }
+.classical-quotation figcaption { margin-top: 1rem; font-size: .95rem; }

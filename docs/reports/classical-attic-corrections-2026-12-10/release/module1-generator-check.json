@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "lesson": 1,
+      "exerciseBank": "exact match to isolated source regeneration",
+      "questions": 260
+    },
+    {
+      "lesson": 5,
+      "activitiesAndVocabulary": "exact match to isolated source regeneration",
+      "questions": 380,
+      "cards": 14
+    },
+    {
+      "lesson": 6,
+      "activitiesAndVocabulary": "exact match to isolated source regeneration",
+      "questions": 202,
+      "cards": 28
+    },
+    {
+      "lesson": 7,
+      "activitiesAndVocabulary": "exact match to isolated source regeneration",
+      "questions": 148,
+      "cards": 30
+    },
+    {
+      "lesson": 8,
+      "activitiesAndVocabulary": "exact match to isolated source regeneration",
+      "questions": 166,
+      "cards": 30
+    },
+    {
+      "lesson": 9,
+      "activitiesAndVocabulary": "exact match to isolated source regeneration",
+      "questions": 164,
+      "cards": 30
+    },
+    {
+      "lesson": 10,
+      "activitiesAndVocabulary": "exact match to isolated source regeneration",
+      "questions": 158,
+      "cards": 31
+    },
+    {
+      "lesson": 11,
+      "activitiesAndVocabulary": "exact match to isolated source regeneration",
+      "questions": 160,
+      "cards": 29
+    },
+    {
+      "lesson": 12,
+      "activitiesAndVocabulary": "exact match to isolated source regeneration",
+      "questions": 184,
+      "cards": 25
+    }
+  ],
+  "historicalMigrationsWrittenOnlyInTempSandbox": true
+}

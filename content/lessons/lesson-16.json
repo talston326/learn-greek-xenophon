@@ -243,7 +243,6 @@
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Κῦρος τὸν μισθὸν ὀφείλει, καὶ οἱ στρατιῶται πολλάκις αἰτοῦσι τὰ χρήματα. τότε ἡ Ἐπύαξα πρὸς τὸν Κῦρον ἔρχεται. ἡ γυνὴ τοῦ Συεννέσιος, τοῦ τῶν Κιλίκων ἄρχοντος, σὺν φύλαξι πορεύεται.",
         "gloss": [
           {
             "greek": "τότε",
@@ -265,10 +264,10 @@
             "greek": "σὺν φύλαξι",
             "english": "with guards; dative plural"
           }
-        ]
+        ],
+        "greek": "Ὁ Κῦρος τὸν μισθὸν ὀφείλει, καὶ οἱ στρατιῶται πολλάκις αἰτοῦσι τὰ χρήματα. τότε ἡ Ἐπύαξα πρὸς τὸν Κῦρον ἔρχεται. ἡ γυνὴ τοῦ Συεννέσιος, τοῦ τῶν Κιλίκων ἄρχοντος, σὺν φύλαξι πορεύεται."
       },
       {
-        "greek": "Λέγεται ὅτι ἡ Ἐπύαξα τῷ Κύρῳ πολλὰ χρήματα παρέχει. ὁ δὲ Κῦρος τότε τῇ στρατιᾷ μισθὸν τεττάρων μηνῶν δίδωσιν. ἡ μὲν τῶν χρημάτων δόσις λόγος ἐστίν, ὁ δὲ τῶν τεττάρων μηνῶν μισθὸς ἐν τῇ διηγήσει σαφῶς δηλοῦται.",
         "gloss": [
           {
             "greek": "Λέγεται ὅτι",
@@ -302,10 +301,10 @@
             "greek": "σαφῶς δηλοῦται",
             "english": "is stated clearly; passive contract form"
           }
-        ]
+        ],
+        "greek": "Λέγεται ὅτι ἡ Ἐπύαξα τῷ Κύρῳ πολλὰ χρήματα παρέχει. ὁ δὲ Κῦρος τότε τῇ στρατιᾷ μισθὸν τεττάρων μηνῶν δίδωσιν. ἡ μὲν τῶν χρημάτων δόσις λόγος ἐστίν, ὁ δὲ τῶν τεττάρων μηνῶν μισθὸς ἐν τῇ διηγήσει σαφῶς δηλοῦται."
       },
       {
-        "greek": "Ἡ στρατιὰ πρὸς Τυριαῖον πορεύεται καὶ ἐκεῖ τρεῖς ἡμέρας μένει. λέγεται ὅτι ἡ Ἐπύαξα τὴν στρατιὰν ἰδεῖν βούλεται. ὁ Κῦρος πᾶσαν τὴν στρατιὰν ἐν τῷ πεδίῳ τάττει.",
         "gloss": [
           {
             "greek": "πρὸς Τυριαῖον",
@@ -331,10 +330,10 @@
             "greek": "τάττει",
             "english": "draws up; organizes"
           }
-        ]
+        ],
+        "greek": "Ἡ στρατιὰ πρὸς Τυριαῖον πορεύεται καὶ ἐκεῖ τρεῖς ἡμέρας μένει. λέγεται ὅτι ἡ Ἐπύαξα τὴν στρατιὰν ἰδεῖν βούλεται. ὁ Κῦρος πᾶσαν τὴν στρατιὰν ἐν τῷ πεδίῳ τάττει."
       },
       {
-        "greek": "Οἱ Ἕλληνες τὰ ὅπλα ἔχουσιν. πᾶς ὁπλίτης ἀσπίδα φέρει, καὶ οἱ στρατηγοὶ τὰ ἑαυτῶν στρατεύματα τάττουσιν. ὁ Κῦρος καὶ ἡ Ἐπύαξα ἐν ἁμάξαις τὴν τάξιν θεῶνται.",
         "gloss": [
           {
             "greek": "πᾶς ὁπλίτης",
@@ -360,10 +359,10 @@
             "greek": "θεῶνται",
             "english": "watch; alpha-contract deponent plural"
           }
-        ]
+        ],
+        "greek": "Οἱ Ἕλληνες τὰ ὅπλα ἔχουσιν. πᾶς ὁπλίτης ἀσπίδα φέρει, καὶ οἱ στρατηγοὶ τὰ ἑαυτῶν στρατεύματα τάττουσιν. ὁ Κῦρος καὶ ἡ Ἐπύαξα ἐν ἁμάξαις τὴν τάξιν θεῶνται."
       },
       {
-        "greek": "Ἡ σάλπιγξ σημαίνει, καὶ πάντες οἱ Ἕλληνες πρὸς τὸ στρατόπεδον τρέχουσιν. ἡ Ἐπύαξα φοβεῖται καὶ ἐν τῇ ἁμάξῃ φεύγει. οἱ δὲ ἐν τῇ ἀγορᾷ τὰ χρήματα καταλείπουσι καὶ φεύγουσιν.",
         "gloss": [
           {
             "greek": "Ἡ σάλπιγξ",
@@ -397,10 +396,10 @@
             "greek": "καταλείπουσι",
             "english": "leave behind"
           }
-        ]
+        ],
+        "greek": "Ἡ σάλπιγξ σημαίνει, καὶ πάντες οἱ Ἕλληνες πρὸς τὸ στρατόπεδον τρέχουσιν. ἡ Ἐπύαξα φοβεῖται καὶ ἐν τῇ ἁμάξῃ φεύγει. οἱ δὲ ἐν τῇ ἀγορᾷ τὰ χρήματα καταλείπουσι καὶ φεύγουσιν."
       },
       {
-        "greek": "Οἱ μὲν στρατιῶται γελῶσιν, οἱ δὲ ἔμποροι φόβον ἔχουσιν. αἱ χεῖρες τῶν στρατιωτῶν τὰ ὅπλα φέρουσιν· αἱ δὲ τῶν ἐμπόρων χεῖρες τὰ πράγματα οὐκέτι κρατοῦσιν. ἡ αὐτὴ παρασκευὴ τοῖς μὲν καλὴ φαίνεται, τοῖς δὲ φοβερά.",
         "gloss": [
           {
             "greek": "γελῶσιν",
@@ -434,10 +433,10 @@
             "greek": "φοβερά",
             "english": "frightening"
           }
-        ]
+        ],
+        "greek": "Οἱ μὲν στρατιῶται γελῶσιν, οἱ δὲ ἔμποροι φόβον ἔχουσιν. αἱ χεῖρες τῶν στρατιωτῶν τὰ ὅπλα φέρουσιν· αἱ δὲ τῶν ἐμπόρων χεῖρες τὰ πράγματα οὐκέτι κρατοῦσιν. ἡ αὐτὴ παρασκευὴ τοῖς μὲν καλὴ φαίνεται, τοῖς δὲ φοβερά."
       },
       {
-        "greek": "Ὕστερον ἡ Ἐπύαξα εἰς Ταρσοὺς πρὸ τοῦ Κύρου ἀφικνεῖται. ἡ στρατιὰ τὴν Κιλικίαν ταράττει, καὶ οἱ ἄνθρωποι φόβον ἔχουσιν. ὁ Συέννεσις τῷ Κύρῳ οὐ προσέρχεται· ἡ δὲ γυνὴ πείθει τὸν ἄνδρα. ὁ δὲ Συέννεσις πιστὰ λαμβάνει.",
         "gloss": [
           {
             "greek": "Ὕστερον",
@@ -471,10 +470,10 @@
             "greek": "πιστὰ λαμβάνει",
             "english": "receives assurances"
           }
-        ]
+        ],
+        "greek": "Ὕστερον ἡ Ἐπύαξα εἰς Ταρσοὺς πρὸ τοῦ Κύρου ἀφικνεῖται. ἡ στρατιὰ τὴν Κιλικίαν ταράττει, καὶ οἱ ἄνθρωποι φόβον ἔχουσιν. ὁ Συέννεσις τῷ Κύρῳ οὐ προσέρχεται· ἡ δὲ γυνὴ πείθει τὸν ἄνδρα. ὁ δὲ Συέννεσις πιστὰ λαμβάνει."
       },
       {
-        "greek": "Ὁ Συέννεσις καὶ ὁ Κῦρος εἰς λόγους ἔρχονται. ὁ μὲν χρήματα τῇ στρατιᾷ παρέχει, ὁ δὲ δῶρα δίδωσι καὶ περὶ τῆς χώρας ὑπισχνεῖται. ἡ Ἐπύαξα οὐ μόνον θεᾶται· πρὸς τὴν συνουσίαν βοηθεῖ. τὴν γνώμην τῆς γυναικὸς ὁ λόγος οὐ δηλοῖ.",
         "gloss": [
           {
             "greek": "εἰς λόγους ἔρχονται",
@@ -500,7 +499,8 @@
             "greek": "ὁ λόγος οὐ δηλοῖ",
             "english": "the account does not reveal; limitation of the evidence"
           }
-        ]
+        ],
+        "greek": "Ὁ Συέννεσις καὶ ὁ Κῦρος εἰς λόγους ἔρχονται. ὁ μὲν χρήματα τῇ στρατιᾷ παρέχει, ὁ δὲ δῶρα δίδωσι καὶ περὶ τῆς χώρας ὑπισχνεῖται. ἡ Ἐπύαξα οὐ μόνον θεᾶται· πρὸς τὴν συνουσίαν βοηθεῖ. τὴν γνώμην τῆς γυναικὸς ὁ λόγος οὐ δηλοῖ."
       }
     ],
     "translation": "Cyrus owes the pay, and the soldiers repeatedly request the money. Then Epyaxa comes to Cyrus. The wife of Syennesis, the ruler of the Cilicians, travels with guards.\n\nIt is reported that Epyaxa provides Cyrus with much money. At that time Cyrus gives the army four months’ pay. The gift of money is a report, whereas the four months’ pay is stated clearly in the account.\n\nThe army travels to Tyriaeum and stays there for three days. It is reported that Epyaxa wants to see the army. Cyrus draws up the whole army on the plain.\n\nThe Greeks have their weapons. Every hoplite carries a shield, and the generals arrange their own contingents. Cyrus and Epyaxa observe the formation from vehicles.\n\nThe trumpet signals, and all the Greeks run toward the camp. Epyaxa is frightened and flees in her carriage. The people in the market leave their goods behind and flee.\n\nThe soldiers laugh, but the traders are afraid. The soldiers’ hands carry weapons, while the traders’ hands no longer hold their belongings. The same display appears impressive to some and frightening to others.\n\nLater Epyaxa arrives at Tarsus before Cyrus. The army disrupts Cilicia, and the inhabitants are afraid. Syennesis does not approach Cyrus; but his wife persuades her husband. Syennesis receives assurances.\n\nSyennesis and Cyrus come to discussions. One provides money for the army; the other gives gifts and makes promises concerning the country. Epyaxa does more than watch: she helps bring about the meeting. The account does not reveal the woman’s private intention.",

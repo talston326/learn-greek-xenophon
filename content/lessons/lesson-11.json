@@ -93,11 +93,11 @@
           "audioPlaceholder": true
         },
         {
-          "greek": "αἱ Δελφοί",
+          "greek": "οἱ Δελφοί",
           "english": "Delphi",
-          "dictionaryForm": "Δελφοί, Δελφῶν, αἱ",
+          "dictionaryForm": "Δελφοί, Δελφῶν, οἱ",
           "status": "reading vocabulary",
-          "lemma": "αἱ Δελφοί",
+          "lemma": "οἱ Δελφοί",
           "audioPlaceholder": true
         },
         {
@@ -235,7 +235,6 @@
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν ἐξ Ἀθηνῶν πρὸς Δελφοὺς πορεύεται. τὸ γράμμα τοῦ Προξένου φέρει, καὶ τὴν τοῦ Σωκράτους συμβουλὴν ἐν νῷ ἔχει. ἤδη δὲ βούλεται πρὸς Κῦρον πορεύεσθαι.",
         "gloss": [
           {
             "greek": "ἐξ Ἀθηνῶν",
@@ -273,10 +272,10 @@
             "greek": "πορεύεσθαι",
             "english": "to travel; middle infinitive"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν ἐξ Ἀθηνῶν πρὸς Δελφοὺς πορεύεται. τὸ γράμμα τοῦ Προξένου φέρει, καὶ τὴν τοῦ Σωκράτους συμβουλὴν ἐν νῷ ἔχει. ἤδη δὲ βούλεται πρὸς Κῦρον πορεύεσθαι."
       },
       {
-        "greek": "Ἡ ὁδὸς μακρά ἐστιν. ὁ Ξενοφῶν παρὰ ὄρη καὶ ἐλαίας βαδίζει· ὁ δὲ Παρνασσὸς ὑπὲρ τῆς ὁδοῦ φαίνεται. ἄλλοι ὁδοιπόροι πρὸς τὸ ἱερὸν πορεύονται.",
         "gloss": [
           {
             "greek": "παρὰ ὄρη καὶ ἐλαίας",
@@ -302,10 +301,10 @@
             "greek": "τὸ ἱερὸν",
             "english": "the sanctuary"
           }
-        ]
+        ],
+        "greek": "Ἡ ὁδὸς μακρά ἐστιν. ὁ Ξενοφῶν παρὰ ὄρη καὶ ἐλαίας βαδίζει· ὁ δὲ Παρνασσὸς ὑπὲρ τῆς ὁδοῦ φαίνεται. ἄλλοι ὁδοιπόροι πρὸς τὸ ἱερὸν πορεύονται."
       },
       {
-        "greek": "Ὅτε εἰς Δελφοὺς ἀφικνεῖται, τὰ ἱερὰ οἰκήματα ἐν ταῖς κλιτύσιν ὁρᾷ. ἡ ἱερὰ ὁδὸς ἀναβαίνει πρὸς τὸν τοῦ Ἀπόλλωνος ναόν. ἐκεῖ ὁ Ξενοφῶν ἵσταται καὶ τὸν ναὸν βλέπει.",
         "gloss": [
           {
             "greek": "Ὅτε",
@@ -339,10 +338,10 @@
             "greek": "ἵσταται",
             "english": "stands; middle form"
           }
-        ]
+        ],
+        "greek": "Ὅτε εἰς Δελφοὺς ἀφικνεῖται, τὰ ἱερὰ οἰκήματα ἐν ταῖς κλιτύσιν ὁρᾷ. ἡ ἱερὰ ὁδὸς ἀναβαίνει πρὸς τὸν τοῦ Ἀπόλλωνος ναόν. ἐκεῖ ὁ Ξενοφῶν ἵσταται καὶ τὸν ναὸν βλέπει."
       },
       {
-        "greek": "Πολλοὶ ἄνθρωποι πρὸς τὸν θεὸν ἔρχονται. οἱ μὲν δῶρα φέρουσιν, οἱ δὲ περὶ τῶν πραγμάτων μαντεύονται. ὁ Ξενοφῶν τὸν θόρυβον ἀκούει, ἀλλὰ ἡ γνώμη αὐτοῦ πρὸς τὴν ὁδὸν τοῦ Κύρου τρέπεται.",
         "gloss": [
           {
             "greek": "οἱ μὲν",
@@ -376,10 +375,10 @@
             "greek": "πρὸς τὴν ὁδὸν τοῦ Κύρου τρέπεται",
             "english": "turns to the journey to Cyrus"
           }
-        ]
+        ],
+        "greek": "Πολλοὶ ἄνθρωποι πρὸς τὸν θεὸν ἔρχονται. οἱ μὲν δῶρα φέρουσιν, οἱ δὲ περὶ τῶν πραγμάτων μαντεύονται. ὁ Ξενοφῶν τὸν θόρυβον ἀκούει, ἀλλὰ ἡ γνώμη αὐτοῦ πρὸς τὴν ὁδὸν τοῦ Κύρου τρέπεται."
       },
       {
-        "greek": "Ὁ Ξενοφῶν σκέπτεται· «ὁ Σωκράτης με πρὸς τὸν θεὸν πέμπει. ἐγὼ δὲ ἤδη βούλομαι πρὸς τὸν φίλον μου ἰέναι. τί οὖν τὸν Ἀπόλλωνα ἐρωτῶ;»",
         "gloss": [
           {
             "greek": "σκέπτεται",
@@ -413,10 +412,10 @@
             "greek": "ἐρωτῶ",
             "english": "do I ask?; contracted active verb"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν σκέπτεται· «ὁ Σωκράτης με πρὸς τὸν θεὸν πέμπει. ἐγὼ δὲ ἤδη βούλομαι πρὸς τὸν φίλον μου ἰέναι. τί οὖν τὸν Ἀπόλλωνα ἐρωτῶ;»"
       },
       {
-        "greek": "Πρὸς τὸ μαντεῖον ἔρχεται καὶ τὸν Ἀπόλλωνα ἐρωτᾷ· «τίσι θεοῖς δεῖ με θύειν καὶ εὔχεσθαι; βούλομαι καλῶς πορεύεσθαι καὶ σῷος οἴκαδε ἀφικνεῖσθαι.»",
         "gloss": [
           {
             "greek": "τὸ μαντεῖον",
@@ -454,10 +453,10 @@
             "greek": "ἀφικνεῖσθαι",
             "english": "to arrive; contracted middle infinitive"
           }
-        ]
+        ],
+        "greek": "Πρὸς τὸ μαντεῖον ἔρχεται καὶ τὸν Ἀπόλλωνα ἐρωτᾷ· «τίσι θεοῖς δεῖ με θύειν καὶ εὔχεσθαι; βούλομαι καλῶς πορεύεσθαι καὶ σῷος οἴκαδε ἀφικνεῖσθαι.»"
       },
       {
-        "greek": "Ἡ ἀπόκρισις ἔρχεται· ὁ Ἀπόλλων δηλοῖ τίσι θεοῖς δεῖ θύειν. ὁ Ξενοφῶν ἀκούει καὶ τὴν ἀπόκρισιν δέχεται. τὰ ὀνόματα τῶν θεῶν ἐν τῇ διηγήσει αὐτοῦ οὐ σώζεται.",
         "gloss": [
           {
             "greek": "Ἡ ἀπόκρισις",
@@ -487,10 +486,10 @@
             "greek": "οὐ σώζεται",
             "english": "are not preserved; singular verb with neuter plural subject"
           }
-        ]
+        ],
+        "greek": "Ἡ ἀπόκρισις ἔρχεται· ὁ Ἀπόλλων δηλοῖ τίσι θεοῖς δεῖ θύειν. ὁ Ξενοφῶν ἀκούει καὶ τὴν ἀπόκρισιν δέχεται. τὰ ὀνόματα τῶν θεῶν ἐν τῇ διηγήσει αὐτοῦ οὐ σώζεται."
       },
       {
-        "greek": "Ὁ Ξενοφῶν ἀπὸ τοῦ ἱεροῦ ἀπέρχεται. τὸ ὄρος ἔτι ὑπὲρ αὐτοῦ φαίνεται, ἡ δὲ ὁδὸς πρὸς Ἀθήνας ἔμπροσθεν κεῖται. τὴν τοῦ θεοῦ ἀπόκρισιν ἐν νῷ ἔχει.",
         "gloss": [
           {
             "greek": "ἀπὸ τοῦ ἱεροῦ",
@@ -520,7 +519,8 @@
             "greek": "ἐν νῷ ἔχει",
             "english": "keeps in mind"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν ἀπὸ τοῦ ἱεροῦ ἀπέρχεται. τὸ ὄρος ἔτι ὑπὲρ αὐτοῦ φαίνεται, ἡ δὲ ὁδὸς πρὸς Ἀθήνας ἔμπροσθεν κεῖται. τὴν τοῦ θεοῦ ἀπόκρισιν ἐν νῷ ἔχει."
       }
     ],
     "translation": "Xenophon travels from Athens toward Delphi. He carries Proxenus’s letter and keeps Socrates’s advice in mind. Yet he already wants to travel to Cyrus.\n\nThe road is long. Xenophon walks past mountains and olive trees, while Parnassus appears above the road. Other travelers are also heading to the sanctuary.\n\nWhen he arrives at Delphi, he sees sacred buildings on the slopes. The Sacred Way climbs toward Apollo’s temple. There Xenophon stops and looks at the temple.\n\nMany people come to the god. Some bring gifts; others seek an oracle about their concerns. Xenophon hears the bustle, but his thoughts turn to the journey to Cyrus.\n\nXenophon reflects: “Socrates sends me to the god. But I already want to go to my friend. What, then, do I ask Apollo?”\n\nHe comes to the oracle and asks Apollo: “To which gods should I sacrifice and pray? I want to make the journey successfully and return home safely.”\n\nThe response comes: Apollo indicates to which gods he must sacrifice. Xenophon listens and receives the answer. The gods’ names are not preserved in his account.\n\nXenophon leaves the sanctuary. The mountain still rises above him, and the road toward Athens lies ahead. He keeps the god’s response in mind.",
@@ -982,7 +982,7 @@
           "answer": "temple"
         },
         {
-          "prompt": "αἱ Δελφοί",
+          "prompt": "οἱ Δελφοί",
           "answer": "Delphi"
         },
         {
@@ -1058,7 +1058,7 @@
           "prompt": "What does πορεύομαι mean?",
           "choices": [
             {
-              "text": "ask, question",
+              "text": "response, answer",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
@@ -1068,12 +1068,12 @@
               "feedback": "Correct: πορεύομαι means travel, go."
             },
             {
-              "text": "come, go",
+              "text": "road, journey",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
             {
-              "text": "temple",
+              "text": "consider, reflect",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             }
@@ -1087,7 +1087,7 @@
           "prompt": "Which Greek entry means “travel, go”?",
           "choices": [
             {
-              "text": "τὸ μαντεῖον",
+              "text": "θύω",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
@@ -1097,12 +1097,12 @@
               "feedback": "Correct: πορεύομαι means travel, go."
             },
             {
-              "text": "ἀπέρχομαι",
+              "text": "τὸ ἱερόν",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
             {
-              "text": "βούλομαι",
+              "text": "μαντεύομαι",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             }
@@ -1174,17 +1174,17 @@
           "prompt": "What does ἔρχομαι mean?",
           "choices": [
             {
-              "text": "road, journey",
+              "text": "temple",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
             {
-              "text": "consider, reflect",
+              "text": "ask, question",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
             {
-              "text": "response, answer",
+              "text": "pray",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
@@ -1203,17 +1203,17 @@
           "prompt": "Which Greek entry means “come, go”?",
           "choices": [
             {
-              "text": "τὸ ἱερόν",
+              "text": "βούλομαι",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
             {
-              "text": "μαντεύομαι",
+              "text": "τὸ μαντεῖον",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
             {
-              "text": "θύω",
+              "text": "δέχομαι",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
@@ -1237,17 +1237,17 @@
               "feedback": "Correct: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "sanctuary",
+              "text": "want, wish",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "consult an oracle",
+              "text": "oracle",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "sacrifice",
+              "text": "receive",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             }
@@ -1266,17 +1266,17 @@
               "feedback": "Correct: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "ὁ ναός",
+              "text": "σκέπτομαι",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "ἐρωτάω",
+              "text": "ἡ ἀπόκρισις",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "εὔχομαι",
+              "text": "ὁ θεός",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             }
@@ -5059,17 +5059,17 @@
           "prompt": "What does πορεύομαι mean?",
           "choices": [
             {
-              "text": "come, go",
+              "text": "road, journey",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
             {
-              "text": "sanctuary",
+              "text": "want, wish",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
             {
-              "text": "consider, reflect",
+              "text": "ask, question",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "sourceBase": "fd9d320993bee2d9b559099db6211d6da690529a",
+  "sourceChecks": "npm run verify:attic passed in integrated Git checkout",
+  "build": "node scripts/build-site.mjs passed",
+  "sourceIdentity": "All runtime and instructional source hashes equal reviewed candidate; release-only changes documented separately",
+  "noProductionWritesYet": true
+}

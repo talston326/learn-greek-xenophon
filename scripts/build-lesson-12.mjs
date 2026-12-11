@@ -1,8 +1,9 @@
+import {writeAuthoringOutput} from './write-authoring-output.mjs';
 // Build the canonical Lesson 12, browser fallback, and database publication migration.
 import fs from 'node:fs';
 
 const read = file => fs.readFileSync(file, 'utf8');
-const write = (file, value) => fs.writeFileSync(file, value);
+const write = (file, value) => writeAuthoringOutput(file, value);
 const lesson = structuredClone(JSON.parse(read('content/lessons/lesson-11.json')));
 const source = 'https://www.tha.de/~harsch/graeca/Chronologia/S_ante04/Xenophon/xen_ana3.html';
 const vocab = (category, entries) => ({category, items: entries.map(([greek, english, dictionaryForm, status='required vocabulary']) => ({greek, english, dictionaryForm, status, lemma:greek.replace(/^(ὁ|ἡ|τὸ) /u,'').split(',')[0], audioPlaceholder:true}))});

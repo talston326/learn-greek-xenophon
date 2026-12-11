@@ -1,0 +1,15 @@
+{
+  "status": "prepared; not executed on Neon or production",
+  "tables": {
+    "lesson_content_overrides": 28,
+    "lesson_content_blocks": 54,
+    "readings": 16,
+    "reading_glosses": 12,
+    "vocabulary_items": 4
+  },
+  "rows": 114,
+  "followupRows": 29,
+  "sourceLeafChanges": 36,
+  "snapshotBasis": "December 10 read-only production snapshots already checked in the preceding rehearsal; no fresh drift claim.",
+  "previousRehearsalCoversThisSQL": false
+}

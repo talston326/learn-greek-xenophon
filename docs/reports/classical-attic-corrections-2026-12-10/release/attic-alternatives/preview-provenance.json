@@ -1,0 +1,8 @@
+{
+  "source": "Previous actual Neon branch API responses plus all 36 reviewed source leaf changes, regenerated vocabulary and current private-bank public projection",
+  "fixtureType": "offline revised-release simulation; no fresh branch or production read/write",
+  "lessons": 48,
+  "sourceChanges": 36,
+  "metadata": "Prior canonical lesson metadata/defaults retained",
+  "privateModelsExposed": false
+}

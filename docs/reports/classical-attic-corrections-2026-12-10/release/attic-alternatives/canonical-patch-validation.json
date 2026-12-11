@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "canonicalHead": "fd9d320993bee2d9b559099db6211d6da690529a",
+  "patchSha256": "aed2fa95daa94745eff87e80bb8409e33261aecbab99ab7a814d8a9739629d76",
+  "files": 104,
+  "gitApplyCheckAgainstCanonical": "passed",
+  "isolatedReconstructionHashes": "passed",
+  "canonicalCheckoutModified": false
+}

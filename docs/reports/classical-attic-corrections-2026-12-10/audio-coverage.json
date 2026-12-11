@@ -1,0 +1,538 @@
+[
+  {
+    "path": "assets/audio/alphabet/agathos.mp3",
+    "sha256": "8019d9009973c4b814db1ee50f10b0d84c6d529726180562227e7369f246e0fb",
+    "bytes": 127050,
+    "durationSeconds": 3.84,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/alpha-letter.mp3",
+    "sha256": "5b236a0b01a489d3d39b8482310957c4272309401538f9e4c0b70eef7309bf7e",
+    "bytes": 66095,
+    "durationSeconds": 1.933061,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/alpha-name.mp3",
+    "sha256": "db3656f619fceea4bbb31c07c9094d631df5bc97fd921902d0d5c1b18d79cb7f",
+    "bytes": 56910,
+    "durationSeconds": 1.645714,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/anemos.mp3",
+    "sha256": "e97ed74a30711c898140a20b03bb774fe3a00f7ec2e8ca1039718df7bdc484e0",
+    "bytes": 73610,
+    "durationSeconds": 2.168163,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/beta-letter.mp3",
+    "sha256": "eaa2786d653e2bf1c6b88ffd595564c50118476db9cdec250592207580f72f28",
+    "bytes": 53361,
+    "durationSeconds": 1.541224,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/beta-name.mp3",
+    "sha256": "d61219aafb9cc8464632072503e653b58734521c8cb9af6551101aeb6f847c5e",
+    "bytes": 77159,
+    "durationSeconds": 2.272653,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/bios.mp3",
+    "sha256": "db8bf83a01fb9cd17f5f9e44c00e80ad76b7d5a9cae87353a5df1c91a6d7a621",
+    "bytes": 55031,
+    "durationSeconds": 1.593469,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/chi-letter.mp3",
+    "sha256": "022f6e31aa70f453c92547ec442c5d40e2e910a1af1b3e9a7741b28f72dd77b1",
+    "bytes": 51065,
+    "durationSeconds": 1.462857,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/chi-name.mp3",
+    "sha256": "6a992ab56d3b641013a6275c7f442f2fcdb2cabb7ecf05cb3f8acd2060427e8c",
+    "bytes": 67348,
+    "durationSeconds": 1.959184,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/chora.mp3",
+    "sha256": "a0b917ad96f05ec73382cc45ade7761ed70b0eb0117a7cf5ada41c9df415fabb",
+    "bytes": 75280,
+    "durationSeconds": 2.220408,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/delta-letter.mp3",
+    "sha256": "83040a9137672ac5a978829433ad2cefebc1dcbc65a80bc32dcb415b13822f64",
+    "bytes": 69435,
+    "durationSeconds": 2.037551,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/delta-name.mp3",
+    "sha256": "20cb8cde69da50c7734f9e7e9130c76944e3c6d2b2fefc3103b9fb96c9aac02e",
+    "bytes": 61712,
+    "durationSeconds": 1.776327,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/doron.mp3",
+    "sha256": "d6360784a2995da83d0b068ac103cd9a9d8c25b4c23d9a3282cffaa691117b0a",
+    "bytes": 80916,
+    "durationSeconds": 2.403265,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/doxa.mp3",
+    "sha256": "2b3d8577d4d38d13b633281f963f0d82cbb8dfa78d5695c228ea84de728b161f",
+    "bytes": 57328,
+    "durationSeconds": 1.645714,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/epsilon-name.mp3",
+    "sha256": "4f1bdf7e11403304dc17b0a0c0108e88cf6ba71c21de7c837aac61b7ce77214c",
+    "bytes": 70688,
+    "durationSeconds": 2.063673,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/eta-letter.mp3",
+    "sha256": "d27c2fc7b00ffe79c80985d22f93b249c9c7bbce2d2e9d8af1ee23512a6661bb",
+    "bytes": 69644,
+    "durationSeconds": 2.037551,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/eta-name.mp3",
+    "sha256": "ec0b40d30e824150113f3c93afd45fe1a03297d97269390275436fa81093f2bb",
+    "bytes": 58789,
+    "durationSeconds": 1.697959,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/gamma-letter.mp3",
+    "sha256": "a147f87c30d47860dea48cac6244f91ce3502aa7d13955fdac4b15de9e84f555",
+    "bytes": 75489,
+    "durationSeconds": 2.220408,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/gamma-name.mp3",
+    "sha256": "233c51a12895e560cd06b5e40433b3af0103644ef835355c356f9f9b6c84a3b8",
+    "bytes": 54197,
+    "durationSeconds": 1.541224,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/helios.mp3",
+    "sha256": "c147e88bb1fd178a8e1ce32bc2d1c78994952d8dae8f4685dcda0bb37514da54",
+    "bytes": 75071,
+    "durationSeconds": 2.220408,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/iota-letter.mp3",
+    "sha256": "6c19d970eb48db50007feddf8aa624eaf4a514e4d1988bcc9867e1282bd30d11",
+    "bytes": 58580,
+    "durationSeconds": 1.697959,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/iota-name.mp3",
+    "sha256": "b05acabd3a22ca2020ee4bac7e54388024d8c512344bfca7dcb54389b9bd406f",
+    "bytes": 79664,
+    "durationSeconds": 2.35102,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/kappa-name.mp3",
+    "sha256": "2f17509431a29bf0ea5f3953716451b12f2dbbed492848e8543cfc5463679797",
+    "bytes": 57537,
+    "durationSeconds": 1.645714,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/lambda-letter.mp3",
+    "sha256": "1d0cf8cb1b3a0a82ecccebd8eda0709b1017a0a3c942968338809c0b362ccffe",
+    "bytes": 60041,
+    "durationSeconds": 1.750204,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/lambda-name.mp3",
+    "sha256": "4a39799ca1b341073658cc2525d7b14fb9212e81b7746c4122f276678256d7f0",
+    "bytes": 72149,
+    "durationSeconds": 2.115918,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/mu-name.mp3",
+    "sha256": "f2ab9fc669f92e0ad41b88b06a8febe8afbce6f8c54131bc48bdaa756589a872",
+    "bytes": 66304,
+    "durationSeconds": 1.933061,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/nike.mp3",
+    "sha256": "2a3589aa0cedab937bfaaf94b32c5984da42734f792cb358d020b309043e4e24",
+    "bytes": 79038,
+    "durationSeconds": 2.324898,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/nosos.mp3",
+    "sha256": "c81bec6915c6d0296d7bca78f2a9346389b63bfde7b135265f906a6aebe5b4c6",
+    "bytes": 79455,
+    "durationSeconds": 2.35102,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/nu-letter.mp3",
+    "sha256": "ecda0b6fbb8c98a179708f5f8ca22cfce63ae9625427f709d399820d5d6ca353",
+    "bytes": 52735,
+    "durationSeconds": 1.515102,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/nu-name.mp3",
+    "sha256": "dbc28b1c99723cfef0ec4f53de8760557846fb8de995034c7e9f528b850d13bd",
+    "bytes": 62546,
+    "durationSeconds": 1.828571,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/omega-name.mp3",
+    "sha256": "1ae75e213182413a7b05c538c188f008c80a02c6d2122e43dd346bba7e70eb6a",
+    "bytes": 65887,
+    "durationSeconds": 1.906939,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/omicron-letter.mp3",
+    "sha256": "dd95d1a9e02ab286cf8709657051071446c571cb7bc3391d0e417985004f983b",
+    "bytes": 47725,
+    "durationSeconds": 1.358367,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/omicron-name.mp3",
+    "sha256": "054154ee0e95681562ca875b6888d506d3d5aa34ec277a1ac70c35665e5cd93f",
+    "bytes": 83213,
+    "durationSeconds": 2.45551,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/phi-name.mp3",
+    "sha256": "9426c658cf60188914fd17f07d70ca50fdb83981f19f47d2caae322556c5e536",
+    "bytes": 62129,
+    "durationSeconds": 1.802449,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/pi-letter.mp3",
+    "sha256": "8a342b99e12c72e43fce1191c81fbc8b543a0ff47aa6216a1578c8ee042587ea",
+    "bytes": 49186,
+    "durationSeconds": 1.410612,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/pi-name.mp3",
+    "sha256": "7e5f05bce324c1a68453d1ec259b965b7b062d0aa5270889c04ec8342ea0bf04",
+    "bytes": 61294,
+    "durationSeconds": 1.776327,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/psi-name.mp3",
+    "sha256": "5b9ae5eecf11f673cbbe3a71b889dae40fafae97a3478efcda2dbe7b73fddb79",
+    "bytes": 69853,
+    "durationSeconds": 2.037551,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/rho-letter.mp3",
+    "sha256": "52b9b8485eb0d3026bb097ce813aadfa62c7341984a961f6443f8f12372a1aff",
+    "bytes": 45011,
+    "durationSeconds": 1.28,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/rho-name.mp3",
+    "sha256": "a2c898208ec72693d6764b1f641b127e4c6e654321c9121e91caeb8898ebede6",
+    "bytes": 72775,
+    "durationSeconds": 2.142041,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/sigma-name.mp3",
+    "sha256": "b5e13f2d19d657342401af5d8f8aa5c377b14d1253ac6f499efbf31b40e6b174",
+    "bytes": 71106,
+    "durationSeconds": 2.063673,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/tau-letter.mp3",
+    "sha256": "5c567d9a952c453c64bf5884bb4f32c9ae19ead7c7c3d5d484a4e31e1917f5ff",
+    "bytes": 47934,
+    "durationSeconds": 1.358367,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/tau-name.mp3",
+    "sha256": "1904dd357d48623cb4c63da67f4d2dd452e9554c3031e277924990639d2faf21",
+    "bytes": 64634,
+    "durationSeconds": 1.880816,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/theta-letter.mp3",
+    "sha256": "e270aa83f6b98b389ee55b4cdd2f0ebebc38d7d36e5c5584f681a3b5b70fea15",
+    "bytes": 54405,
+    "durationSeconds": 1.567347,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/theta-name.mp3",
+    "sha256": "ba171b8871dd0c765603255f2ccecf92b1c4c8bd377b682ffa523df728d5bd9b",
+    "bytes": 76742,
+    "durationSeconds": 2.246531,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/trapeza.mp3",
+    "sha256": "2fff76ce44282f6dee52541dcd3459dd5f07b05fe2ff26eaa8094c58cfe2f4a2",
+    "bytes": 72358,
+    "durationSeconds": 2.115918,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/upsilon-name.mp3",
+    "sha256": "86e0f48e75d54e4dc095f63eb12b5f05190203fc94e795ef6b15a4c535b5c3dd",
+    "bytes": 63173,
+    "durationSeconds": 1.828571,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/xi-name.mp3",
+    "sha256": "14bf60d971c08a4432080da8d63481ea62c3545c853b59dce836d59c45c3217c",
+    "bytes": 80499,
+    "durationSeconds": 2.377143,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/zeta-letter.mp3",
+    "sha256": "822f2496138a746ef9efe7fd1432261aa2ad0fa8ed8c3d9dc5fafff69a662a3f",
+    "bytes": 60250,
+    "durationSeconds": 1.750204,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/alphabet/zeta-name.mp3",
+    "sha256": "5d7904d01c657a72c069f50ba6c10a1785ad9fdcee57a63d54ecb5bde1427c6d",
+    "bytes": 68183,
+    "durationSeconds": 1.985306,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/ai.mp3",
+    "sha256": "1c53a8380b7d1c46d8b06a797d75ad562e4d3ba84e7ca7ed7769adf868931a82",
+    "bytes": 51274,
+    "durationSeconds": 1.462857,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/angelos-f.mp3",
+    "sha256": "466ff304cf386632b1765aad305e5fb26983427bb8bf8e597b44488251890882",
+    "bytes": 77368,
+    "durationSeconds": 2.272653,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/angelos-m.mp3",
+    "sha256": "bcdb632b39a19b3910bb263dad42659949d8bca5f8ff3517b70f59d9b70238c3",
+    "bytes": 70062,
+    "durationSeconds": 2.037551,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/au.mp3",
+    "sha256": "a76c93683b8ba7d039693c3cbd7c520217cb2d58701ca3aabc07119ffe7eebb7",
+    "bytes": 88014,
+    "durationSeconds": 2.612245,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/ei-f.mp3",
+    "sha256": "e37762862ccf03bafade01864ef12d18d08df078c3fbfd60d7e5c445882ceb55",
+    "bytes": 70270,
+    "durationSeconds": 2.063673,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/ei-m.mp3",
+    "sha256": "4a6798ce04b2677ed74a20261d5728d37652e06b85c03306cbecb47fbbb7461d",
+    "bytes": 69644,
+    "durationSeconds": 2.037551,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/elauno-m.mp3",
+    "sha256": "47ce57c36e085c2a27bd9b89184fb655df3dc4eaeb14ee4c3ec37e9db83003e7",
+    "bytes": 89893,
+    "durationSeconds": 2.66449,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/eu-eta-m.mp3",
+    "sha256": "49d0d99d85b6fbf47faf9760a3e34cf3960d582172f79f307f7a5cdb85f7438c",
+    "bytes": 67765,
+    "durationSeconds": 1.985306,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/eu-f.mp3",
+    "sha256": "515c1f44ae5318f7ab9a968c563613824f2ea700755908514a9af3ed92334945",
+    "bytes": 62964,
+    "durationSeconds": 1.828571,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/eu-m.mp3",
+    "sha256": "da677b8581e4063ed374812cae0e2023be4743a4b8f39bf1fc0ca031850a2d0e",
+    "bytes": 71105,
+    "durationSeconds": 2.089796,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/gamma-gamma.mp3",
+    "sha256": "9cfad2bff0eedd8dd93e66338ad9447aad85624e8d4356cb831eecd0ec44efe2",
+    "bytes": 73401,
+    "durationSeconds": 2.168163,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/heuron-f.mp3",
+    "sha256": "d9b7f9f377ceacdfcecf3dc7bee67a4b08e25f7097cab70f8939c06633cdbde7",
+    "bytes": 81751,
+    "durationSeconds": 2.429388,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/ou.mp3",
+    "sha256": "a6249ee25202e0de78ce3452f5d8457b8a8f6b88217a9dcebab7d1a72e9c3b27",
+    "bytes": 67556,
+    "durationSeconds": 1.985306,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/paideia-f.mp3",
+    "sha256": "08b3b5107ce75da824712c903e41a302b80775c3aee6319690582a1d21676c55",
+    "bytes": 77368,
+    "durationSeconds": 2.272653,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/paideia-m.mp3",
+    "sha256": "02c1f6f4bb35086a72cfe580b5289a8ad3c59134b6a8506b4fd369340305356d",
+    "bytes": 73819,
+    "durationSeconds": 2.168163,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/pheugo-f.mp3",
+    "sha256": "907b9915281540fd86306b769cf970e22199de965aa508bb18a1b24a15d43dd6",
+    "bytes": 76950,
+    "durationSeconds": 2.272653,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/presbeis-f.mp3",
+    "sha256": "ab7752a5b7f7465c242edcab7246f0fc5a3c5f7c4469c170a9af28e27f25bc3f",
+    "bytes": 77994,
+    "durationSeconds": 2.298776,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  },
+  {
+    "path": "assets/audio/diphthongs/presbeis-m.mp3",
+    "sha256": "d9d1e0cf1cec12317093ccfe75a0eab6bbe2d017798aeb8b9683023d3b8e83a7",
+    "bytes": 66513,
+    "durationSeconds": 1.933061,
+    "metadataExitCode": 0,
+    "status": "Metadata checked; pronunciation inaccessible to this environment"
+  }
+]

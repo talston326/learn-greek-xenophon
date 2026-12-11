@@ -1,0 +1,184 @@
+[
+  {
+    "path": "lessons-mobile.css",
+    "bytes": 465,
+    "sha256": "b2445e4eeb2b518f4925dc797c2791709e39da533d6398134edf4fc3c25024e6",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "netlify.toml",
+    "bytes": 671,
+    "sha256": "5162514efbc487f20ada232b52e9dd4e8f2b9d1b2b951919f2817e8332b54248",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "styles.css",
+    "bytes": 195556,
+    "sha256": "8fce3a013feae0daeab3e3472e457c355270a9176b30ab250a44926a1bb43257",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "module-2.css",
+    "bytes": 673,
+    "sha256": "7f5c67791e7e367ba04c2c3426b6a805e3a764344c71ab659fe91d294710da3c",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "apology-reader.css",
+    "bytes": 9336,
+    "sha256": "e60387fbaad00e1b2b56e1546e93636a534030f8a3ad4d13427d49b4f046ec6e",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "deno.lock",
+    "bytes": 871,
+    "sha256": "3864427e09dc964cd223ceb15704de4bd61d79269907c70d47f7a57fe54d25bc",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "site.webmanifest",
+    "bytes": 480,
+    "sha256": "c1901469b17a9db82a08e7bb30d272aef015c9cb200248da50426109a94514be",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 209,
+    "sha256": "0d81b47f258601325de2f19b25b9cc619e2c6d93f423a5b3c2dab94135bbbe23",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "scripts/generate-atlas-terrain.py",
+    "bytes": 5893,
+    "sha256": "ba89138185816de1a9ddd4debc9a73e3cf2d7baf75d7d811df8a73d3c8cb224a",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "prototype.backup.2026-04-26T18-20-41-219Z/.gitignore",
+    "bytes": 74,
+    "sha256": "8e3b06cccbd7380bd7d1d2c0b8cd3be6761b35dd6e4f1863a80f2fddf50e0ab2",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/exports/greece_relief_base.pgw",
+    "bytes": 93,
+    "sha256": "d6c2440688254d37f89d254c37158afb2c5cb77fbace9d5deebe8457785bdd4e",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/atlas/course.css",
+    "bytes": 692,
+    "sha256": "63a615335ba60ad1cd425d74d7c497f0b9bcc33773268126c9ac557716013c13",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/atlas/atlas.css",
+    "bytes": 8127,
+    "sha256": "bf5867345f970bf11680c0c418783a9918de196f5059dd777d9b45154af6c3b1",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/source-data/land/ne_10m_land.cpg",
+    "bytes": 5,
+    "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/source-data/land/ne_10m_land.prj",
+    "bytes": 145,
+    "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/source-data/coastline/ne_10m_coastline.prj",
+    "bytes": 145,
+    "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/source-data/coastline/ne_10m_coastline.cpg",
+    "bytes": 5,
+    "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/source-data/relief/SR_HR.tfw",
+    "bytes": 173,
+    "sha256": "3f69f09374ddd5eb9a8ce94c4b08f4ff5fae947a20720684a2215ab0fae03cb2",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/source-data/relief/SR_HR.tif.aux.xml",
+    "bytes": 409,
+    "sha256": "ba9bd4765e4b4206b3096e082de9d4992fdcaae224b5168baaccbcdc6b2acde3",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/source-data/relief/SR_HR.prj",
+    "bytes": 147,
+    "sha256": "3259f0e55290a82b1350646f604e8a7ee1e2136c0320a40fad838ab40819fff8",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/atlas/terrain/GSHHG-README.TXT",
+    "bytes": 15350,
+    "sha256": "8c83b0d9e861c3cf9390ccfcc28d57dd484b192e1767524e094c988ee9f84ac7",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/atlas/terrain/GSHHG-COPYING.LESSERv3",
+    "bytes": 7816,
+    "sha256": "ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/atlas/terrain/GSHHG-LICENSE.TXT",
+    "bytes": 1374,
+    "sha256": "847869b65cbb0726e5d748ffff3ea3cce61a632b1518b76fed382933b335d105",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/atlas/terrain/land.geojson",
+    "bytes": 4423245,
+    "sha256": "7ed5ae9cfaf13fafe4b0f6740e37b280545705680703f1f0e77f199c7b0b9e00",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/atlas/data/classical-regions.geojson",
+    "bytes": 102326,
+    "sha256": "cac566133e6d5183328702b98f2b2fbf71684d0897356b2302780cccd853b0ee",
+    "greek": true,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  },
+  {
+    "path": "maps/atlas/vendor/leaflet.css",
+    "bytes": 14145,
+    "sha256": "337bfca5cabd03b39815b2700febe2b3b7edf55921c59cd49f88ecb328212303",
+    "greek": false,
+    "review": "Supplementary text scan; map regional proper-name labels read, period/source verification partial"
+  }
+]

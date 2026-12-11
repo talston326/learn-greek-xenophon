@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "files": 108,
+  "modified": 93,
+  "new": 15,
+  "method": "Complete patch --dry-run against immutable pre-change file copies; no working-tree mutation."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "lessons": [
+    21,
+    22,
+    23,
+    24,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "check": "Regenerated full Module II 21\u201324 and Module IV objects equal working sources semantically; no historical SQL changed",
+  "byteOnlyKeyOrderingDifferences": [
+    23,
+    24
+  ]
+}

@@ -1,0 +1,183 @@
+[
+  {
+    "check": "verify-lesson-1-exercises",
+    "exitCode": 0,
+    "output": "Passed: 250 distinct questions, five rounds per topic, all grammar modes, accents/breathings, and migration scope.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-2",
+    "exitCode": 0,
+    "output": "Verified Lesson 2 reading, 34 vocabulary entries, 4 grammar tables, and 9 guided notes.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-3",
+    "exitCode": 0,
+    "output": "Verified Lesson 3 reading, 49 vocabulary entries, 5 grammar sections, 12 guided notes, and 20 test questions.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-4",
+    "exitCode": 0,
+    "output": "Verified Lesson 4 reading page with 3 paragraphs, 42 glosses, and 15 vocabulary flashcards.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-4-language",
+    "exitCode": 0,
+    "output": "Lesson 4 Language Study verified: 7 objectives, 6 grammar topics, balanced 28-question practice and assessment, 12 flashcards, and matching migration.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-4-culture",
+    "exitCode": 0,
+    "output": "Verified Lesson 4 page 3: original illustration, four reflections, review, sources, and 20 distinct graded questions across nine categories.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-5",
+    "exitCode": 0,
+    "output": "Lesson 5 verified: 329 words, 29 vocabulary cards, 300 grammar practice questions, 50 vocabulary practice questions, 30 final quiz questions, three authored pages, matching migrations and preserved history.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-6",
+    "exitCode": 0,
+    "output": "Lesson 6 payload, assessments, source credit, fallback, and migration verified.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-7",
+    "exitCode": 0,
+    "output": "Lesson 7 content, grammar coverage, assessments, illustration, fallback, and migration verified.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-8",
+    "exitCode": 0,
+    "output": "Lesson 8 reading, source labels, grammar, assessments, images, navigation, fallback, seed, and migration verified.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-9",
+    "exitCode": 0,
+    "output": "Lesson 9 content, source labels, assets, activities, migration, and fallback verified.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-10",
+    "exitCode": 0,
+    "output": "Lesson 10 content, source labels, assets, activities, migration, and fallback verified.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-11",
+    "exitCode": 0,
+    "output": "Lesson 11 content, sources, assets, activities, migration, fallback, and metadata verified.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-12",
+    "exitCode": 0,
+    "output": "Lesson 12 verified: 8 paragraphs, 184 practice and assessment questions; final answer positions 13/10/9/8.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-module-1-exam",
+    "exitCode": 0,
+    "output": "Module 1 exam scoring verified: 27/40 fails, 28/40 passes, all answers required.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-module-2",
+    "exitCode": 0,
+    "output": "{\n  \"verified\": true,\n  \"lessons\": [\n    {\n      \"number\": 13,\n      \"title\": \"Among the Soldiers at Sardis\",\n      \"paragraphs\": 8,\n      \"vocabulary\": 22,\n      \"grammarTopics\": 4,\n      \"questions\": 122,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2170,\n        725\n      ]\n    },\n    {\n      \"number\": 14,\n      \"title\": \"Who Is Fit to Lead?\",\n      \"paragraphs\": 8,\n      \"vocabulary\": 22,\n      \"grammarTopics\": 5,\n      \"questions\": 130,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2172,\n        724\n      ]\n    },\n    {\n      \"number\": 15,\n      \"title\": \"An Army on the Move\",\n      \"paragraphs\": 8,\n      \"vocabulary\": 23,\n      \"grammarTopics\": 5,\n      \"questions\": 136,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2171,\n        724\n      ]\n    },\n    {\n      \"number\": 16,\n      \"title\": \"Epyaxa and the Army's Pay\",\n      \"paragraphs\": 8,\n      \"vocabulary\": 23,\n      \"grammarTopics\": 5,\n      \"questions\": 136,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2172,\n        724\n      ]\n    },\n    {\n      \"number\": 17,\n      \"title\": \"Must the Brave Always Stand Firm?\",\n      \"paragraphs\": 7,\n      \"vocabulary\": 21,\n      \"grammarTopics\": 5,\n      \"questions\": 132,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2170,\n        725\n      ]\n    },\n    {\n      \"number\": 18,\n      \"title\": \"The Soldiers Refuse to March\",\n      \"paragraphs\": 7,\n      \"vocabulary\": 22,\n      \"grammarTopics\": 5,\n      \"questions\": 134,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2171,\n        724\n      ]\n    },\n    {\n      \"number\": 19,\n      \"title\": \"The King's War and Cyrus's Promises\",\n      \"paragraphs\": 7,\n      \"vocabulary\": 22,\n      \"grammarTopics\": 5,\n      \"questions\": 132,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2172,\n        724\n      ]\n    },\n    {\n      \"number\": 20,\n      \"title\": \"Courage to Address Fellow Citizens\",\n      \"paragraphs\": 7,\n      \"vocabulary\": 22,\n      \"grammarTopics\": 5,\n      \"questions\": 134,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2171,\n        724\n      ]\n    },\n    {\n      \"number\": 21,\n      \"title\": \"Victory on the Field, Disaster for the Army\",\n      \"paragraphs\": 6,\n      \"vocabulary\": 21,\n      \"grammarTopics\": 5,\n      \"questions\": 134,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2171,\n        724\n      ]\n    },\n    {\n      \"number\": 22,\n      \"title\": \"Trust, Betrayal, and the Missing Generals\",\n      \"paragraphs\": 6,\n      \"vocabulary\": 22,\n      \"grammarTopics\": 4,\n      \"questions\": 122,\n      \"quizPositions\": [\n        7,\n        7,\n        8,\n        8\n      ],\n      \"banner\": [\n        2172,\n        724\n      ]\n    },\n    {\n      \"number\": 23,\n      \"title\": \"Xenophon Gets Up\",\n      \"paragraphs\": 7,\n      \"vocabulary\": 22,\n      \"grammarTopics\": 4,\n      \"questions\": 122,\n      \"quizPositions\": [\n        8,\n        8,\n        7,\n        7\n      ],\n      \"banner\": [\n        2171,\n        724\n      ]\n    },\n    {\n      \"number\": 24,\n      \"title\": \"Learning to Bring the Army Home\",\n      \"paragraphs\": 7,\n      \"vocabulary\": 22,\n      \"grammarTopics\": 5,\n      \"questions\": 194,\n      \"quizPositions\": [\n        7,\n        7,\n        8,\n        8\n      ],\n      \"banner\": [\n        2169,\n        725\n      ]\n    }\n  ],\n  \"totalQuestions\": 1628\n}",
+    "status": "passed"
+  },
+  {
+    "check": "verify-module-3",
+    "exitCode": 0,
+    "output": "Lesson 25: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 26: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 27: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 28: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 29: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 30: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 31: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 32: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 33: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 34: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 35: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 36: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nModule III verified: 12 lessons, 72 reading paragraphs, 240 vocabulary entries, 48 grammar sections, 1488 assessment-bank questions.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-module-4",
+    "exitCode": 0,
+    "output": "Lesson 37: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 38: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 39: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 40: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 41: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 42: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 43: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 44: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 45: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 46: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 47: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nLesson 48: source, gloss, grammar, culture, activity, asset and navigation checks passed.\nModule IV verified: 12 lessons, 240 vocabulary entries, 53 grammar sections, 1567 assessment-bank questions.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-dictionary-citations",
+    "exitCode": 0,
+    "output": "Dictionary citation verification passed. Live check skipped: No database connection string is configured.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-forms",
+    "exitCode": 0,
+    "output": "Verified 9 morphology form paradigms and 10 Forms navigation links.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-reading-gloss-style",
+    "exitCode": 0,
+    "output": "Verified shared reading gloss styling across 48 lessons; contrast is 6.42:1 on paper and 5.95:1 on cream.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-vocabulary",
+    "exitCode": 0,
+    "output": "Verified 688 unique vocabulary cards across 48 lessons; every form appears in its reading.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-reading-translation",
+    "exitCode": 1,
+    "output": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: A database connection is required.\n    at file:///Users/tomalston/Documents/ChatGPT/Learn%20Greek%20with%20Xenophon/scripts/verify-reading-translation.mjs:9:8\n    at ModuleJob.run (node:internal/modules/esm/module_job:437:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:639:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: undefined,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v25.9.0",
+    "status": "not run: external database writes required",
+    "limitation": "Attempt without credentials stopped before connection; no write performed. Do not supply production credentials; use an approved disposable branch."
+  },
+  {
+    "check": "verify-ai-restoration",
+    "exitCode": 0,
+    "output": "Passed: immutable/idempotent content additions; private references; real SQL migration twice; usage on invalid output and provider failure; free cache reuse; pause/budget guards; administrator/course isolation; UTC day/month boundaries; unknown historical costs and empty reports. No external requests or database changes.\nTranslation check failed: check unavailable\nTranslation check failed: provider-401",
+    "status": "passed"
+  },
+  {
+    "check": "verify-required-translations",
+    "exitCode": 0,
+    "output": "Passed: 47 balanced sixteen-sentence sets; preserved questions/modes; private references; accent placement and rough breathing; real SQL receipts, server scoring and completion gates; bounded browser batches; failed-save protection. No external requests or database changes.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-lesson-2-practice",
+    "exitCode": 0,
+    "output": "Passed Lesson 2 list: unchanged 8+8 GE-first sequence; completed-answer locking; concise corrected feedback; technical-failure retry; verified scoring; guarded Start Over; retained attempts and grades; cache reuse; prior completion preservation. No live requests.\nTranslation check failed: provider-503",
+    "status": "passed"
+  },
+  {
+    "check": "verify-translation-checks",
+    "exitCode": 0,
+    "output": "Translation rules, Unicode, alternative word order, question counts, round balance, and verified mixed scoring passed.",
+    "status": "passed"
+  },
+  {
+    "check": "verify-classical-attic-linguistics",
+    "exitCode": 0,
+    "output": "{\n  status: 'passed',\n  focusedFindings: [\n    'A01',\n    'A02',\n    'A03',\n    'A04',\n    'A05',\n    'A06',\n    'A07',\n    'A08',\n    'A09',\n    'A10',\n    'A11',\n    'A12',\n    'A13',\n    'A14',\n    'A15',\n    'A16',\n    'A17',\n    'A18',\n    'A19',\n    'A20',\n    'A21',\n    'A22',\n    'A23',\n    'A24',\n    'A25',\n    'A26',\n    'A27',\n    'A28',\n    'A29',\n    'A30',\n    'B01',\n    'B02-B08',\n    'Ancient Apology surfaces: all 2,000 tokens unchanged'\n  ]\n}",
+    "status": "passed"
+  },
+  {
+    "check": "verify-classical-attic-release",
+    "exitCode": 0,
+    "output": "{\n  status: 'passed',\n  contentRows: 96,\n  archivedOverrideVersions: 26,\n  stableAssessmentQuestions: 6838,\n  apologyContinuationTokens: 1933,\n  checks: [\n    'guarded local migration',\n    'idempotence',\n    'concurrent edit refusal',\n    'learner fixture preservation',\n    'cache content/rubric invalidation',\n    'stable question IDs, key positions and scoring metadata',\n    'stable private-bank IDs and revisions',\n    'unchanged scoring functions',\n    '49 historical migrations unchanged',\n    'Apology annotation/link bounds'\n  ]\n}",
+    "status": "passed"
+  },
+  {
+    "check": "verify-apology-reading-order",
+    "exitCode": 0,
+    "output": "Verified 33 reading plans, 257 study phrases, and 1933 Greek tokens.",
+    "status": "passed"
+  }
+]

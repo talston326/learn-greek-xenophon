@@ -1840,7 +1840,7 @@ const UNIT0_SECTIONS = [
       total: 8,
       questions: [
         choiceQuestion("diph-oikos", "Click the diphthong in οἶκος.", ["οι", "ο", "κος", "ι"], "οι", "In οἶκος, οι is the diphthong.", "diphthongs.recognition", "οἶκος"),
-        choiceQuestion("diph-paideia", "Which diphthong appears in παιδεία?", ["αι", "ει", "οι", "ου"], "αι", "παιδεία contains αι.", "diphthongs.recognition", "παιδεία"),
+        choiceQuestion("diph-paideia", "Which diphthong begins παιδεία?", ["αι", "ει", "οι", "ου"], "αι", "παιδεία begins with the diphthong αι; it also contains ει later in the word.", "diphthongs.recognition", "παιδεία"),
         choiceQuestion("diph-ou", "Which pair is commonly read as long ou / oo?", ["ου", "αυ", "ει", "υι"], "ου", "ου is a common diphthong, often read as long ou / oo.", "diphthongs.recognition", "οὐ"),
         inputQuestion("diph-type-ai", "Type alpha + iota as a diphthong.", "αι", "αι is alpha plus iota.", "diphthongs.typing"),
         inputQuestion("diph-type-oi", "Type the diphthong in οἶκος without accents or breathing.", "οι", "The vowel pair is οι.", "diphthongs.typing"),

@@ -1,0 +1,843 @@
+[
+  {
+    "path": "content/lessons/lesson-28.json",
+    "canonicalChangesVsStart": 2,
+    "releaseChangesVsCanonical": 2,
+    "canonicalToRelease": [
+      [
+        "/reading/paragraphs/2/greek",
+        "«Τίνες τὸν σῖτον παρασκευάζουσιν; πόθεν τὰ χρήματα;» ταύτας τὰς ἐρωτήσεις ὁ ἀναγινώσκων νῦν ἐρωτᾷ. ἡ μὲν ἐπαγγελία ἡδεῖά ἐστιν· ἡ δὲ ἐργασία",
+        "«Τίνες τὸν σῖτον παρασκευάζουσιν; πόθεν τὰ χρήματα;» ταύτας τὰς ἐρωτήσεις ὁ ἀναγιγνώσκων νῦν ἐρωτᾷ. ἡ μὲν ἐπαγγελία ἡδεῖά ἐστιν· ἡ δὲ ἐργασί"
+      ],
+      [
+        "/reading/paragraphs/2/gloss/3/greek",
+        "ὁ ἀναγινώσκων",
+        "ὁ ἀναγιγνώσκων"
+      ]
+    ]
+  },
+  {
+    "path": "content/lessons/lesson-34.json",
+    "canonicalChangesVsStart": 3,
+    "releaseChangesVsCanonical": 27,
+    "canonicalToRelease": [
+      [
+        "/vocabulary/0/items/12/greek",
+        "ἡ προσοχή",
+        "προσέχω"
+      ],
+      [
+        "/vocabulary/0/items/12/english",
+        "attention",
+        "pay attention"
+      ],
+      [
+        "/vocabulary/0/items/12/dictionaryForm",
+        "προσοχή, προσοχῆς, ἡ",
+        "προσέχω"
+      ],
+      [
+        "/vocabulary/0/items/12/lemma",
+        "προσοχή",
+        "προσέχω"
+      ],
+      [
+        "/reading/paragraphs/5/greek",
+        "Τί δίδομεν τοῖς φίλοις; τί τίθεμεν ἐν μέσῳ; οὐ ποτὸν μόνον, ἀλλὰ καὶ λόγον καὶ προσοχήν. ὁ δὲ τοῦ σώματος κύριος καὶ τοῦ ἄλλου ἀκούει.",
+        "Τί δίδομεν τοῖς φίλοις; τί τίθεμεν ἐν μέσῳ; οὐ ποτὸν μόνον, ἀλλὰ καὶ λόγον. καὶ ἀλλήλοις τὸν νοῦν προσέχομεν. ὁ δὲ τοῦ σώματος κύριος καὶ το"
+      ],
+      [
+        "/reading/paragraphs/5/gloss/2/greek",
+        "προσοχήν",
+        "προσέχομεν"
+      ],
+      [
+        "/reading/paragraphs/5/gloss/2/english",
+        "attention",
+        "we pay attention"
+      ],
+      [
+        "/activities/vocab-flashcards/cards/12/prompt",
+        "ἡ προσοχή",
+        "προσέχω"
+      ],
+      [
+        "/activities/vocab-flashcards/cards/12/answer",
+        "attention — προσοχή, προσοχῆς, ἡ",
+        "pay attention — προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/18/choices/3/text",
+        "attention",
+        "pay attention"
+      ],
+      [
+        "/activities/vocab-practice/questions/19/choices/2/text",
+        "ἡ προσοχή",
+        "προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/20/choices/2/text",
+        "attention",
+        "pay attention"
+      ],
+      [
+        "/activities/vocab-practice/questions/21/choices/2/text",
+        "ἡ προσοχή",
+        "προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/22/choices/0/text",
+        "attention",
+        "pay attention"
+      ],
+      [
+        "/activities/vocab-practice/questions/23/choices/0/text",
+        "ἡ προσοχή",
+        "προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/24/prompt",
+        "What does ἡ προσοχή mean as a dictionary entry?",
+        "What does προσέχω mean as a dictionary entry?"
+      ],
+      [
+        "/activities/vocab-practice/questions/24/choices/0/text",
+        "attention",
+        "pay attention"
+      ],
+      [
+        "/activities/vocab-practice/questions/24/choices/0/feedback",
+        "Correct. προσοχή, προσοχῆς, ἡ",
+        "Correct. προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/24/choices/1/feedback",
+        "Reconsider: attention. προσοχή, προσοχῆς, ἡ",
+        "Reconsider: pay attention. προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/24/choices/2/feedback",
+        "Reconsider: attention. προσοχή, προσοχῆς, ἡ",
+        "Reconsider: pay attention. προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/24/choices/3/feedback",
+        "Reconsider: attention. προσοχή, προσοχῆς, ἡ",
+        "Reconsider: pay attention. προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/25/prompt",
+        "Which entry means “attention”?",
+        "Which entry means “pay attention”?"
+      ],
+      [
+        "/activities/vocab-practice/questions/25/choices/0/feedback",
+        "Reconsider: ἡ προσοχή. προσοχή, προσοχῆς, ἡ",
+        "Reconsider: προσέχω. προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/25/choices/1/text",
+        "ἡ προσοχή",
+        "προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/25/choices/1/feedback",
+        "Correct. προσοχή, προσοχῆς, ἡ",
+        "Correct. προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/25/choices/2/feedback",
+        "Reconsider: ἡ προσοχή. προσοχή, προσοχῆς, ἡ",
+        "Reconsider: προσέχω. προσέχω"
+      ],
+      [
+        "/activities/vocab-practice/questions/25/choices/3/feedback",
+        "Reconsider: ἡ προσοχή. προσοχή, προσοχῆς, ἡ",
+        "Reconsider: προσέχω. προσέχω"
+      ]
+    ]
+  },
+  {
+    "path": "content/lessons/lesson-37.json",
+    "canonicalChangesVsStart": 4,
+    "releaseChangesVsCanonical": 2,
+    "canonicalToRelease": [
+      [
+        "/wordStudy/blocks/0/body/1",
+        "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchange",
+        "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+      ],
+      [
+        "/culture/review/items/2",
+        "Explain the lesson’s grammar using an example from your 253-word translation.",
+        "Explain the lesson’s grammar using an example from your 265-word translation."
+      ]
+    ]
+  },
+  {
+    "path": "content/lessons/lesson-38.json",
+    "canonicalChangesVsStart": 6,
+    "releaseChangesVsCanonical": 2,
+    "canonicalToRelease": [
+      [
+        "/wordStudy/blocks/0/body/1",
+        "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchange",
+        "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+      ],
+      [
+        "/culture/review/items/2",
+        "Explain the lesson’s grammar using an example from your 253-word translation.",
+        "Explain the lesson’s grammar using an example from your 279-word translation."
+      ]
+    ]
+  },
+  {
+    "path": "content/lessons/lesson-39.json",
+    "canonicalChangesVsStart": 1,
+    "releaseChangesVsCanonical": 1,
+    "canonicalToRelease": [
+      [
+        "/wordStudy/blocks/0/body/1",
+        "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchange",
+        "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+      ]
+    ]
+  },
+  {
+    "path": "content/lessons/lesson-40.json",
+    "canonicalChangesVsStart": 6,
+    "releaseChangesVsCanonical": 8,
+    "canonicalToRelease": [
+      [
+        "/reading/paragraphs/3/gloss/4/english",
+        "to do; future infinitive",
+        "to do; future infinitive after a verb of willing, emphasizing future action (Smyth 1869)"
+      ],
+      [
+        "/wordStudy/blocks/0/body/1",
+        "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchange",
+        "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+      ],
+      [
+        "/grammar/sections/1/body/1",
+        "Verbs of saying and knowing can also introduce finite clauses with ὅτι or ὡς. Do not substitute infinitives, participles, and finite clauses",
+        "Verbs of saying and knowing can also introduce finite clauses with ὅτι or ὡς. Do not substitute infinitives, participles, and finite clauses"
+      ],
+      [
+        "/grammar/sections/1/table/rows/3/0",
+        "ἀκούω τὸν ἄνδρα λέγοντα.",
+        "ἀκούω τοῦ ἀνδρὸς λέγοντος."
+      ],
+      [
+        "/culture/review/items/2",
+        "Explain the lesson’s grammar using an example from your 258-word translation.",
+        "Explain the lesson’s grammar using an example from your 280-word translation."
+      ],
+      [
+        "/activities/grammar-flashcards/cards/8/prompt",
+        "ἀκούω τὸν ἄνδρα λέγοντα.",
+        "ἀκούω τοῦ ἀνδρὸς λέγοντος."
+      ],
+      [
+        "/activities/topic-practice/questions/15/prompt",
+        "Analyze or translate: ἀκούω τὸν ἄνδρα λέγοντα.",
+        "Analyze or translate: ἀκούω τοῦ ἀνδρὸς λέγοντος."
+      ],
+      [
+        "/activities/grammar-exercises/questions/9/prompt",
+        "Analyze or translate: ἀκούω τὸν ἄνδρα λέγοντα.",
+        "Analyze or translate: ἀκούω τοῦ ἀνδρὸς λέγοντος."
+      ]
+    ]
+  },
+  {
+    "path": "content/lessons/lesson-41.json",
+    "canonicalChangesVsStart": 1,
+    "releaseChangesVsCanonical": 5,
+    "canonicalToRelease": [
+      [
+        "/reading/paragraphs/4/greek",
+        "Ταῦτα ὁ Σιμωνίδης συμβουλεύει. ὁ δὲ ἀναγνώστης ζητεῖ τίς τῶν προτάσεων ὠφελεῖται. ὁ γεωργὸς λαμβάνει τιμήν, ἡ πόλις πλείονα ἔργα, ὁ δὲ ἄρχων",
+        "Ταῦτα ὁ Σιμωνίδης συμβουλεύει. ὁ δὲ ἀναγνώστης ζητεῖ τίνα αἱ προτάσεις ὠφελοῦσιν. ὁ γεωργὸς λαμβάνει τιμήν, ἡ πόλις πλείονα ἔργα, ὁ δὲ ἄρχων"
+      ],
+      [
+        "/reading/paragraphs/4/gloss/1/greek",
+        "προτάσεων",
+        "προτάσεις"
+      ],
+      [
+        "/reading/paragraphs/4/gloss/1/english",
+        "proposals",
+        "proposals; nominative plural"
+      ],
+      [
+        "/reading/paragraphs/5/greek",
+        "Τὸν λόγον οὖν ὡς συμβουλὴν ἀναγινώσκωμεν, οὐχ ὡς μαρτυρίαν ὅτι πάντα οὕτως ἐγένετο. ὁ συγγραφεὺς δύο φωνὰς ἡμῖν παρέχει, ἵνα συγκρίνωμεν τὸ ",
+        "Τὸν λόγον οὖν ὡς συμβουλὴν ἀναγιγνώσκωμεν, οὐχ ὡς μαρτυρίαν ὅτι πάντα οὕτως ἐγένετο. ὁ συγγραφεὺς δύο φωνὰς ἡμῖν παρέχει, ἵνα συγκρίνωμεν τὸ"
+      ],
+      [
+        "/wordStudy/blocks/0/body/1",
+        "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchange",
+        "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+      ]
+    ]
+  },
+  {
+    "path": "content/lessons/lesson-42.json",
+    "canonicalChangesVsStart": 5,
+    "releaseChangesVsCanonical": 2,
+    "canonicalToRelease": [
+      [
+        "/wordStudy/blocks/0/body/1",
+        "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchange",
+        "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+      ],
+      [
+        "/culture/review/items/2",
+        "Explain the lesson’s grammar using an example from your 305-word translation.",
+        "Explain the lesson’s grammar using an example from your 328-word translation."
+      ]
+    ]
+  },
+  {
+    "path": "content/lessons/lesson-43.json",
+    "canonicalChangesVsStart": 5,
+    "releaseChangesVsCanonical": 3,
+    "canonicalToRelease": [
+      [
+        "/reading/paragraphs/5/greek",
+        "Ἐν τῇ ἡμετέρᾳ ἀσκήσει ἐρωτῶμεν τίς τὴν ψῆφον δοίη, τίς τὸν νόμον θείη, καὶ τίς τὸν φυλακῆς δεόμενον ἀφείη. ταῦτα οὐ νέαι μαρτυρίαι εἰσίν, ἀλ",
+        "Ἐν τῇ ἡμετέρᾳ ἀσκήσει ἐρωτῶμεν τίς τὴν ψῆφον δοίη, τίς τὸν νόμον θείη, καὶ τίς τὸν φυλακῆς δεόμενον ἀφείη. ταῦτα οὐ νέαι μαρτυρίαι εἰσίν, ἀλ"
+      ],
+      [
+        "/wordStudy/blocks/0/body/1",
+        "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchange",
+        "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+      ],
+      [
+        "/culture/review/items/2",
+        "Explain the lesson’s grammar using an example from your 307-word translation.",
+        "Explain the lesson’s grammar using an example from your 339-word translation."
+      ]
+    ]
+  },
+  {
+    "path": "content/lessons/lesson-45.json",
+    "canonicalChangesVsStart": 4,
+    "releaseChangesVsCanonical": 2,
+    "canonicalToRelease": [
+      [
+        "/wordStudy/blocks/0/body/1",
+        "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchange",
+        "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+      ],
+      [
+        "/grammar/sections/1/body/1",
+        "Consonant stems change at the junction with endings: γράφω gives γέγραμμαι, γέγραψαι, γέγραπται; πράττω gives πέπραγμαι, πέπραξαι, πέπρακται",
+        "Consonant stems change at the junction with endings: γράφω gives γέγραμμαι, γέγραψαι, γέγραπται; πράττω gives πέπραγμαι, πέπραξαι, πέπρακται"
+      ]
+    ]
+  },
+  {
+    "path": "lesson-data.js",
+    "canonicalToReleaseDiffLines": 14964
+  },
+  {
+    "path": "package.json",
+    "canonicalChangesVsStart": 1,
+    "releaseChangesVsCanonical": 1,
+    "canonicalToRelease": [
+      [
+        "/scripts",
+        "{'db:migrate': 'node db/run-sql.mjs db/migrations/0001_xenophon_initial_schema.sql && node db/run-sql.mjs db/migrations/0002_user_credential",
+        "{'db:migrate': 'node db/run-sql.mjs db/migrations/0001_xenophon_initial_schema.sql && node db/run-sql.mjs db/migrations/0002_user_credential"
+      ]
+    ]
+  },
+  {
+    "path": "scripts/module3/readings.mjs",
+    "canonicalToReleaseDiffLines": 55
+  },
+  {
+    "path": "scripts/module4/readings.mjs",
+    "canonicalToReleaseDiffLines": 78
+  },
+  {
+    "path": "scripts/vocabulary-reconciliation-audit.json",
+    "canonicalChangesVsStart": 1,
+    "releaseChangesVsCanonical": 94,
+    "canonicalToRelease": [
+      [
+        "/1/gloss",
+        "walks",
+        ""
+      ],
+      [
+        "/2/gloss",
+        "",
+        "looks"
+      ],
+      [
+        "/3/gloss",
+        "tends, takes care of",
+        ""
+      ],
+      [
+        "/6/gloss",
+        "calls",
+        ""
+      ],
+      [
+        "/8/gloss",
+        "stays, remains",
+        "stands, stays"
+      ],
+      [
+        "/10/english",
+        "does, makes",
+        "you do, make"
+      ],
+      [
+        "/10/issue",
+        "gloss",
+        "manual"
+      ],
+      [
+        "/10/gloss",
+        "you are doing well",
+        "you do well"
+      ],
+      [
+        "/13/gloss",
+        "rejoices",
+        "rejoices, is glad"
+      ],
+      [
+        "/14/issue",
+        "stem",
+        "gloss"
+      ],
+      [
+        "/14/gloss",
+        "",
+        "to the field"
+      ],
+      [
+        "/15/issue",
+        "stem",
+        "gloss"
+      ],
+      [
+        "/15/gloss",
+        "",
+        "her husband"
+      ],
+      [
+        "/18/gloss",
+        "dinner is ready",
+        "meal"
+      ],
+      [
+        "/19/issue",
+        "exact",
+        "gloss"
+      ],
+      [
+        "/19/gloss",
+        "",
+        "in the doorway"
+      ],
+      [
+        "/20/issue",
+        "stem",
+        "gloss"
+      ],
+      [
+        "/20/gloss",
+        "",
+        "to the horse"
+      ],
+      [
+        "/21/gloss",
+        "Athenian horseman",
+        "cavalryman, horseman"
+      ],
+      [
+        "/22/issue",
+        "stem",
+        "gloss"
+      ],
+      [
+        "/22/gloss",
+        "",
+        "in the cavalry"
+      ],
+      [
+        "/23/gloss",
+        "dog",
+        ""
+      ],
+      [
+        "/24/issue",
+        "stem",
+        "gloss"
+      ],
+      [
+        "/24/gloss",
+        "",
+        "on a hill"
+      ],
+      [
+        "/25/gloss",
+        "mother",
+        ""
+      ],
+      [
+        "/26/gloss",
+        "",
+        "the young man"
+      ],
+      [
+        "/29/gloss",
+        "O child, boy",
+        ""
+      ],
+      [
+        "/34/gloss",
+        "Gryllus",
+        "so Gryllus, on the one hand"
+      ],
+      [
+        "/35/issue",
+        "exact",
+        "stem"
+      ],
+      [
+        "/37/gloss",
+        "Athenian horseman",
+        ""
+      ],
+      [
+        "/41/gloss",
+        "in",
+        "in the cavalry"
+      ],
+      [
+        "/42/gloss",
+        "",
+        "on a hill"
+      ],
+      [
+        "/44/gloss",
+        "not ... but",
+        ""
+      ],
+      [
+        "/45/gloss",
+        "",
+        "around the house"
+      ],
+      [
+        "/46/gloss",
+        "",
+        "toward his son"
+      ],
+      [
+        "/60/form",
+        "οἰκίᾳ",
+        "οἰκία"
+      ],
+      [
+        "/80/lemma",
+        "φυλάσσω",
+        "φυλάττω"
+      ],
+      [
+        "/80/old",
+        "φυλάσσω",
+        "φυλάττω"
+      ],
+      [
+        "/80/form",
+        "φυλάσσει",
+        "φυλάττει"
+      ],
+      [
+        "/128/lemma",
+        "φυλάσσω",
+        "φυλάττω"
+      ],
+      [
+        "/128/old",
+        "φυλάσσω",
+        "φυλάττω"
+      ],
+      [
+        "/135/issue",
+        "exact",
+        "stem"
+      ],
+      [
+        "/150/form",
+        "ἀγορᾷ",
+        "ἀγορὰν"
+      ],
+      [
+        "/150/issue",
+        "exact",
+        "gloss"
+      ],
+      [
+        "/150/gloss",
+        "in the marketplace",
+        ""
+      ],
+      [
+        "/191/english",
+        "goddess",
+        "to the goddess"
+      ],
+      [
+        "/191/issue",
+        "exact",
+        "manual"
+      ],
+      [
+        "/192/issue",
+        "exact",
+        "stem"
+      ],
+      [
+        "/258/lemma",
+        "Προξένος",
+        "Πρόξενος"
+      ],
+      [
+        "/258/old",
+        "ὁ Προξένος",
+        "ὁ Πρόξενος"
+      ],
+      [
+        "/258/form",
+        "Προξένος",
+        "Πρόξενος"
+      ],
+      [
+        "/284/old",
+        "αἱ Δελφοί",
+        "οἱ Δελφοί"
+      ],
+      [
+        "/303/english",
+        "decide, judge",
+        "having decided, judged"
+      ],
+      [
+        "/303/issue",
+        "gloss",
+        "manual"
+      ],
+      [
+        "/330",
+        "{'lesson': 13, 'lemma': 'φυλάττω', 'old': 'φυλάττω', 'form': 'φυλάττουσιν', 'english': 'protect', 'issue': 'gloss', 'gloss': 'protect'}",
+        "{'lesson': 13, 'lemma': 'φυλάττω', 'old': 'φυλάττω', 'issue': 'repeat', 'firstLesson': 2}"
+      ],
+      [
+        "/335/english",
+        "of myself",
+        "myself"
+      ],
+      [
+        "/335/issue",
+        "gloss",
+        "manual"
+      ],
+      [
+        "/367/issue",
+        "exact",
+        "gloss"
+      ],
+      [
+        "/368/english",
+        "prepare for oneself",
+        "preparing themselves / their equipment"
+      ],
+      [
+        "/368/issue",
+        "gloss",
+        "manual"
+      ],
+      [
+        "/423/issue",
+        "exact",
+        "gloss"
+      ],
+      [
+        "/435/form",
+        "ἐκκλησίᾳ",
+        "ἐκκλησίαν"
+      ],
+      [
+        "/435/english",
+        "assembly",
+        "holds an assembly"
+      ],
+      [
+        "/435/issue",
+        "exact",
+        "gloss"
+      ],
+      [
+        "/435/gloss",
+        "",
+        "holds an assembly"
+      ],
+      [
+        "/436/form",
+        "βίᾳ",
+        "βία"
+      ],
+      [
+        "/436/gloss",
+        "by force; dative of means",
+        ""
+      ],
+      [
+        "/455/form",
+        "νίκῃ",
+        "νίκη"
+      ],
+      [
+        "/455/gloss",
+        "upon victory; the rewards depend on success",
+        ""
+      ],
+      [
+        "/493/issue",
+        "exact",
+        "gloss"
+      ],
+      [
+        "/630/english",
+        "quiet",
+        "more quietly"
+      ],
+      [
+        "/630/issue",
+        "gloss",
+        "manual"
+      ],
+      [
+        "/631/english",
+        "happy, flourishing",
+        "happiest, most fortunate"
+      ],
+      [
+        "/631/issue",
+        "gloss",
+        "manual"
+      ],
+      [
+        "/718/firstLesson",
+        "13",
+        "2"
+      ],
+      [
+        "/721/english",
+        "piece of equipment",
+        "equipment, pieces of equipment"
+      ],
+      [
+        "/721/issue",
+        "gloss",
+        "manual"
+      ],
+      [
+        "/773/lemma",
+        "προσοχή",
+        "προσέχω"
+      ],
+      [
+        "/773/old",
+        "ἡ προσοχή",
+        "προσέχω"
+      ],
+      [
+        "/773/form",
+        "προσοχήν",
+        "προσέχομεν"
+      ],
+      [
+        "/773/english",
+        "attention",
+        "we pay attention"
+      ],
+      [
+        "/773/gloss",
+        "attention",
+        "we pay attention"
+      ],
+      [
+        "/842/issue",
+        "exact",
+        "gloss"
+      ],
+      [
+        "/856/firstLesson",
+        "13",
+        "2"
+      ],
+      [
+        "/909/english",
+        "they adorn",
+        "they will adorn"
+      ],
+      [
+        "/909/issue",
+        "stem",
+        "manual"
+      ],
+      [
+        "/932/english",
+        "clear",
+        "clearer"
+      ],
+      [
+        "/932/issue",
+        "gloss",
+        "manual"
+      ],
+      [
+        "/944/issue",
+        "exact",
+        "stem"
+      ],
+      [
+        "/946/issue",
+        "exact",
+        "gloss"
+      ],
+      [
+        "/974",
+        "{'lesson': 44, 'lemma': 'κοινῇ', 'old': 'κοινῇ', 'form': 'κοινὴ', 'english': 'in common', 'issue': 'exact', 'gloss': ''}",
+        "{'lesson': 44, 'lemma': 'κοινῇ', 'old': 'κοινῇ', 'issue': 'absent'}"
+      ],
+      [
+        "/1031/english",
+        "dishonor",
+        "we dishonor"
+      ],
+      [
+        "/1031/gloss",
+        "dishonor",
+        "we dishonor"
+      ],
+      [
+        "/1060",
+        "{'lesson': 48, 'lemma': 'κοινῇ', 'old': 'κοινῇ', 'issue': 'repeat', 'firstLesson': 44}",
+        "{'lesson': 48, 'lemma': 'κοινῇ', 'old': 'κοινῇ', 'form': 'κοινῇ', 'english': 'together, in common', 'issue': 'exact', 'gloss': ''}"
+      ]
+    ]
+  }
+]

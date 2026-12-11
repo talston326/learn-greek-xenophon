@@ -1,0 +1,1318 @@
+[
+  {
+    "id": "A01",
+    "title": "Use the course Attic φυλάττω family",
+    "scope": "Lessons 2, 3, 7",
+    "classification": "Dialect / instructional standard",
+    "location": "lesson-data.js → lesson-2/3.reading and grammar; content/grammar-translations.json → lesson-7-grammar-english-greek-8",
+    "current": "ἡ μήτηρ τὸν οἶκον φυλάσσει. / φυλάσσειν / φυλάσσουσιν / lemma φυλάσσω",
+    "proposed": "ἡ μήτηρ τὸν οἶκον φυλάττει. / φυλάττειν / φυλάττουσιν / lemma φυλάττω",
+    "explanation": "Normalize this specific lexical family in composed instructional prose, vocabulary and models. This does not authorize replacing every σσ in the course. Historical headwords may remain as searchable aliases.",
+    "evidence": [
+      "dialect"
+    ],
+    "patterns": [
+      "φυλάσσ"
+    ],
+    "priority": "P1",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "L2/L3 source readings and teaching tables → lesson-data.js, reconciled vocabulary/flashcards, required translations, overrides, relational reading/gloss/vocabulary rows. Search every form and feedback occurrence; retain intentional wrong choices with explicit explanations.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Normalize the specific φυλάττω family in composed prose/models and active lexical data. No blanket σσ replacement or quotation normalization.",
+    "changed_locations": [
+      "content/grammar-translations.json",
+      "content/vocabulary/reconciled.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/verify-lesson-2.mjs",
+      "scripts/verify-lesson-3.mjs",
+      "vocabulary-data.js"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 1,
+    "additional_evidence": [
+      "https://www.ccel.org/s/smyth/grammar/html/smyth_1d_uni.htm"
+    ],
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+  },
+  {
+    "id": "A02",
+    "title": "Prefer Classical Δημήτηρ in the composed procession",
+    "scope": "Lesson 7",
+    "classification": "Period / lexical form",
+    "location": "lesson-7.reading.paragraphs[5].greek (locate by text)",
+    "current": "ἡ Δήμητρα τὴν Κόρην ζητεῖ.",
+    "proposed": "ἡ Δημήτηρ τὴν Κόρην ζητεῖ.",
+    "explanation": "The standard Classical nominative is Δημήτηρ. LSJ also records Δημήτρα in later material; this is a course-period normalization, not a claim that the latter is unattested Greek. Preserve the name Κόρη.",
+    "evidence": [
+      "demeter"
+    ],
+    "patterns": [
+      "Δήμητρα"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "build-lesson-7.mjs, content/lessons/lesson-7.json, lesson-data.js, current override/readings, relevant gloss and model copies.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Use nominative Δημήτηρ in the composed lesson. Authentic accusative Δήμητρα remains legitimate.",
+    "changed_locations": [
+      "content/lessons/lesson-7.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/build-lesson-7.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [
+      "https://cld.bbaw.de/lemma/grc/Δημήτηρ"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A03",
+    "title": "Do not teach ἐγενήθην as an ordinary core principal part",
+    "scope": "Principal-parts reference",
+    "classification": "Dialect / register",
+    "location": "principal-parts-data.js → γίγνομαι.principalParts.aoristPassive",
+    "current": "γίγνομαι … ἐγενήθην",
+    "proposed": "γίγνομαι … [no ordinary core sixth part]; note: ἐγενήθην is dialectal / late comic Attic",
+    "explanation": "Smyth labels this aorist passive Doric, Ionic, and late Attic comedy. A form occurring in Attic comedy is not automatically suitable for elementary Xenophontic prose. Keep ἐγενόμην and legitimate γεγένημαι.",
+    "evidence": [
+      "gamma"
+    ],
+    "patterns": [
+      "ἐγενήθην"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Reference data, practice pools and any six-part completeness assumptions; display an em dash with a period note, not an invented replacement.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Remove ἐγενήθην from the core Classical paradigm; explain the period limitation. Preserve ἐγενόμην and γεγένημαι.",
+    "changed_locations": [],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [
+      "https://grammars.alpheios.net/smyth/xhtml/ppg.html"
+    ],
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+  },
+  {
+    "id": "A04",
+    "title": "Remove later βλέπω principal parts from the unmarked core",
+    "scope": "Principal-parts reference",
+    "classification": "Period / register",
+    "location": "principal-parts-data.js → βλέπω.principalParts",
+    "current": "βέβλεφα / βέβλεμμαι / ἐβλέφθην",
+    "proposed": "Omit these from the ordinary Classical prose drill, or label their later attestations explicitly.",
+    "explanation": "LSJ dates the perfect and passive evidence predominantly to later writers; the aorist passive evidence is compound / later. Keep the Classical present, future βλέψομαι and aorist ἔβλεψα. Do not force every verb into six routinely used principal parts.",
+    "evidence": [
+      "blepo"
+    ],
+    "patterns": [
+      "βέβλεφα",
+      "βέβλεμμαι",
+      "ἐβλέφθην"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "principal-parts-data.js and dynamically generated reference/practice displays; no global ban on the root βλέπ-.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Leave the restricted Classical βλέπω perfect/passive slots empty, with a period note. Preserve attested Classical βλέψομαι and ἔβλεψα.",
+    "changed_locations": [],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [
+      "https://cld.bbaw.de/lemma/grc/βλέπω"
+    ],
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+  },
+  {
+    "id": "A05",
+    "title": "Use the ordinary answering aorist in the model",
+    "scope": "Required translation, Lesson 33",
+    "classification": "Period / preferred Attic usage",
+    "location": "content/grammar-translations.json → lesson-33-grammar-english-greek-6",
+    "current": "οἱ φίλοι ἀπεκρίθησαν.",
+    "proposed": "οἱ φίλοι ἀπεκρίναντο.",
+    "explanation": "For “the friends answered,” the middle aorist agrees with the lesson’s own teaching. LSJ records limited / disputed early exceptions and a Xenophon manuscript variant. Preserve such a variant in an exact quotation, and preserve true passive “were separated” elsewhere.",
+    "evidence": [
+      "apok"
+    ],
+    "patterns": [
+      "ἀπεκρίθησαν"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Private model bank, source-generator example if present, grading revision and accepted-model cache.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Use ἀπεκρίναντο for the composed answering sentence; retain documented ancient variants and actual passive separation senses.",
+    "changed_locations": [
+      "content/grammar-translations.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [
+      "https://cld.bbaw.de/lemma/grc/ἀποκρίνω"
+    ],
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+  },
+  {
+    "id": "A06",
+    "title": "Express attention with a Classical prose construction",
+    "scope": "Lesson 34",
+    "classification": "Period / lexical register",
+    "location": "scripts/module3/readings.mjs → Lesson 34 final paragraph and vocabulary",
+    "current": "οὐ ποτὸν μόνον, ἀλλὰ καὶ λόγον καὶ προσοχήν.",
+    "proposed": "οὐ ποτὸν μόνον, ἀλλὰ καὶ λόγον. καὶ ἀλλήλοις τὸν νοῦν προσέχομεν.",
+    "explanation": "LSJ’s attention noun προσοχή is supported by Hellenistic and later evidence. Prefer the established Classical verbal idiom for this course composition. The source evidence supports a conservative editorial choice, not proof from silence that the noun could never have existed earlier.",
+    "evidence": [
+      "attention"
+    ],
+    "patterns": [
+      "προσοχ"
+    ],
+    "priority": "P2",
+    "confidence": "High for conservative course choice",
+    "status": "Confirmed",
+    "synchronization": "Module 3 reading/vocabulary generator, lesson 34 JSON/root fallback, override/reading, glosses and flashcards; replace the noun vocabulary item with the phrase as supported reading, retaining stable identifiers where feasible.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Conservative period choice under the authoring standard: recast the later προσοχή wording as τὸν νοῦν προσέχομεν, gloss and vocabulary synchronized. This is not a claim that the original was morphologically impossible Greek.",
+    "changed_locations": [
+      "content/lessons/lesson-34.json",
+      "content/vocabulary/reconciled.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/module3/readings.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [
+      "https://cld.bbaw.de/lemma/grc/προσοχή"
+    ],
+    "necessity": "Correction required by the chosen Classical Attic production/teaching standard; not a universal ban on authentic non-Attic, later, or variant Greek."
+  },
+  {
+    "id": "A07",
+    "title": "Correct τίθημι perfect middle/passive",
+    "scope": "Principal-parts reference",
+    "classification": "Morphology",
+    "location": "principal-parts-data.js:118,124 → τίθημι.notes / perfectMiddlePassive.form",
+    "current": "κέκειμαι",
+    "proposed": "τέθειμαι; note that κεῖμαι commonly serves as the perfect passive in meaning.",
+    "explanation": "κέκειμαι is not the principal part given by Smyth for τίθημι. Distinguish the morphology of κεῖμαι (present) from its function as a state resulting from putting.",
+    "evidence": [
+      "tithemi"
+    ],
+    "patterns": [
+      "κέκειμαι"
+    ],
+    "priority": "P1",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Both the principal-part cell and prose note, plus generated practice using that cell; check that κεῖμαι is not relabeled morphologically perfect.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct the false τίθημι principal part to τέθειμαι; explain the frequent state function of the morphologically present κεῖμαι.",
+    "changed_locations": [
+      "principal-parts-data.js"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 1,
+    "additional_evidence": [
+      "https://grammars.alpheios.net/smyth/xhtml/ppt.html"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A08",
+    "title": "Correct the gender citation for Delphi",
+    "scope": "Lesson 11 vocabulary",
+    "classification": "Morphology / dictionary citation",
+    "location": "scripts/build-lesson-11.mjs → vocabulary; reconciled vocabulary lesson 11",
+    "current": "Δελφοί, Δελφῶν, αἱ",
+    "proposed": "Δελφοί, Δελφῶν, οἱ",
+    "explanation": "The place name is masculine plural. Xenophon’s εἰς Δελφούς (Anabasis 3.1.5–6) supplies the masculine accusative. Preserve the correct dative Δελφοῖς and the name’s spelling.",
+    "evidence": [
+      "anab"
+    ],
+    "patterns": [
+      "Δελφῶν, αἱ",
+      "αἱ Δελφοί"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Source vocabulary, root/generated lists, flashcards and relational dictionary_form; preserve record IDs.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct Delphi gender/article and dictionary citation to οἱ Δελφοί.",
+    "changed_locations": [
+      "content/lessons/lesson-11.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/build-lesson-11.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A09",
+    "title": "Do not turn κοινή into the adverb κοινῇ",
+    "scope": "Lesson 44 vocabulary / reconciliation",
+    "classification": "Morphology / Unicode / lexical alignment",
+    "location": "content/vocabulary/reconciled.json → 44.Adverbs; scripts/reconcile-vocabulary.mjs → normalize / reading-form selection",
+    "current": "greek: κοινὴ; lemma/dictionaryForm: κοινῇ; English: in common",
+    "proposed": "Remove/defer the unattested adverb entry from this lesson’s required list; if teaching the reading form, label κοινὴ as the feminine adjective κοινός, “common.”",
+    "explanation": "The reading has ἡ κοινὴ πολιτεία, not an adverb. Removing all combining marks also removes iota subscript and collapses κοινή / κοινῇ. The passage form is correct and must stay. Decide whether the already-known adjective needs any new required entry.",
+    "evidence": [
+      "accents"
+    ],
+    "patterns": [
+      "κοινὴ",
+      "κοινῇ"
+    ],
+    "priority": "P1",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "reading-form-overrides.json plus reconciler identity rules → reconciled.json/.mjs, vocabulary-data.js; update any flashcard/DB copies without altering the correct reading. Add a focused iota-subscript identity check.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Separate κοινή from κοινῇ in reading matching; preserve iota-subscript identity. Required κοινῇ moves to Lesson 48, where it actually occurs. Valid raw supplemental Lesson 44 adverb practice is retained.",
+    "changed_locations": [
+      "content/vocabulary/reading-form-overrides.json",
+      "content/vocabulary/reconciled.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/reconcile-vocabulary.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 1,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A10",
+    "title": "Restore person, case and comparison in contextual vocabulary glosses",
+    "scope": "Lessons 1, 12, 13, 15, 27, 32, 41, 42",
+    "classification": "Vocabulary / contextual morphology",
+    "location": "content/vocabulary/reconciled.json → lesson and Greek entry; exact keys in occurrence ledger",
+    "current": "ποιεῖς: does, makes; κρίνας: decide, judge; ἐμαυτὸν: of myself; παρασκευαζόμενοι: prepare for oneself; ἡσυχώτερον: quiet; εὐδαιμονέστατός: happy, flourishing; σκεύη: piece of equipment; κοσμήσουσιν: they adorn; σαφέστερον: clear",
+    "proposed": "ποιεῖς: you do/make; κρίνας: having decided/judged; ἐμαυτὸν: myself; παρασκευαζόμενοι: preparing themselves/their equipment; ἡσυχώτερον: more quietly; εὐδαιμονέστατός: happiest/most fortunate; σκεύη: equipment/pieces of equipment; κοσμήσουσιν: they will adorn; σαφέστερον: clearer (with λόγον).",
+    "explanation": "Dictionary meanings may remain broad under the lemma, but the displayed reading form needs a gloss matching person, case, participial form, comparison and future time. These are not dialect faults. Verify the exact reading context again when applying the proposed gloss.",
+    "evidence": [
+      "quiet"
+    ],
+    "patterns": [
+      "ποιεῖς",
+      "κρίνας",
+      "ἐμαυτόν",
+      "παρασκευαζόμενοι",
+      "ἡσυχώτερον",
+      "εὐδαιμονέστατός",
+      "σκεύη",
+      "κοσμήσουσιν",
+      "σαφέστερον",
+      "ἐμαυτὸν"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Edit the owning lexical/context overrides rather than only the generated output; regenerate all three vocabulary outputs, then align flashcards, reading glosses and database glossary fields. Retain correct dictionary citation forms.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct all nine contextual form translations. Broad dictionary lemma meanings remain separate from inflected reading translations.",
+    "changed_locations": [
+      "content/vocabulary/reading-form-overrides.json",
+      "content/vocabulary/reconciled.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "vocabulary-data.js"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A11",
+    "title": "Classify ἐκεῖ as an adverb",
+    "scope": "Lesson 3 vocabulary",
+    "classification": "Part of speech",
+    "location": "content/vocabulary/reconciled.json → 3.Verbs.items[greek=ἐκεῖ]",
+    "current": "Category: Verbs; ἐκεῖ = there",
+    "proposed": "Category: Adverbs; ἐκεῖ = there",
+    "explanation": "A suffix heuristic has grouped the adverb as a verb. Do not infer part of speech from a final -ει sequence without a lexical override.",
+    "evidence": [],
+    "patterns": [
+      "ἐκεῖ"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Add the lexical part-of-speech override in the reconciler; regenerate vocabulary outputs. Check other indeclinables by lemma, not a blanket ending rule.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Classify ἐκεῖ/ἔξω as adverbs.",
+    "changed_locations": [
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/reconcile-vocabulary.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A12",
+    "title": "Use the ordinary personal complement of κελεύω",
+    "scope": "Lesson 2 reading",
+    "classification": "Syntax / case government",
+    "location": "lesson-2.reading.paragraphs[2].greek",
+    "current": "ἡ μήτηρ τοῖς δούλοις κελεύει.",
+    "proposed": "ἡ μήτηρ τοὺς δούλους κελεύει.",
+    "explanation": "For this elementary “the mother gives orders to the slaves,” use the normal Attic accusative of the person commanded. The bare command can remain elliptical at this lesson level. Datives found in Homer or special later constructions do not justify teaching this as the default Attic pattern.",
+    "evidence": [
+      "keleuo"
+    ],
+    "patterns": [
+      "τοῖς δούλοις κελεύει"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Lesson 2 reading source, all model/gloss copies, override and relational reading. Do not change datives after different verbs such as λέγω or παρακελεύομαι.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Use accusative τοὺς δούλους with κελεύει and correct the case gloss.",
+    "changed_locations": [
+      "content/grammar-translations.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/verify-lesson-2.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [
+      "https://services.perseids.org/sg/body.1_div1.4_div2.21.html"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A13",
+    "title": "Teach personal listening with the appropriate genitive",
+    "scope": "Lessons 3, 6, 7, 10, 14 and related models",
+    "classification": "Syntax / case government",
+    "location": "lesson-data.js → reading / grammar examples; content/grammar-translations.json",
+    "current": "τὸν πατέρα ἀκούει; τὸν Σωκράτη ἀκούουσιν; τὴν Μυρρίνην ἀκούουσιν; τὸν ῥήτορα ἀκούουσιν; σὺ με ἀκούεις; ὑμεῖς ἡμᾶς ἀκούετε",
+    "proposed": "τοῦ πατρὸς ἀκούει; τοῦ Σωκράτους ἀκούουσιν; τῆς Μυρρίνης ἀκούουσιν; τοῦ ῥήτορος ἀκούουσιν; σὺ ἐμοῦ ἀκούεις; ὑμεῖς ἡμῶν ἀκούετε",
+    "explanation": "Smyth §1361 distinguishes the person/sound-source (genitive) from words or information heard (normally accusative). These examples intend listening directly to the speaker. Audit by meaning: accusative-plus-participle reports and “hear about someone” can be legitimate. The ledger therefore marks all ἀκού- matches for contextual triage, not automatic replacement.",
+    "evidence": [
+      "cases"
+    ],
+    "patterns": [
+      "ἀκού"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Early-lesson generators, readings, grammar tables/examples/checks, model banks, feedback and DB copies. Use genitive forms with correct accents; changing με to enclitic μου requires attention to the preceding word’s accent, so the proposed emphatic ἐμοῦ avoids silently creating a new accent error.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Use genitive for listening to the person in these composed examples. Preserve legitimate accusative constructions and reporting/hearsay distinctions.",
+    "changed_locations": [
+      "content/grammar-translations.json",
+      "content/lessons/lesson-10.json",
+      "content/lessons/lesson-14.json",
+      "content/lessons/lesson-6.json",
+      "content/lessons/lesson-7.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/build-lesson-10.mjs",
+      "scripts/build-lesson-7.mjs",
+      "scripts/build-module2-13-16.mjs",
+      "scripts/verify-lesson-3.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [
+      "https://services.perseids.org/sg/body.1_div1.4_div2.22.html",
+      "https://cld.bbaw.de/lemma/grc/ἀκούω"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A14",
+    "title": "Give δεῖ its accusative infinitive subject",
+    "scope": "Lesson 43 reading",
+    "classification": "Syntax",
+    "location": "lesson-43.reading final teaching paragraph",
+    "current": "ἡ γὰρ ὀρθὴ γραμματικὴ δεῖ καὶ τοὺς ποιοῦντας σαφεῖς ποιεῖν.",
+    "proposed": "τὴν γὰρ ὀρθὴν γραμματικὴν δεῖ καὶ τοὺς ποιοῦντας σαφεῖς ποιεῖν.",
+    "explanation": "The composed sentence uses impersonal δεῖ; its expressed infinitive subject needs the accusative, not nominative. No extra syntactic construction is introduced by this repair.",
+    "evidence": [
+      "inf"
+    ],
+    "patterns": [
+      "ἡ γὰρ ὀρθὴ γραμματικὴ δεῖ"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "scripts/module4/readings.mjs, lesson 43 structured/root content and production override/reading; synchronize any full-reading translation exemplar.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct the accusative subject of the infinitive with impersonal δεῖ. Preserve later published additions to the paragraph.",
+    "changed_locations": [
+      "content/lessons/lesson-43.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/module4/readings.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [
+      "https://services.perseids.org/sg/body.1_div1.4_div2.21.html"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A15",
+    "title": "Use an ordinary genitive complement of δεῖται",
+    "scope": "Lesson 46 reading",
+    "classification": "Syntax / government",
+    "location": "lesson-46.reading final paragraph",
+    "current": "τὸ δεύτερον πλείω ἀπόδειξιν δεῖται.",
+    "proposed": "τὸ δεύτερον πλείονος ἀποδείξεως δεῖται.",
+    "explanation": "Smyth §1398 permits the accusative especially with neuter pronouns/adjectives; the full noun phrase here should use the straightforward genitive complement. πλείω itself is a legitimate contracted comparative form; the problem is this complement construction.",
+    "evidence": [
+      "cases"
+    ],
+    "patterns": [
+      "πλείω ἀπόδειξιν δεῖται"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "scripts/module4/readings.mjs, lesson 46 JSON/root, override and relational reading; update full-reading model and gloss for the changed phrase.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct the genitive complement of δεῖται to πλείονος ἀποδείξεως.",
+    "changed_locations": [
+      "content/lessons/lesson-46.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/module4/readings.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [
+      "https://services.perseids.org/sg/body.1_div1.4_div2.18.html"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A16",
+    "title": "Ask who benefits from the proposals",
+    "scope": "Lesson 41 reading",
+    "classification": "Syntax / intended meaning",
+    "location": "lesson-41.reading.paragraphs[4].greek",
+    "current": "ὁ δὲ ἀναγνώστης ζητεῖ τίς τῶν προτάσεων ὠφελεῖται.",
+    "proposed": "ὁ δὲ ἀναγνώστης ζητεῖ τίνα αἱ προτάσεις ὠφελοῦσιν.",
+    "explanation": "The current partitive phrase asks which of the proposals benefits (and its masculine τίς conflicts with feminine προτάσεων). The next sentence lists the farmer, city and ruler as beneficiaries. The active question “whom do the proposals benefit?” expresses that intention with familiar grammar.",
+    "evidence": [
+      "cases"
+    ],
+    "patterns": [
+      "τίς τῶν προτάσεων ὠφελεῖται"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Module 4 reading source → all active reading copies, full-reading reference and gloss for προτάσεις / ὠφελοῦσιν.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct τίνα αἱ προτάσεις ὠφελοῦσιν and its gloss; no impossible passive relation retained.",
+    "changed_locations": [
+      "content/lessons/lesson-41.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/module4/readings.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 2,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A17",
+    "title": "Correct the nominative accent of Proxenus",
+    "scope": "Lesson 10",
+    "classification": "Orthography / proper name",
+    "location": "scripts/build-lesson-10.mjs; lesson-10 reading / vocabulary",
+    "current": "Προξένος",
+    "proposed": "Πρόξενος",
+    "explanation": "The nominative is Πρόξενος; keep genitive Προξένου. This is an accent correction to a proper name, not dialect normalization.",
+    "evidence": [
+      "anab"
+    ],
+    "patterns": [
+      "Προξένος"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Reading source, inflected display / lemma / dictionary citation, flashcards, model answers and DB copies; do not replace valid Προξένου.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct nominative Πρόξενος, preserving genitive Προξένου.",
+    "changed_locations": [
+      "content/lessons/lesson-10.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/build-lesson-10.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A18",
+    "title": "Correct the explanation of λύουσι accent",
+    "scope": "Lesson 9 grammar",
+    "classification": "Pedagogy / accentuation",
+    "location": "lesson-9.grammar.sections[2].body[0] (text locator)",
+    "current": "λύουσι: accent on the next-to-last syllable",
+    "proposed": "λύομεν and λύουσι both have an acute on the antepenult. The final ι in -ουσι(ν) is short; the long ου in the penult does not prevent recessive accent on the antepenult.",
+    "explanation": "The form λύουσι is already correct. The explanation confuses the penult’s vowel quantity with the ultima rule and teaches a false accent procedure.",
+    "evidence": [
+      "accents"
+    ],
+    "patterns": [
+      "next-to-last",
+      "λύουσι"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Lesson 9 grammar generator, summary/check/feedback copies and current grammar content block as well as override.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Explain that both λύομεν and λύουσι are accented on the antepenult; final ι is short.",
+    "changed_locations": [
+      "content/lessons/lesson-9.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/build-lesson-9.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [
+      "https://ccel.org/s/smyth/grammar/html/smyth_1f_uni.htm"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A19",
+    "title": "Correct the perfect accent in Lesson 45",
+    "scope": "Lesson 45 grammar",
+    "classification": "Orthography",
+    "location": "scripts/module4/grammar.mjs:295; lesson-45.grammar.sections[1].body[1]",
+    "current": "πεπείσμαι",
+    "proposed": "πέπεισμαι",
+    "explanation": "The finite perfect middle/passive has recessive accent. Other tables in the course already give the correct form.",
+    "evidence": [
+      "accents"
+    ],
+    "patterns": [
+      "πεπείσμαι"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Owning grammar source, generated explanations/summary/feedback and published grammar block. Preserve already-correct πέπεισμαι.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct πέπεισμαι and its copies; preserve valid σ before consonants in other stems.",
+    "changed_locations": [
+      "content/lessons/lesson-45.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/module4/grammar.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A20",
+    "title": "Correct the singular second-aorist imperative accent",
+    "scope": "Required translation, Lesson 22",
+    "classification": "Orthography",
+    "location": "content/grammar-translations.json → lesson-22-grammar-english-greek-6",
+    "current": "ἴδε τὸν στρατηγόν.",
+    "proposed": "ἰδὲ τὸν στρατηγόν.",
+    "explanation": "The exceptional second-aorist singular imperative is ἰδέ; its final acute becomes grave before the next accented word. Plural ἴδετε is correctly recessive and must not be changed.",
+    "evidence": [
+      "imperative",
+      "accents"
+    ],
+    "patterns": [
+      "ἴδε τὸν στρατηγόν"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Private translation model and source example if any, rubric/cache revision. Add separate singular/plural exception checks.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct singular connected imperative ἰδὲ; preserve plural ἴδετε.",
+    "changed_locations": [
+      "content/grammar-translations.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [
+      "https://dcc.dickinson.edu/grammar/age/2nd-person-singular-active-%CE%B5"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A21",
+    "title": "Use grave on the article in connected reference labels",
+    "scope": "Shared forms reference",
+    "classification": "Orthography",
+    "location": "forms-data.js → gift/body page titles / headwords",
+    "current": "τό δῶρον; τό σῶμα",
+    "proposed": "τὸ δῶρον; τὸ σῶμα",
+    "explanation": "An isolated paradigm article τό is correct; the article immediately preceding a noun in a connected phrase takes the grave. Do not change every standalone τό cell.",
+    "evidence": [
+      "accents"
+    ],
+    "patterns": [
+      "τό δῶρον",
+      "τό σῶμα"
+    ],
+    "priority": "P3",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Reference labels / headings only, plus any generated matching titles; retain isolated article paradigm forms.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Use grave τὸ before an ordinary following word. Isolated citation τό remains acute.",
+    "changed_locations": [
+      "forms-data.js",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/build-lesson-1-exercises.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [
+      "https://ccel.org/s/smyth/grammar/html/smyth_1f_uni.htm"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A22",
+    "title": "Restore the quotation’s governing clause or label an adaptation",
+    "scope": "Home-page quotation",
+    "classification": "Quotation / syntax / attribution",
+    "location": "index.html:333 alt text; assets/quote-banner.png bitmap",
+    "current": "ὁ μὴ εἰδὼς τὴν αὑτοῦ δύναμιν ἀγνοεῖν ἑαυτόν.",
+    "proposed": "Adapted from Memorabilia 4.2.25: ὁ μὴ εἰδὼς τὴν αὑτοῦ δύναμιν ἀγνοεῖ ἑαυτόν. Alternatively quote the full source sentence retaining δοκεῖ and ἀγνοεῖν.",
+    "explanation": "The ancient infinitive depends on the omitted δοκεῖ in οὕτως ἔμοιγε δοκεῖ, ἔφη, … . The cropped phrase is printed and translated as a complete assertion. Preserve the authentic source; make the finite version explicitly an adaptation. αὑτοῦ is authentic and needs no replacement.",
+    "evidence": [
+      "mem"
+    ],
+    "patterns": [
+      "ἀγνοεῖν ἑαυτόν"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Visible bitmap and accessible alt text must agree. A later image edit is necessary; this review does not change either. Recheck attribution and English wording together.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Replace the malformed displayed bitmap quotation with accessible HTML containing the full governing clause of Memorabilia 4.2.25. Old image files remain historical assets; B13 removes their mockup reuse.",
+    "changed_locations": [
+      "course-introduction.html (B13)",
+      "index.html",
+      "styles.css"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 4,
+    "additional_evidence": [
+      "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0032/tlg002/tlg0032.tlg002.perseus-grc2.xml"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A23",
+    "title": "Remove ambiguity in the παιδεία diphthong question",
+    "scope": "Introduction",
+    "classification": "Assessment / answer key",
+    "location": "script.js → id diph-paideia",
+    "current": "Which diphthong appears in παιδεία? Choices αι / ει / οι / ου; only αι accepted.",
+    "proposed": "Which diphthong begins παιδεία? Keep αι as the correct answer.",
+    "explanation": "Both αι and ει occur in the written word and the course includes ει among its diphthongs. The narrower prompt makes the keyed answer unique without changing the lesson’s pronunciation convention.",
+    "evidence": [],
+    "patterns": [
+      "diph-paideia"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Prompt and explanation together, in root script and build copy. Verify every distractor against the revised wording.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Ask which diphthong begins παιδεία, making αι uniquely correct while acknowledging later ει.",
+    "changed_locations": [
+      "script.js"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A24",
+    "title": "Do not imply unrelated word-study items share a root",
+    "scope": "Module IV word study",
+    "classification": "Lexical pedagogy / etymology",
+    "location": "scripts/build-module-4-content.mjs:30 → shared wordStudy body",
+    "current": "A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "proposed": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root.",
+    "explanation": "The template is applied to semantic sets such as κατηγορία / ἀπολογία / μαρτυρία (39), κοινός / ἴδιος / συμφέρον (41), γράφω / κατάλογος / ἐξαλείφω (43), and others, whose roots are not shared. Retain specific root-family explanations where they are actually warranted, e.g. a genuine γράφω family.",
+    "evidence": [],
+    "patterns": [
+      "A shared root connects"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Correct the template and resulting word-study blocks / feedback in lessons 37–48. Affected mixed sets include 39–41, 43–46 and 48; do not declare every set etymologically related.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Remove the false generic shared-root claim. Distinguish conceptual comparison from etymology.",
+    "changed_locations": [
+      "content/lessons/lesson-37.json",
+      "content/lessons/lesson-38.json",
+      "content/lessons/lesson-39.json",
+      "content/lessons/lesson-40.json",
+      "content/lessons/lesson-41.json",
+      "content/lessons/lesson-42.json",
+      "content/lessons/lesson-43.json",
+      "content/lessons/lesson-44.json",
+      "content/lessons/lesson-45.json",
+      "content/lessons/lesson-46.json",
+      "content/lessons/lesson-47.json",
+      "content/lessons/lesson-48.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/build-module-4-content.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A25",
+    "title": "Present imported perfect morphology in Classical terminology",
+    "scope": "Apology reader §§2–34",
+    "classification": "Parsing / pedagogical mapping",
+    "location": "apology-reader-data.js → words[*][3], 33 perfective-present labels",
+    "current": "verb · present, perfective … e.g. εἴρηκα, τετυχηκέναι, τεθνάναι, μεμνῆσθαι",
+    "proposed": "perfect active indicative 1 singular (εἴρηκα); perfect active infinitive (τετυχηκέναι, τεθνάναι); perfect middle infinitive (μεμνῆσθαι). Explain present-state meaning separately.",
+    "explanation": "The imported “present, perfective” is a treebank feature mapping, not a useful classroom tense label. Do not confuse perfect forms with a present indicative or aorist infinitive. The source Greek remains unchanged.",
+    "evidence": [
+      "apology"
+    ],
+    "patterns": [
+      "present, perfective"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "The parser-to-display mapping and reader notes, not the ancient surface text; preserve original source features separately for provenance. Audit all 33 labels, not just the four examples.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct all 33 imported perfect labels and normalize remaining aorist/imperfect feature displays without imposing past time on infinitives/subjunctives/imperatives.",
+    "changed_locations": [
+      "apology-reader-data.js",
+      "apology-reader.html",
+      "apology-reader.js",
+      "content/apology/reader-sections.json",
+      "scripts/build-apology-reader-data.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 4,
+    "additional_evidence": [
+      "https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.20.html"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A26",
+    "title": "Parse γειναμένοις under γείνομαι",
+    "scope": "Apology §20",
+    "classification": "Lemma / contextual meaning",
+    "location": "apology-reader-data.js → section 20, word 18 (one-based)",
+    "current": "γειναμένοις → γίγνομαι, become / happen",
+    "proposed": "γειναμένοις → γείνομαι, “those who begot you,” i.e. your parents; aorist middle participle dative masculine plural",
+    "explanation": "Smyth distinguishes γείνομαι and specifically notes this parent participle in Xenophon. The spelling is not a faulty γιγνομαι form to normalize.",
+    "evidence": [
+      "gamma",
+      "apology"
+    ],
+    "patterns": [
+      "γειναμένοις"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Word record lemma, gloss, morphology and related-word links if lemma-based. Preserve γειναμένοις in the text.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct γειναμένοις to lemma γείνομαι; contextual sense their parents (the young people’s), not the listeners’ parents.",
+    "changed_locations": [
+      "apology-reader-data.js",
+      "apology-reader.html",
+      "apology-reader.js",
+      "content/apology/reader-sections.json"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 4,
+    "additional_evidence": [
+      "https://grammars.alpheios.net/smyth/xhtml/ppg.html"
+    ],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A27",
+    "title": "Correct the person/number of ἡμῶν",
+    "scope": "Apology §29",
+    "classification": "Gloss / morphology",
+    "location": "apology-reader-data.js → section 29, word 50",
+    "current": "ὁπότερος ἡμῶν; ἡμῶν glossed my / of me",
+    "proposed": "ἡμῶν = of us / of the two of us",
+    "explanation": "The form is genitive first-person plural, and the comparison is between two people. This is a factual gloss error, not a textual variant.",
+    "evidence": [
+      "apology"
+    ],
+    "patterns": [
+      "ἡμῶν"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Contextual gloss only; leave legitimate “of us” entries and the ancient text intact.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Correct ἡμῶν to of us/the two of us in §29.",
+    "changed_locations": [
+      "apology-reader-data.js",
+      "apology-reader.html",
+      "apology-reader.js",
+      "content/apology/reader-sections.json"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 4,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A28",
+    "title": "Replace generic reader glosses with the contextual sense",
+    "scope": "Apology §§18, 20, 32, 33",
+    "classification": "Lexical / voice / comparison",
+    "location": "apology-reader-data.js → section 18 word 32; section 20 words 14–15, 36, 39, 55–56, 83, 97; section 32 word 12; section 33 word 16",
+    "current": "ἀγορᾶς: assembly of the people; πείθεσθαι/πείθονται: persuade; μᾶλλον: very; ἡγῆσθε: to lead; συμφέρει: to bring together; κρεῖττον: strong, mighty",
+    "proposed": "ἀγορᾶς: marketplace; πείθεσθαι/πείθονται: obey / are persuaded (in context); μᾶλλον: more/rather (paired with ἤ, than); ἡγῆσθε: you consider/judge; συμφέρει: it is advantageous; κρεῖττον: better",
+    "explanation": "Context, voice and comparative morphology determine these senses. Generic lemma glosses obscure Socrates’ argument. Treat these as sampled annotation findings; the remaining word-by-word annotations still need review.",
+    "evidence": [
+      "apology"
+    ],
+    "patterns": [
+      "ἀγορᾶς",
+      "πείθεσθαι",
+      "πείθονται",
+      "μᾶλλον",
+      "ἡγῆσθε",
+      "συμφέρει",
+      "κρεῖττον"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Only the specified contextual records. Retain legitimate other senses in other contexts; do not globally replace a lemma’s gloss. Consider linking comparative κρεῖττον to κρείττων while retaining historical stem provenance.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Review all contextual Apology glosses, not only audit examples. Final continuation diff: 425 changed word records, mixing necessary corrections with optional clearer glosses; 5 section English translations changed. All ancient Greek surfaces preserved.",
+    "changed_locations": [
+      "apology-reader-data.js",
+      "apology-reader.html",
+      "apology-reader.js",
+      "content/apology/reader-sections.json"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 4,
+    "additional_evidence": [],
+    "necessity": "Necessary wrong-sense/morphology corrections plus optional contextual English clarifications; see final Apology diff."
+  },
+  {
+    "id": "A29",
+    "title": "Prevent an erroneous model from automatically passing grading",
+    "scope": "Translation grading",
+    "classification": "Assessment / acceptance policy",
+    "location": "netlify/functions/_shared/translation-rubric.mts → gradeTranslation; answer-key.mts → quickTranslation",
+    "current": "Exact normalized model match can pass even when evaluation.meaningCorrect is false. The current φυλάσσει model is one such accepted reference.",
+    "proposed": "Correct the private models first; record an explicit Classical Attic policy and a separate usage hint/model correction. Version the content and relevant grading cache.",
+    "explanation": "A local, non-network gradeTranslation probe confirmed passed:true with an exact model and meaningCorrect:false. A prompt alone cannot repair authoritative bad model data. The correctedGreek field is contractually limited to diacritics while preserving letters/order: do not use it to change σσ to ττ.",
+    "evidence": [],
+    "patterns": [
+      "const meaningCorrect =",
+      "TRANSLATION_INSTRUCTIONS",
+      "quickTranslation"
+    ],
+    "priority": "P1",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Private banks + base/list rubrics + exact-match policy tests + revision/cache identity. Keep valid alternative Attic answers acceptable; preserve student answers/attempts and existing accent-tolerance rules.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Add Classical Attic/alternative-answer instructions to shared grading rubric. Preserve scoring functions and activity revisions; hash private content plus instructions for cache validity, retain old checks and grades.",
+    "changed_locations": [
+      "db/migrations/0050_translation_content_cache_version.sql",
+      "netlify/functions/_shared/translation-content-version.mts",
+      "netlify/functions/_shared/translation-rubric.mts",
+      "netlify/functions/translation-check.mts"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 1,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "A30",
+    "title": "Make the vocabulary-practice distractor unambiguously wrong",
+    "scope": "Module I review / Lesson 11",
+    "classification": "Assessment / distractor",
+    "location": "content/module-1-review.json → module-1-practice-l11-7 and originating vocabulary question",
+    "current": "πορεύομαι: “come, go” marked false; “travel, go” marked true",
+    "proposed": "Replace false “come, go” with a clearly distinct option, e.g. “receive, accept.”",
+    "explanation": "The two options overlap on the valid meaning “go.” A student should not lose credit for selecting a correct component of the verb’s meaning. This is a distractor design issue; intentionally wrong inflections elsewhere remain legitimate when explained.",
+    "evidence": [],
+    "patterns": [
+      "module-1-practice-l11-7"
+    ],
+    "priority": "P2",
+    "confidence": "High",
+    "status": "Confirmed",
+    "synchronization": "Lesson 11 vocabulary-practice source and copied Module I review item, key/feedback, lesson 12 published activities; preserve question IDs and version the assessment.",
+    "correction_status": "Corrected and locally verified; prepared for release review; not deployed",
+    "decision": "Remove overlapping motion gloss distractors and synchronize source-generated affected copies, including cumulative review/exam reuse. Generator overlap filtering necessarily selects a few additional valid distractors; all are reviewed and keys/IDs stay fixed.",
+    "changed_locations": [
+      "content/lessons/lesson-11.json",
+      "content/lessons/lesson-12.json",
+      "content/module-1-review.json",
+      "lesson-data.js",
+      "release/database-row-plan.json (applicable synchronized rows)",
+      "scripts/build-lesson-11.mjs",
+      "scripts/build-module-1-review.mjs"
+    ],
+    "validation": [
+      "release/linguistic-regressions.json",
+      "release/regression-results.json",
+      "release/test-suite-results.json",
+      "release/browser/results.json"
+    ],
+    "batch": 3,
+    "additional_evidence": [],
+    "necessity": "Necessary accuracy correction"
+  },
+  {
+    "id": "U01",
+    "title": "Review the future infinitive after ἐθέλει",
+    "scope": "Lesson 40",
+    "classification": "Uncertain idiom",
+    "location": "lesson-40.reading.paragraphs[3].greek (text locator)",
+    "current": "οὐ γὰρ ἄλλο τι ποιήσειν ἐθέλει ἢ κατὰ τὸν νόμον.",
+    "proposed": "Optional ordinary course wording: οὐ γὰρ ἄλλο τι ποιεῖν ἐθέλει ἢ κατὰ τὸν νόμον. Or restore a reporting verb if indirect discourse is intended.",
+    "explanation": "Smyth §1998 makes present/aorist infinitives usual after will/desire but explicitly acknowledges future exceptions. The ancient reporting context must not be mistaken for the composed ἐθέλει sentence. Do not call this categorically impossible Attic.",
+    "evidence": [
+      "inf"
+    ],
+    "patterns": [
+      "ποιήσειν ἐθέλει"
+    ],
+    "priority": "Review",
+    "confidence": "Medium",
+    "status": "Unresolved",
+    "synchronization": "",
+    "correction_status": "Resolved: legitimate Attic construction retained; explanatory gloss synchronized and verified",
+    "decision": "Smyth §1869 explicitly includes ἐθέλω among verbs that can take a future infinitive when futurity is stressed. The ordinary present/aorist rule is not an absolute prohibition.",
+    "changed_locations": [
+      "content/lessons/lesson-40.json",
+      "lesson-data.js",
+      "release/database-row-plan.json",
+      "scripts/module4/readings.mjs"
+    ],
+    "validation": [
+      "release/browser/results.json",
+      "release/modules3-4-generator-check.json"
+    ],
+    "additional_evidence": [
+      "https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.20.html (§1869)"
+    ],
+    "batch": 5,
+    "necessity": "Research disposition; not a confirmed error"
+  },
+  {
+    "id": "U02",
+    "title": "Check the semantic period of “has significance”",
+    "scope": "Lesson 40",
+    "classification": "Uncertain lexical meaning",
+    "location": "lesson-40.reading → σημασίαν",
+    "current": "ἔχει σημασίαν",
+    "proposed": "τὸ χωρὶς ἕκαστον κρίνειν πολὺ διαφέρει.",
+    "explanation": "LSJ records Classical “indication” and later “signification”; that does not by itself settle this abstract importance idiom. Do not label the noun itself non-Classical.",
+    "evidence": [
+      "sem"
+    ],
+    "patterns": [
+      "σημασίαν"
+    ],
+    "priority": "Review",
+    "confidence": "Medium",
+    "status": "Resolved by conservative editorial replacement",
+    "synchronization": "",
+    "correction_status": "Replaced and locally verified in revised release; not deployed",
+    "decision": "Replace with Classical διαφέρει without the unestablished πρὸς complement; retain the articular infinitive.",
+    "changed_locations": [
+      "scripts/module4/readings.mjs",
+      "content/lessons/lesson-40,41,42,47,48.json (applicable occurrences)",
+      "lesson-data.js",
+      "release/attic-alternatives/database-row-plan.json"
+    ],
+    "validation": [
+      "release/attic-alternatives/linguistic-regressions.json",
+      "release/attic-alternatives/regression-results.json",
+      "release/attic-alternatives/browser/results.json"
+    ],
+    "batch": 5,
+    "necessity": "User-directed conservative Classical Attic editorial choice; absence of early evidence does not prove the old form universally erroneous.",
+    "additional_evidence": [
+      "https://scriptura.si/works/xenophon-economics/20/",
+      "https://cld.bbaw.de/lemma/grc/διαφέρω"
+    ]
+  },
+  {
+    "id": "U03",
+    "title": "Check reader terminology against the period standard",
+    "scope": "Late lessons, metatext",
+    "classification": "Uncertain lexical register",
+    "location": "Module III/IV reading sources and current readings",
+    "current": "ὁ ἀναγνώστης",
+    "proposed": "ὁ ἀναγιγνώσκων / τοῦ ἀναγιγνώσκοντος / τὸν ἀναγιγνώσκοντα",
+    "explanation": "The present source checks did not establish sufficiently precise fifth-/fourth-century prose evidence for this noun in this intended sense. Lack of a successful lookup is not evidence of invalidity.",
+    "evidence": [],
+    "patterns": [
+      "ἀναγνώστης"
+    ],
+    "priority": "Review",
+    "confidence": "Open",
+    "status": "Resolved by conservative editorial replacement",
+    "synchronization": "",
+    "correction_status": "Replaced and locally verified in revised release; not deployed",
+    "decision": "Replace all ten reading occurrences with the articular present active participle, checking the governing case.",
+    "changed_locations": [
+      "scripts/module4/readings.mjs",
+      "content/lessons/lesson-40,41,42,47,48.json (applicable occurrences)",
+      "lesson-data.js",
+      "release/attic-alternatives/database-row-plan.json"
+    ],
+    "validation": [
+      "release/attic-alternatives/linguistic-regressions.json",
+      "release/attic-alternatives/regression-results.json",
+      "release/attic-alternatives/browser/results.json"
+    ],
+    "additional_evidence": [
+      "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg009.perseus-grc2:127/",
+      "https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.16.html"
+    ],
+    "batch": 5,
+    "necessity": "User-directed conservative Classical Attic editorial choice; absence of early evidence does not prove the old form universally erroneous."
+  },
+  {
+    "id": "R04",
+    "title": "Replace the unestablished take-counsel idiom",
+    "scope": "Lessons 21–22; related grammar example and private model",
+    "classification": "Conservative editorial idiom replacement",
+    "current": "βουλὴν ἔλαβον / νέαν βουλὴν λαβεῖν",
+    "proposed": "ἐβουλεύοντο / πάλιν βουλεύεσθαι; literal τὰ δῶρα ἔλαβον in the second-aorist exercise",
+    "status": "Resolved by conservative editorial replacement",
+    "necessity": "User-directed evidenced alternative; not a categorical disproof of the old idiom",
+    "correction_status": "Replaced and locally verified in revised release; not deployed",
+    "decision": "Use Xenophon’s imperfect middle with explicit support; preserve the aorist teaching objective through a literal gift-taking example. Synchronize word study, exercise feedback, private model, vocabulary and prepared relational rows.",
+    "changed_locations": [
+      "scripts/build-module2-21-24.mjs",
+      "content/lessons/lesson-21.json",
+      "content/lessons/lesson-22.json",
+      "content/grammar-translations.json",
+      "content/vocabulary/reading-form-overrides.json",
+      "content/vocabulary/reconciled.json",
+      "content/vocabulary/reconciled.mjs",
+      "scripts/vocabulary-reconciliation-audit.json",
+      "vocabulary-data.js",
+      "lesson-data.js",
+      "release/attic-alternatives/database-row-plan.json"
+    ],
+    "validation": [
+      "release/attic-alternatives/linguistic-regressions.json",
+      "release/attic-alternatives/regression-results.json",
+      "release/attic-alternatives/browser/results.json"
+    ],
+    "additional_evidence": [
+      "https://www.tha.de/~harsch/graeca/Chronologia/S_ante04/Xenophon/xen_ana2.html (2.3.21)",
+      "https://cld.bbaw.de/lemma/grc/βουλεύω"
+    ],
+    "batch": "follow-up alternatives"
+  }
+]

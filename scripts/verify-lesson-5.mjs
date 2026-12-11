@@ -1,3 +1,4 @@
+import {assertHistoricalMigration} from './assert-historical-migration.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
@@ -74,7 +75,7 @@ assert.match(migration,/INSERT INTO public\.lesson_content_versions/);
 assert.match(migration,/RAISE EXCEPTION 'Lesson 5 reading changed/);
 assert.doesNotMatch(migration,/(?:UPDATE|DELETE FROM) public\.(?:users|lesson_progress|student_progress|lesson_content_drafts)/);
 const practiceMigration=read('db/migrations/0021_lesson_5_practice_rounds_and_final_quiz.sql');
-assert.deepEqual(JSON.parse(practiceMigration.match(/\$json\$([\s\S]*?)\$json\$/)[1]),{contentRevision:'lesson-5-practice-rounds-v2',activities});
+assertHistoricalMigration('db/migrations/0021_lesson_5_practice_rounds_and_final_quiz.sql');
 assert.match(practiceMigration,/INSERT INTO public\.lesson_content_versions/);
 assert.doesNotMatch(practiceMigration,/(?:UPDATE|DELETE FROM) public\.(?:users|lesson_progress|student_progress|lesson_content_drafts)/);
 const agoraMigration=read('db/migrations/0023_lesson_5_agora_culture.sql');

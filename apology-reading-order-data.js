@@ -231,7 +231,7 @@ window.apologyReadingGroups = {
     ["34-37 40 38-39 41-43", "but why should I think less highly now than before my conviction"],
     ["44-51", "when none of the charged acts has been proved against me?"],
     ["52-63", "For in place of Zeus, Hera, and their fellow gods"],
-    ["64-75", "I have not been shown sacrificing to new powers or naming other gods"],
+    ["64-75", "I have not been shown sacrificing or swearing by new powers, or acknowledging other gods"],
   ],
   25: [
     ["5-7 1-4 8-11", "And how could I corrupt the young by teaching endurance and simplicity?"],
@@ -314,7 +314,7 @@ window.apologyReadingGroups = {
   33: [
     ["1-6", "And he displayed strength of soul"],
     ["7-9", "for once he decided"],
-    ["13-17 10-12", "that dying was better for him than living longer"],
+    ["13-17 10-12", "that being dead was better for him than living longer"],
     ["18-24", "just as he had never resisted other good things"],
     ["25-29", "he did not weaken before death"],
     ["30-36", "but met and completed it cheerfully"],

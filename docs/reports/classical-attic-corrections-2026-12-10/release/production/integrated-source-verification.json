@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "reviewedSourceFiles": 104,
+  "sourceBase": "fd9d320993bee2d9b559099db6211d6da690529a",
+  "runtimeAndInstructionalFilesMatchReviewedHashes": true,
+  "releaseOnlyChanges": {
+    "AGENTS.md": "Replace the former review-only hold with explicit release-authorization requirement",
+    "package.json": "Add focused db:migrate:attic command; preserve all canonical commands"
+  },
+  "newVersionedMigration": "db/migrations/0051_reviewed_classical_attic_content.sql",
+  "contentMigrationExactReviewedSha256": "f196c6d1073ab4d023a23f41f3996fa033dd3730ebf2e75b3c145f306db1dfcc",
+  "canonicalWorkingTreePreserved": true
+}

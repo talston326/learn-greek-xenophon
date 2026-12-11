@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "command": "npm run verify:module2",
+      "status": "passed"
+    },
+    {
+      "command": "npm run verify:module4",
+      "status": "passed"
+    },
+    {
+      "command": "npm run verify:dictionary",
+      "status": "passed"
+    },
+    {
+      "command": "npm run verify:glosses",
+      "status": "passed"
+    },
+    {
+      "command": "npm run verify:vocabulary",
+      "status": "passed"
+    },
+    {
+      "command": "npm run verify:required-translations",
+      "status": "passed"
+    },
+    {
+      "command": "npm run verify:ai-restoration",
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "Live dictionary check skipped: no database connection configured",
+    "AI-provider failure cases use controlled fixtures; no live provider call",
+    "No Neon or production access during this follow-up"
+  ]
+}

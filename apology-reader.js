@@ -92,7 +92,7 @@
   sectionOneSentences.forEach(sentence => {
     const offset = sectionOneWords.length;
     sentence.words.forEach(word => sectionOneWords.push([
-      ...word.slice(0, 5), word[5].map(index => index + offset)
+      ...word.slice(0, 5), word[5].filter(index => index !== sentence.words.indexOf(word) + 1).map(index => index + offset)
     ]));
   });
   const passages = [{
@@ -169,7 +169,7 @@
     const heading = document.createElement("h3");
     heading.textContent = word[0].replace(/[.,;·:!?]$/u, "");
     heading.lang = "grc";
-    const fields = [["Lemma", word[2]], ["Meaning", word[1]], ["Parsing", word[3]], ["Syntax", word[4]]];
+    const fields = [["Lemma", word[2]], ["Meaning", word[1]], ["Parsing", word[3]], [word[4].startsWith("Study phrase:") ? "Context" : "Syntax", word[4]]];
     const dl = document.createElement("dl");
     fields.forEach(([label, value]) => {
       const dt = document.createElement("dt"); dt.textContent = label;
@@ -177,7 +177,7 @@
       if (label === "Lemma") dd.lang = "grc";
       dl.append(dt, dd);
     });
-    const relatedTitle = document.createElement("h4"); relatedTitle.textContent = "Related words";
+    const relatedTitle = document.createElement("h4"); relatedTitle.textContent = word[4].startsWith("Study phrase:") ? "Phrase words" : "Related words";
     const related = document.createElement("div"); related.className = "apology-related";
     links.forEach(i => {
       const b = document.createElement("button");

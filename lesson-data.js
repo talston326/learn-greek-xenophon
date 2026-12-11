@@ -5124,7 +5124,7 @@ After the work, Xenophon returns to the house. His mother prepares dinner. His f
           { greek: "ὑφαίνω", english: "weave", status: "new required vocabulary", principalParts: ["ὑφαίνω", "ὑφανῶ", "ὕφηνα"] },
           { greek: "φέρω", english: "carry; bring", status: "previously introduced vocabulary", principalParts: ["φέρω", "οἴσω", "ἤνεγκα", "ἐνήνοχα", "ἐνήνεγμαι", "ἠνέχθην"] },
           { greek: "φιλέω", english: "love; be fond of", status: "new required vocabulary", principalParts: ["φιλέω", "φιλήσω", "ἐφίλησα", "πεφίληκα", "πεφίλημαι", "ἐφιλήθην"] },
-          { greek: "φυλάσσω", english: "guard; watch over", status: "new required vocabulary", principalParts: ["φυλάσσω", "φυλάξω", "ἐφύλαξα", "πεφύλαχα", "πεφύλαγμαι", "ἐφυλάχθην"] }
+          { greek: "φυλάττω", english: "guard; watch over", status: "new required vocabulary", principalParts: ["φυλάττω", "φυλάξω", "ἐφύλαξα", "πεφύλαχα", "πεφύλαγμαι", "ἐφυλάχθην"] }
         ]
       }
     ],
@@ -5146,13 +5146,13 @@ After the work, Xenophon returns to the house. His mother prepares dinner. His f
           ]
         },
         {
-          greek: "ἡ μήτηρ ἐν τῇ οἰκίᾳ μένει. ἡ μήτηρ τοῦ Ξενοφῶντος ἀγαθὴ γυνή ἐστιν. ἡ μήτηρ τὸν οἶκον φυλάσσει. ἡ μήτηρ τοῖς δούλοις κελεύει. αἱ δοῦλαι πέπλους ὑφαίνουσιν. αἱ δοῦλαι ἄρτον παρασκευάζουσιν. ἡ μήτηρ τὴν οἰκίαν φιλεῖ.",
+          greek: "ἡ μήτηρ ἐν τῇ οἰκίᾳ μένει. ἡ μήτηρ τοῦ Ξενοφῶντος ἀγαθὴ γυνή ἐστιν. ἡ μήτηρ τὸν οἶκον φυλάττει. ἡ μήτηρ τοὺς δούλους κελεύει. αἱ δοῦλαι πέπλους ὑφαίνουσιν. αἱ δοῦλαι ἄρτον παρασκευάζουσιν. ἡ μήτηρ τὴν οἰκίαν φιλεῖ.",
           gloss: [
-            { greek: "τοῖς δούλοις", english: "dative plural; translate here as “to the servants”" }
+            { greek: "τοὺς δούλους", english: "accusative plural; the servants are the people commanded" }
           ]
         },
         {
-          greek: "ὁ Ξενοφῶν μετὰ τοῦ πατρὸς εἰς τὸν ἀγρὸν βαδίζει. ὁ παῖς τὸν ἵππον ἄγει. καὶ τὸν ὄνον ἄγει. ὁ παῖς ὕδωρ φέρει. ὁ παῖς ξύλα φέρει. ὁ παῖς τὸν κῆπον φυλάσσει.",
+          greek: "ὁ Ξενοφῶν μετὰ τοῦ πατρὸς εἰς τὸν ἀγρὸν βαδίζει. ὁ παῖς τὸν ἵππον ἄγει. καὶ τὸν ὄνον ἄγει. ὁ παῖς ὕδωρ φέρει. ὁ παῖς ξύλα φέρει. ὁ παῖς τὸν κῆπον φυλάττει.",
           gloss: [
             { greek: "μετὰ τοῦ πατρός", english: "μετά with the genitive means “with”" },
             { greek: "εἰς τὸν ἀγρόν", english: "εἰς with the accusative indicates motion toward" }
@@ -5361,11 +5361,11 @@ After the work, Xenophon returns to the house. His mother prepares dinner. His f
           {
             id: "lesson-2-vocab-3",
             type: "multiple_choice",
-            prompt: "What does φυλάσσω mean?",
+            prompt: "What does φυλάττω mean?",
             choices: [
-              { text: "guard; watch over", correct: true, feedback: "Correct. φυλάσσω means guard or watch over." },
-              { text: "dine", correct: false, feedback: "δειπνέω means dine; φυλάσσω means guard or watch over." },
-              { text: "weave", correct: false, feedback: "ὑφαίνω means weave; φυλάσσω means guard or watch over." }
+              { text: "guard; watch over", correct: true, feedback: "Correct. φυλάττω means guard or watch over." },
+              { text: "dine", correct: false, feedback: "δειπνέω means dine; φυλάττω means guard or watch over." },
+              { text: "weave", correct: false, feedback: "ὑφαίνω means weave; φυλάττω means guard or watch over." }
             ]
           }
         ]
@@ -5835,7 +5835,7 @@ Xenophon is young, but he wants to become wise.`;
       ["lesson-3-infinitives-2", "φέρειν", "to carry"],
       ["lesson-3-infinitives-3", "μανθάνειν", "to learn"],
       ["lesson-3-infinitives-4", "θεραπεύειν", "to tend"],
-      ["lesson-3-infinitives-5", "φυλάσσειν", "to guard"],
+      ["lesson-3-infinitives-5", "φυλάττειν", "to guard"],
       ["lesson-3-infinitives-6", "παιδεύειν", "to educate"],
       ["lesson-3-infinitives-7", "ποιεῖν", "to do; make"]
     ].map(([id, form, meaning]) => lesson3Mc(id, "simple-infinitive-expressions", "Infinitives", `What does ${form} mean?`, meaning, ["he writes", "they learn", "he is educated"], "Correct. This infinitive expresses “to do” the action.")),
@@ -5998,7 +5998,7 @@ Xenophon is young, but he wants to become wise.`;
           { greek: "ὑφαίνω", english: "weave", status: "review vocabulary", principalParts: ["ὑφαίνω", "ὑφανῶ", "ὕφηνα"] },
           { greek: "φέρω", english: "carry; bring", status: "review vocabulary", principalParts: ["φέρω", "οἴσω", "ἤνεγκα", "ἐνήνοχα", "ἐνήνεγμαι", "ἠνέχθην"] },
           { greek: "φιλέω", english: "love; be fond of", status: "review vocabulary", principalParts: ["φιλέω", "φιλήσω", "ἐφίλησα", "πεφίληκα", "πεφίλημαι", "ἐφιλήθην"] },
-          { greek: "φυλάσσω", english: "guard; watch over", status: "review vocabulary", principalParts: ["φυλάσσω", "φυλάξω", "ἐφύλαξα", "πεφύλαχα", "πεφύλαγμαι", "ἐφυλάχθην"] },
+          { greek: "φυλάττω", english: "guard; watch over", status: "review vocabulary", principalParts: ["φυλάττω", "φυλάξω", "ἐφύλαξα", "πεφύλαχα", "πεφύλαγμαι", "ἐφυλάχθην"] },
           { greek: "ξύλον, τό", english: "wood; piece of firewood", status: "review vocabulary", dictionaryForm: "ξύλον, ξύλου, τό" }
         ]
       }
@@ -6010,7 +6010,7 @@ Xenophon is young, but he wants to become wise.`;
           { greek: "τὸν παῖδα", english: "Accusative singular; direct object of φιλοῦσιν." },
           { greek: "παιδεύειν βούλονται", english: "“They want to educate.” The infinitive παιδεύειν completes the meaning of βούλονται." }
         ] },
-        { greek: "ὁ πατὴρ τὸν Ξενοφῶντα εἰς τὸν ἀγρὸν ἄγει. ἐκεῖ ὁ παῖς τὸν ἵππον θεραπεύει καὶ τὸν ὄνον ἄγει. ὁ πατὴρ κελεύει τὸν παῖδα ὕδωρ φέρειν καὶ τὸν κῆπον φυλάσσειν.", gloss: [
+        { greek: "ὁ πατὴρ τὸν Ξενοφῶντα εἰς τὸν ἀγρὸν ἄγει. ἐκεῖ ὁ παῖς τὸν ἵππον θεραπεύει καὶ τὸν ὄνον ἄγει. ὁ πατὴρ κελεύει τὸν παῖδα ὕδωρ φέρειν καὶ τὸν κῆπον φυλάττειν.", gloss: [
           { greek: "τὸν Ξενοφῶντα", english: "Accusative singular; direct object of ἄγει." },
           { greek: "κελεύει τὸν παῖδα ὕδωρ φέρειν", english: "“He orders the boy to carry water.” τὸν παῖδα is the person receiving the command; φέρειν is the commanded action." }
         ] },
@@ -6019,7 +6019,7 @@ Xenophon is young, but he wants to become wise.`;
           { greek: "ἐκεῖνος ὁ ὄνος", english: "“That donkey.” The demonstrative agrees with ὄνος." },
           { greek: "σε", english: "Accusative singular “you,” functioning as the subject of θεραπεύειν after βούλομαι." }
         ] },
-        { greek: "ὁ Ξενοφῶν τὸν πατέρα ἀκούει καὶ τὸ ἔργον ποιεῖ. τὸν ἵππον θεραπεύει, ὕδωρ φέρει, καὶ ξύλα εἰς τὴν οἰκίαν κομίζει." },
+        { greek: "ὁ Ξενοφῶν τοῦ πατρὸς ἀκούει καὶ τὸ ἔργον ποιεῖ. τὸν ἵππον θεραπεύει, ὕδωρ φέρει, καὶ ξύλα εἰς τὴν οἰκίαν κομίζει." },
         { greek: "ἐν δὲ τῇ οἰκίᾳ ἡ μήτηρ τὰ ἔργα τῶν δούλων σκοπεῖ. αἱ δοῦλαι τὸν ἄρτον παρασκευάζουσιν καὶ τοὺς πέπλους ὑφαίνουσιν. ἡ μήτηρ κελεύει ταύτας τὰ ἔργα καλῶς ποιεῖν.", gloss: [
           { greek: "ταύτας", english: "Feminine accusative plural of οὗτος; refers to the female servants." }
         ] },
@@ -6082,8 +6082,8 @@ Xenophon is young, but he wants to become wise.`;
             "A common third-person singular active ending is -ει. A common third-person plural active ending is -ουσι(ν)."
           ],
           tables: [
-            { title: "Third-person singular", headers: ["Greek", "Meaning"], greekColumns: [0], rows: [["γράφει", "he, she, or it writes"], ["φέρει", "he, she, or it carries"], ["φυλάσσει", "he, she, or it guards"], ["μανθάνει", "he, she, or it learns"], ["κελεύει", "he, she, or it orders"], ["ἐστίν", "he, she, or it is"]] },
-            { title: "Third-person plural", headers: ["Greek", "Meaning"], greekColumns: [0], rows: [["γράφουσιν", "they write"], ["φέρουσιν", "they carry"], ["φυλάσσουσιν", "they guard"], ["μανθάνουσιν", "they learn"], ["κελεύουσιν", "they order"], ["εἰσίν", "they are"]] },
+            { title: "Third-person singular", headers: ["Greek", "Meaning"], greekColumns: [0], rows: [["γράφει", "he, she, or it writes"], ["φέρει", "he, she, or it carries"], ["φυλάττει", "he, she, or it guards"], ["μανθάνει", "he, she, or it learns"], ["κελεύει", "he, she, or it orders"], ["ἐστίν", "he, she, or it is"]] },
+            { title: "Third-person plural", headers: ["Greek", "Meaning"], greekColumns: [0], rows: [["γράφουσιν", "they write"], ["φέρουσιν", "they carry"], ["φυλάττουσιν", "they guard"], ["μανθάνουσιν", "they learn"], ["κελεύουσιν", "they order"], ["εἰσίν", "they are"]] },
             { title: "Singular and plural comparison", headers: ["Singular", "Plural"], greekColumns: [0, 1], rows: [["ὁ παῖς γράφει.", "οἱ παῖδες γράφουσιν."]] }
           ],
           examples: [
@@ -6125,7 +6125,7 @@ Xenophon is young, but he wants to become wise.`;
             "Contract verbs may appear in contracted form, such as ποιεῖν.",
             "After κελεύω, the person receiving the command is accusative, and the infinitive expresses the commanded action."
           ],
-          table: { title: "Present active infinitives", headers: ["Verb", "Infinitive", "Meaning"], greekColumns: [0, 1], rows: [["γράφω", "γράφειν", "to write"], ["φέρω", "φέρειν", "to carry"], ["φυλάσσω", "φυλάσσειν", "to guard"], ["μανθάνω", "μανθάνειν", "to learn"], ["θεραπεύω", "θεραπεύειν", "to tend"], ["παιδεύω", "παιδεύειν", "to educate"], ["ποιέω", "ποιεῖν", "to do; make"]] },
+          table: { title: "Present active infinitives", headers: ["Verb", "Infinitive", "Meaning"], greekColumns: [0, 1], rows: [["γράφω", "γράφειν", "to write"], ["φέρω", "φέρειν", "to carry"], ["φυλάττω", "φυλάττειν", "to guard"], ["μανθάνω", "μανθάνειν", "to learn"], ["θεραπεύω", "θεραπεύειν", "to tend"], ["παιδεύω", "παιδεύειν", "to educate"], ["ποιέω", "ποιεῖν", "to do; make"]] },
           examples: [
             { greek: "ὁ Ξενοφῶν βούλεται μανθάνειν.", english: "Xenophon wants to learn." },
             { greek: "οἱ γονεῖς τὸν παῖδα παιδεύειν βούλονται.", english: "The parents want to educate the boy." },
@@ -10495,7 +10495,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of λέγω is a statement rather than a command?",
+          "prompt": "Which form of λέγω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "λέγει",
@@ -11220,7 +11220,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of βαδίζω is a statement rather than a command?",
+          "prompt": "Which form of βαδίζω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "βαδίζει",
@@ -11945,7 +11945,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of φέρω is a statement rather than a command?",
+          "prompt": "Which form of φέρω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "φέρει",
@@ -12670,7 +12670,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of ἔχω is a statement rather than a command?",
+          "prompt": "Which form of ἔχω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "ἔχει",
@@ -13395,7 +13395,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of βλέπω is a statement rather than a command?",
+          "prompt": "Which form of βλέπω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "βλέπει",
@@ -14120,7 +14120,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of ἀκούω is a statement rather than a command?",
+          "prompt": "Which form of ἀκούω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "ἀκούει",
@@ -14845,7 +14845,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of κωλύω is a statement rather than a command?",
+          "prompt": "Which form of κωλύω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "κωλύει",
@@ -15570,7 +15570,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of μένω is a statement rather than a command?",
+          "prompt": "Which form of μένω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "μένει",
@@ -16295,7 +16295,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of σπεύδω is a statement rather than a command?",
+          "prompt": "Which form of σπεύδω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "σπεύδει",
@@ -17020,7 +17020,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "commands",
           "category": "Commands",
-          "prompt": "Which form of μανθάνω is a statement rather than a command?",
+          "prompt": "Which form of μανθάνω is a third-person singular present indicative?",
           "choices": [
             {
               "text": "μανθάνει",
@@ -21329,7 +21329,7 @@ Xenophon is young, but he wants to become wise.`;
             id: "verb-forms",
             title: "1. Verb Forms: Stems and Endings",
             body: [
-              "Greek verbs are built from a stem plus an ending. The stem carries the basic meaning of the verb. The ending gives grammatical information. In this lesson, every verb in the reading is third person singular: it means “he,” “she,” or “it” does something.",
+              "Greek verbs are built from a stem plus an ending. The stem carries the basic meaning of the verb. The ending gives grammatical information. In this lesson, most verbs in the reading are third person singular: they mean “he,” “she,” or “it” does something. Direct speech also includes the second-person form ποιεῖς, “you do,” in καλῶς ποιεῖς, “you are doing well.”",
               "Many third person singular present active verbs in this lesson end in -ει: γράφει — he writes; διδάσκει — he teaches; βαδίζει — he walks; λέγει — he says; χαίρει — he rejoices.",
               "Some verbs in this lesson have forms that look a little different: φιλεῖ — he loves; ζητεῖ — he seeks; ὁρᾷ — he sees; μειδιᾷ — he smiles. These are Contract verbs, and will be explained in a later lesson. For now, learn these as complete verb forms. Later lessons will explain why some verbs change their vowel sounds and endings."
             ],
@@ -22225,6 +22225,12063 @@ Xenophon is young, but he wants to become wise.`;
     }
   });
 
+  // BEGIN GENERATED LESSON 5
+  LESSONS["lesson-5"] = {
+  "id": "lesson-5",
+  "number": 5,
+  "title": "An Unexpected Question",
+  "greekTitle": "Ὁ Ξενοφῶν καὶ ὁ Σωκράτης",
+  "scope": "Present active third-person plurals, singular and plural commands, infinitives; review of singular persons and proclitics",
+  "theme": "A blocked lane, a helpful bread seller, and a question that changes Xenophon’s direction.",
+  "module": "Module 1: Growing Up in Classical Athens",
+  "contentRevision": "lesson-5-agora-culture-v1",
+  "banner": {
+    "image": "assets/lesson-5-banner.png",
+    "alt": "Socrates extends his walking stick across a narrow Athenian lane as young Xenophon stops to listen.",
+    "caption": "ἕπου τοίνυν καὶ μάνθανε."
+  },
+  "pages": [
+    {
+      "page": 1,
+      "slug": "lesson-5-page-1",
+      "title": "Reading",
+      "template": "reading",
+      "showTranslation": false
+    },
+    {
+      "page": 2,
+      "slug": "lesson-5-page-2",
+      "title": "Language Study",
+      "template": "grammar"
+    },
+    {
+      "page": 3,
+      "slug": "lesson-5-page-3",
+      "title": "The Athens Agora",
+      "template": "culture"
+    }
+  ],
+  "vocabulary": [
+    {
+      "category": "Nouns",
+      "items": [
+        {
+          "greek": "ὁ στενωπός",
+          "lemma": "στενωπός",
+          "english": "narrow lane",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "στενωπός, στενωποῦ, ὁ"
+        },
+        {
+          "greek": "ἡ βακτηρία",
+          "lemma": "βακτηρία",
+          "english": "walking stick, staff",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "βακτηρία, βακτηρίας, ἡ"
+        },
+        {
+          "greek": "ὁ ἔμπορος",
+          "lemma": "ἔμπορος",
+          "english": "merchant",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "ἔμπορος, ἐμπόρου, ὁ"
+        },
+        {
+          "greek": "ὁ ἄρτος",
+          "lemma": "ἄρτος",
+          "english": "bread, loaf",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "ἄρτος, ἄρτου, ὁ"
+        },
+        {
+          "greek": "ὁ οἶνος",
+          "lemma": "οἶνος",
+          "english": "wine",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "οἶνος, οἴνου, ὁ"
+        },
+        {
+          "greek": "ἡ ἀγορά",
+          "lemma": "ἀγορά",
+          "english": "marketplace",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "ἀγορά, ἀγορᾶς, ἡ"
+        },
+        {
+          "greek": "ἡ σοφία",
+          "lemma": "σοφία",
+          "english": "wisdom",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "σοφία, σοφίας, ἡ"
+        },
+        {
+          "greek": "ὁ φίλος",
+          "lemma": "φίλος",
+          "english": "friend",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "φίλος, φίλου, ὁ"
+        }
+      ]
+    },
+    {
+      "category": "Verbs",
+      "items": [
+        {
+          "greek": "ἐθέλω",
+          "lemma": "ἐθέλω",
+          "english": "wish, want (+ infinitive)",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "σπεύδω",
+          "lemma": "σπεύδω",
+          "english": "hurry",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "ἐκτείνω",
+          "lemma": "ἐκτείνω",
+          "english": "stretch out",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "κωλύω",
+          "lemma": "κωλύω",
+          "english": "hinder, block",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "μένω",
+          "lemma": "μένω",
+          "english": "stay, wait",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "γιγνώσκω",
+          "lemma": "γιγνώσκω",
+          "english": "know, recognize",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "μανθάνω",
+          "lemma": "μανθάνω",
+          "english": "learn",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "λαμβάνω",
+          "lemma": "λαμβάνω",
+          "english": "take, get",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        }
+      ]
+    },
+    {
+      "category": "Adjective and adverbs",
+      "items": [
+        {
+          "greek": "στενός",
+          "lemma": "στενός",
+          "english": "narrow",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "στενός, στενή, στενόν"
+        },
+        {
+          "greek": "καλός",
+          "lemma": "καλός",
+          "english": "beautiful, fine, noble",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "καλός, καλή, καλόν"
+        },
+        {
+          "greek": "ἀγαθός",
+          "lemma": "ἀγαθός",
+          "english": "good",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "dictionaryForm": "ἀγαθός, ἀγαθή, ἀγαθόν"
+        },
+        {
+          "greek": "ποῦ",
+          "lemma": "ποῦ",
+          "english": "where?",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "ἐκεῖ",
+          "lemma": "ἐκεῖ",
+          "english": "there",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "πάλιν",
+          "lemma": "πάλιν",
+          "english": "again",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "οὐκέτι",
+          "lemma": "οὐκέτι",
+          "english": "no longer",
+          "status": "required vocabulary",
+          "audioPlaceholder": true
+        }
+      ]
+    },
+    {
+      "category": "Review vocabulary",
+      "items": [
+        {
+          "greek": "βαδίζω",
+          "lemma": "βαδίζω",
+          "english": "walk",
+          "status": "review vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "λέγω",
+          "lemma": "λέγω",
+          "english": "say, speak",
+          "status": "review vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "ἀκούω",
+          "lemma": "ἀκούω",
+          "english": "hear, listen to",
+          "status": "review vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "βλέπω",
+          "lemma": "βλέπω",
+          "english": "see, look at",
+          "status": "review vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "φέρω",
+          "lemma": "φέρω",
+          "english": "carry, bring",
+          "status": "review vocabulary",
+          "audioPlaceholder": true
+        },
+        {
+          "greek": "ἔχω",
+          "lemma": "ἔχω",
+          "english": "have, hold",
+          "status": "review vocabulary",
+          "audioPlaceholder": true
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Ὁ Ξενοφῶν καὶ ὁ Σωκράτης",
+    "showQuickActions": true,
+    "audioPlaceholder": "Reading audio has not yet been recorded.",
+    "introduction": [
+      "Xenophon knows where to find bread. Socrates has a different question. Read the conversation aloud, noticing when a speaker addresses one person or several.",
+      "An original fictional retelling inspired by Diogenes Laertius, Lives of Eminent Philosophers 2.48. The narrow lane, staff, questions, and final invitation come from the ancient anecdote. The bread seller, companions, and expanded dialogue are invented. This is beginner Greek composed for the course, not a quotation of Xenophon.",
+      "Learn the vocabulary below; the blue glosses supply other words, phrases, and forms. Plural nouns, contracted and middle verbs, irregular names, and τὸ μανθάνειν are supported reading exposure, not new paradigms to memorize."
+    ],
+    "paragraphs": [
+      {
+        "gloss": [
+          {
+            "greek": "διὰ στενωποῦ",
+            "english": "through a narrow lane; διά + genitive"
+          },
+          {
+            "greek": "εἰς τὴν ἀγοράν",
+            "english": "to the marketplace"
+          },
+          {
+            "greek": "ἐν τῇ ἀγορᾷ",
+            "english": "in the marketplace"
+          },
+          {
+            "greek": "οἱ ἔμποροι",
+            "english": "the merchants; supplied nominative plural"
+          },
+          {
+            "greek": "οἱ ἄνθρωποι",
+            "english": "the people; supplied nominative plural"
+          },
+          {
+            "greek": "οἱ μὲν … οἱ δὲ",
+            "english": "some … others"
+          },
+          {
+            "greek": "τὸ μανθάνειν",
+            "english": "learning; article + infinitive, supported exposure only"
+          }
+        ],
+        "greek": "ὁ Ξενοφῶν διὰ στενωποῦ βαδίζει. ἐθέλει εἰς τὴν ἀγορὰν σπεύδειν· ἄρτον γὰρ ἐθέλει λαμβάνειν. ἐν τῇ ἀγορᾷ οἱ ἔμποροι λέγουσι καὶ οἱ ἄνθρωποι ἀκούουσιν. οἱ μὲν ἄρτον φέρουσιν, οἱ δὲ οἶνον. ὁ δὲ Ξενοφῶν λέγει· «καλὸν μὲν τὸ μανθάνειν, ἀγαθὸς δὲ καὶ ὁ ἄρτος.»"
+      },
+      {
+        "gloss": [
+          {
+            "greek": "τὸν Ξενοφῶντα",
+            "english": "Xenophon; accusative of Ξενοφῶν"
+          },
+          {
+            "greek": "τὸν νεανίαν",
+            "english": "the young man"
+          },
+          {
+            "greek": "θαυμάζει",
+            "english": "is surprised"
+          },
+          {
+            "greek": "μακρά",
+            "english": "long; feminine singular"
+          },
+          {
+            "greek": "τί ποιεῖς;",
+            "english": "what are you doing?"
+          },
+          {
+            "greek": "σύ",
+            "english": "you; emphatic subject pronoun"
+          }
+        ],
+        "greek": "ἐν δὲ τῷ στενωπῷ ὁ Σωκράτης τὸν Ξενοφῶντα βλέπει. τὴν βακτηρίαν ἐκτείνει καὶ κωλύει τὸν νεανίαν. ὁ Ξενοφῶν μένει καὶ θαυμάζει. ἡ μὲν βακτηρία μακρά ἐστιν, ὁ δὲ στενωπὸς στενός. «ὦ φίλε,» λέγει ὁ Ξενοφῶν, «τί ποιεῖς; ἐθέλω βαδίζειν, ἀλλὰ σὺ κωλύεις.»"
+      },
+      {
+        "gloss": [
+          {
+            "greek": "ἡ ἀρτοπῶλις",
+            "english": "the female bread seller"
+          },
+          {
+            "greek": "παρασκευάζει",
+            "english": "prepares"
+          },
+          {
+            "greek": "ὑποδήματα",
+            "english": "shoes; supplied accusative plural"
+          },
+          {
+            "greek": "ταχέως",
+            "english": "quickly"
+          },
+          {
+            "greek": "καὶ ταῦτα",
+            "english": "those things too"
+          },
+          {
+            "greek": "ἐγώ",
+            "english": "I; emphatic subject pronoun"
+          },
+          {
+            "greek": "ἐν τῇ ἀγορᾷ",
+            "english": "in the marketplace"
+          },
+          {
+            "greek": "οἱ ἄνθρωποι",
+            "english": "the people; supplied nominative plural"
+          }
+        ],
+        "greek": "ὁ δὲ Σωκράτης λέγει· «μὴ σπεῦδε· μένε καὶ ἄκουε. ποῦ οἱ ἄνθρωποι ἄρτον λαμβάνουσιν;» ὁ Ξενοφῶν λέγει· «ἐν τῇ ἀγορᾷ. ἐκεῖ ἡ ἀρτοπῶλις ἄρτον παρασκευάζει. καλὸν ἄρτον ἔχει.» ὁ δὲ Σωκράτης πάλιν λέγει· «ποῦ δὲ οἶνον; ποῦ δὲ ὑποδήματα;» ὁ Ξενοφῶν ταχέως λέγει· «καὶ ταῦτα ἐν τῇ ἀγορᾷ· ἐγὼ γὰρ τὴν ἀγορὰν γιγνώσκω.»"
+      },
+      {
+        "gloss": [
+          {
+            "greek": "ἡ ἀρτοπῶλις",
+            "english": "the female bread seller"
+          },
+          {
+            "greek": "παρὰ τῇ θύρᾳ",
+            "english": "beside the door"
+          },
+          {
+            "greek": "καλῶς",
+            "english": "well"
+          },
+          {
+            "greek": "ὦ νεανία",
+            "english": "young man!; vocative"
+          },
+          {
+            "greek": "δεῦρο",
+            "english": "come here!"
+          },
+          {
+            "greek": "καταβάλλει",
+            "english": "lowers, puts down"
+          },
+          {
+            "greek": "καλοὶ καὶ ἀγαθοὶ γίγνονται οἱ ἄνθρωποι",
+            "english": "people become good and honorable; supplied plural adjectives and middle verb"
+          },
+          {
+            "greek": "ταχέως",
+            "english": "quickly"
+          },
+          {
+            "greek": "μέν … δέ",
+            "english": "here: first … then"
+          },
+          {
+            "greek": "ἔπειτα",
+            "english": "then"
+          },
+          {
+            "greek": "σιγᾷ",
+            "english": "is silent; a contracted verb, supplied for reading"
+          }
+        ],
+        "greek": "ἡ δὲ ἀρτοπῶλις παρὰ τῇ θύρᾳ ἀκούει καὶ λέγει· «καλῶς λέγεις, ὦ νεανία· δεῦρο, λάμβανε ἄρτον.» ὁ δὲ Σωκράτης οὐ τὴν βακτηρίαν καταβάλλει, ἀλλὰ πάλιν λέγει· «ποῦ δὲ καλοὶ καὶ ἀγαθοὶ γίγνονται οἱ ἄνθρωποι;» ὁ Ξενοφῶν οὐκέτι ταχέως λέγει. βλέπει μὲν τὴν ἀγορὰν, βλέπει δὲ τὴν βακτηρίαν· ἔπειτα σιγᾷ."
+      },
+      {
+        "gloss": [
+          {
+            "greek": "ζητεῖς",
+            "english": "you seek; a contracted verb, supplied for reading"
+          },
+          {
+            "greek": "ὦ Σώκρατες",
+            "english": "Socrates!; vocative"
+          },
+          {
+            "greek": "νῦν",
+            "english": "now, at present"
+          },
+          {
+            "greek": "οὐκ οἶδα",
+            "english": "I do not know; learn as a supplied expression"
+          },
+          {
+            "greek": "ἡ ἀρτοπῶλις",
+            "english": "the female bread seller"
+          },
+          {
+            "greek": "τοῦ Σωκράτους",
+            "english": "to Socrates; genitive of the person listened to after ἀκούω"
+          },
+          {
+            "greek": "μειδιᾷ",
+            "english": "smiles; supplied contracted verb"
+          }
+        ],
+        "greek": "ὁ Σωκράτης λέγει· «ἄρτον μὲν γιγνώσκεις, οἶνον δὲ γιγνώσκεις· σοφίαν δὲ ζητεῖς;» ὁ Ξενοφῶν λέγει· «ἐθέλω μανθάνειν, ὦ Σώκρατες, ἀλλὰ νῦν οὐκ οἶδα.» ἡ δὲ ἀρτοπῶλις λέγει· «ἄρτον ἔχω· σοφίαν δὲ οὐκ ἔχω. τὸν ἄρτον λάμβανε, τοῦ δὲ Σωκράτους ἄκουε.» ὁ Σωκράτης μειδιᾷ."
+      },
+      {
+        "gloss": [
+          {
+            "greek": "οἱ φίλοι",
+            "english": "the friends; supplied nominative plural"
+          },
+          {
+            "greek": "τοῦ Σωκράτους",
+            "english": "of Socrates; genitive"
+          },
+          {
+            "greek": "προσέρχονται",
+            "english": "approach; supplied middle-form verb"
+          },
+          {
+            "greek": "ὦ φίλοι",
+            "english": "friends!; supplied vocative plural"
+          },
+          {
+            "greek": "ὁ νεανίας",
+            "english": "the young man"
+          },
+          {
+            "greek": "τὸν Ξενοφῶντα",
+            "english": "Xenophon; accusative"
+          },
+          {
+            "greek": "ἆρα … ἢ …;",
+            "english": "introduces a question with alternatives: … or …?"
+          },
+          {
+            "greek": "ἐσθίειν",
+            "english": "to eat"
+          }
+        ],
+        "greek": "οἱ δὲ φίλοι τοῦ Σωκράτους προσέρχονται καὶ μένουσιν. ὁ Σωκράτης λέγει· «ἀκούετε, ὦ φίλοι· μὴ σπεύδετε. ὁ νεανίας ἐθέλει μανθάνειν.» οἱ φίλοι τὸν Ξενοφῶντα βλέπουσι καὶ λέγουσιν· «φέρε τὸν ἄρτον καὶ βάδιζε.» ὁ δὲ Ξενοφῶν λέγει· «ἆρα οἱ φίλοι σοφίαν ἐθέλουσι μανθάνειν ἢ ἄρτον ἐσθίειν;»"
+      },
+      {
+        "gloss": [
+          {
+            "greek": "καταβάλλει",
+            "english": "lowers, puts down"
+          },
+          {
+            "greek": "ἕπου τοίνυν",
+            "english": "then follow [me]; ἕπου is an irregular middle command, supplied only"
+          },
+          {
+            "greek": "σὺν τῷ Σωκράτει",
+            "english": "with Socrates; σύν + dative"
+          },
+          {
+            "greek": "οἱ φίλοι",
+            "english": "the friends; supplied nominative plural"
+          },
+          {
+            "greek": "διαλέγονται",
+            "english": "converse; supplied middle-form verb"
+          },
+          {
+            "greek": "ἡ ἀρτοπῶλις",
+            "english": "the female bread seller"
+          },
+          {
+            "greek": "ὦ φίλοι",
+            "english": "friends!; supplied vocative plural"
+          },
+          {
+            "greek": "ἤδη",
+            "english": "now, already"
+          },
+          {
+            "greek": "οὐ μόνον … ἀλλὰ καὶ",
+            "english": "not only … but also"
+          },
+          {
+            "greek": "ἐσθίειν",
+            "english": "to eat"
+          }
+        ],
+        "greek": "ὁ Σωκράτης τὴν βακτηρίαν καταβάλλει καὶ λέγει· «ἕπου τοίνυν καὶ μάνθανε.» ὁ δὲ Ξενοφῶν λαμβάνει τὸν ἄρτον καὶ σὺν τῷ Σωκράτει βαδίζει. οἱ φίλοι βαδίζουσι καὶ διαλέγονται. ἡ δὲ ἀρτοπῶλις λέγει· «μανθάνετε, ὦ φίλοι· ἀλλὰ καὶ τὸν ἄρτον φέρετε.» ὁ Ξενοφῶν τὸν ἄρτον φέρει· ἤδη δὲ ἐθέλει οὐ μόνον ἐσθίειν ἀλλὰ καὶ μανθάνειν."
+      }
+    ],
+    "translation": "Xenophon walks through a narrow lane. He wants to hurry to the marketplace, for he wants to get bread. In the marketplace the merchants speak and the people listen. Some carry bread, others wine. Xenophon says, “Learning is fine, but bread is good too.”\n\nIn the lane Socrates sees Xenophon. He stretches out his staff and blocks the young man. Xenophon stops and is surprised. The staff is long, and the lane is narrow. “My friend,” says Xenophon, “what are you doing? I want to walk, but you are blocking the way.”\n\nSocrates says, “Do not hurry. Stay and listen. Where do people get bread?” Xenophon says, “In the marketplace. The bread seller prepares bread there. She has good bread.” Socrates asks again, “And where do they get wine? And shoes?” Xenophon replies quickly, “Those too are in the marketplace, for I know the marketplace.”\n\nThe bread seller listens beside the door and says, “You speak well, young man. Come here; take some bread.” But Socrates does not lower his staff. Instead he asks again, “And where do people become good and honorable?” Xenophon no longer replies quickly. He looks at the marketplace, then at the staff; then he falls silent.\n\nSocrates says, “You know bread, and you know wine; but do you seek wisdom?” Xenophon says, “I want to learn, Socrates, but at present I do not know.” The bread seller says, “I have bread; I do not have wisdom. Take the bread, and listen to Socrates.” Socrates smiles.\n\nSocrates’ friends approach and stop. Socrates says, “Listen, friends; do not hurry. The young man wants to learn.” The friends look at Xenophon and say, “Bring the bread and walk along.” Xenophon says, “Do the friends want to learn wisdom or eat bread?”\n\nSocrates lowers his staff and says, “Then follow me and learn.” Xenophon takes the bread and walks with Socrates. The friends walk and converse. The bread seller says, “Learn, friends—but take the bread along too.” Xenophon carries the bread; now he wants not only to eat but also to learn.",
+    "notesMarkdown": "Fictional course-authored adaptation of Diogenes Laertius 2.48; not Xenophon’s own prose. The exact invitation ἕπου τοίνυν καὶ μάνθανε is retained.",
+    "sourceCitation": "Diogenes Laertius, Lives of Eminent Philosophers 2.48. https://www.hs-augsburg.de/~harsch/graeca/Chronologia/S_ante04/Xenophon/xen_diog.html"
+  },
+  "wordStudy": {
+    "label": "Word Study — One Verb, Several Jobs",
+    "blocks": [
+      {
+        "title": "From μανθάνω to μάνθανε",
+        "practiceTopic": "word-study",
+        "body": [
+          "The dictionary gives μανθάνω, I learn. Keep its present stem μανθαν- in view as the ending changes: μανθάνει, μανθάνουσιν, μάνθανε, μανθάνειν. These are forms of one verb, not four separate vocabulary words.",
+          "A noun entry supplies its gender and genitive: ἡ βακτηρία → βακτηρία, βακτηρίας, ἡ. Learn this word for the story; a full survey of first-declension variants comes later.",
+          "Learn both meaning and construction: ἐθέλω is regularly followed here by an infinitive. Say the pair aloud: ἐθέλω μανθάνειν."
+        ],
+        "display": [
+          {
+            "greek": "μανθάνει",
+            "english": "he / she learns: statement"
+          },
+          {
+            "greek": "μανθάνουσιν",
+            "english": "they learn: statement"
+          },
+          {
+            "greek": "μάνθανε",
+            "english": "learn!: command to one"
+          },
+          {
+            "greek": "μανθάνειν",
+            "english": "to learn: infinitive"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Use the changing speakers and listeners to read verb endings. Review singular forms first, then move to groups, commands, and wanting to do something.",
+    "objectives": [
+      "Recognize a present stem across indicative, imperative, and infinitive forms.",
+      "Identify first-, second-, and third-person singular present active forms.",
+      "Recognize and form regular third-person plural presents in -ουσι(ν), including movable nu.",
+      "Give regular present active commands to one or several people and negate them with μή.",
+      "Use a regular present active infinitive after ἐθέλω without changing it for person or number.",
+      "Recognize proclitics and choose οὐ, οὐκ, or οὐχ in supplied phrases.",
+      "Apply familiar accent rules to the new verb forms and distinguish required grammar from glossed exposure."
+    ],
+    "sections": [
+      {
+        "id": "singular-review",
+        "title": "1. Who Is Speaking? Singular Verb Review",
+        "practiceTopic": "singular-review",
+        "body": [
+          "An indicative verb makes a statement or asks a question. In the present active of regular -ω verbs, -ω marks I, -εις marks you (one person), and -ει marks he, she, or it. Greek often leaves out a subject pronoun because the ending supplies the person.",
+          "In the dialogue, λέγω means I say, λέγεις means you say, and λέγει means he or she says. The bread seller speaks too: her verb has the same third-person ending as Socrates’ verb. Gender does not change this ending.",
+          "Present forms can be translated I carry, I am carrying, or I do carry as the context requires. Identify the ending before guessing the speaker."
+        ],
+        "table": {
+          "title": "Who Is Speaking? Singular Verb Review",
+          "headers": [
+            "Greek",
+            "Person",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "φέρω",
+              "First singular",
+              "I carry"
+            ],
+            [
+              "φέρεις",
+              "Second singular",
+              "You carry"
+            ],
+            [
+              "φέρει",
+              "Third singular",
+              "He / she / it carries"
+            ]
+          ],
+          "greekColumns": [
+            0
+          ]
+        },
+        "checks": [
+          {
+            "prompt": "In γιγνώσκεις, who knows?",
+            "answer": "You, one person: -εις is second-person singular."
+          }
+        ],
+        "examples": [
+          {
+            "greek": "ἡ ἀρτοπῶλις λέγει.",
+            "english": "The bread seller speaks. The noun is supplied; λέγει has a third-person singular ending."
+          }
+        ]
+      },
+      {
+        "id": "third-plural",
+        "title": "2. From One Person to Several: -ουσι(ν)",
+        "practiceTopic": "third-plural",
+        "body": [
+          "The third-person plural present active ending is -ουσι(ν): they. Compare λέγει (he or she speaks) with λέγουσι or λέγουσιν (they speak). Add the ending to the present stem: λεγ- + ουσι → λέγουσι.",
+          "The final ν is called movable nu. It is commonly used before a vowel or at a pause; it can also occur before a consonant. Both forms have the same meaning and person. Do not confuse movable nu with a new tense or a noun ending.",
+          "The reading supplies οἱ φίλοι, οἱ ἔμποροι, and οἱ ἄνθρωποι as plural subjects. Recognize these groups for comprehension; full plural noun and article paradigms belong to Lesson 6.",
+          "Keep the regular verb’s recessive accent as far back as permitted. Compare λαμβάνει with λαμβάνουσιν and μανθάνει with μανθάνουσιν."
+        ],
+        "table": {
+          "title": "From One Person to Several: -ουσι(ν)",
+          "headers": [
+            "Greek",
+            "Contrast",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "λέγει → λέγουσι(ν)",
+              "one speaker → several",
+              "speaks → speak"
+            ],
+            [
+              "φέρει → φέρουσι(ν)",
+              "one carrier → several",
+              "carries → carry"
+            ],
+            [
+              "μένει → μένουσι(ν)",
+              "one person → several",
+              "stays → stay"
+            ],
+            [
+              "λαμβάνει → λαμβάνουσι(ν)",
+              "one person → several",
+              "takes → take"
+            ]
+          ],
+          "greekColumns": [
+            0
+          ]
+        },
+        "checks": [
+          {
+            "prompt": "Does the final ν in λέγουσιν change the subject?",
+            "answer": "No. Both λέγουσι and λέγουσιν mean they speak."
+          }
+        ],
+        "examples": [
+          {
+            "greek": "οἱ φίλοι τὸν Ξενοφῶντα βλέπουσιν.",
+            "english": "The friends look at Xenophon. The plural subject goes with βλέπουσιν."
+          }
+        ]
+      },
+      {
+        "id": "commands",
+        "title": "3. Stay and Listen: Commands to One or More",
+        "practiceTopic": "commands",
+        "body": [
+          "An imperative tells someone to do something. For the regular present active, use stem + -ε to address one person, and stem + -ετε to address more than one. There is normally no expressed subject.",
+          "Socrates says μένε καὶ ἄκουε to Xenophon: stay and listen. He says ἀκούετε to his friends: listen, all of you. A vocative may identify the audience: ὦ φίλοι is supplied as friends!.",
+          "Use μή with these commands to say do not: μὴ σπεῦδε to one person; μὴ σπεύδετε to several. A statement normally uses οὐ instead: οὐ σπεύδει, he does not hurry.",
+          "The -ετε form can also be an indicative meaning you (plural) do something. Here the direct appeal to the listeners makes it a command; the complete indicative paradigm comes in Lesson 7.",
+          "The source’s ἕπου (follow!) is a middle imperative. Recognize the supplied expression here; do not build a middle-voice paradigm yet. Regular μάνθανε is our model for the second half of the invitation."
+        ],
+        "table": {
+          "title": "Stay and Listen: Commands to One or More",
+          "headers": [
+            "Greek",
+            "Audience",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "μένε / μένετε",
+              "one / several",
+              "Stay!"
+            ],
+            [
+              "ἄκουε / ἀκούετε",
+              "one / several",
+              "Listen!"
+            ],
+            [
+              "λάμβανε / λαμβάνετε",
+              "one / several",
+              "Take!"
+            ],
+            [
+              "μάνθανε / μανθάνετε",
+              "one / several",
+              "Learn!"
+            ],
+            [
+              "μὴ σπεῦδε / μὴ σπεύδετε",
+              "one / several",
+              "Do not hurry!"
+            ]
+          ],
+          "greekColumns": [
+            0
+          ]
+        },
+        "checks": [
+          {
+            "prompt": "Why does ἄκουε change to ἀκούετε?",
+            "answer": "The ending changes from singular -ε to plural -ετε; the recessive accent also moves as far back as the longer form permits."
+          }
+        ]
+      },
+      {
+        "id": "infinitives",
+        "title": "4. Wanting to Learn: Present Active Infinitives",
+        "practiceTopic": "infinitives",
+        "body": [
+          "An infinitive names an action without marking a person or number. In these regular verbs its ending is -ειν: μανθάνειν, to learn; φέρειν, to carry. It is not an imperative.",
+          "After ἐθέλω, the infinitive completes the idea: ἐθέλω μανθάνειν means I want to learn. Change the finite verb for the subject; leave the infinitive unchanged: ἐθέλει μανθάνειν, he or she wants to learn; ἐθέλουσι μανθάνειν, they want to learn.",
+          "In these examples the person wanting and the person doing the infinitive’s action are the same. We are not yet studying infinitives with a separate accusative subject or complex indirect speech.",
+          "The -ειν ending has a long diphthong. Compare μάνθανε, learn!, with μανθάνειν, to learn: the accent cannot remain on the antepenult before the long final syllable.",
+          "τὸ μανθάνειν in the first paragraph means learning. That article-plus-infinitive construction is supplied exposure only, not an additional assessed objective."
+        ],
+        "table": {
+          "title": "Wanting to Learn: Present Active Infinitives",
+          "headers": [
+            "Greek",
+            "Construction",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "ἐθέλω μανθάνειν",
+              "I want + infinitive",
+              "I want to learn"
+            ],
+            [
+              "ἐθέλεις μανθάνειν",
+              "you want + infinitive",
+              "You want to learn"
+            ],
+            [
+              "ἐθέλει μανθάνειν",
+              "he / she wants + infinitive",
+              "He / she wants to learn"
+            ],
+            [
+              "ἐθέλουσι μανθάνειν",
+              "they want + infinitive",
+              "They want to learn"
+            ],
+            [
+              "μάνθανε / μανθάνειν",
+              "command / infinitive",
+              "Learn! / to learn"
+            ]
+          ],
+          "greekColumns": [
+            0
+          ]
+        },
+        "checks": [
+          {
+            "prompt": "Which word changes in “I want to learn” → “they want to learn”?",
+            "answer": "ἐθέλω changes to ἐθέλουσι(ν). μανθάνειν stays unchanged."
+          }
+        ]
+      },
+      {
+        "id": "proclitics",
+        "title": "5. Small Words: Proclitics and Negatives",
+        "practiceTopic": "proclitics",
+        "body": [
+          "A proclitic normally has no accent of its own and leans forward onto the following word. Review these ten: ὁ, ἡ, οἱ, αἱ; ἐν, εἰς, ἐκ (ἐξ); εἰ, ὡς; οὐ (οὐκ, οὐχ). The unfamiliar items are recognition examples, not a requirement to use new clause constructions.",
+          "Only the four article forms listed above are proclitic. Do not remove accents from other forms: τό, τόν, τῷ, and τῆς retain their own accents.",
+          "Use οὐ before a consonant, οὐκ before a vowel with smooth breathing, and οὐχ before a vowel with rough breathing: οὐ λέγει, οὐκ ἀκούει, οὐχ ὁ φίλος. At the end of a clause or when standing alone, the negative can be accented οὔ.",
+          "μή, the negative used with our commands, is not a proclitic. Its acute becomes grave before another word in continuous text: μὴ σπεῦδε. This reviews the accent rule from Lesson 4.",
+          "Keep breathing marks: ὁ and οἱ have rough breathing, while οὐ and ἐν have smooth breathing. Lack of an accent does not mean lack of a breathing mark."
+        ],
+        "table": {
+          "title": "Small Words: Proclitics and Negatives",
+          "headers": [
+            "Greek",
+            "Use",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "ὁ φίλος",
+              "proclitic article",
+              "the friend"
+            ],
+            [
+              "ἐν τῷ στενωπῷ",
+              "proclitic preposition",
+              "in the lane"
+            ],
+            [
+              "οὐ λέγει",
+              "negative before consonant",
+              "he / she does not speak"
+            ],
+            [
+              "οὐκ ἀκούει",
+              "negative before smooth-breathed vowel",
+              "he / she does not listen"
+            ],
+            [
+              "οὐχ ὁ φίλος",
+              "negative before rough breathing",
+              "not the friend"
+            ],
+            [
+              "μὴ σπεῦδε",
+              "negative command; μή has an accent",
+              "Do not hurry!"
+            ]
+          ],
+          "greekColumns": [
+            0
+          ]
+        },
+        "checks": [
+          {
+            "prompt": "Why is there no accent on ὁ but an accent on τόν?",
+            "answer": "ὁ is one of the four proclitic article forms; τόν is not."
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "title": "Grammar Summary",
+      "items": [
+        "Statement: λέγει, he / she speaks; λέγουσι(ν), they speak.",
+        "Command: λέγε, speak! (one); λέγετε, speak! (several).",
+        "Infinitive: λέγειν, to speak; ἐθέλω λέγειν, I want to speak.",
+        "Negative statement: οὐ λέγει. Negative command: μὴ λέγε.",
+        "Full plural noun paradigms and middle/contracted verb paradigms are for later lessons."
+      ]
+    }
+  },
+  "activities": {
+    "topic-practice": {
+      "title": "Lesson 5: Practice This Topic",
+      "questions": [
+        {
+          "id": "lesson-5-practice-word-study-01-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form λέγουσιν?",
+          "choices": [
+            {
+              "text": "λέγω",
+              "correct": true,
+              "feedback": "Correct: λέγουσιν belongs to λέγω."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: λέγουσιν belongs to λέγω."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: λέγουσιν belongs to λέγω."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: λέγουσιν belongs to λέγω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-01-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb λέγω?",
+          "choices": [
+            {
+              "text": "λέγειν",
+              "correct": true,
+              "feedback": "Correct: λέγειν is the infinitive of λέγω."
+            },
+            {
+              "text": "βαδίζειν",
+              "correct": false,
+              "feedback": "Review: λέγειν is the infinitive of λέγω."
+            },
+            {
+              "text": "φέρειν",
+              "correct": false,
+              "feedback": "Review: λέγειν is the infinitive of λέγω."
+            },
+            {
+              "text": "ἔχειν",
+              "correct": false,
+              "feedback": "Review: λέγειν is the infinitive of λέγω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-01-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of λέγω?",
+          "choices": [
+            {
+              "text": "λέγεις",
+              "correct": true,
+              "feedback": "Correct: λέγεις and λέγω share the same present verb family."
+            },
+            {
+              "text": "βαδίζεις",
+              "correct": false,
+              "feedback": "Review: λέγεις and λέγω share the same present verb family."
+            },
+            {
+              "text": "φέρεις",
+              "correct": false,
+              "feedback": "Review: λέγεις and λέγω share the same present verb family."
+            },
+            {
+              "text": "ἔχεις",
+              "correct": false,
+              "feedback": "Review: λέγεις and λέγω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-01-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to speak.”",
+          "choices": [
+            {
+              "text": "λέγειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive λέγειν."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive λέγειν."
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive λέγειν."
+            },
+            {
+              "text": "λέγε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive λέγειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-01-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “speak”?",
+          "choices": [
+            {
+              "text": "λέγω — λέγειν",
+              "correct": true,
+              "feedback": "Correct: λέγω and λέγειν name the same action."
+            },
+            {
+              "text": "λέγω — βαδίζειν",
+              "correct": false,
+              "feedback": "Review: λέγω and λέγειν name the same action."
+            },
+            {
+              "text": "λέγω — φέρειν",
+              "correct": false,
+              "feedback": "Review: λέγω and λέγειν name the same action."
+            },
+            {
+              "text": "λέγω — ἔχειν",
+              "correct": false,
+              "feedback": "Review: λέγω and λέγειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-01-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I speak.”",
+          "choices": [
+            {
+              "text": "λέγω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is λέγω."
+            },
+            {
+              "text": "λέγεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is λέγω."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is λέγω."
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is λέγω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-01-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you speak” (one person).",
+          "choices": [
+            {
+              "text": "λέγεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: λέγεις."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: λέγεις."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: λέγεις."
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: λέγεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-01-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she speaks.”",
+          "choices": [
+            {
+              "text": "λέγει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: λέγει."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: λέγει."
+            },
+            {
+              "text": "λέγεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: λέγει."
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: λέγει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-01-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In λέγεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: λέγεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: λέγεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: λέγεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: λέγεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-01-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I speak.”",
+          "choices": [
+            {
+              "text": "λέγω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular λέγω."
+            },
+            {
+              "text": "λέγεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular λέγω."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular λέγω."
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular λέγω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-01-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change λέγει (“he or she speaks”) to “they speak.”",
+          "choices": [
+            {
+              "text": "λέγουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is λέγουσιν."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is λέγουσιν."
+            },
+            {
+              "text": "λέγεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is λέγουσιν."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is λέγουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-01-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they speak”?",
+          "choices": [
+            {
+              "text": "λέγουσιν",
+              "correct": true,
+              "feedback": "Correct: λέγουσιν means “they speak.”"
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: λέγουσιν means “they speak.”"
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: λέγουσιν means “they speak.”"
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: λέγουσιν means “they speak.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-01-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate λέγουσιν.",
+          "choices": [
+            {
+              "text": "They speak.",
+              "correct": true,
+              "feedback": "Correct: λέγουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I speak.",
+              "correct": false,
+              "feedback": "Review: λέγουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You speak.",
+              "correct": false,
+              "feedback": "Review: λέγουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she speaks.",
+              "correct": false,
+              "feedback": "Review: λέγουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-01-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of λέγω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι λέγουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb λέγουσιν."
+            },
+            {
+              "text": "ὁ φίλος λέγουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb λέγουσιν."
+            },
+            {
+              "text": "οἱ φίλοι λέγει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb λέγουσιν."
+            },
+            {
+              "text": "ὁ φίλος λέγει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb λέγουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-01-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of λέγουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: λέγουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: λέγουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: λέγουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: λέγουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-01-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to speak.",
+          "choices": [
+            {
+              "text": "λέγε",
+              "correct": true,
+              "feedback": "Correct: λέγε is the singular command."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: λέγε is the singular command."
+            },
+            {
+              "text": "λέγετε",
+              "correct": false,
+              "feedback": "Review: λέγε is the singular command."
+            },
+            {
+              "text": "λέγειν",
+              "correct": false,
+              "feedback": "Review: λέγε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-01-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to speak.",
+          "choices": [
+            {
+              "text": "λέγετε",
+              "correct": true,
+              "feedback": "Correct: λέγετε addresses several people."
+            },
+            {
+              "text": "λέγε",
+              "correct": false,
+              "feedback": "Review: λέγετε addresses several people."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: λέγετε addresses several people."
+            },
+            {
+              "text": "λέγειν",
+              "correct": false,
+              "feedback": "Review: λέγετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-01-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not speak!”",
+          "choices": [
+            {
+              "text": "μὴ λέγε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command λέγε."
+            },
+            {
+              "text": "οὐ λέγε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command λέγε."
+            },
+            {
+              "text": "μὴ λέγει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command λέγε."
+            },
+            {
+              "text": "οὐ λέγει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command λέγε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-01-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not speak!”",
+          "choices": [
+            {
+              "text": "μὴ λέγετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command λέγετε."
+            },
+            {
+              "text": "οὐ λέγετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command λέγετε."
+            },
+            {
+              "text": "μὴ λέγουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command λέγετε."
+            },
+            {
+              "text": "οὐ λέγουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command λέγετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-01-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of λέγω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "λέγει",
+              "correct": true,
+              "feedback": "Correct: λέγει means “he or she speaks.”"
+            },
+            {
+              "text": "λέγε",
+              "correct": false,
+              "feedback": "Review: λέγει means “he or she speaks.”"
+            },
+            {
+              "text": "λέγετε",
+              "correct": false,
+              "feedback": "Review: λέγει means “he or she speaks.”"
+            },
+            {
+              "text": "μὴ λέγε",
+              "correct": false,
+              "feedback": "Review: λέγει means “he or she speaks.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-01-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to speak.”",
+          "choices": [
+            {
+              "text": "λέγειν",
+              "correct": true,
+              "feedback": "Correct: λέγειν names the action without a person."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: λέγειν names the action without a person."
+            },
+            {
+              "text": "λέγε",
+              "correct": false,
+              "feedback": "Review: λέγειν names the action without a person."
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: λέγειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-01-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to speak.”",
+          "choices": [
+            {
+              "text": "λέγειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive λέγειν."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive λέγειν."
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive λέγειν."
+            },
+            {
+              "text": "λέγετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive λέγειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-01-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does λέγειν mean?",
+          "choices": [
+            {
+              "text": "To speak.",
+              "correct": true,
+              "feedback": "Correct: λέγειν is an infinitive: “to speak.”"
+            },
+            {
+              "text": "I speak.",
+              "correct": false,
+              "feedback": "Review: λέγειν is an infinitive: “to speak.”"
+            },
+            {
+              "text": "They speak.",
+              "correct": false,
+              "feedback": "Review: λέγειν is an infinitive: “to speak.”"
+            },
+            {
+              "text": "He or she speaks.",
+              "correct": false,
+              "feedback": "Review: λέγειν is an infinitive: “to speak.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-01-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb λέγει with its infinitive.",
+          "choices": [
+            {
+              "text": "λέγειν",
+              "correct": true,
+              "feedback": "Correct: λέγειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: λέγειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "λέγεις",
+              "correct": false,
+              "feedback": "Review: λέγειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: λέγειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-01-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to speak”?",
+          "choices": [
+            {
+              "text": "ἐθέλω λέγειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by λέγειν."
+            },
+            {
+              "text": "ἐθέλω λέγει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by λέγειν."
+            },
+            {
+              "text": "ἐθέλω λέγουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by λέγειν."
+            },
+            {
+              "text": "ἐθέλω λέγε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by λέγειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-02-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form βαδίζουσιν?",
+          "choices": [
+            {
+              "text": "βαδίζω",
+              "correct": true,
+              "feedback": "Correct: βαδίζουσιν belongs to βαδίζω."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν belongs to βαδίζω."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν belongs to βαδίζω."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν belongs to βαδίζω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-02-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb βαδίζω?",
+          "choices": [
+            {
+              "text": "βαδίζειν",
+              "correct": true,
+              "feedback": "Correct: βαδίζειν is the infinitive of βαδίζω."
+            },
+            {
+              "text": "φέρειν",
+              "correct": false,
+              "feedback": "Review: βαδίζειν is the infinitive of βαδίζω."
+            },
+            {
+              "text": "ἔχειν",
+              "correct": false,
+              "feedback": "Review: βαδίζειν is the infinitive of βαδίζω."
+            },
+            {
+              "text": "βλέπειν",
+              "correct": false,
+              "feedback": "Review: βαδίζειν is the infinitive of βαδίζω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-02-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of βαδίζω?",
+          "choices": [
+            {
+              "text": "βαδίζεις",
+              "correct": true,
+              "feedback": "Correct: βαδίζεις and βαδίζω share the same present verb family."
+            },
+            {
+              "text": "φέρεις",
+              "correct": false,
+              "feedback": "Review: βαδίζεις and βαδίζω share the same present verb family."
+            },
+            {
+              "text": "ἔχεις",
+              "correct": false,
+              "feedback": "Review: βαδίζεις and βαδίζω share the same present verb family."
+            },
+            {
+              "text": "βλέπεις",
+              "correct": false,
+              "feedback": "Review: βαδίζεις and βαδίζω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-02-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to walk.”",
+          "choices": [
+            {
+              "text": "βαδίζειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive βαδίζειν."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive βαδίζειν."
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive βαδίζειν."
+            },
+            {
+              "text": "βάδιζε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive βαδίζειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-02-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “walk”?",
+          "choices": [
+            {
+              "text": "βαδίζω — βαδίζειν",
+              "correct": true,
+              "feedback": "Correct: βαδίζω and βαδίζειν name the same action."
+            },
+            {
+              "text": "βαδίζω — φέρειν",
+              "correct": false,
+              "feedback": "Review: βαδίζω and βαδίζειν name the same action."
+            },
+            {
+              "text": "βαδίζω — ἔχειν",
+              "correct": false,
+              "feedback": "Review: βαδίζω and βαδίζειν name the same action."
+            },
+            {
+              "text": "βαδίζω — βλέπειν",
+              "correct": false,
+              "feedback": "Review: βαδίζω and βαδίζειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-02-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I walk.”",
+          "choices": [
+            {
+              "text": "βαδίζω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is βαδίζω."
+            },
+            {
+              "text": "βαδίζεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is βαδίζω."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is βαδίζω."
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is βαδίζω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-02-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you walk” (one person).",
+          "choices": [
+            {
+              "text": "βαδίζεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: βαδίζεις."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: βαδίζεις."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: βαδίζεις."
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: βαδίζεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-02-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she walks.”",
+          "choices": [
+            {
+              "text": "βαδίζει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: βαδίζει."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: βαδίζει."
+            },
+            {
+              "text": "βαδίζεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: βαδίζει."
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: βαδίζει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-02-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In βαδίζεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: βαδίζεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: βαδίζεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: βαδίζεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: βαδίζεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-02-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I walk.”",
+          "choices": [
+            {
+              "text": "βαδίζω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular βαδίζω."
+            },
+            {
+              "text": "βαδίζεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular βαδίζω."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular βαδίζω."
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular βαδίζω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-02-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change βαδίζει (“he or she walks”) to “they walk.”",
+          "choices": [
+            {
+              "text": "βαδίζουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is βαδίζουσιν."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is βαδίζουσιν."
+            },
+            {
+              "text": "βαδίζεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is βαδίζουσιν."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is βαδίζουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-02-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they walk”?",
+          "choices": [
+            {
+              "text": "βαδίζουσιν",
+              "correct": true,
+              "feedback": "Correct: βαδίζουσιν means “they walk.”"
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν means “they walk.”"
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν means “they walk.”"
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν means “they walk.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-02-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate βαδίζουσιν.",
+          "choices": [
+            {
+              "text": "They walk.",
+              "correct": true,
+              "feedback": "Correct: βαδίζουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I walk.",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You walk.",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she walks.",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-02-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of βαδίζω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι βαδίζουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb βαδίζουσιν."
+            },
+            {
+              "text": "ὁ φίλος βαδίζουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb βαδίζουσιν."
+            },
+            {
+              "text": "οἱ φίλοι βαδίζει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb βαδίζουσιν."
+            },
+            {
+              "text": "ὁ φίλος βαδίζει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb βαδίζουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-02-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of βαδίζουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: βαδίζουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: βαδίζουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-02-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to walk.",
+          "choices": [
+            {
+              "text": "βάδιζε",
+              "correct": true,
+              "feedback": "Correct: βάδιζε is the singular command."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: βάδιζε is the singular command."
+            },
+            {
+              "text": "βαδίζετε",
+              "correct": false,
+              "feedback": "Review: βάδιζε is the singular command."
+            },
+            {
+              "text": "βαδίζειν",
+              "correct": false,
+              "feedback": "Review: βάδιζε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-02-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to walk.",
+          "choices": [
+            {
+              "text": "βαδίζετε",
+              "correct": true,
+              "feedback": "Correct: βαδίζετε addresses several people."
+            },
+            {
+              "text": "βάδιζε",
+              "correct": false,
+              "feedback": "Review: βαδίζετε addresses several people."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: βαδίζετε addresses several people."
+            },
+            {
+              "text": "βαδίζειν",
+              "correct": false,
+              "feedback": "Review: βαδίζετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-02-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not walk!”",
+          "choices": [
+            {
+              "text": "μὴ βάδιζε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command βάδιζε."
+            },
+            {
+              "text": "οὐ βάδιζε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command βάδιζε."
+            },
+            {
+              "text": "μὴ βαδίζει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command βάδιζε."
+            },
+            {
+              "text": "οὐ βαδίζει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command βάδιζε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-02-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not walk!”",
+          "choices": [
+            {
+              "text": "μὴ βαδίζετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command βαδίζετε."
+            },
+            {
+              "text": "οὐ βαδίζετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command βαδίζετε."
+            },
+            {
+              "text": "μὴ βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command βαδίζετε."
+            },
+            {
+              "text": "οὐ βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command βαδίζετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-02-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of βαδίζω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "βαδίζει",
+              "correct": true,
+              "feedback": "Correct: βαδίζει means “he or she walks.”"
+            },
+            {
+              "text": "βάδιζε",
+              "correct": false,
+              "feedback": "Review: βαδίζει means “he or she walks.”"
+            },
+            {
+              "text": "βαδίζετε",
+              "correct": false,
+              "feedback": "Review: βαδίζει means “he or she walks.”"
+            },
+            {
+              "text": "μὴ βάδιζε",
+              "correct": false,
+              "feedback": "Review: βαδίζει means “he or she walks.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-02-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to walk.”",
+          "choices": [
+            {
+              "text": "βαδίζειν",
+              "correct": true,
+              "feedback": "Correct: βαδίζειν names the action without a person."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: βαδίζειν names the action without a person."
+            },
+            {
+              "text": "βάδιζε",
+              "correct": false,
+              "feedback": "Review: βαδίζειν names the action without a person."
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: βαδίζειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-02-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to walk.”",
+          "choices": [
+            {
+              "text": "βαδίζειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive βαδίζειν."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive βαδίζειν."
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive βαδίζειν."
+            },
+            {
+              "text": "βαδίζετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive βαδίζειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-02-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does βαδίζειν mean?",
+          "choices": [
+            {
+              "text": "To walk.",
+              "correct": true,
+              "feedback": "Correct: βαδίζειν is an infinitive: “to walk.”"
+            },
+            {
+              "text": "I walk.",
+              "correct": false,
+              "feedback": "Review: βαδίζειν is an infinitive: “to walk.”"
+            },
+            {
+              "text": "They walk.",
+              "correct": false,
+              "feedback": "Review: βαδίζειν is an infinitive: “to walk.”"
+            },
+            {
+              "text": "He or she walks.",
+              "correct": false,
+              "feedback": "Review: βαδίζειν is an infinitive: “to walk.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-02-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb βαδίζει with its infinitive.",
+          "choices": [
+            {
+              "text": "βαδίζειν",
+              "correct": true,
+              "feedback": "Correct: βαδίζειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: βαδίζειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "βαδίζεις",
+              "correct": false,
+              "feedback": "Review: βαδίζειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: βαδίζειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-02-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to walk”?",
+          "choices": [
+            {
+              "text": "ἐθέλω βαδίζειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by βαδίζειν."
+            },
+            {
+              "text": "ἐθέλω βαδίζει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by βαδίζειν."
+            },
+            {
+              "text": "ἐθέλω βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by βαδίζειν."
+            },
+            {
+              "text": "ἐθέλω βάδιζε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by βαδίζειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-03-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form φέρουσιν?",
+          "choices": [
+            {
+              "text": "φέρω",
+              "correct": true,
+              "feedback": "Correct: φέρουσιν belongs to φέρω."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: φέρουσιν belongs to φέρω."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: φέρουσιν belongs to φέρω."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: φέρουσιν belongs to φέρω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-03-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb φέρω?",
+          "choices": [
+            {
+              "text": "φέρειν",
+              "correct": true,
+              "feedback": "Correct: φέρειν is the infinitive of φέρω."
+            },
+            {
+              "text": "ἔχειν",
+              "correct": false,
+              "feedback": "Review: φέρειν is the infinitive of φέρω."
+            },
+            {
+              "text": "βλέπειν",
+              "correct": false,
+              "feedback": "Review: φέρειν is the infinitive of φέρω."
+            },
+            {
+              "text": "ἀκούειν",
+              "correct": false,
+              "feedback": "Review: φέρειν is the infinitive of φέρω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-03-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of φέρω?",
+          "choices": [
+            {
+              "text": "φέρεις",
+              "correct": true,
+              "feedback": "Correct: φέρεις and φέρω share the same present verb family."
+            },
+            {
+              "text": "ἔχεις",
+              "correct": false,
+              "feedback": "Review: φέρεις and φέρω share the same present verb family."
+            },
+            {
+              "text": "βλέπεις",
+              "correct": false,
+              "feedback": "Review: φέρεις and φέρω share the same present verb family."
+            },
+            {
+              "text": "ἀκούεις",
+              "correct": false,
+              "feedback": "Review: φέρεις and φέρω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-03-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to carry.”",
+          "choices": [
+            {
+              "text": "φέρειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive φέρειν."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive φέρειν."
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive φέρειν."
+            },
+            {
+              "text": "φέρε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive φέρειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-03-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “carry”?",
+          "choices": [
+            {
+              "text": "φέρω — φέρειν",
+              "correct": true,
+              "feedback": "Correct: φέρω and φέρειν name the same action."
+            },
+            {
+              "text": "φέρω — ἔχειν",
+              "correct": false,
+              "feedback": "Review: φέρω and φέρειν name the same action."
+            },
+            {
+              "text": "φέρω — βλέπειν",
+              "correct": false,
+              "feedback": "Review: φέρω and φέρειν name the same action."
+            },
+            {
+              "text": "φέρω — ἀκούειν",
+              "correct": false,
+              "feedback": "Review: φέρω and φέρειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-03-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I carry.”",
+          "choices": [
+            {
+              "text": "φέρω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is φέρω."
+            },
+            {
+              "text": "φέρεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is φέρω."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is φέρω."
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is φέρω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-03-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you carry” (one person).",
+          "choices": [
+            {
+              "text": "φέρεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: φέρεις."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: φέρεις."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: φέρεις."
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: φέρεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-03-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she carries.”",
+          "choices": [
+            {
+              "text": "φέρει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: φέρει."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: φέρει."
+            },
+            {
+              "text": "φέρεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: φέρει."
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: φέρει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-03-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In φέρεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: φέρεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: φέρεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: φέρεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: φέρεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-03-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I carry.”",
+          "choices": [
+            {
+              "text": "φέρω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular φέρω."
+            },
+            {
+              "text": "φέρεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular φέρω."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular φέρω."
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular φέρω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-03-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change φέρει (“he or she carries”) to “they carry.”",
+          "choices": [
+            {
+              "text": "φέρουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is φέρουσιν."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is φέρουσιν."
+            },
+            {
+              "text": "φέρεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is φέρουσιν."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is φέρουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-03-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they carry”?",
+          "choices": [
+            {
+              "text": "φέρουσιν",
+              "correct": true,
+              "feedback": "Correct: φέρουσιν means “they carry.”"
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: φέρουσιν means “they carry.”"
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: φέρουσιν means “they carry.”"
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: φέρουσιν means “they carry.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-03-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate φέρουσιν.",
+          "choices": [
+            {
+              "text": "They carry.",
+              "correct": true,
+              "feedback": "Correct: φέρουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I carry.",
+              "correct": false,
+              "feedback": "Review: φέρουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You carry.",
+              "correct": false,
+              "feedback": "Review: φέρουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she carries.",
+              "correct": false,
+              "feedback": "Review: φέρουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-03-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of φέρω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι φέρουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb φέρουσιν."
+            },
+            {
+              "text": "ὁ φίλος φέρουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb φέρουσιν."
+            },
+            {
+              "text": "οἱ φίλοι φέρει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb φέρουσιν."
+            },
+            {
+              "text": "ὁ φίλος φέρει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb φέρουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-03-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of φέρουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: φέρουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: φέρουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: φέρουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: φέρουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-03-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to carry.",
+          "choices": [
+            {
+              "text": "φέρε",
+              "correct": true,
+              "feedback": "Correct: φέρε is the singular command."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: φέρε is the singular command."
+            },
+            {
+              "text": "φέρετε",
+              "correct": false,
+              "feedback": "Review: φέρε is the singular command."
+            },
+            {
+              "text": "φέρειν",
+              "correct": false,
+              "feedback": "Review: φέρε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-03-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to carry.",
+          "choices": [
+            {
+              "text": "φέρετε",
+              "correct": true,
+              "feedback": "Correct: φέρετε addresses several people."
+            },
+            {
+              "text": "φέρε",
+              "correct": false,
+              "feedback": "Review: φέρετε addresses several people."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: φέρετε addresses several people."
+            },
+            {
+              "text": "φέρειν",
+              "correct": false,
+              "feedback": "Review: φέρετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-03-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not carry!”",
+          "choices": [
+            {
+              "text": "μὴ φέρε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command φέρε."
+            },
+            {
+              "text": "οὐ φέρε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command φέρε."
+            },
+            {
+              "text": "μὴ φέρει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command φέρε."
+            },
+            {
+              "text": "οὐ φέρει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command φέρε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-03-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not carry!”",
+          "choices": [
+            {
+              "text": "μὴ φέρετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command φέρετε."
+            },
+            {
+              "text": "οὐ φέρετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command φέρετε."
+            },
+            {
+              "text": "μὴ φέρουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command φέρετε."
+            },
+            {
+              "text": "οὐ φέρουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command φέρετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-03-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of φέρω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "φέρει",
+              "correct": true,
+              "feedback": "Correct: φέρει means “he or she carries.”"
+            },
+            {
+              "text": "φέρε",
+              "correct": false,
+              "feedback": "Review: φέρει means “he or she carries.”"
+            },
+            {
+              "text": "φέρετε",
+              "correct": false,
+              "feedback": "Review: φέρει means “he or she carries.”"
+            },
+            {
+              "text": "μὴ φέρε",
+              "correct": false,
+              "feedback": "Review: φέρει means “he or she carries.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-03-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to carry.”",
+          "choices": [
+            {
+              "text": "φέρειν",
+              "correct": true,
+              "feedback": "Correct: φέρειν names the action without a person."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: φέρειν names the action without a person."
+            },
+            {
+              "text": "φέρε",
+              "correct": false,
+              "feedback": "Review: φέρειν names the action without a person."
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: φέρειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-03-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to carry.”",
+          "choices": [
+            {
+              "text": "φέρειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive φέρειν."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive φέρειν."
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive φέρειν."
+            },
+            {
+              "text": "φέρετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive φέρειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-03-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does φέρειν mean?",
+          "choices": [
+            {
+              "text": "To carry.",
+              "correct": true,
+              "feedback": "Correct: φέρειν is an infinitive: “to carry.”"
+            },
+            {
+              "text": "I carry.",
+              "correct": false,
+              "feedback": "Review: φέρειν is an infinitive: “to carry.”"
+            },
+            {
+              "text": "They carry.",
+              "correct": false,
+              "feedback": "Review: φέρειν is an infinitive: “to carry.”"
+            },
+            {
+              "text": "He or she carries.",
+              "correct": false,
+              "feedback": "Review: φέρειν is an infinitive: “to carry.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-03-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb φέρει with its infinitive.",
+          "choices": [
+            {
+              "text": "φέρειν",
+              "correct": true,
+              "feedback": "Correct: φέρειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: φέρειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "φέρεις",
+              "correct": false,
+              "feedback": "Review: φέρειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: φέρειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-03-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to carry”?",
+          "choices": [
+            {
+              "text": "ἐθέλω φέρειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by φέρειν."
+            },
+            {
+              "text": "ἐθέλω φέρει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by φέρειν."
+            },
+            {
+              "text": "ἐθέλω φέρουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by φέρειν."
+            },
+            {
+              "text": "ἐθέλω φέρε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by φέρειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-04-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form ἔχουσιν?",
+          "choices": [
+            {
+              "text": "ἔχω",
+              "correct": true,
+              "feedback": "Correct: ἔχουσιν belongs to ἔχω."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν belongs to ἔχω."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν belongs to ἔχω."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν belongs to ἔχω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-04-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb ἔχω?",
+          "choices": [
+            {
+              "text": "ἔχειν",
+              "correct": true,
+              "feedback": "Correct: ἔχειν is the infinitive of ἔχω."
+            },
+            {
+              "text": "βλέπειν",
+              "correct": false,
+              "feedback": "Review: ἔχειν is the infinitive of ἔχω."
+            },
+            {
+              "text": "ἀκούειν",
+              "correct": false,
+              "feedback": "Review: ἔχειν is the infinitive of ἔχω."
+            },
+            {
+              "text": "κωλύειν",
+              "correct": false,
+              "feedback": "Review: ἔχειν is the infinitive of ἔχω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-04-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of ἔχω?",
+          "choices": [
+            {
+              "text": "ἔχεις",
+              "correct": true,
+              "feedback": "Correct: ἔχεις and ἔχω share the same present verb family."
+            },
+            {
+              "text": "βλέπεις",
+              "correct": false,
+              "feedback": "Review: ἔχεις and ἔχω share the same present verb family."
+            },
+            {
+              "text": "ἀκούεις",
+              "correct": false,
+              "feedback": "Review: ἔχεις and ἔχω share the same present verb family."
+            },
+            {
+              "text": "κωλύεις",
+              "correct": false,
+              "feedback": "Review: ἔχεις and ἔχω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-04-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to have.”",
+          "choices": [
+            {
+              "text": "ἔχειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive ἔχειν."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive ἔχειν."
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive ἔχειν."
+            },
+            {
+              "text": "ἔχε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive ἔχειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-04-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “have”?",
+          "choices": [
+            {
+              "text": "ἔχω — ἔχειν",
+              "correct": true,
+              "feedback": "Correct: ἔχω and ἔχειν name the same action."
+            },
+            {
+              "text": "ἔχω — βλέπειν",
+              "correct": false,
+              "feedback": "Review: ἔχω and ἔχειν name the same action."
+            },
+            {
+              "text": "ἔχω — ἀκούειν",
+              "correct": false,
+              "feedback": "Review: ἔχω and ἔχειν name the same action."
+            },
+            {
+              "text": "ἔχω — κωλύειν",
+              "correct": false,
+              "feedback": "Review: ἔχω and ἔχειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-04-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I have.”",
+          "choices": [
+            {
+              "text": "ἔχω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is ἔχω."
+            },
+            {
+              "text": "ἔχεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is ἔχω."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is ἔχω."
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is ἔχω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-04-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you have” (one person).",
+          "choices": [
+            {
+              "text": "ἔχεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: ἔχεις."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: ἔχεις."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: ἔχεις."
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: ἔχεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-04-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she has.”",
+          "choices": [
+            {
+              "text": "ἔχει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: ἔχει."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: ἔχει."
+            },
+            {
+              "text": "ἔχεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: ἔχει."
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: ἔχει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-04-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In ἔχεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: ἔχεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: ἔχεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: ἔχεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: ἔχεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-04-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I have.”",
+          "choices": [
+            {
+              "text": "ἔχω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular ἔχω."
+            },
+            {
+              "text": "ἔχεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular ἔχω."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular ἔχω."
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular ἔχω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-04-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change ἔχει (“he or she has”) to “they have.”",
+          "choices": [
+            {
+              "text": "ἔχουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is ἔχουσιν."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is ἔχουσιν."
+            },
+            {
+              "text": "ἔχεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is ἔχουσιν."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is ἔχουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-04-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they have”?",
+          "choices": [
+            {
+              "text": "ἔχουσιν",
+              "correct": true,
+              "feedback": "Correct: ἔχουσιν means “they have.”"
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν means “they have.”"
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν means “they have.”"
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν means “they have.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-04-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate ἔχουσιν.",
+          "choices": [
+            {
+              "text": "They have.",
+              "correct": true,
+              "feedback": "Correct: ἔχουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I have.",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You have.",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she has.",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-04-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of ἔχω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι ἔχουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb ἔχουσιν."
+            },
+            {
+              "text": "ὁ φίλος ἔχουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb ἔχουσιν."
+            },
+            {
+              "text": "οἱ φίλοι ἔχει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb ἔχουσιν."
+            },
+            {
+              "text": "ὁ φίλος ἔχει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb ἔχουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-04-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of ἔχουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: ἔχουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: ἔχουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-04-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to have.",
+          "choices": [
+            {
+              "text": "ἔχε",
+              "correct": true,
+              "feedback": "Correct: ἔχε is the singular command."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: ἔχε is the singular command."
+            },
+            {
+              "text": "ἔχετε",
+              "correct": false,
+              "feedback": "Review: ἔχε is the singular command."
+            },
+            {
+              "text": "ἔχειν",
+              "correct": false,
+              "feedback": "Review: ἔχε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-04-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to have.",
+          "choices": [
+            {
+              "text": "ἔχετε",
+              "correct": true,
+              "feedback": "Correct: ἔχετε addresses several people."
+            },
+            {
+              "text": "ἔχε",
+              "correct": false,
+              "feedback": "Review: ἔχετε addresses several people."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: ἔχετε addresses several people."
+            },
+            {
+              "text": "ἔχειν",
+              "correct": false,
+              "feedback": "Review: ἔχετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-04-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not have!”",
+          "choices": [
+            {
+              "text": "μὴ ἔχε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command ἔχε."
+            },
+            {
+              "text": "οὐ ἔχε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command ἔχε."
+            },
+            {
+              "text": "μὴ ἔχει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command ἔχε."
+            },
+            {
+              "text": "οὐ ἔχει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command ἔχε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-04-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not have!”",
+          "choices": [
+            {
+              "text": "μὴ ἔχετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command ἔχετε."
+            },
+            {
+              "text": "οὐ ἔχετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command ἔχετε."
+            },
+            {
+              "text": "μὴ ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command ἔχετε."
+            },
+            {
+              "text": "οὐ ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command ἔχετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-04-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of ἔχω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "ἔχει",
+              "correct": true,
+              "feedback": "Correct: ἔχει means “he or she has.”"
+            },
+            {
+              "text": "ἔχε",
+              "correct": false,
+              "feedback": "Review: ἔχει means “he or she has.”"
+            },
+            {
+              "text": "ἔχετε",
+              "correct": false,
+              "feedback": "Review: ἔχει means “he or she has.”"
+            },
+            {
+              "text": "μὴ ἔχε",
+              "correct": false,
+              "feedback": "Review: ἔχει means “he or she has.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-04-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to have.”",
+          "choices": [
+            {
+              "text": "ἔχειν",
+              "correct": true,
+              "feedback": "Correct: ἔχειν names the action without a person."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: ἔχειν names the action without a person."
+            },
+            {
+              "text": "ἔχε",
+              "correct": false,
+              "feedback": "Review: ἔχειν names the action without a person."
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: ἔχειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-04-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to have.”",
+          "choices": [
+            {
+              "text": "ἔχειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive ἔχειν."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive ἔχειν."
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive ἔχειν."
+            },
+            {
+              "text": "ἔχετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive ἔχειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-04-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does ἔχειν mean?",
+          "choices": [
+            {
+              "text": "To have.",
+              "correct": true,
+              "feedback": "Correct: ἔχειν is an infinitive: “to have.”"
+            },
+            {
+              "text": "I have.",
+              "correct": false,
+              "feedback": "Review: ἔχειν is an infinitive: “to have.”"
+            },
+            {
+              "text": "They have.",
+              "correct": false,
+              "feedback": "Review: ἔχειν is an infinitive: “to have.”"
+            },
+            {
+              "text": "He or she has.",
+              "correct": false,
+              "feedback": "Review: ἔχειν is an infinitive: “to have.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-04-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb ἔχει with its infinitive.",
+          "choices": [
+            {
+              "text": "ἔχειν",
+              "correct": true,
+              "feedback": "Correct: ἔχειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: ἔχειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "ἔχεις",
+              "correct": false,
+              "feedback": "Review: ἔχειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: ἔχειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-04-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to have”?",
+          "choices": [
+            {
+              "text": "ἐθέλω ἔχειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by ἔχειν."
+            },
+            {
+              "text": "ἐθέλω ἔχει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by ἔχειν."
+            },
+            {
+              "text": "ἐθέλω ἔχουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by ἔχειν."
+            },
+            {
+              "text": "ἐθέλω ἔχε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by ἔχειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-05-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form βλέπουσιν?",
+          "choices": [
+            {
+              "text": "βλέπω",
+              "correct": true,
+              "feedback": "Correct: βλέπουσιν belongs to βλέπω."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν belongs to βλέπω."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν belongs to βλέπω."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν belongs to βλέπω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-05-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb βλέπω?",
+          "choices": [
+            {
+              "text": "βλέπειν",
+              "correct": true,
+              "feedback": "Correct: βλέπειν is the infinitive of βλέπω."
+            },
+            {
+              "text": "ἀκούειν",
+              "correct": false,
+              "feedback": "Review: βλέπειν is the infinitive of βλέπω."
+            },
+            {
+              "text": "κωλύειν",
+              "correct": false,
+              "feedback": "Review: βλέπειν is the infinitive of βλέπω."
+            },
+            {
+              "text": "μένειν",
+              "correct": false,
+              "feedback": "Review: βλέπειν is the infinitive of βλέπω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-05-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of βλέπω?",
+          "choices": [
+            {
+              "text": "βλέπεις",
+              "correct": true,
+              "feedback": "Correct: βλέπεις and βλέπω share the same present verb family."
+            },
+            {
+              "text": "ἀκούεις",
+              "correct": false,
+              "feedback": "Review: βλέπεις and βλέπω share the same present verb family."
+            },
+            {
+              "text": "κωλύεις",
+              "correct": false,
+              "feedback": "Review: βλέπεις and βλέπω share the same present verb family."
+            },
+            {
+              "text": "μένεις",
+              "correct": false,
+              "feedback": "Review: βλέπεις and βλέπω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-05-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to see.”",
+          "choices": [
+            {
+              "text": "βλέπειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive βλέπειν."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive βλέπειν."
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive βλέπειν."
+            },
+            {
+              "text": "βλέπε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive βλέπειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-05-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “see”?",
+          "choices": [
+            {
+              "text": "βλέπω — βλέπειν",
+              "correct": true,
+              "feedback": "Correct: βλέπω and βλέπειν name the same action."
+            },
+            {
+              "text": "βλέπω — ἀκούειν",
+              "correct": false,
+              "feedback": "Review: βλέπω and βλέπειν name the same action."
+            },
+            {
+              "text": "βλέπω — κωλύειν",
+              "correct": false,
+              "feedback": "Review: βλέπω and βλέπειν name the same action."
+            },
+            {
+              "text": "βλέπω — μένειν",
+              "correct": false,
+              "feedback": "Review: βλέπω and βλέπειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-05-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I see.”",
+          "choices": [
+            {
+              "text": "βλέπω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is βλέπω."
+            },
+            {
+              "text": "βλέπεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is βλέπω."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is βλέπω."
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is βλέπω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-05-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you see” (one person).",
+          "choices": [
+            {
+              "text": "βλέπεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: βλέπεις."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: βλέπεις."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: βλέπεις."
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: βλέπεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-05-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she sees.”",
+          "choices": [
+            {
+              "text": "βλέπει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: βλέπει."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: βλέπει."
+            },
+            {
+              "text": "βλέπεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: βλέπει."
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: βλέπει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-05-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In βλέπεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: βλέπεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: βλέπεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: βλέπεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: βλέπεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-05-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I see.”",
+          "choices": [
+            {
+              "text": "βλέπω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular βλέπω."
+            },
+            {
+              "text": "βλέπεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular βλέπω."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular βλέπω."
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular βλέπω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-05-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change βλέπει (“he or she sees”) to “they see.”",
+          "choices": [
+            {
+              "text": "βλέπουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is βλέπουσιν."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is βλέπουσιν."
+            },
+            {
+              "text": "βλέπεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is βλέπουσιν."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is βλέπουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-05-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they see”?",
+          "choices": [
+            {
+              "text": "βλέπουσιν",
+              "correct": true,
+              "feedback": "Correct: βλέπουσιν means “they see.”"
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν means “they see.”"
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν means “they see.”"
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν means “they see.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-05-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate βλέπουσιν.",
+          "choices": [
+            {
+              "text": "They see.",
+              "correct": true,
+              "feedback": "Correct: βλέπουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I see.",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You see.",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she sees.",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-05-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of βλέπω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι βλέπουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb βλέπουσιν."
+            },
+            {
+              "text": "ὁ φίλος βλέπουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb βλέπουσιν."
+            },
+            {
+              "text": "οἱ φίλοι βλέπει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb βλέπουσιν."
+            },
+            {
+              "text": "ὁ φίλος βλέπει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb βλέπουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-05-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of βλέπουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: βλέπουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: βλέπουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-05-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to see.",
+          "choices": [
+            {
+              "text": "βλέπε",
+              "correct": true,
+              "feedback": "Correct: βλέπε is the singular command."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: βλέπε is the singular command."
+            },
+            {
+              "text": "βλέπετε",
+              "correct": false,
+              "feedback": "Review: βλέπε is the singular command."
+            },
+            {
+              "text": "βλέπειν",
+              "correct": false,
+              "feedback": "Review: βλέπε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-05-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to see.",
+          "choices": [
+            {
+              "text": "βλέπετε",
+              "correct": true,
+              "feedback": "Correct: βλέπετε addresses several people."
+            },
+            {
+              "text": "βλέπε",
+              "correct": false,
+              "feedback": "Review: βλέπετε addresses several people."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: βλέπετε addresses several people."
+            },
+            {
+              "text": "βλέπειν",
+              "correct": false,
+              "feedback": "Review: βλέπετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-05-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not see!”",
+          "choices": [
+            {
+              "text": "μὴ βλέπε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command βλέπε."
+            },
+            {
+              "text": "οὐ βλέπε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command βλέπε."
+            },
+            {
+              "text": "μὴ βλέπει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command βλέπε."
+            },
+            {
+              "text": "οὐ βλέπει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command βλέπε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-05-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not see!”",
+          "choices": [
+            {
+              "text": "μὴ βλέπετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command βλέπετε."
+            },
+            {
+              "text": "οὐ βλέπετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command βλέπετε."
+            },
+            {
+              "text": "μὴ βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command βλέπετε."
+            },
+            {
+              "text": "οὐ βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command βλέπετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-05-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of βλέπω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "βλέπει",
+              "correct": true,
+              "feedback": "Correct: βλέπει means “he or she sees.”"
+            },
+            {
+              "text": "βλέπε",
+              "correct": false,
+              "feedback": "Review: βλέπει means “he or she sees.”"
+            },
+            {
+              "text": "βλέπετε",
+              "correct": false,
+              "feedback": "Review: βλέπει means “he or she sees.”"
+            },
+            {
+              "text": "μὴ βλέπε",
+              "correct": false,
+              "feedback": "Review: βλέπει means “he or she sees.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-05-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to see.”",
+          "choices": [
+            {
+              "text": "βλέπειν",
+              "correct": true,
+              "feedback": "Correct: βλέπειν names the action without a person."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: βλέπειν names the action without a person."
+            },
+            {
+              "text": "βλέπε",
+              "correct": false,
+              "feedback": "Review: βλέπειν names the action without a person."
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: βλέπειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-05-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to see.”",
+          "choices": [
+            {
+              "text": "βλέπειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive βλέπειν."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive βλέπειν."
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive βλέπειν."
+            },
+            {
+              "text": "βλέπετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive βλέπειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-05-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does βλέπειν mean?",
+          "choices": [
+            {
+              "text": "To see.",
+              "correct": true,
+              "feedback": "Correct: βλέπειν is an infinitive: “to see.”"
+            },
+            {
+              "text": "I see.",
+              "correct": false,
+              "feedback": "Review: βλέπειν is an infinitive: “to see.”"
+            },
+            {
+              "text": "They see.",
+              "correct": false,
+              "feedback": "Review: βλέπειν is an infinitive: “to see.”"
+            },
+            {
+              "text": "He or she sees.",
+              "correct": false,
+              "feedback": "Review: βλέπειν is an infinitive: “to see.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-05-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb βλέπει with its infinitive.",
+          "choices": [
+            {
+              "text": "βλέπειν",
+              "correct": true,
+              "feedback": "Correct: βλέπειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: βλέπειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "βλέπεις",
+              "correct": false,
+              "feedback": "Review: βλέπειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: βλέπειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-05-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to see”?",
+          "choices": [
+            {
+              "text": "ἐθέλω βλέπειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by βλέπειν."
+            },
+            {
+              "text": "ἐθέλω βλέπει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by βλέπειν."
+            },
+            {
+              "text": "ἐθέλω βλέπουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by βλέπειν."
+            },
+            {
+              "text": "ἐθέλω βλέπε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by βλέπειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-06-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form ἀκούουσιν?",
+          "choices": [
+            {
+              "text": "ἀκούω",
+              "correct": true,
+              "feedback": "Correct: ἀκούουσιν belongs to ἀκούω."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν belongs to ἀκούω."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν belongs to ἀκούω."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν belongs to ἀκούω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-06-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb ἀκούω?",
+          "choices": [
+            {
+              "text": "ἀκούειν",
+              "correct": true,
+              "feedback": "Correct: ἀκούειν is the infinitive of ἀκούω."
+            },
+            {
+              "text": "κωλύειν",
+              "correct": false,
+              "feedback": "Review: ἀκούειν is the infinitive of ἀκούω."
+            },
+            {
+              "text": "μένειν",
+              "correct": false,
+              "feedback": "Review: ἀκούειν is the infinitive of ἀκούω."
+            },
+            {
+              "text": "σπεύδειν",
+              "correct": false,
+              "feedback": "Review: ἀκούειν is the infinitive of ἀκούω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-06-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of ἀκούω?",
+          "choices": [
+            {
+              "text": "ἀκούεις",
+              "correct": true,
+              "feedback": "Correct: ἀκούεις and ἀκούω share the same present verb family."
+            },
+            {
+              "text": "κωλύεις",
+              "correct": false,
+              "feedback": "Review: ἀκούεις and ἀκούω share the same present verb family."
+            },
+            {
+              "text": "μένεις",
+              "correct": false,
+              "feedback": "Review: ἀκούεις and ἀκούω share the same present verb family."
+            },
+            {
+              "text": "σπεύδεις",
+              "correct": false,
+              "feedback": "Review: ἀκούεις and ἀκούω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-06-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to listen.”",
+          "choices": [
+            {
+              "text": "ἀκούειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive ἀκούειν."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive ἀκούειν."
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive ἀκούειν."
+            },
+            {
+              "text": "ἄκουε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive ἀκούειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-06-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “listen”?",
+          "choices": [
+            {
+              "text": "ἀκούω — ἀκούειν",
+              "correct": true,
+              "feedback": "Correct: ἀκούω and ἀκούειν name the same action."
+            },
+            {
+              "text": "ἀκούω — κωλύειν",
+              "correct": false,
+              "feedback": "Review: ἀκούω and ἀκούειν name the same action."
+            },
+            {
+              "text": "ἀκούω — μένειν",
+              "correct": false,
+              "feedback": "Review: ἀκούω and ἀκούειν name the same action."
+            },
+            {
+              "text": "ἀκούω — σπεύδειν",
+              "correct": false,
+              "feedback": "Review: ἀκούω and ἀκούειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-06-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I listen.”",
+          "choices": [
+            {
+              "text": "ἀκούω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is ἀκούω."
+            },
+            {
+              "text": "ἀκούεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is ἀκούω."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is ἀκούω."
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is ἀκούω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-06-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you listen” (one person).",
+          "choices": [
+            {
+              "text": "ἀκούεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: ἀκούεις."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: ἀκούεις."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: ἀκούεις."
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: ἀκούεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-06-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she listens.”",
+          "choices": [
+            {
+              "text": "ἀκούει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: ἀκούει."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: ἀκούει."
+            },
+            {
+              "text": "ἀκούεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: ἀκούει."
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: ἀκούει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-06-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In ἀκούεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: ἀκούεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: ἀκούεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: ἀκούεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: ἀκούεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-06-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I listen.”",
+          "choices": [
+            {
+              "text": "ἀκούω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular ἀκούω."
+            },
+            {
+              "text": "ἀκούεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular ἀκούω."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular ἀκούω."
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular ἀκούω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-06-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change ἀκούει (“he or she listens”) to “they listen.”",
+          "choices": [
+            {
+              "text": "ἀκούουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is ἀκούουσιν."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is ἀκούουσιν."
+            },
+            {
+              "text": "ἀκούεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is ἀκούουσιν."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is ἀκούουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-06-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they listen”?",
+          "choices": [
+            {
+              "text": "ἀκούουσιν",
+              "correct": true,
+              "feedback": "Correct: ἀκούουσιν means “they listen.”"
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν means “they listen.”"
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν means “they listen.”"
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν means “they listen.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-06-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate ἀκούουσιν.",
+          "choices": [
+            {
+              "text": "They listen.",
+              "correct": true,
+              "feedback": "Correct: ἀκούουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I listen.",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You listen.",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she listens.",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-06-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of ἀκούω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι ἀκούουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb ἀκούουσιν."
+            },
+            {
+              "text": "ὁ φίλος ἀκούουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb ἀκούουσιν."
+            },
+            {
+              "text": "οἱ φίλοι ἀκούει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb ἀκούουσιν."
+            },
+            {
+              "text": "ὁ φίλος ἀκούει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb ἀκούουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-06-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of ἀκούουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: ἀκούουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: ἀκούουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-06-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to listen.",
+          "choices": [
+            {
+              "text": "ἄκουε",
+              "correct": true,
+              "feedback": "Correct: ἄκουε is the singular command."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: ἄκουε is the singular command."
+            },
+            {
+              "text": "ἀκούετε",
+              "correct": false,
+              "feedback": "Review: ἄκουε is the singular command."
+            },
+            {
+              "text": "ἀκούειν",
+              "correct": false,
+              "feedback": "Review: ἄκουε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-06-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to listen.",
+          "choices": [
+            {
+              "text": "ἀκούετε",
+              "correct": true,
+              "feedback": "Correct: ἀκούετε addresses several people."
+            },
+            {
+              "text": "ἄκουε",
+              "correct": false,
+              "feedback": "Review: ἀκούετε addresses several people."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: ἀκούετε addresses several people."
+            },
+            {
+              "text": "ἀκούειν",
+              "correct": false,
+              "feedback": "Review: ἀκούετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-06-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not listen!”",
+          "choices": [
+            {
+              "text": "μὴ ἄκουε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command ἄκουε."
+            },
+            {
+              "text": "οὐ ἄκουε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command ἄκουε."
+            },
+            {
+              "text": "μὴ ἀκούει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command ἄκουε."
+            },
+            {
+              "text": "οὐ ἀκούει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command ἄκουε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-06-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not listen!”",
+          "choices": [
+            {
+              "text": "μὴ ἀκούετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command ἀκούετε."
+            },
+            {
+              "text": "οὐ ἀκούετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command ἀκούετε."
+            },
+            {
+              "text": "μὴ ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command ἀκούετε."
+            },
+            {
+              "text": "οὐ ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command ἀκούετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-06-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of ἀκούω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "ἀκούει",
+              "correct": true,
+              "feedback": "Correct: ἀκούει means “he or she listens.”"
+            },
+            {
+              "text": "ἄκουε",
+              "correct": false,
+              "feedback": "Review: ἀκούει means “he or she listens.”"
+            },
+            {
+              "text": "ἀκούετε",
+              "correct": false,
+              "feedback": "Review: ἀκούει means “he or she listens.”"
+            },
+            {
+              "text": "μὴ ἄκουε",
+              "correct": false,
+              "feedback": "Review: ἀκούει means “he or she listens.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-06-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to listen.”",
+          "choices": [
+            {
+              "text": "ἀκούειν",
+              "correct": true,
+              "feedback": "Correct: ἀκούειν names the action without a person."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: ἀκούειν names the action without a person."
+            },
+            {
+              "text": "ἄκουε",
+              "correct": false,
+              "feedback": "Review: ἀκούειν names the action without a person."
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: ἀκούειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-06-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to listen.”",
+          "choices": [
+            {
+              "text": "ἀκούειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive ἀκούειν."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive ἀκούειν."
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive ἀκούειν."
+            },
+            {
+              "text": "ἀκούετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive ἀκούειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-06-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does ἀκούειν mean?",
+          "choices": [
+            {
+              "text": "To listen.",
+              "correct": true,
+              "feedback": "Correct: ἀκούειν is an infinitive: “to listen.”"
+            },
+            {
+              "text": "I listen.",
+              "correct": false,
+              "feedback": "Review: ἀκούειν is an infinitive: “to listen.”"
+            },
+            {
+              "text": "They listen.",
+              "correct": false,
+              "feedback": "Review: ἀκούειν is an infinitive: “to listen.”"
+            },
+            {
+              "text": "He or she listens.",
+              "correct": false,
+              "feedback": "Review: ἀκούειν is an infinitive: “to listen.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-06-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb ἀκούει with its infinitive.",
+          "choices": [
+            {
+              "text": "ἀκούειν",
+              "correct": true,
+              "feedback": "Correct: ἀκούειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: ἀκούειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "ἀκούεις",
+              "correct": false,
+              "feedback": "Review: ἀκούειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: ἀκούειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-06-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to listen”?",
+          "choices": [
+            {
+              "text": "ἐθέλω ἀκούειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by ἀκούειν."
+            },
+            {
+              "text": "ἐθέλω ἀκούει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by ἀκούειν."
+            },
+            {
+              "text": "ἐθέλω ἀκούουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by ἀκούειν."
+            },
+            {
+              "text": "ἐθέλω ἄκουε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by ἀκούειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-07-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form κωλύουσιν?",
+          "choices": [
+            {
+              "text": "κωλύω",
+              "correct": true,
+              "feedback": "Correct: κωλύουσιν belongs to κωλύω."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν belongs to κωλύω."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν belongs to κωλύω."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν belongs to κωλύω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-07-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb κωλύω?",
+          "choices": [
+            {
+              "text": "κωλύειν",
+              "correct": true,
+              "feedback": "Correct: κωλύειν is the infinitive of κωλύω."
+            },
+            {
+              "text": "μένειν",
+              "correct": false,
+              "feedback": "Review: κωλύειν is the infinitive of κωλύω."
+            },
+            {
+              "text": "σπεύδειν",
+              "correct": false,
+              "feedback": "Review: κωλύειν is the infinitive of κωλύω."
+            },
+            {
+              "text": "μανθάνειν",
+              "correct": false,
+              "feedback": "Review: κωλύειν is the infinitive of κωλύω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-07-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of κωλύω?",
+          "choices": [
+            {
+              "text": "κωλύεις",
+              "correct": true,
+              "feedback": "Correct: κωλύεις and κωλύω share the same present verb family."
+            },
+            {
+              "text": "μένεις",
+              "correct": false,
+              "feedback": "Review: κωλύεις and κωλύω share the same present verb family."
+            },
+            {
+              "text": "σπεύδεις",
+              "correct": false,
+              "feedback": "Review: κωλύεις and κωλύω share the same present verb family."
+            },
+            {
+              "text": "μανθάνεις",
+              "correct": false,
+              "feedback": "Review: κωλύεις and κωλύω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-07-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to hinder.”",
+          "choices": [
+            {
+              "text": "κωλύειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive κωλύειν."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive κωλύειν."
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive κωλύειν."
+            },
+            {
+              "text": "κώλυε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive κωλύειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-07-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “hinder”?",
+          "choices": [
+            {
+              "text": "κωλύω — κωλύειν",
+              "correct": true,
+              "feedback": "Correct: κωλύω and κωλύειν name the same action."
+            },
+            {
+              "text": "κωλύω — μένειν",
+              "correct": false,
+              "feedback": "Review: κωλύω and κωλύειν name the same action."
+            },
+            {
+              "text": "κωλύω — σπεύδειν",
+              "correct": false,
+              "feedback": "Review: κωλύω and κωλύειν name the same action."
+            },
+            {
+              "text": "κωλύω — μανθάνειν",
+              "correct": false,
+              "feedback": "Review: κωλύω and κωλύειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-07-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I hinder.”",
+          "choices": [
+            {
+              "text": "κωλύω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is κωλύω."
+            },
+            {
+              "text": "κωλύεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is κωλύω."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is κωλύω."
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is κωλύω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-07-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you hinder” (one person).",
+          "choices": [
+            {
+              "text": "κωλύεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: κωλύεις."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: κωλύεις."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: κωλύεις."
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: κωλύεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-07-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she hinders.”",
+          "choices": [
+            {
+              "text": "κωλύει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: κωλύει."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: κωλύει."
+            },
+            {
+              "text": "κωλύεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: κωλύει."
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: κωλύει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-07-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In κωλύεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: κωλύεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: κωλύεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: κωλύεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: κωλύεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-07-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I hinder.”",
+          "choices": [
+            {
+              "text": "κωλύω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular κωλύω."
+            },
+            {
+              "text": "κωλύεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular κωλύω."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular κωλύω."
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular κωλύω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-07-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change κωλύει (“he or she hinders”) to “they hinder.”",
+          "choices": [
+            {
+              "text": "κωλύουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is κωλύουσιν."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is κωλύουσιν."
+            },
+            {
+              "text": "κωλύεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is κωλύουσιν."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is κωλύουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-07-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they hinder”?",
+          "choices": [
+            {
+              "text": "κωλύουσιν",
+              "correct": true,
+              "feedback": "Correct: κωλύουσιν means “they hinder.”"
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν means “they hinder.”"
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν means “they hinder.”"
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν means “they hinder.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-07-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate κωλύουσιν.",
+          "choices": [
+            {
+              "text": "They hinder.",
+              "correct": true,
+              "feedback": "Correct: κωλύουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I hinder.",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You hinder.",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she hinders.",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-07-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of κωλύω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι κωλύουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb κωλύουσιν."
+            },
+            {
+              "text": "ὁ φίλος κωλύουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb κωλύουσιν."
+            },
+            {
+              "text": "οἱ φίλοι κωλύει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb κωλύουσιν."
+            },
+            {
+              "text": "ὁ φίλος κωλύει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb κωλύουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-07-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of κωλύουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: κωλύουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: κωλύουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-07-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to hinder.",
+          "choices": [
+            {
+              "text": "κώλυε",
+              "correct": true,
+              "feedback": "Correct: κώλυε is the singular command."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: κώλυε is the singular command."
+            },
+            {
+              "text": "κωλύετε",
+              "correct": false,
+              "feedback": "Review: κώλυε is the singular command."
+            },
+            {
+              "text": "κωλύειν",
+              "correct": false,
+              "feedback": "Review: κώλυε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-07-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to hinder.",
+          "choices": [
+            {
+              "text": "κωλύετε",
+              "correct": true,
+              "feedback": "Correct: κωλύετε addresses several people."
+            },
+            {
+              "text": "κώλυε",
+              "correct": false,
+              "feedback": "Review: κωλύετε addresses several people."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: κωλύετε addresses several people."
+            },
+            {
+              "text": "κωλύειν",
+              "correct": false,
+              "feedback": "Review: κωλύετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-07-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not hinder!”",
+          "choices": [
+            {
+              "text": "μὴ κώλυε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command κώλυε."
+            },
+            {
+              "text": "οὐ κώλυε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command κώλυε."
+            },
+            {
+              "text": "μὴ κωλύει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command κώλυε."
+            },
+            {
+              "text": "οὐ κωλύει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command κώλυε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-07-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not hinder!”",
+          "choices": [
+            {
+              "text": "μὴ κωλύετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command κωλύετε."
+            },
+            {
+              "text": "οὐ κωλύετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command κωλύετε."
+            },
+            {
+              "text": "μὴ κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command κωλύετε."
+            },
+            {
+              "text": "οὐ κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command κωλύετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-07-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of κωλύω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "κωλύει",
+              "correct": true,
+              "feedback": "Correct: κωλύει means “he or she hinders.”"
+            },
+            {
+              "text": "κώλυε",
+              "correct": false,
+              "feedback": "Review: κωλύει means “he or she hinders.”"
+            },
+            {
+              "text": "κωλύετε",
+              "correct": false,
+              "feedback": "Review: κωλύει means “he or she hinders.”"
+            },
+            {
+              "text": "μὴ κώλυε",
+              "correct": false,
+              "feedback": "Review: κωλύει means “he or she hinders.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-07-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to hinder.”",
+          "choices": [
+            {
+              "text": "κωλύειν",
+              "correct": true,
+              "feedback": "Correct: κωλύειν names the action without a person."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: κωλύειν names the action without a person."
+            },
+            {
+              "text": "κώλυε",
+              "correct": false,
+              "feedback": "Review: κωλύειν names the action without a person."
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: κωλύειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-07-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to hinder.”",
+          "choices": [
+            {
+              "text": "κωλύειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive κωλύειν."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive κωλύειν."
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive κωλύειν."
+            },
+            {
+              "text": "κωλύετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive κωλύειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-07-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does κωλύειν mean?",
+          "choices": [
+            {
+              "text": "To hinder.",
+              "correct": true,
+              "feedback": "Correct: κωλύειν is an infinitive: “to hinder.”"
+            },
+            {
+              "text": "I hinder.",
+              "correct": false,
+              "feedback": "Review: κωλύειν is an infinitive: “to hinder.”"
+            },
+            {
+              "text": "They hinder.",
+              "correct": false,
+              "feedback": "Review: κωλύειν is an infinitive: “to hinder.”"
+            },
+            {
+              "text": "He or she hinders.",
+              "correct": false,
+              "feedback": "Review: κωλύειν is an infinitive: “to hinder.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-07-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb κωλύει with its infinitive.",
+          "choices": [
+            {
+              "text": "κωλύειν",
+              "correct": true,
+              "feedback": "Correct: κωλύειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: κωλύειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "κωλύεις",
+              "correct": false,
+              "feedback": "Review: κωλύειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: κωλύειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-07-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to hinder”?",
+          "choices": [
+            {
+              "text": "ἐθέλω κωλύειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by κωλύειν."
+            },
+            {
+              "text": "ἐθέλω κωλύει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by κωλύειν."
+            },
+            {
+              "text": "ἐθέλω κωλύουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by κωλύειν."
+            },
+            {
+              "text": "ἐθέλω κώλυε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by κωλύειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-08-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form μένουσιν?",
+          "choices": [
+            {
+              "text": "μένω",
+              "correct": true,
+              "feedback": "Correct: μένουσιν belongs to μένω."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: μένουσιν belongs to μένω."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: μένουσιν belongs to μένω."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: μένουσιν belongs to μένω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-08-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb μένω?",
+          "choices": [
+            {
+              "text": "μένειν",
+              "correct": true,
+              "feedback": "Correct: μένειν is the infinitive of μένω."
+            },
+            {
+              "text": "σπεύδειν",
+              "correct": false,
+              "feedback": "Review: μένειν is the infinitive of μένω."
+            },
+            {
+              "text": "μανθάνειν",
+              "correct": false,
+              "feedback": "Review: μένειν is the infinitive of μένω."
+            },
+            {
+              "text": "λέγειν",
+              "correct": false,
+              "feedback": "Review: μένειν is the infinitive of μένω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-08-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of μένω?",
+          "choices": [
+            {
+              "text": "μένεις",
+              "correct": true,
+              "feedback": "Correct: μένεις and μένω share the same present verb family."
+            },
+            {
+              "text": "σπεύδεις",
+              "correct": false,
+              "feedback": "Review: μένεις and μένω share the same present verb family."
+            },
+            {
+              "text": "μανθάνεις",
+              "correct": false,
+              "feedback": "Review: μένεις and μένω share the same present verb family."
+            },
+            {
+              "text": "λέγεις",
+              "correct": false,
+              "feedback": "Review: μένεις and μένω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-08-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to wait.”",
+          "choices": [
+            {
+              "text": "μένειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive μένειν."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive μένειν."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive μένειν."
+            },
+            {
+              "text": "μένε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive μένειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-08-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “wait”?",
+          "choices": [
+            {
+              "text": "μένω — μένειν",
+              "correct": true,
+              "feedback": "Correct: μένω and μένειν name the same action."
+            },
+            {
+              "text": "μένω — σπεύδειν",
+              "correct": false,
+              "feedback": "Review: μένω and μένειν name the same action."
+            },
+            {
+              "text": "μένω — μανθάνειν",
+              "correct": false,
+              "feedback": "Review: μένω and μένειν name the same action."
+            },
+            {
+              "text": "μένω — λέγειν",
+              "correct": false,
+              "feedback": "Review: μένω and μένειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-08-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I wait.”",
+          "choices": [
+            {
+              "text": "μένω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is μένω."
+            },
+            {
+              "text": "μένεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is μένω."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is μένω."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is μένω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-08-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you wait” (one person).",
+          "choices": [
+            {
+              "text": "μένεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: μένεις."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: μένεις."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: μένεις."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: μένεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-08-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she waits.”",
+          "choices": [
+            {
+              "text": "μένει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: μένει."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: μένει."
+            },
+            {
+              "text": "μένεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: μένει."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: μένει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-08-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In μένεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: μένεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: μένεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: μένεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: μένεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-08-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I wait.”",
+          "choices": [
+            {
+              "text": "μένω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular μένω."
+            },
+            {
+              "text": "μένεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular μένω."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular μένω."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular μένω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-08-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change μένει (“he or she waits”) to “they wait.”",
+          "choices": [
+            {
+              "text": "μένουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is μένουσιν."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is μένουσιν."
+            },
+            {
+              "text": "μένεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is μένουσιν."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is μένουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-08-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they wait”?",
+          "choices": [
+            {
+              "text": "μένουσιν",
+              "correct": true,
+              "feedback": "Correct: μένουσιν means “they wait.”"
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: μένουσιν means “they wait.”"
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: μένουσιν means “they wait.”"
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: μένουσιν means “they wait.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-08-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate μένουσιν.",
+          "choices": [
+            {
+              "text": "They wait.",
+              "correct": true,
+              "feedback": "Correct: μένουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I wait.",
+              "correct": false,
+              "feedback": "Review: μένουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You wait.",
+              "correct": false,
+              "feedback": "Review: μένουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she waits.",
+              "correct": false,
+              "feedback": "Review: μένουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-08-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of μένω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι μένουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb μένουσιν."
+            },
+            {
+              "text": "ὁ φίλος μένουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb μένουσιν."
+            },
+            {
+              "text": "οἱ φίλοι μένει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb μένουσιν."
+            },
+            {
+              "text": "ὁ φίλος μένει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb μένουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-08-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of μένουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: μένουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: μένουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: μένουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: μένουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-08-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to wait.",
+          "choices": [
+            {
+              "text": "μένε",
+              "correct": true,
+              "feedback": "Correct: μένε is the singular command."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: μένε is the singular command."
+            },
+            {
+              "text": "μένετε",
+              "correct": false,
+              "feedback": "Review: μένε is the singular command."
+            },
+            {
+              "text": "μένειν",
+              "correct": false,
+              "feedback": "Review: μένε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-08-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to wait.",
+          "choices": [
+            {
+              "text": "μένετε",
+              "correct": true,
+              "feedback": "Correct: μένετε addresses several people."
+            },
+            {
+              "text": "μένε",
+              "correct": false,
+              "feedback": "Review: μένετε addresses several people."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: μένετε addresses several people."
+            },
+            {
+              "text": "μένειν",
+              "correct": false,
+              "feedback": "Review: μένετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-08-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not wait!”",
+          "choices": [
+            {
+              "text": "μὴ μένε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command μένε."
+            },
+            {
+              "text": "οὐ μένε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command μένε."
+            },
+            {
+              "text": "μὴ μένει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command μένε."
+            },
+            {
+              "text": "οὐ μένει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command μένε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-08-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not wait!”",
+          "choices": [
+            {
+              "text": "μὴ μένετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command μένετε."
+            },
+            {
+              "text": "οὐ μένετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command μένετε."
+            },
+            {
+              "text": "μὴ μένουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command μένετε."
+            },
+            {
+              "text": "οὐ μένουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command μένετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-08-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of μένω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "μένει",
+              "correct": true,
+              "feedback": "Correct: μένει means “he or she waits.”"
+            },
+            {
+              "text": "μένε",
+              "correct": false,
+              "feedback": "Review: μένει means “he or she waits.”"
+            },
+            {
+              "text": "μένετε",
+              "correct": false,
+              "feedback": "Review: μένει means “he or she waits.”"
+            },
+            {
+              "text": "μὴ μένε",
+              "correct": false,
+              "feedback": "Review: μένει means “he or she waits.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-08-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to wait.”",
+          "choices": [
+            {
+              "text": "μένειν",
+              "correct": true,
+              "feedback": "Correct: μένειν names the action without a person."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: μένειν names the action without a person."
+            },
+            {
+              "text": "μένε",
+              "correct": false,
+              "feedback": "Review: μένειν names the action without a person."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: μένειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-08-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to wait.”",
+          "choices": [
+            {
+              "text": "μένειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive μένειν."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive μένειν."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive μένειν."
+            },
+            {
+              "text": "μένετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive μένειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-08-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does μένειν mean?",
+          "choices": [
+            {
+              "text": "To wait.",
+              "correct": true,
+              "feedback": "Correct: μένειν is an infinitive: “to wait.”"
+            },
+            {
+              "text": "I wait.",
+              "correct": false,
+              "feedback": "Review: μένειν is an infinitive: “to wait.”"
+            },
+            {
+              "text": "They wait.",
+              "correct": false,
+              "feedback": "Review: μένειν is an infinitive: “to wait.”"
+            },
+            {
+              "text": "He or she waits.",
+              "correct": false,
+              "feedback": "Review: μένειν is an infinitive: “to wait.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-08-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb μένει with its infinitive.",
+          "choices": [
+            {
+              "text": "μένειν",
+              "correct": true,
+              "feedback": "Correct: μένειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: μένειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "μένεις",
+              "correct": false,
+              "feedback": "Review: μένειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: μένειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-08-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to wait”?",
+          "choices": [
+            {
+              "text": "ἐθέλω μένειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by μένειν."
+            },
+            {
+              "text": "ἐθέλω μένει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by μένειν."
+            },
+            {
+              "text": "ἐθέλω μένουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by μένειν."
+            },
+            {
+              "text": "ἐθέλω μένε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by μένειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-09-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form σπεύδουσιν?",
+          "choices": [
+            {
+              "text": "σπεύδω",
+              "correct": true,
+              "feedback": "Correct: σπεύδουσιν belongs to σπεύδω."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν belongs to σπεύδω."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν belongs to σπεύδω."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν belongs to σπεύδω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-09-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb σπεύδω?",
+          "choices": [
+            {
+              "text": "σπεύδειν",
+              "correct": true,
+              "feedback": "Correct: σπεύδειν is the infinitive of σπεύδω."
+            },
+            {
+              "text": "μανθάνειν",
+              "correct": false,
+              "feedback": "Review: σπεύδειν is the infinitive of σπεύδω."
+            },
+            {
+              "text": "λέγειν",
+              "correct": false,
+              "feedback": "Review: σπεύδειν is the infinitive of σπεύδω."
+            },
+            {
+              "text": "βαδίζειν",
+              "correct": false,
+              "feedback": "Review: σπεύδειν is the infinitive of σπεύδω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-09-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of σπεύδω?",
+          "choices": [
+            {
+              "text": "σπεύδεις",
+              "correct": true,
+              "feedback": "Correct: σπεύδεις and σπεύδω share the same present verb family."
+            },
+            {
+              "text": "μανθάνεις",
+              "correct": false,
+              "feedback": "Review: σπεύδεις and σπεύδω share the same present verb family."
+            },
+            {
+              "text": "λέγεις",
+              "correct": false,
+              "feedback": "Review: σπεύδεις and σπεύδω share the same present verb family."
+            },
+            {
+              "text": "βαδίζεις",
+              "correct": false,
+              "feedback": "Review: σπεύδεις and σπεύδω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-09-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to hurry.”",
+          "choices": [
+            {
+              "text": "σπεύδειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive σπεύδειν."
+            },
+            {
+              "text": "σπεύδει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive σπεύδειν."
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive σπεύδειν."
+            },
+            {
+              "text": "σπεῦδε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive σπεύδειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-09-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “hurry”?",
+          "choices": [
+            {
+              "text": "σπεύδω — σπεύδειν",
+              "correct": true,
+              "feedback": "Correct: σπεύδω and σπεύδειν name the same action."
+            },
+            {
+              "text": "σπεύδω — μανθάνειν",
+              "correct": false,
+              "feedback": "Review: σπεύδω and σπεύδειν name the same action."
+            },
+            {
+              "text": "σπεύδω — λέγειν",
+              "correct": false,
+              "feedback": "Review: σπεύδω and σπεύδειν name the same action."
+            },
+            {
+              "text": "σπεύδω — βαδίζειν",
+              "correct": false,
+              "feedback": "Review: σπεύδω and σπεύδειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-09-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I hurry.”",
+          "choices": [
+            {
+              "text": "σπεύδω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is σπεύδω."
+            },
+            {
+              "text": "σπεύδεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is σπεύδω."
+            },
+            {
+              "text": "σπεύδει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is σπεύδω."
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is σπεύδω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-09-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you hurry” (one person).",
+          "choices": [
+            {
+              "text": "σπεύδεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: σπεύδεις."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: σπεύδεις."
+            },
+            {
+              "text": "σπεύδει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: σπεύδεις."
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: σπεύδεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-09-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she hurries.”",
+          "choices": [
+            {
+              "text": "σπεύδει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: σπεύδει."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: σπεύδει."
+            },
+            {
+              "text": "σπεύδεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: σπεύδει."
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: σπεύδει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-09-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In σπεύδεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: σπεύδεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: σπεύδεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: σπεύδεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: σπεύδεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-09-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I hurry.”",
+          "choices": [
+            {
+              "text": "σπεύδω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular σπεύδω."
+            },
+            {
+              "text": "σπεύδεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular σπεύδω."
+            },
+            {
+              "text": "σπεύδει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular σπεύδω."
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular σπεύδω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-09-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change σπεύδει (“he or she hurries”) to “they hurry.”",
+          "choices": [
+            {
+              "text": "σπεύδουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is σπεύδουσιν."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is σπεύδουσιν."
+            },
+            {
+              "text": "σπεύδεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is σπεύδουσιν."
+            },
+            {
+              "text": "σπεύδει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is σπεύδουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-09-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they hurry”?",
+          "choices": [
+            {
+              "text": "σπεύδουσιν",
+              "correct": true,
+              "feedback": "Correct: σπεύδουσιν means “they hurry.”"
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν means “they hurry.”"
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν means “they hurry.”"
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν means “they hurry.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-09-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate σπεύδουσιν.",
+          "choices": [
+            {
+              "text": "They hurry.",
+              "correct": true,
+              "feedback": "Correct: σπεύδουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I hurry.",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You hurry.",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she hurries.",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-09-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of σπεύδω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι σπεύδουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb σπεύδουσιν."
+            },
+            {
+              "text": "ὁ φίλος σπεύδουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb σπεύδουσιν."
+            },
+            {
+              "text": "οἱ φίλοι σπεύδει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb σπεύδουσιν."
+            },
+            {
+              "text": "ὁ φίλος σπεύδει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb σπεύδουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-09-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of σπεύδουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: σπεύδουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: σπεύδουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-09-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to hurry.",
+          "choices": [
+            {
+              "text": "σπεῦδε",
+              "correct": true,
+              "feedback": "Correct: σπεῦδε is the singular command."
+            },
+            {
+              "text": "σπεύδει",
+              "correct": false,
+              "feedback": "Review: σπεῦδε is the singular command."
+            },
+            {
+              "text": "σπεύδετε",
+              "correct": false,
+              "feedback": "Review: σπεῦδε is the singular command."
+            },
+            {
+              "text": "σπεύδειν",
+              "correct": false,
+              "feedback": "Review: σπεῦδε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-09-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to hurry.",
+          "choices": [
+            {
+              "text": "σπεύδετε",
+              "correct": true,
+              "feedback": "Correct: σπεύδετε addresses several people."
+            },
+            {
+              "text": "σπεῦδε",
+              "correct": false,
+              "feedback": "Review: σπεύδετε addresses several people."
+            },
+            {
+              "text": "σπεύδει",
+              "correct": false,
+              "feedback": "Review: σπεύδετε addresses several people."
+            },
+            {
+              "text": "σπεύδειν",
+              "correct": false,
+              "feedback": "Review: σπεύδετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-09-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not hurry!”",
+          "choices": [
+            {
+              "text": "μὴ σπεῦδε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command σπεῦδε."
+            },
+            {
+              "text": "οὐ σπεῦδε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command σπεῦδε."
+            },
+            {
+              "text": "μὴ σπεύδει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command σπεῦδε."
+            },
+            {
+              "text": "οὐ σπεύδει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command σπεῦδε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-09-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not hurry!”",
+          "choices": [
+            {
+              "text": "μὴ σπεύδετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command σπεύδετε."
+            },
+            {
+              "text": "οὐ σπεύδετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command σπεύδετε."
+            },
+            {
+              "text": "μὴ σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command σπεύδετε."
+            },
+            {
+              "text": "οὐ σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command σπεύδετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-09-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of σπεύδω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "σπεύδει",
+              "correct": true,
+              "feedback": "Correct: σπεύδει means “he or she hurries.”"
+            },
+            {
+              "text": "σπεῦδε",
+              "correct": false,
+              "feedback": "Review: σπεύδει means “he or she hurries.”"
+            },
+            {
+              "text": "σπεύδετε",
+              "correct": false,
+              "feedback": "Review: σπεύδει means “he or she hurries.”"
+            },
+            {
+              "text": "μὴ σπεῦδε",
+              "correct": false,
+              "feedback": "Review: σπεύδει means “he or she hurries.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-09-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to hurry.”",
+          "choices": [
+            {
+              "text": "σπεύδειν",
+              "correct": true,
+              "feedback": "Correct: σπεύδειν names the action without a person."
+            },
+            {
+              "text": "σπεύδει",
+              "correct": false,
+              "feedback": "Review: σπεύδειν names the action without a person."
+            },
+            {
+              "text": "σπεῦδε",
+              "correct": false,
+              "feedback": "Review: σπεύδειν names the action without a person."
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: σπεύδειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-09-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to hurry.”",
+          "choices": [
+            {
+              "text": "σπεύδειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive σπεύδειν."
+            },
+            {
+              "text": "σπεύδει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive σπεύδειν."
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive σπεύδειν."
+            },
+            {
+              "text": "σπεύδετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive σπεύδειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-09-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does σπεύδειν mean?",
+          "choices": [
+            {
+              "text": "To hurry.",
+              "correct": true,
+              "feedback": "Correct: σπεύδειν is an infinitive: “to hurry.”"
+            },
+            {
+              "text": "I hurry.",
+              "correct": false,
+              "feedback": "Review: σπεύδειν is an infinitive: “to hurry.”"
+            },
+            {
+              "text": "They hurry.",
+              "correct": false,
+              "feedback": "Review: σπεύδειν is an infinitive: “to hurry.”"
+            },
+            {
+              "text": "He or she hurries.",
+              "correct": false,
+              "feedback": "Review: σπεύδειν is an infinitive: “to hurry.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-09-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb σπεύδει with its infinitive.",
+          "choices": [
+            {
+              "text": "σπεύδειν",
+              "correct": true,
+              "feedback": "Correct: σπεύδειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: σπεύδειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "σπεύδεις",
+              "correct": false,
+              "feedback": "Review: σπεύδειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: σπεύδειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-09-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to hurry”?",
+          "choices": [
+            {
+              "text": "ἐθέλω σπεύδειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by σπεύδειν."
+            },
+            {
+              "text": "ἐθέλω σπεύδει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by σπεύδειν."
+            },
+            {
+              "text": "ἐθέλω σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by σπεύδειν."
+            },
+            {
+              "text": "ἐθέλω σπεῦδε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by σπεύδειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-10-lemma",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary verb gives the form μανθάνουσιν?",
+          "choices": [
+            {
+              "text": "μανθάνω",
+              "correct": true,
+              "feedback": "Correct: μανθάνουσιν belongs to μανθάνω."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν belongs to μανθάνω."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν belongs to μανθάνω."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν belongs to μανθάνω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-10-infinitive",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which infinitive belongs to the dictionary verb μανθάνω?",
+          "choices": [
+            {
+              "text": "μανθάνειν",
+              "correct": true,
+              "feedback": "Correct: μανθάνειν is the infinitive of μανθάνω."
+            },
+            {
+              "text": "λέγειν",
+              "correct": false,
+              "feedback": "Review: μανθάνειν is the infinitive of μανθάνω."
+            },
+            {
+              "text": "βαδίζειν",
+              "correct": false,
+              "feedback": "Review: μανθάνειν is the infinitive of μανθάνω."
+            },
+            {
+              "text": "φέρειν",
+              "correct": false,
+              "feedback": "Review: μανθάνειν is the infinitive of μανθάνω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-10-family",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which present form belongs to the family of μανθάνω?",
+          "choices": [
+            {
+              "text": "μανθάνεις",
+              "correct": true,
+              "feedback": "Correct: μανθάνεις and μανθάνω share the same present verb family."
+            },
+            {
+              "text": "λέγεις",
+              "correct": false,
+              "feedback": "Review: μανθάνεις and μανθάνω share the same present verb family."
+            },
+            {
+              "text": "βαδίζεις",
+              "correct": false,
+              "feedback": "Review: μανθάνεις and μανθάνω share the same present verb family."
+            },
+            {
+              "text": "φέρεις",
+              "correct": false,
+              "feedback": "Review: μανθάνεις and μανθάνω share the same present verb family."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-10-want",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Complete “ἐθέλω ___” to say “I want to learn.”",
+          "choices": [
+            {
+              "text": "μανθάνειν",
+              "correct": true,
+              "feedback": "Correct: After ἐθέλω, use the infinitive μανθάνειν."
+            },
+            {
+              "text": "μανθάνει",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive μανθάνειν."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive μανθάνειν."
+            },
+            {
+              "text": "μάνθανε",
+              "correct": false,
+              "feedback": "Review: After ἐθέλω, use the infinitive μανθάνειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-word-study-10-pair",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which dictionary form and infinitive form belong together for “learn”?",
+          "choices": [
+            {
+              "text": "μανθάνω — μανθάνειν",
+              "correct": true,
+              "feedback": "Correct: μανθάνω and μανθάνειν name the same action."
+            },
+            {
+              "text": "μανθάνω — λέγειν",
+              "correct": false,
+              "feedback": "Review: μανθάνω and μανθάνειν name the same action."
+            },
+            {
+              "text": "μανθάνω — βαδίζειν",
+              "correct": false,
+              "feedback": "Review: μανθάνω and μανθάνειν name the same action."
+            },
+            {
+              "text": "μανθάνω — φέρειν",
+              "correct": false,
+              "feedback": "Review: μανθάνω and μανθάνειν name the same action."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-10-first",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “I learn.”",
+          "choices": [
+            {
+              "text": "μανθάνω",
+              "correct": true,
+              "feedback": "Correct: The first-person singular form is μανθάνω."
+            },
+            {
+              "text": "μανθάνεις",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is μανθάνω."
+            },
+            {
+              "text": "μανθάνει",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is μανθάνω."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: The first-person singular form is μανθάνω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-10-second",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “you learn” (one person).",
+          "choices": [
+            {
+              "text": "μανθάνεις",
+              "correct": true,
+              "feedback": "Correct: The second-person singular ending is -εις: μανθάνεις."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: μανθάνεις."
+            },
+            {
+              "text": "μανθάνει",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: μανθάνεις."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: The second-person singular ending is -εις: μανθάνεις."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-10-third",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose the Greek form for “he or she learns.”",
+          "choices": [
+            {
+              "text": "μανθάνει",
+              "correct": true,
+              "feedback": "Correct: The third-person singular ending is -ει: μανθάνει."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: μανθάνει."
+            },
+            {
+              "text": "μανθάνεις",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: μανθάνει."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: The third-person singular ending is -ει: μανθάνει."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-10-speaker",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In μανθάνεις, who is being addressed?",
+          "choices": [
+            {
+              "text": "One person: you.",
+              "correct": true,
+              "feedback": "Correct: μανθάνεις addresses one person."
+            },
+            {
+              "text": "The speaker: I.",
+              "correct": false,
+              "feedback": "Review: μανθάνεις addresses one person."
+            },
+            {
+              "text": "One person: he or she.",
+              "correct": false,
+              "feedback": "Review: μανθάνεις addresses one person."
+            },
+            {
+              "text": "Several people: they.",
+              "correct": false,
+              "feedback": "Review: μανθάνεις addresses one person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-singular-review-10-context",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Complete “ἐγὼ ___” with the form meaning “I learn.”",
+          "choices": [
+            {
+              "text": "μανθάνω",
+              "correct": true,
+              "feedback": "Correct: ἐγώ pairs with the first-person singular μανθάνω."
+            },
+            {
+              "text": "μανθάνεις",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular μανθάνω."
+            },
+            {
+              "text": "μανθάνει",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular μανθάνω."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: ἐγώ pairs with the first-person singular μανθάνω."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-10-change",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Change μανθάνει (“he or she learns”) to “they learn.”",
+          "choices": [
+            {
+              "text": "μανθάνουσιν",
+              "correct": true,
+              "feedback": "Correct: The third-person plural form is μανθάνουσιν."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is μανθάνουσιν."
+            },
+            {
+              "text": "μανθάνεις",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is μανθάνουσιν."
+            },
+            {
+              "text": "μανθάνει",
+              "correct": false,
+              "feedback": "Review: The third-person plural form is μανθάνουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-10-meaning",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which Greek form means “they learn”?",
+          "choices": [
+            {
+              "text": "μανθάνουσιν",
+              "correct": true,
+              "feedback": "Correct: μανθάνουσιν means “they learn.”"
+            },
+            {
+              "text": "λέγουσιν",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν means “they learn.”"
+            },
+            {
+              "text": "βαδίζουσιν",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν means “they learn.”"
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν means “they learn.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-10-translate",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Translate μανθάνουσιν.",
+          "choices": [
+            {
+              "text": "They learn.",
+              "correct": true,
+              "feedback": "Correct: μανθάνουσιν has a third-person plural ending."
+            },
+            {
+              "text": "I learn.",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν has a third-person plural ending."
+            },
+            {
+              "text": "You learn.",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν has a third-person plural ending."
+            },
+            {
+              "text": "He or she learns.",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν has a third-person plural ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-10-agreement",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "Which sentence has a plural subject and the matching plural form of μανθάνω?",
+          "choices": [
+            {
+              "text": "οἱ φίλοι μανθάνουσιν.",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι calls for the plural verb μανθάνουσιν."
+            },
+            {
+              "text": "ὁ φίλος μανθάνουσιν.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb μανθάνουσιν."
+            },
+            {
+              "text": "οἱ φίλοι μανθάνει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb μανθάνουσιν."
+            },
+            {
+              "text": "ὁ φίλος μανθάνει.",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι calls for the plural verb μανθάνουσιν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-third-plural-10-ending",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third-Person Plurals",
+          "prompt": "What does the ending of μανθάνουσιν tell you?",
+          "choices": [
+            {
+              "text": "Several people perform the action.",
+              "correct": true,
+              "feedback": "Correct: μανθάνουσιν is third-person plural."
+            },
+            {
+              "text": "The speaker performs the action.",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν is third-person plural."
+            },
+            {
+              "text": "One person is commanded.",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν is third-person plural."
+            },
+            {
+              "text": "The form is an infinitive.",
+              "correct": false,
+              "feedback": "Review: μανθάνουσιν is third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-10-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person to learn.",
+          "choices": [
+            {
+              "text": "μάνθανε",
+              "correct": true,
+              "feedback": "Correct: μάνθανε is the singular command."
+            },
+            {
+              "text": "μανθάνει",
+              "correct": false,
+              "feedback": "Review: μάνθανε is the singular command."
+            },
+            {
+              "text": "μανθάνετε",
+              "correct": false,
+              "feedback": "Review: μάνθανε is the singular command."
+            },
+            {
+              "text": "μανθάνειν",
+              "correct": false,
+              "feedback": "Review: μάνθανε is the singular command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-10-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people to learn.",
+          "choices": [
+            {
+              "text": "μανθάνετε",
+              "correct": true,
+              "feedback": "Correct: μανθάνετε addresses several people."
+            },
+            {
+              "text": "μάνθανε",
+              "correct": false,
+              "feedback": "Review: μανθάνετε addresses several people."
+            },
+            {
+              "text": "μανθάνει",
+              "correct": false,
+              "feedback": "Review: μανθάνετε addresses several people."
+            },
+            {
+              "text": "μανθάνειν",
+              "correct": false,
+              "feedback": "Review: μανθάνετε addresses several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-10-not-one",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Do not learn!”",
+          "choices": [
+            {
+              "text": "μὴ μάνθανε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the singular command μάνθανε."
+            },
+            {
+              "text": "οὐ μάνθανε",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command μάνθανε."
+            },
+            {
+              "text": "μὴ μανθάνει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command μάνθανε."
+            },
+            {
+              "text": "οὐ μανθάνει",
+              "correct": false,
+              "feedback": "Review: Use μή with the singular command μάνθανε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-10-not-several",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Do not learn!”",
+          "choices": [
+            {
+              "text": "μὴ μανθάνετε",
+              "correct": true,
+              "feedback": "Correct: Use μή with the plural command μανθάνετε."
+            },
+            {
+              "text": "οὐ μανθάνετε",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command μανθάνετε."
+            },
+            {
+              "text": "μὴ μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command μανθάνετε."
+            },
+            {
+              "text": "οὐ μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: Use μή with the plural command μανθάνετε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-commands-10-statement",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Which form of μανθάνω is a third-person singular present indicative?",
+          "choices": [
+            {
+              "text": "μανθάνει",
+              "correct": true,
+              "feedback": "Correct: μανθάνει means “he or she learns.”"
+            },
+            {
+              "text": "μάνθανε",
+              "correct": false,
+              "feedback": "Review: μανθάνει means “he or she learns.”"
+            },
+            {
+              "text": "μανθάνετε",
+              "correct": false,
+              "feedback": "Review: μανθάνει means “he or she learns.”"
+            },
+            {
+              "text": "μὴ μάνθανε",
+              "correct": false,
+              "feedback": "Review: μανθάνει means “he or she learns.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-10-form",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose the infinitive “to learn.”",
+          "choices": [
+            {
+              "text": "μανθάνειν",
+              "correct": true,
+              "feedback": "Correct: μανθάνειν names the action without a person."
+            },
+            {
+              "text": "μανθάνει",
+              "correct": false,
+              "feedback": "Review: μανθάνειν names the action without a person."
+            },
+            {
+              "text": "μάνθανε",
+              "correct": false,
+              "feedback": "Review: μανθάνειν names the action without a person."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: μανθάνειν names the action without a person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-10-want",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Complete “ἐθέλει ___” to say “he or she wants to learn.”",
+          "choices": [
+            {
+              "text": "μανθάνειν",
+              "correct": true,
+              "feedback": "Correct: ἐθέλει takes the infinitive μανθάνειν."
+            },
+            {
+              "text": "μανθάνει",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive μανθάνειν."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive μανθάνειν."
+            },
+            {
+              "text": "μανθάνετε",
+              "correct": false,
+              "feedback": "Review: ἐθέλει takes the infinitive μανθάνειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-10-translate",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "What does μανθάνειν mean?",
+          "choices": [
+            {
+              "text": "To learn.",
+              "correct": true,
+              "feedback": "Correct: μανθάνειν is an infinitive: “to learn.”"
+            },
+            {
+              "text": "I learn.",
+              "correct": false,
+              "feedback": "Review: μανθάνειν is an infinitive: “to learn.”"
+            },
+            {
+              "text": "They learn.",
+              "correct": false,
+              "feedback": "Review: μανθάνειν is an infinitive: “to learn.”"
+            },
+            {
+              "text": "He or she learns.",
+              "correct": false,
+              "feedback": "Review: μανθάνειν is an infinitive: “to learn.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-10-replace",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Replace the finite verb μανθάνει with its infinitive.",
+          "choices": [
+            {
+              "text": "μανθάνειν",
+              "correct": true,
+              "feedback": "Correct: μανθάνειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: μανθάνειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "μανθάνεις",
+              "correct": false,
+              "feedback": "Review: μανθάνειν, not a person-marked form, is the infinitive."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: μανθάνειν, not a person-marked form, is the infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-infinitives-10-phrase",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which phrase correctly says “I want to learn”?",
+          "choices": [
+            {
+              "text": "ἐθέλω μανθάνειν",
+              "correct": true,
+              "feedback": "Correct: The wanting verb is followed by μανθάνειν."
+            },
+            {
+              "text": "ἐθέλω μανθάνει",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by μανθάνειν."
+            },
+            {
+              "text": "ἐθέλω μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by μανθάνειν."
+            },
+            {
+              "text": "ἐθέλω μάνθανε",
+              "correct": false,
+              "feedback": "Review: The wanting verb is followed by μανθάνειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-01-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits Ξενοφῶν.",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ Ξενοφῶν uses the nominative article ὁ."
+            },
+            {
+              "text": "ἡ",
+              "correct": false,
+              "feedback": "Review: ὁ Ξενοφῶν uses the nominative article ὁ."
+            },
+            {
+              "text": "οἱ",
+              "correct": false,
+              "feedback": "Review: ὁ Ξενοφῶν uses the nominative article ὁ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: ὁ Ξενοφῶν uses the nominative article ὁ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-01-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ Ξενοφῶν λέγει,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "Ξενοφῶν",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "λέγει",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-01-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about ὁ Ξενοφῶν and λέγω.",
+          "choices": [
+            {
+              "text": "ὁ Ξενοφῶν οὐ λέγει.",
+              "correct": true,
+              "feedback": "Correct: Use οὐ before λέγει to negate a statement."
+            },
+            {
+              "text": "ὁ Ξενοφῶν μή λέγει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before λέγει to negate a statement."
+            },
+            {
+              "text": "ὁ Ξενοφῶν οὐκ λέγει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before λέγει to negate a statement."
+            },
+            {
+              "text": "ὁ Ξενοφῶν οὐχ λέγει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before λέγει to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-01-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to speak; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ λέγε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ λέγε."
+            },
+            {
+              "text": "οὐ λέγε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ λέγε."
+            },
+            {
+              "text": "οὐκ λέγε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ λέγε."
+            },
+            {
+              "text": "οὐχ λέγε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ λέγε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-01-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ Ξενοφῶν οὐ λέγει,” what does οὐ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-02-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits Σωκράτης.",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ Σωκράτης uses the nominative article ὁ."
+            },
+            {
+              "text": "ἡ",
+              "correct": false,
+              "feedback": "Review: ὁ Σωκράτης uses the nominative article ὁ."
+            },
+            {
+              "text": "οἱ",
+              "correct": false,
+              "feedback": "Review: ὁ Σωκράτης uses the nominative article ὁ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: ὁ Σωκράτης uses the nominative article ὁ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-02-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ Σωκράτης βαδίζει,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "Σωκράτης",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "βαδίζει",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-02-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about ὁ Σωκράτης and βαδίζω.",
+          "choices": [
+            {
+              "text": "ὁ Σωκράτης οὐ βαδίζει.",
+              "correct": true,
+              "feedback": "Correct: Use οὐ before βαδίζει to negate a statement."
+            },
+            {
+              "text": "ὁ Σωκράτης μή βαδίζει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before βαδίζει to negate a statement."
+            },
+            {
+              "text": "ὁ Σωκράτης οὐκ βαδίζει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before βαδίζει to negate a statement."
+            },
+            {
+              "text": "ὁ Σωκράτης οὐχ βαδίζει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before βαδίζει to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-02-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to walk; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ βάδιζε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ βάδιζε."
+            },
+            {
+              "text": "οὐ βάδιζε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ βάδιζε."
+            },
+            {
+              "text": "οὐκ βάδιζε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ βάδιζε."
+            },
+            {
+              "text": "οὐχ βάδιζε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ βάδιζε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-02-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ Σωκράτης οὐ βαδίζει,” what does οὐ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-03-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits ἀρτοπῶλις.",
+          "choices": [
+            {
+              "text": "ἡ",
+              "correct": true,
+              "feedback": "Correct: ἡ ἀρτοπῶλις uses the nominative article ἡ."
+            },
+            {
+              "text": "ὁ",
+              "correct": false,
+              "feedback": "Review: ἡ ἀρτοπῶλις uses the nominative article ἡ."
+            },
+            {
+              "text": "οἱ",
+              "correct": false,
+              "feedback": "Review: ἡ ἀρτοπῶλις uses the nominative article ἡ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: ἡ ἀρτοπῶλις uses the nominative article ἡ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-03-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ἡ ἀρτοπῶλις ἔχει,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "ἡ",
+              "correct": true,
+              "feedback": "Correct: ἡ is a proclitic article in this phrase."
+            },
+            {
+              "text": "ἀρτοπῶλις",
+              "correct": false,
+              "feedback": "Review: ἡ is a proclitic article in this phrase."
+            },
+            {
+              "text": "ἔχει",
+              "correct": false,
+              "feedback": "Review: ἡ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: ἡ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-03-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about ἡ ἀρτοπῶλις and ἔχω.",
+          "choices": [
+            {
+              "text": "ἡ ἀρτοπῶλις οὐκ ἔχει.",
+              "correct": true,
+              "feedback": "Correct: Use οὐκ before ἔχει to negate a statement."
+            },
+            {
+              "text": "ἡ ἀρτοπῶλις μή ἔχει.",
+              "correct": false,
+              "feedback": "Review: Use οὐκ before ἔχει to negate a statement."
+            },
+            {
+              "text": "ἡ ἀρτοπῶλις οὐ ἔχει.",
+              "correct": false,
+              "feedback": "Review: Use οὐκ before ἔχει to negate a statement."
+            },
+            {
+              "text": "ἡ ἀρτοπῶλις οὐχ ἔχει.",
+              "correct": false,
+              "feedback": "Review: Use οὐκ before ἔχει to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-03-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to have; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ ἔχε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ ἔχε."
+            },
+            {
+              "text": "οὐ ἔχε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ ἔχε."
+            },
+            {
+              "text": "οὐκ ἔχε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ ἔχε."
+            },
+            {
+              "text": "οὐχ ἔχε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ ἔχε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-03-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ἡ ἀρτοπῶλις οὐκ ἔχει,” what does οὐκ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐκ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐκ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐκ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐκ negates the statement; μή is used for a negative command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-04-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits γυνή.",
+          "choices": [
+            {
+              "text": "ἡ",
+              "correct": true,
+              "feedback": "Correct: ἡ γυνή uses the nominative article ἡ."
+            },
+            {
+              "text": "ὁ",
+              "correct": false,
+              "feedback": "Review: ἡ γυνή uses the nominative article ἡ."
+            },
+            {
+              "text": "οἱ",
+              "correct": false,
+              "feedback": "Review: ἡ γυνή uses the nominative article ἡ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: ἡ γυνή uses the nominative article ἡ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-04-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ἡ γυνή ἀκούει,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "ἡ",
+              "correct": true,
+              "feedback": "Correct: ἡ is a proclitic article in this phrase."
+            },
+            {
+              "text": "γυνή",
+              "correct": false,
+              "feedback": "Review: ἡ is a proclitic article in this phrase."
+            },
+            {
+              "text": "ἀκούει",
+              "correct": false,
+              "feedback": "Review: ἡ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: ἡ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-04-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about ἡ γυνή and ἀκούω.",
+          "choices": [
+            {
+              "text": "ἡ γυνή οὐκ ἀκούει.",
+              "correct": true,
+              "feedback": "Correct: Use οὐκ before ἀκούει to negate a statement."
+            },
+            {
+              "text": "ἡ γυνή μή ἀκούει.",
+              "correct": false,
+              "feedback": "Review: Use οὐκ before ἀκούει to negate a statement."
+            },
+            {
+              "text": "ἡ γυνή οὐ ἀκούει.",
+              "correct": false,
+              "feedback": "Review: Use οὐκ before ἀκούει to negate a statement."
+            },
+            {
+              "text": "ἡ γυνή οὐχ ἀκούει.",
+              "correct": false,
+              "feedback": "Review: Use οὐκ before ἀκούει to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-04-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to listen; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ ἄκουε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ ἄκουε."
+            },
+            {
+              "text": "οὐ ἄκουε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ ἄκουε."
+            },
+            {
+              "text": "οὐκ ἄκουε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ ἄκουε."
+            },
+            {
+              "text": "οὐχ ἄκουε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ ἄκουε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-04-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ἡ γυνή οὐκ ἀκούει,” what does οὐκ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐκ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐκ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐκ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐκ negates the statement; μή is used for a negative command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-05-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits παῖς.",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ παῖς uses the nominative article ὁ."
+            },
+            {
+              "text": "ἡ",
+              "correct": false,
+              "feedback": "Review: ὁ παῖς uses the nominative article ὁ."
+            },
+            {
+              "text": "οἱ",
+              "correct": false,
+              "feedback": "Review: ὁ παῖς uses the nominative article ὁ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: ὁ παῖς uses the nominative article ὁ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-05-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ παῖς βλέπει,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "παῖς",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "βλέπει",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-05-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about ὁ παῖς and βλέπω.",
+          "choices": [
+            {
+              "text": "ὁ παῖς οὐ βλέπει.",
+              "correct": true,
+              "feedback": "Correct: Use οὐ before βλέπει to negate a statement."
+            },
+            {
+              "text": "ὁ παῖς μή βλέπει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before βλέπει to negate a statement."
+            },
+            {
+              "text": "ὁ παῖς οὐκ βλέπει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before βλέπει to negate a statement."
+            },
+            {
+              "text": "ὁ παῖς οὐχ βλέπει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before βλέπει to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-05-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to see; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ βλέπε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ βλέπε."
+            },
+            {
+              "text": "οὐ βλέπε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ βλέπε."
+            },
+            {
+              "text": "οὐκ βλέπε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ βλέπε."
+            },
+            {
+              "text": "οὐχ βλέπε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ βλέπε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-05-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ παῖς οὐ βλέπει,” what does οὐ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-06-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits ἔμπορος.",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ ἔμπορος uses the nominative article ὁ."
+            },
+            {
+              "text": "ἡ",
+              "correct": false,
+              "feedback": "Review: ὁ ἔμπορος uses the nominative article ὁ."
+            },
+            {
+              "text": "οἱ",
+              "correct": false,
+              "feedback": "Review: ὁ ἔμπορος uses the nominative article ὁ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: ὁ ἔμπορος uses the nominative article ὁ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-06-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ ἔμπορος φέρει,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "ἔμπορος",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "φέρει",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-06-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about ὁ ἔμπορος and φέρω.",
+          "choices": [
+            {
+              "text": "ὁ ἔμπορος οὐ φέρει.",
+              "correct": true,
+              "feedback": "Correct: Use οὐ before φέρει to negate a statement."
+            },
+            {
+              "text": "ὁ ἔμπορος μή φέρει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before φέρει to negate a statement."
+            },
+            {
+              "text": "ὁ ἔμπορος οὐκ φέρει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before φέρει to negate a statement."
+            },
+            {
+              "text": "ὁ ἔμπορος οὐχ φέρει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before φέρει to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-06-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to carry; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ φέρε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ φέρε."
+            },
+            {
+              "text": "οὐ φέρε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ φέρε."
+            },
+            {
+              "text": "οὐκ φέρε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ φέρε."
+            },
+            {
+              "text": "οὐχ φέρε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ φέρε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-06-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ ἔμπορος οὐ φέρει,” what does οὐ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-07-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits φίλοι.",
+          "choices": [
+            {
+              "text": "οἱ",
+              "correct": true,
+              "feedback": "Correct: οἱ φίλοι uses the nominative article οἱ."
+            },
+            {
+              "text": "ὁ",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι uses the nominative article οἱ."
+            },
+            {
+              "text": "ἡ",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι uses the nominative article οἱ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: οἱ φίλοι uses the nominative article οἱ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-07-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “οἱ φίλοι μένουσιν,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "οἱ",
+              "correct": true,
+              "feedback": "Correct: οἱ is a proclitic article in this phrase."
+            },
+            {
+              "text": "φίλοι",
+              "correct": false,
+              "feedback": "Review: οἱ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: οἱ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: οἱ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-07-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about οἱ φίλοι and μένω.",
+          "choices": [
+            {
+              "text": "οἱ φίλοι οὐ μένουσιν.",
+              "correct": true,
+              "feedback": "Correct: Use οὐ before μένουσιν to negate a statement."
+            },
+            {
+              "text": "οἱ φίλοι μή μένουσιν.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before μένουσιν to negate a statement."
+            },
+            {
+              "text": "οἱ φίλοι οὐκ μένουσιν.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before μένουσιν to negate a statement."
+            },
+            {
+              "text": "οἱ φίλοι οὐχ μένουσιν.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before μένουσιν to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-07-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to wait; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ μένε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ μένε."
+            },
+            {
+              "text": "οὐ μένε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ μένε."
+            },
+            {
+              "text": "οὐκ μένε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ μένε."
+            },
+            {
+              "text": "οὐχ μένε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ μένε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-07-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “οἱ φίλοι οὐ μένουσιν,” what does οὐ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-08-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits ἔμποροι.",
+          "choices": [
+            {
+              "text": "οἱ",
+              "correct": true,
+              "feedback": "Correct: οἱ ἔμποροι uses the nominative article οἱ."
+            },
+            {
+              "text": "ὁ",
+              "correct": false,
+              "feedback": "Review: οἱ ἔμποροι uses the nominative article οἱ."
+            },
+            {
+              "text": "ἡ",
+              "correct": false,
+              "feedback": "Review: οἱ ἔμποροι uses the nominative article οἱ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: οἱ ἔμποροι uses the nominative article οἱ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-08-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “οἱ ἔμποροι σπεύδουσιν,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "οἱ",
+              "correct": true,
+              "feedback": "Correct: οἱ is a proclitic article in this phrase."
+            },
+            {
+              "text": "ἔμποροι",
+              "correct": false,
+              "feedback": "Review: οἱ is a proclitic article in this phrase."
+            },
+            {
+              "text": "σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: οἱ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: οἱ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-08-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about οἱ ἔμποροι and σπεύδω.",
+          "choices": [
+            {
+              "text": "οἱ ἔμποροι οὐ σπεύδουσιν.",
+              "correct": true,
+              "feedback": "Correct: Use οὐ before σπεύδουσιν to negate a statement."
+            },
+            {
+              "text": "οἱ ἔμποροι μή σπεύδουσιν.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before σπεύδουσιν to negate a statement."
+            },
+            {
+              "text": "οἱ ἔμποροι οὐκ σπεύδουσιν.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before σπεύδουσιν to negate a statement."
+            },
+            {
+              "text": "οἱ ἔμποροι οὐχ σπεύδουσιν.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before σπεύδουσιν to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-08-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to hurry; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ σπεῦδε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ σπεῦδε."
+            },
+            {
+              "text": "οὐ σπεῦδε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ σπεῦδε."
+            },
+            {
+              "text": "οὐκ σπεῦδε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ σπεῦδε."
+            },
+            {
+              "text": "οὐχ σπεῦδε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ σπεῦδε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-08-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “οἱ ἔμποροι οὐ σπεύδουσιν,” what does οὐ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-09-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits ἄνθρωποι.",
+          "choices": [
+            {
+              "text": "οἱ",
+              "correct": true,
+              "feedback": "Correct: οἱ ἄνθρωποι uses the nominative article οἱ."
+            },
+            {
+              "text": "ὁ",
+              "correct": false,
+              "feedback": "Review: οἱ ἄνθρωποι uses the nominative article οἱ."
+            },
+            {
+              "text": "ἡ",
+              "correct": false,
+              "feedback": "Review: οἱ ἄνθρωποι uses the nominative article οἱ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: οἱ ἄνθρωποι uses the nominative article οἱ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-09-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “οἱ ἄνθρωποι μανθάνουσιν,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "οἱ",
+              "correct": true,
+              "feedback": "Correct: οἱ is a proclitic article in this phrase."
+            },
+            {
+              "text": "ἄνθρωποι",
+              "correct": false,
+              "feedback": "Review: οἱ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": false,
+              "feedback": "Review: οἱ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: οἱ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-09-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about οἱ ἄνθρωποι and μανθάνω.",
+          "choices": [
+            {
+              "text": "οἱ ἄνθρωποι οὐ μανθάνουσιν.",
+              "correct": true,
+              "feedback": "Correct: Use οὐ before μανθάνουσιν to negate a statement."
+            },
+            {
+              "text": "οἱ ἄνθρωποι μή μανθάνουσιν.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before μανθάνουσιν to negate a statement."
+            },
+            {
+              "text": "οἱ ἄνθρωποι οὐκ μανθάνουσιν.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before μανθάνουσιν to negate a statement."
+            },
+            {
+              "text": "οἱ ἄνθρωποι οὐχ μανθάνουσιν.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before μανθάνουσιν to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-09-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to learn; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ μάνθανε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ μάνθανε."
+            },
+            {
+              "text": "οὐ μάνθανε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ μάνθανε."
+            },
+            {
+              "text": "οὐκ μάνθανε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ μάνθανε."
+            },
+            {
+              "text": "οὐχ μάνθανε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ μάνθανε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-09-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “οἱ ἄνθρωποι οὐ μανθάνουσιν,” what does οὐ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-10-article",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the nominative article that fits φίλος.",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ φίλος uses the nominative article ὁ."
+            },
+            {
+              "text": "ἡ",
+              "correct": false,
+              "feedback": "Review: ὁ φίλος uses the nominative article ὁ."
+            },
+            {
+              "text": "οἱ",
+              "correct": false,
+              "feedback": "Review: ὁ φίλος uses the nominative article ὁ."
+            },
+            {
+              "text": "αἱ",
+              "correct": false,
+              "feedback": "Review: ὁ φίλος uses the nominative article ὁ."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-10-accent",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ φίλος κωλύει,” which written word is unaccented and leans on the next?",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": true,
+              "feedback": "Correct: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "φίλος",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "κωλύει",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: ὁ is a proclitic article in this phrase."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-10-statement",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Choose the correctly negated statement about ὁ φίλος and κωλύω.",
+          "choices": [
+            {
+              "text": "ὁ φίλος οὐ κωλύει.",
+              "correct": true,
+              "feedback": "Correct: Use οὐ before κωλύει to negate a statement."
+            },
+            {
+              "text": "ὁ φίλος μή κωλύει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before κωλύει to negate a statement."
+            },
+            {
+              "text": "ὁ φίλος οὐκ κωλύει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before κωλύει to negate a statement."
+            },
+            {
+              "text": "ὁ φίλος οὐχ κωλύει.",
+              "correct": false,
+              "feedback": "Review: Use οὐ before κωλύει to negate a statement."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-10-command",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "Tell one person not to hinder; choose the proper negative.",
+          "choices": [
+            {
+              "text": "μὴ κώλυε",
+              "correct": true,
+              "feedback": "Correct: Negative commands use μή: μὴ κώλυε."
+            },
+            {
+              "text": "οὐ κώλυε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ κώλυε."
+            },
+            {
+              "text": "οὐκ κώλυε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ κώλυε."
+            },
+            {
+              "text": "οὐχ κώλυε",
+              "correct": false,
+              "feedback": "Review: Negative commands use μή: μὴ κώλυε."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-practice-proclitics-10-rule",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics and Negatives",
+          "prompt": "In “ὁ φίλος οὐ κωλύει,” what does οὐ negate?",
+          "choices": [
+            {
+              "text": "A statement about the subject.",
+              "correct": true,
+              "feedback": "Correct: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to one person.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "A command to several people.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            },
+            {
+              "text": "The noun’s grammatical gender.",
+              "correct": false,
+              "feedback": "Review: οὐ negates the statement; μή is used for a negative command."
+            }
+          ]
+        }
+      ],
+      "practiceMode": "rounds",
+      "roundSize": 10,
+      "instructions": "Practice up to five rounds of 10. Correct each answer to continue, or stop whenever you feel confident."
+    },
+    "grammar-flashcards": {
+      "title": "Lesson 5 Grammar Flashcards",
+      "cards": [
+        {
+          "prompt": "λέγω / λέγεις / λέγει",
+          "answer": "I speak / you speak / he or she speaks"
+        },
+        {
+          "prompt": "λέγουσι(ν)",
+          "answer": "they speak: third-person plural"
+        },
+        {
+          "prompt": "Movable nu",
+          "answer": "Optional final ν in forms such as λέγουσιν; it does not change the meaning."
+        },
+        {
+          "prompt": "μένε / μένετε",
+          "answer": "Stay! to one / to several"
+        },
+        {
+          "prompt": "ἄκουε / ἀκούετε",
+          "answer": "Listen! to one / to several"
+        },
+        {
+          "prompt": "μὴ σπεῦδε",
+          "answer": "Do not hurry! to one"
+        },
+        {
+          "prompt": "μὴ σπεύδετε",
+          "answer": "Do not hurry! to several"
+        },
+        {
+          "prompt": "μανθάνειν",
+          "answer": "to learn: present active infinitive"
+        },
+        {
+          "prompt": "ἐθέλουσι μανθάνειν",
+          "answer": "They want to learn; the infinitive has no person or number."
+        },
+        {
+          "prompt": "μάνθανε / μανθάνειν",
+          "answer": "Learn! / to learn; long -ειν changes the possible accent position."
+        },
+        {
+          "prompt": "οὐ / οὐκ / οὐχ",
+          "answer": "Before consonant / smooth-breathed vowel / rough-breathed vowel"
+        },
+        {
+          "prompt": "Proclitic articles",
+          "answer": "ὁ, ἡ, οἱ, αἱ"
+        },
+        {
+          "prompt": "ἐν / εἰς / ἐκ (ἐξ)",
+          "answer": "Proclitic prepositions; learn each with its case."
+        },
+        {
+          "prompt": "ἕπου τοίνυν",
+          "answer": "Then follow! Supplied middle command; not a paradigm to memorize yet."
+        }
+      ]
+    },
+    "vocab-practice": {
+      "title": "Lesson 5 Vocabulary Practice",
+      "threshold": 80,
+      "questions": [
+        {
+          "id": "lesson-5-vocab-practice-01-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “narrow lane”?",
+          "choices": [
+            {
+              "text": "ὁ στενωπός",
+              "correct": true,
+              "feedback": "Correct: ὁ στενωπός means narrow lane."
+            },
+            {
+              "text": "ἡ βακτηρία",
+              "correct": false,
+              "feedback": "Review: ὁ στενωπός means narrow lane."
+            },
+            {
+              "text": "ὁ ἔμπορος",
+              "correct": false,
+              "feedback": "Review: ὁ στενωπός means narrow lane."
+            },
+            {
+              "text": "ὁ ἄρτος",
+              "correct": false,
+              "feedback": "Review: ὁ στενωπός means narrow lane."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-01-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ὁ στενωπός mean?",
+          "choices": [
+            {
+              "text": "narrow lane",
+              "correct": true,
+              "feedback": "Correct: ὁ στενωπός means narrow lane."
+            },
+            {
+              "text": "walking stick, staff",
+              "correct": false,
+              "feedback": "Review: ὁ στενωπός means narrow lane."
+            },
+            {
+              "text": "merchant",
+              "correct": false,
+              "feedback": "Review: ὁ στενωπός means narrow lane."
+            },
+            {
+              "text": "bread, loaf",
+              "correct": false,
+              "feedback": "Review: ὁ στενωπός means narrow lane."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-02-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “walking stick, staff”?",
+          "choices": [
+            {
+              "text": "ἡ βακτηρία",
+              "correct": true,
+              "feedback": "Correct: ἡ βακτηρία means walking stick, staff."
+            },
+            {
+              "text": "ὁ ἔμπορος",
+              "correct": false,
+              "feedback": "Review: ἡ βακτηρία means walking stick, staff."
+            },
+            {
+              "text": "ὁ ἄρτος",
+              "correct": false,
+              "feedback": "Review: ἡ βακτηρία means walking stick, staff."
+            },
+            {
+              "text": "ὁ οἶνος",
+              "correct": false,
+              "feedback": "Review: ἡ βακτηρία means walking stick, staff."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-02-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ἡ βακτηρία mean?",
+          "choices": [
+            {
+              "text": "walking stick, staff",
+              "correct": true,
+              "feedback": "Correct: ἡ βακτηρία means walking stick, staff."
+            },
+            {
+              "text": "merchant",
+              "correct": false,
+              "feedback": "Review: ἡ βακτηρία means walking stick, staff."
+            },
+            {
+              "text": "bread, loaf",
+              "correct": false,
+              "feedback": "Review: ἡ βακτηρία means walking stick, staff."
+            },
+            {
+              "text": "wine",
+              "correct": false,
+              "feedback": "Review: ἡ βακτηρία means walking stick, staff."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-03-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “merchant”?",
+          "choices": [
+            {
+              "text": "ὁ ἔμπορος",
+              "correct": true,
+              "feedback": "Correct: ὁ ἔμπορος means merchant."
+            },
+            {
+              "text": "ὁ ἄρτος",
+              "correct": false,
+              "feedback": "Review: ὁ ἔμπορος means merchant."
+            },
+            {
+              "text": "ὁ οἶνος",
+              "correct": false,
+              "feedback": "Review: ὁ ἔμπορος means merchant."
+            },
+            {
+              "text": "ἡ ἀγορά",
+              "correct": false,
+              "feedback": "Review: ὁ ἔμπορος means merchant."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-03-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ὁ ἔμπορος mean?",
+          "choices": [
+            {
+              "text": "merchant",
+              "correct": true,
+              "feedback": "Correct: ὁ ἔμπορος means merchant."
+            },
+            {
+              "text": "bread, loaf",
+              "correct": false,
+              "feedback": "Review: ὁ ἔμπορος means merchant."
+            },
+            {
+              "text": "wine",
+              "correct": false,
+              "feedback": "Review: ὁ ἔμπορος means merchant."
+            },
+            {
+              "text": "marketplace",
+              "correct": false,
+              "feedback": "Review: ὁ ἔμπορος means merchant."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-04-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “bread, loaf”?",
+          "choices": [
+            {
+              "text": "ὁ ἄρτος",
+              "correct": true,
+              "feedback": "Correct: ὁ ἄρτος means bread, loaf."
+            },
+            {
+              "text": "ὁ οἶνος",
+              "correct": false,
+              "feedback": "Review: ὁ ἄρτος means bread, loaf."
+            },
+            {
+              "text": "ἡ ἀγορά",
+              "correct": false,
+              "feedback": "Review: ὁ ἄρτος means bread, loaf."
+            },
+            {
+              "text": "ἡ σοφία",
+              "correct": false,
+              "feedback": "Review: ὁ ἄρτος means bread, loaf."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-04-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ὁ ἄρτος mean?",
+          "choices": [
+            {
+              "text": "bread, loaf",
+              "correct": true,
+              "feedback": "Correct: ὁ ἄρτος means bread, loaf."
+            },
+            {
+              "text": "wine",
+              "correct": false,
+              "feedback": "Review: ὁ ἄρτος means bread, loaf."
+            },
+            {
+              "text": "marketplace",
+              "correct": false,
+              "feedback": "Review: ὁ ἄρτος means bread, loaf."
+            },
+            {
+              "text": "wisdom",
+              "correct": false,
+              "feedback": "Review: ὁ ἄρτος means bread, loaf."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-05-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “wine”?",
+          "choices": [
+            {
+              "text": "ὁ οἶνος",
+              "correct": true,
+              "feedback": "Correct: ὁ οἶνος means wine."
+            },
+            {
+              "text": "ἡ ἀγορά",
+              "correct": false,
+              "feedback": "Review: ὁ οἶνος means wine."
+            },
+            {
+              "text": "ἡ σοφία",
+              "correct": false,
+              "feedback": "Review: ὁ οἶνος means wine."
+            },
+            {
+              "text": "ὁ φίλος",
+              "correct": false,
+              "feedback": "Review: ὁ οἶνος means wine."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-05-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ὁ οἶνος mean?",
+          "choices": [
+            {
+              "text": "wine",
+              "correct": true,
+              "feedback": "Correct: ὁ οἶνος means wine."
+            },
+            {
+              "text": "marketplace",
+              "correct": false,
+              "feedback": "Review: ὁ οἶνος means wine."
+            },
+            {
+              "text": "wisdom",
+              "correct": false,
+              "feedback": "Review: ὁ οἶνος means wine."
+            },
+            {
+              "text": "friend",
+              "correct": false,
+              "feedback": "Review: ὁ οἶνος means wine."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-06-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “marketplace”?",
+          "choices": [
+            {
+              "text": "ἡ ἀγορά",
+              "correct": true,
+              "feedback": "Correct: ἡ ἀγορά means marketplace."
+            },
+            {
+              "text": "ἡ σοφία",
+              "correct": false,
+              "feedback": "Review: ἡ ἀγορά means marketplace."
+            },
+            {
+              "text": "ὁ φίλος",
+              "correct": false,
+              "feedback": "Review: ἡ ἀγορά means marketplace."
+            },
+            {
+              "text": "ἐθέλω",
+              "correct": false,
+              "feedback": "Review: ἡ ἀγορά means marketplace."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-06-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ἡ ἀγορά mean?",
+          "choices": [
+            {
+              "text": "marketplace",
+              "correct": true,
+              "feedback": "Correct: ἡ ἀγορά means marketplace."
+            },
+            {
+              "text": "wisdom",
+              "correct": false,
+              "feedback": "Review: ἡ ἀγορά means marketplace."
+            },
+            {
+              "text": "friend",
+              "correct": false,
+              "feedback": "Review: ἡ ἀγορά means marketplace."
+            },
+            {
+              "text": "wish, want (+ infinitive)",
+              "correct": false,
+              "feedback": "Review: ἡ ἀγορά means marketplace."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-07-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “wisdom”?",
+          "choices": [
+            {
+              "text": "ἡ σοφία",
+              "correct": true,
+              "feedback": "Correct: ἡ σοφία means wisdom."
+            },
+            {
+              "text": "ὁ φίλος",
+              "correct": false,
+              "feedback": "Review: ἡ σοφία means wisdom."
+            },
+            {
+              "text": "ἐθέλω",
+              "correct": false,
+              "feedback": "Review: ἡ σοφία means wisdom."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: ἡ σοφία means wisdom."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-07-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ἡ σοφία mean?",
+          "choices": [
+            {
+              "text": "wisdom",
+              "correct": true,
+              "feedback": "Correct: ἡ σοφία means wisdom."
+            },
+            {
+              "text": "friend",
+              "correct": false,
+              "feedback": "Review: ἡ σοφία means wisdom."
+            },
+            {
+              "text": "wish, want (+ infinitive)",
+              "correct": false,
+              "feedback": "Review: ἡ σοφία means wisdom."
+            },
+            {
+              "text": "hurry",
+              "correct": false,
+              "feedback": "Review: ἡ σοφία means wisdom."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-08-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “friend”?",
+          "choices": [
+            {
+              "text": "ὁ φίλος",
+              "correct": true,
+              "feedback": "Correct: ὁ φίλος means friend."
+            },
+            {
+              "text": "ἐθέλω",
+              "correct": false,
+              "feedback": "Review: ὁ φίλος means friend."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: ὁ φίλος means friend."
+            },
+            {
+              "text": "ἐκτείνω",
+              "correct": false,
+              "feedback": "Review: ὁ φίλος means friend."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-08-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ὁ φίλος mean?",
+          "choices": [
+            {
+              "text": "friend",
+              "correct": true,
+              "feedback": "Correct: ὁ φίλος means friend."
+            },
+            {
+              "text": "wish, want (+ infinitive)",
+              "correct": false,
+              "feedback": "Review: ὁ φίλος means friend."
+            },
+            {
+              "text": "hurry",
+              "correct": false,
+              "feedback": "Review: ὁ φίλος means friend."
+            },
+            {
+              "text": "stretch out",
+              "correct": false,
+              "feedback": "Review: ὁ φίλος means friend."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-09-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “wish, want (+ infinitive)”?",
+          "choices": [
+            {
+              "text": "ἐθέλω",
+              "correct": true,
+              "feedback": "Correct: ἐθέλω means wish, want (+ infinitive)."
+            },
+            {
+              "text": "σπεύδω",
+              "correct": false,
+              "feedback": "Review: ἐθέλω means wish, want (+ infinitive)."
+            },
+            {
+              "text": "ἐκτείνω",
+              "correct": false,
+              "feedback": "Review: ἐθέλω means wish, want (+ infinitive)."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: ἐθέλω means wish, want (+ infinitive)."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-09-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ἐθέλω mean?",
+          "choices": [
+            {
+              "text": "wish, want (+ infinitive)",
+              "correct": true,
+              "feedback": "Correct: ἐθέλω means wish, want (+ infinitive)."
+            },
+            {
+              "text": "hurry",
+              "correct": false,
+              "feedback": "Review: ἐθέλω means wish, want (+ infinitive)."
+            },
+            {
+              "text": "stretch out",
+              "correct": false,
+              "feedback": "Review: ἐθέλω means wish, want (+ infinitive)."
+            },
+            {
+              "text": "hinder, block",
+              "correct": false,
+              "feedback": "Review: ἐθέλω means wish, want (+ infinitive)."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-10-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “hurry”?",
+          "choices": [
+            {
+              "text": "σπεύδω",
+              "correct": true,
+              "feedback": "Correct: σπεύδω means hurry."
+            },
+            {
+              "text": "ἐκτείνω",
+              "correct": false,
+              "feedback": "Review: σπεύδω means hurry."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: σπεύδω means hurry."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: σπεύδω means hurry."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-10-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does σπεύδω mean?",
+          "choices": [
+            {
+              "text": "hurry",
+              "correct": true,
+              "feedback": "Correct: σπεύδω means hurry."
+            },
+            {
+              "text": "stretch out",
+              "correct": false,
+              "feedback": "Review: σπεύδω means hurry."
+            },
+            {
+              "text": "hinder, block",
+              "correct": false,
+              "feedback": "Review: σπεύδω means hurry."
+            },
+            {
+              "text": "stay, wait",
+              "correct": false,
+              "feedback": "Review: σπεύδω means hurry."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-11-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “stretch out”?",
+          "choices": [
+            {
+              "text": "ἐκτείνω",
+              "correct": true,
+              "feedback": "Correct: ἐκτείνω means stretch out."
+            },
+            {
+              "text": "κωλύω",
+              "correct": false,
+              "feedback": "Review: ἐκτείνω means stretch out."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: ἐκτείνω means stretch out."
+            },
+            {
+              "text": "γιγνώσκω",
+              "correct": false,
+              "feedback": "Review: ἐκτείνω means stretch out."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-11-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ἐκτείνω mean?",
+          "choices": [
+            {
+              "text": "stretch out",
+              "correct": true,
+              "feedback": "Correct: ἐκτείνω means stretch out."
+            },
+            {
+              "text": "hinder, block",
+              "correct": false,
+              "feedback": "Review: ἐκτείνω means stretch out."
+            },
+            {
+              "text": "stay, wait",
+              "correct": false,
+              "feedback": "Review: ἐκτείνω means stretch out."
+            },
+            {
+              "text": "know, recognize",
+              "correct": false,
+              "feedback": "Review: ἐκτείνω means stretch out."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-12-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “hinder, block”?",
+          "choices": [
+            {
+              "text": "κωλύω",
+              "correct": true,
+              "feedback": "Correct: κωλύω means hinder, block."
+            },
+            {
+              "text": "μένω",
+              "correct": false,
+              "feedback": "Review: κωλύω means hinder, block."
+            },
+            {
+              "text": "γιγνώσκω",
+              "correct": false,
+              "feedback": "Review: κωλύω means hinder, block."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: κωλύω means hinder, block."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-12-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does κωλύω mean?",
+          "choices": [
+            {
+              "text": "hinder, block",
+              "correct": true,
+              "feedback": "Correct: κωλύω means hinder, block."
+            },
+            {
+              "text": "stay, wait",
+              "correct": false,
+              "feedback": "Review: κωλύω means hinder, block."
+            },
+            {
+              "text": "know, recognize",
+              "correct": false,
+              "feedback": "Review: κωλύω means hinder, block."
+            },
+            {
+              "text": "learn",
+              "correct": false,
+              "feedback": "Review: κωλύω means hinder, block."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-13-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “stay, wait”?",
+          "choices": [
+            {
+              "text": "μένω",
+              "correct": true,
+              "feedback": "Correct: μένω means stay, wait."
+            },
+            {
+              "text": "γιγνώσκω",
+              "correct": false,
+              "feedback": "Review: μένω means stay, wait."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: μένω means stay, wait."
+            },
+            {
+              "text": "λαμβάνω",
+              "correct": false,
+              "feedback": "Review: μένω means stay, wait."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-13-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does μένω mean?",
+          "choices": [
+            {
+              "text": "stay, wait",
+              "correct": true,
+              "feedback": "Correct: μένω means stay, wait."
+            },
+            {
+              "text": "know, recognize",
+              "correct": false,
+              "feedback": "Review: μένω means stay, wait."
+            },
+            {
+              "text": "learn",
+              "correct": false,
+              "feedback": "Review: μένω means stay, wait."
+            },
+            {
+              "text": "take, get",
+              "correct": false,
+              "feedback": "Review: μένω means stay, wait."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-14-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “know, recognize”?",
+          "choices": [
+            {
+              "text": "γιγνώσκω",
+              "correct": true,
+              "feedback": "Correct: γιγνώσκω means know, recognize."
+            },
+            {
+              "text": "μανθάνω",
+              "correct": false,
+              "feedback": "Review: γιγνώσκω means know, recognize."
+            },
+            {
+              "text": "λαμβάνω",
+              "correct": false,
+              "feedback": "Review: γιγνώσκω means know, recognize."
+            },
+            {
+              "text": "στενός",
+              "correct": false,
+              "feedback": "Review: γιγνώσκω means know, recognize."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-14-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does γιγνώσκω mean?",
+          "choices": [
+            {
+              "text": "know, recognize",
+              "correct": true,
+              "feedback": "Correct: γιγνώσκω means know, recognize."
+            },
+            {
+              "text": "learn",
+              "correct": false,
+              "feedback": "Review: γιγνώσκω means know, recognize."
+            },
+            {
+              "text": "take, get",
+              "correct": false,
+              "feedback": "Review: γιγνώσκω means know, recognize."
+            },
+            {
+              "text": "narrow",
+              "correct": false,
+              "feedback": "Review: γιγνώσκω means know, recognize."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-15-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “learn”?",
+          "choices": [
+            {
+              "text": "μανθάνω",
+              "correct": true,
+              "feedback": "Correct: μανθάνω means learn."
+            },
+            {
+              "text": "λαμβάνω",
+              "correct": false,
+              "feedback": "Review: μανθάνω means learn."
+            },
+            {
+              "text": "στενός",
+              "correct": false,
+              "feedback": "Review: μανθάνω means learn."
+            },
+            {
+              "text": "καλός",
+              "correct": false,
+              "feedback": "Review: μανθάνω means learn."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-15-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does μανθάνω mean?",
+          "choices": [
+            {
+              "text": "learn",
+              "correct": true,
+              "feedback": "Correct: μανθάνω means learn."
+            },
+            {
+              "text": "take, get",
+              "correct": false,
+              "feedback": "Review: μανθάνω means learn."
+            },
+            {
+              "text": "narrow",
+              "correct": false,
+              "feedback": "Review: μανθάνω means learn."
+            },
+            {
+              "text": "beautiful, fine, noble",
+              "correct": false,
+              "feedback": "Review: μανθάνω means learn."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-16-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “take, get”?",
+          "choices": [
+            {
+              "text": "λαμβάνω",
+              "correct": true,
+              "feedback": "Correct: λαμβάνω means take, get."
+            },
+            {
+              "text": "στενός",
+              "correct": false,
+              "feedback": "Review: λαμβάνω means take, get."
+            },
+            {
+              "text": "καλός",
+              "correct": false,
+              "feedback": "Review: λαμβάνω means take, get."
+            },
+            {
+              "text": "ἀγαθός",
+              "correct": false,
+              "feedback": "Review: λαμβάνω means take, get."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-16-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does λαμβάνω mean?",
+          "choices": [
+            {
+              "text": "take, get",
+              "correct": true,
+              "feedback": "Correct: λαμβάνω means take, get."
+            },
+            {
+              "text": "narrow",
+              "correct": false,
+              "feedback": "Review: λαμβάνω means take, get."
+            },
+            {
+              "text": "beautiful, fine, noble",
+              "correct": false,
+              "feedback": "Review: λαμβάνω means take, get."
+            },
+            {
+              "text": "good",
+              "correct": false,
+              "feedback": "Review: λαμβάνω means take, get."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-17-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “narrow”?",
+          "choices": [
+            {
+              "text": "στενός",
+              "correct": true,
+              "feedback": "Correct: στενός means narrow."
+            },
+            {
+              "text": "καλός",
+              "correct": false,
+              "feedback": "Review: στενός means narrow."
+            },
+            {
+              "text": "ἀγαθός",
+              "correct": false,
+              "feedback": "Review: στενός means narrow."
+            },
+            {
+              "text": "ποῦ",
+              "correct": false,
+              "feedback": "Review: στενός means narrow."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-17-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does στενός mean?",
+          "choices": [
+            {
+              "text": "narrow",
+              "correct": true,
+              "feedback": "Correct: στενός means narrow."
+            },
+            {
+              "text": "beautiful, fine, noble",
+              "correct": false,
+              "feedback": "Review: στενός means narrow."
+            },
+            {
+              "text": "good",
+              "correct": false,
+              "feedback": "Review: στενός means narrow."
+            },
+            {
+              "text": "where?",
+              "correct": false,
+              "feedback": "Review: στενός means narrow."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-18-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “beautiful, fine, noble”?",
+          "choices": [
+            {
+              "text": "καλός",
+              "correct": true,
+              "feedback": "Correct: καλός means beautiful, fine, noble."
+            },
+            {
+              "text": "ἀγαθός",
+              "correct": false,
+              "feedback": "Review: καλός means beautiful, fine, noble."
+            },
+            {
+              "text": "ποῦ",
+              "correct": false,
+              "feedback": "Review: καλός means beautiful, fine, noble."
+            },
+            {
+              "text": "ἐκεῖ",
+              "correct": false,
+              "feedback": "Review: καλός means beautiful, fine, noble."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-18-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does καλός mean?",
+          "choices": [
+            {
+              "text": "beautiful, fine, noble",
+              "correct": true,
+              "feedback": "Correct: καλός means beautiful, fine, noble."
+            },
+            {
+              "text": "good",
+              "correct": false,
+              "feedback": "Review: καλός means beautiful, fine, noble."
+            },
+            {
+              "text": "where?",
+              "correct": false,
+              "feedback": "Review: καλός means beautiful, fine, noble."
+            },
+            {
+              "text": "there",
+              "correct": false,
+              "feedback": "Review: καλός means beautiful, fine, noble."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-19-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “good”?",
+          "choices": [
+            {
+              "text": "ἀγαθός",
+              "correct": true,
+              "feedback": "Correct: ἀγαθός means good."
+            },
+            {
+              "text": "ποῦ",
+              "correct": false,
+              "feedback": "Review: ἀγαθός means good."
+            },
+            {
+              "text": "ἐκεῖ",
+              "correct": false,
+              "feedback": "Review: ἀγαθός means good."
+            },
+            {
+              "text": "πάλιν",
+              "correct": false,
+              "feedback": "Review: ἀγαθός means good."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-19-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ἀγαθός mean?",
+          "choices": [
+            {
+              "text": "good",
+              "correct": true,
+              "feedback": "Correct: ἀγαθός means good."
+            },
+            {
+              "text": "where?",
+              "correct": false,
+              "feedback": "Review: ἀγαθός means good."
+            },
+            {
+              "text": "there",
+              "correct": false,
+              "feedback": "Review: ἀγαθός means good."
+            },
+            {
+              "text": "again",
+              "correct": false,
+              "feedback": "Review: ἀγαθός means good."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-20-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “where?”?",
+          "choices": [
+            {
+              "text": "ποῦ",
+              "correct": true,
+              "feedback": "Correct: ποῦ means where?."
+            },
+            {
+              "text": "ἐκεῖ",
+              "correct": false,
+              "feedback": "Review: ποῦ means where?."
+            },
+            {
+              "text": "πάλιν",
+              "correct": false,
+              "feedback": "Review: ποῦ means where?."
+            },
+            {
+              "text": "οὐκέτι",
+              "correct": false,
+              "feedback": "Review: ποῦ means where?."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-20-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ποῦ mean?",
+          "choices": [
+            {
+              "text": "where?",
+              "correct": true,
+              "feedback": "Correct: ποῦ means where?."
+            },
+            {
+              "text": "there",
+              "correct": false,
+              "feedback": "Review: ποῦ means where?."
+            },
+            {
+              "text": "again",
+              "correct": false,
+              "feedback": "Review: ποῦ means where?."
+            },
+            {
+              "text": "no longer",
+              "correct": false,
+              "feedback": "Review: ποῦ means where?."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-21-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “there”?",
+          "choices": [
+            {
+              "text": "ἐκεῖ",
+              "correct": true,
+              "feedback": "Correct: ἐκεῖ means there."
+            },
+            {
+              "text": "πάλιν",
+              "correct": false,
+              "feedback": "Review: ἐκεῖ means there."
+            },
+            {
+              "text": "οὐκέτι",
+              "correct": false,
+              "feedback": "Review: ἐκεῖ means there."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: ἐκεῖ means there."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-21-greek-english",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "What does ἐκεῖ mean?",
+          "choices": [
+            {
+              "text": "there",
+              "correct": true,
+              "feedback": "Correct: ἐκεῖ means there."
+            },
+            {
+              "text": "again",
+              "correct": false,
+              "feedback": "Review: ἐκεῖ means there."
+            },
+            {
+              "text": "no longer",
+              "correct": false,
+              "feedback": "Review: ἐκεῖ means there."
+            },
+            {
+              "text": "walk",
+              "correct": false,
+              "feedback": "Review: ἐκεῖ means there."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-22-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “again”?",
+          "choices": [
+            {
+              "text": "πάλιν",
+              "correct": true,
+              "feedback": "Correct: πάλιν means again."
+            },
+            {
+              "text": "οὐκέτι",
+              "correct": false,
+              "feedback": "Review: πάλιν means again."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: πάλιν means again."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: πάλιν means again."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-23-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “no longer”?",
+          "choices": [
+            {
+              "text": "οὐκέτι",
+              "correct": true,
+              "feedback": "Correct: οὐκέτι means no longer."
+            },
+            {
+              "text": "βαδίζω",
+              "correct": false,
+              "feedback": "Review: οὐκέτι means no longer."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: οὐκέτι means no longer."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: οὐκέτι means no longer."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-24-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “walk”?",
+          "choices": [
+            {
+              "text": "βαδίζω",
+              "correct": true,
+              "feedback": "Correct: βαδίζω means walk."
+            },
+            {
+              "text": "λέγω",
+              "correct": false,
+              "feedback": "Review: βαδίζω means walk."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: βαδίζω means walk."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: βαδίζω means walk."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-25-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “say, speak”?",
+          "choices": [
+            {
+              "text": "λέγω",
+              "correct": true,
+              "feedback": "Correct: λέγω means say, speak."
+            },
+            {
+              "text": "ἀκούω",
+              "correct": false,
+              "feedback": "Review: λέγω means say, speak."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: λέγω means say, speak."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: λέγω means say, speak."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-26-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “hear, listen to”?",
+          "choices": [
+            {
+              "text": "ἀκούω",
+              "correct": true,
+              "feedback": "Correct: ἀκούω means hear, listen to."
+            },
+            {
+              "text": "βλέπω",
+              "correct": false,
+              "feedback": "Review: ἀκούω means hear, listen to."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: ἀκούω means hear, listen to."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: ἀκούω means hear, listen to."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-27-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “see, look at”?",
+          "choices": [
+            {
+              "text": "βλέπω",
+              "correct": true,
+              "feedback": "Correct: βλέπω means see, look at."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: βλέπω means see, look at."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: βλέπω means see, look at."
+            },
+            {
+              "text": "ὁ στενωπός",
+              "correct": false,
+              "feedback": "Review: βλέπω means see, look at."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-28-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “carry, bring”?",
+          "choices": [
+            {
+              "text": "φέρω",
+              "correct": true,
+              "feedback": "Correct: φέρω means carry, bring."
+            },
+            {
+              "text": "ἔχω",
+              "correct": false,
+              "feedback": "Review: φέρω means carry, bring."
+            },
+            {
+              "text": "ὁ στενωπός",
+              "correct": false,
+              "feedback": "Review: φέρω means carry, bring."
+            },
+            {
+              "text": "ἡ βακτηρία",
+              "correct": false,
+              "feedback": "Review: φέρω means carry, bring."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-vocab-practice-29-english-greek",
+          "type": "multiple-choice",
+          "topic": "vocabulary",
+          "category": "Vocabulary",
+          "prompt": "Which Greek vocabulary item means “have, hold”?",
+          "choices": [
+            {
+              "text": "ἔχω",
+              "correct": true,
+              "feedback": "Correct: ἔχω means have, hold."
+            },
+            {
+              "text": "ὁ στενωπός",
+              "correct": false,
+              "feedback": "Review: ἔχω means have, hold."
+            },
+            {
+              "text": "ἡ βακτηρία",
+              "correct": false,
+              "feedback": "Review: ἔχω means have, hold."
+            },
+            {
+              "text": "ὁ ἔμπορος",
+              "correct": false,
+              "feedback": "Review: ἔχω means have, hold."
+            }
+          ]
+        }
+      ],
+      "practiceMode": "rounds",
+      "roundSize": 10,
+      "instructions": "Practice up to five rounds of 10. You may stop and return to the lesson at any time."
+    },
+    "lesson-quiz": {
+      "title": "Lesson 5 Final Quiz",
+      "description": "Apply the taught forms. Glossed middle verbs and full plural noun paradigms are not tested.",
+      "threshold": 80,
+      "required": true,
+      "requireAllAnswers": true,
+      "questions": [
+        {
+          "id": "lesson-5-word-study-5",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which is the present stem shared by μένει and μένουσιν?",
+          "choices": [
+            {
+              "text": "μεν-",
+              "correct": true,
+              "feedback": "Correct. Removing the present endings leaves μεν-."
+            },
+            {
+              "text": "μενου-",
+              "correct": false,
+              "feedback": "Review: Removing the present endings leaves μεν-."
+            },
+            {
+              "text": "μενει-",
+              "correct": false,
+              "feedback": "Review: Removing the present endings leaves μεν-."
+            },
+            {
+              "text": "με-",
+              "correct": false,
+              "feedback": "Review: Removing the present endings leaves μεν-."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-word-study-6",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "Which pair contains forms of a single verb?",
+          "choices": [
+            {
+              "text": "λαμβάνει / μανθάνει",
+              "correct": false,
+              "feedback": "Review: The present stem λαμβαν- is shared."
+            },
+            {
+              "text": "μένει / λέγει",
+              "correct": false,
+              "feedback": "Review: The present stem λαμβαν- is shared."
+            },
+            {
+              "text": "φέρει / βλέπει",
+              "correct": false,
+              "feedback": "Review: The present stem λαμβαν- is shared."
+            },
+            {
+              "text": "λαμβάνει / λαμβάνειν",
+              "correct": true,
+              "feedback": "Correct. The present stem λαμβαν- is shared."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-word-study-7",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "In στενωπός, στενωποῦ, ὁ, which form supplies the genitive?",
+          "choices": [
+            {
+              "text": "ὁ",
+              "correct": false,
+              "feedback": "Review: The second form in this entry is the genitive singular."
+            },
+            {
+              "text": "All three forms",
+              "correct": false,
+              "feedback": "Review: The second form in this entry is the genitive singular."
+            },
+            {
+              "text": "στενωποῦ",
+              "correct": true,
+              "feedback": "Correct. The second form in this entry is the genitive singular."
+            },
+            {
+              "text": "στενωπός",
+              "correct": false,
+              "feedback": "Review: The second form in this entry is the genitive singular."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-word-study-8",
+          "type": "multiple-choice",
+          "topic": "word-study",
+          "category": "Word Study",
+          "prompt": "What remains unchanged in μανθάνει, μανθάνουσιν, μανθάνειν?",
+          "choices": [
+            {
+              "text": "The mood.",
+              "correct": false,
+              "feedback": "Review: The endings change while the stem remains recognizable."
+            },
+            {
+              "text": "The present stem μανθαν-.",
+              "correct": true,
+              "feedback": "Correct. The endings change while the stem remains recognizable."
+            },
+            {
+              "text": "The ending.",
+              "correct": false,
+              "feedback": "Review: The endings change while the stem remains recognizable."
+            },
+            {
+              "text": "The person.",
+              "correct": false,
+              "feedback": "Review: The endings change while the stem remains recognizable."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-singular-review-5",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Translate βλέπεις.",
+          "choices": [
+            {
+              "text": "You see.",
+              "correct": true,
+              "feedback": "Correct. -εις marks second-person singular."
+            },
+            {
+              "text": "I see.",
+              "correct": false,
+              "feedback": "Review: -εις marks second-person singular."
+            },
+            {
+              "text": "They see.",
+              "correct": false,
+              "feedback": "Review: -εις marks second-person singular."
+            },
+            {
+              "text": "See!, addressed to several",
+              "correct": false,
+              "feedback": "Review: -εις marks second-person singular."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-singular-review-6",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose “I want.”",
+          "choices": [
+            {
+              "text": "ἐθέλεις",
+              "correct": false,
+              "feedback": "Review: -ω marks the speaker, I."
+            },
+            {
+              "text": "ἐθέλει",
+              "correct": false,
+              "feedback": "Review: -ω marks the speaker, I."
+            },
+            {
+              "text": "ἐθέλουσιν",
+              "correct": false,
+              "feedback": "Review: -ω marks the speaker, I."
+            },
+            {
+              "text": "ἐθέλω",
+              "correct": true,
+              "feedback": "Correct. -ω marks the speaker, I."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-singular-review-7",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "In ὁ Σωκράτης μένει, why does the verb end in -ει?",
+          "choices": [
+            {
+              "text": "The verb is an infinitive.",
+              "correct": false,
+              "feedback": "Review: The ending agrees with the singular subject."
+            },
+            {
+              "text": "The sentence is a command.",
+              "correct": false,
+              "feedback": "Review: The ending agrees with the singular subject."
+            },
+            {
+              "text": "Socrates is a third-person singular subject.",
+              "correct": true,
+              "feedback": "Correct. The ending agrees with the singular subject."
+            },
+            {
+              "text": "Socrates is a plural subject.",
+              "correct": false,
+              "feedback": "Review: The ending agrees with the singular subject."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-singular-review-8",
+          "type": "multiple-choice",
+          "topic": "singular-review",
+          "category": "Singular Review",
+          "prompt": "Choose “she takes.”",
+          "choices": [
+            {
+              "text": "λαμβάνουσιν",
+              "correct": false,
+              "feedback": "Review: Third-person singular -ει works for both he and she."
+            },
+            {
+              "text": "λαμβάνει",
+              "correct": true,
+              "feedback": "Correct. Third-person singular -ει works for both he and she."
+            },
+            {
+              "text": "λαμβάνω",
+              "correct": false,
+              "feedback": "Review: Third-person singular -ει works for both he and she."
+            },
+            {
+              "text": "λαμβάνεις",
+              "correct": false,
+              "feedback": "Review: Third-person singular -ει works for both he and she."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-third-plural-5",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third Plural",
+          "prompt": "Choose “they get.”",
+          "choices": [
+            {
+              "text": "λαμβάνουσιν",
+              "correct": true,
+              "feedback": "Correct. -ουσιν marks the third-person plural."
+            },
+            {
+              "text": "λαμβάνει",
+              "correct": false,
+              "feedback": "Review: -ουσιν marks the third-person plural."
+            },
+            {
+              "text": "λαμβάνεις",
+              "correct": false,
+              "feedback": "Review: -ουσιν marks the third-person plural."
+            },
+            {
+              "text": "λάμβανε",
+              "correct": false,
+              "feedback": "Review: -ουσιν marks the third-person plural."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-third-plural-6",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third Plural",
+          "prompt": "Change φέρει to match οἱ ἔμποροι (the merchants).",
+          "choices": [
+            {
+              "text": "φέρεις",
+              "correct": false,
+              "feedback": "Review: Several merchants require the plural verb."
+            },
+            {
+              "text": "φέρω",
+              "correct": false,
+              "feedback": "Review: Several merchants require the plural verb."
+            },
+            {
+              "text": "φέρειν",
+              "correct": false,
+              "feedback": "Review: Several merchants require the plural verb."
+            },
+            {
+              "text": "φέρουσιν",
+              "correct": true,
+              "feedback": "Correct. Several merchants require the plural verb."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-third-plural-7",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third Plural",
+          "prompt": "What does the final ν in μανθάνουσιν represent?",
+          "choices": [
+            {
+              "text": "A past-tense marker.",
+              "correct": false,
+              "feedback": "Review: Movable nu may appear after -ουσι without changing the person."
+            },
+            {
+              "text": "A singular subject.",
+              "correct": false,
+              "feedback": "Review: Movable nu may appear after -ουσι without changing the person."
+            },
+            {
+              "text": "Movable nu.",
+              "correct": true,
+              "feedback": "Correct. Movable nu may appear after -ουσι without changing the person."
+            },
+            {
+              "text": "An accusative noun ending.",
+              "correct": false,
+              "feedback": "Review: Movable nu may appear after -ουσι without changing the person."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-third-plural-8",
+          "type": "multiple-choice",
+          "topic": "third-plural",
+          "category": "Third Plural",
+          "prompt": "Select the correctly accented “they learn.”",
+          "choices": [
+            {
+              "text": "μανθανουσίν",
+              "correct": false,
+              "feedback": "Review: The regular recessive accent goes back to the antepenult: θά."
+            },
+            {
+              "text": "μανθάνουσιν",
+              "correct": true,
+              "feedback": "Correct. The regular recessive accent goes back to the antepenult: θά."
+            },
+            {
+              "text": "μάνθανουσιν",
+              "correct": false,
+              "feedback": "Review: The regular recessive accent goes back to the antepenult: θά."
+            },
+            {
+              "text": "μανθανοῦσιν",
+              "correct": false,
+              "feedback": "Review: The regular recessive accent goes back to the antepenult: θά."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-commands-5",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell one person: “Take!”",
+          "choices": [
+            {
+              "text": "λάμβανε",
+              "correct": true,
+              "feedback": "Correct. The command uses -ε, not -ει or -ειν."
+            },
+            {
+              "text": "λαμβάνει",
+              "correct": false,
+              "feedback": "Review: The command uses -ε, not -ει or -ειν."
+            },
+            {
+              "text": "λαμβάνειν",
+              "correct": false,
+              "feedback": "Review: The command uses -ε, not -ει or -ειν."
+            },
+            {
+              "text": "λαμβάνουσιν",
+              "correct": false,
+              "feedback": "Review: The command uses -ε, not -ει or -ειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-commands-6",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Tell several people: “Bring the bread!”",
+          "choices": [
+            {
+              "text": "φέρε τὸν ἄρτον",
+              "correct": false,
+              "feedback": "Review: Use φέρετε to address several people."
+            },
+            {
+              "text": "φέρουσι τὸν ἄρτον",
+              "correct": false,
+              "feedback": "Review: Use φέρετε to address several people."
+            },
+            {
+              "text": "φέρειν τὸν ἄρτον",
+              "correct": false,
+              "feedback": "Review: Use φέρετε to address several people."
+            },
+            {
+              "text": "φέρετε τὸν ἄρτον",
+              "correct": true,
+              "feedback": "Correct. Use φέρετε to address several people."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-commands-7",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Choose a negative command addressed to several people.",
+          "choices": [
+            {
+              "text": "μὴ σπεῦδε",
+              "correct": false,
+              "feedback": "Review: μή and the plural imperative -ετε form this command."
+            },
+            {
+              "text": "οὐ σπεύδει",
+              "correct": false,
+              "feedback": "Review: μή and the plural imperative -ετε form this command."
+            },
+            {
+              "text": "μὴ σπεύδετε",
+              "correct": true,
+              "feedback": "Correct. μή and the plural imperative -ετε form this command."
+            },
+            {
+              "text": "οὐ σπεύδουσιν",
+              "correct": false,
+              "feedback": "Review: μή and the plural imperative -ετε form this command."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-commands-8",
+          "type": "multiple-choice",
+          "topic": "commands",
+          "category": "Commands",
+          "prompt": "Distinguish ἄκουε from ἀκούετε in the direct appeals.",
+          "choices": [
+            {
+              "text": "Infinitive / noun.",
+              "correct": false,
+              "feedback": "Review: Both are commands here; the number of listeners changes."
+            },
+            {
+              "text": "One listener / several listeners.",
+              "correct": true,
+              "feedback": "Correct. Both are commands here; the number of listeners changes."
+            },
+            {
+              "text": "Past / future.",
+              "correct": false,
+              "feedback": "Review: Both are commands here; the number of listeners changes."
+            },
+            {
+              "text": "They listen / I listen.",
+              "correct": false,
+              "feedback": "Review: Both are commands here; the number of listeners changes."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-infinitives-5",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose “they want to walk.”",
+          "choices": [
+            {
+              "text": "ἐθέλουσι βαδίζειν",
+              "correct": true,
+              "feedback": "Correct. The finite verb is plural; the infinitive remains βαδίζειν."
+            },
+            {
+              "text": "ἐθέλει βαδίζειν",
+              "correct": false,
+              "feedback": "Review: The finite verb is plural; the infinitive remains βαδίζειν."
+            },
+            {
+              "text": "ἐθέλουσι βάδιζε",
+              "correct": false,
+              "feedback": "Review: The finite verb is plural; the infinitive remains βαδίζειν."
+            },
+            {
+              "text": "ἐθέλω βαδίζειν",
+              "correct": false,
+              "feedback": "Review: The finite verb is plural; the infinitive remains βαδίζειν."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-infinitives-6",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Choose “to wait.”",
+          "choices": [
+            {
+              "text": "μένε",
+              "correct": false,
+              "feedback": "Review: -ειν marks the present active infinitive."
+            },
+            {
+              "text": "μένει",
+              "correct": false,
+              "feedback": "Review: -ειν marks the present active infinitive."
+            },
+            {
+              "text": "μένουσιν",
+              "correct": false,
+              "feedback": "Review: -ειν marks the present active infinitive."
+            },
+            {
+              "text": "μένειν",
+              "correct": true,
+              "feedback": "Correct. -ειν marks the present active infinitive."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-infinitives-7",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Which word is finite in ἐθέλεις ἀκούειν?",
+          "choices": [
+            {
+              "text": "Both words",
+              "correct": false,
+              "feedback": "Review: ἐθέλεις has a second-person singular ending."
+            },
+            {
+              "text": "Neither word",
+              "correct": false,
+              "feedback": "Review: ἐθέλεις has a second-person singular ending."
+            },
+            {
+              "text": "ἐθέλεις",
+              "correct": true,
+              "feedback": "Correct. ἐθέλεις has a second-person singular ending."
+            },
+            {
+              "text": "ἀκούειν",
+              "correct": false,
+              "feedback": "Review: ἐθέλεις has a second-person singular ending."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-infinitives-8",
+          "type": "multiple-choice",
+          "topic": "infinitives",
+          "category": "Infinitives",
+          "prompt": "Why is μανθάνειν accented later than μάνθανε?",
+          "choices": [
+            {
+              "text": "The stem changes to another verb.",
+              "correct": false,
+              "feedback": "Review: A long ultima prevents an acute on the antepenult."
+            },
+            {
+              "text": "Its long final -ειν prevents an antepenult accent.",
+              "correct": true,
+              "feedback": "Correct. A long ultima prevents an acute on the antepenult."
+            },
+            {
+              "text": "Infinitives have no accents.",
+              "correct": false,
+              "feedback": "Review: A long ultima prevents an acute on the antepenult."
+            },
+            {
+              "text": "The verb becomes plural.",
+              "correct": false,
+              "feedback": "Review: A long ultima prevents an acute on the antepenult."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-proclitics-5",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics",
+          "prompt": "Complete “she does not speak”: ___ λέγει.",
+          "choices": [
+            {
+              "text": "οὐ",
+              "correct": true,
+              "feedback": "Correct. λέγει begins with a consonant."
+            },
+            {
+              "text": "οὐκ",
+              "correct": false,
+              "feedback": "Review: λέγει begins with a consonant."
+            },
+            {
+              "text": "οὐχ",
+              "correct": false,
+              "feedback": "Review: λέγει begins with a consonant."
+            },
+            {
+              "text": "μή",
+              "correct": false,
+              "feedback": "Review: λέγει begins with a consonant."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-proclitics-6",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics",
+          "prompt": "Which group contains only proclitics?",
+          "choices": [
+            {
+              "text": "τόν, τῷ, τῆς",
+              "correct": false,
+              "feedback": "Review: These article forms and ἐν are proclitics."
+            },
+            {
+              "text": "μή, ποῦ, πάλιν",
+              "correct": false,
+              "feedback": "Review: These article forms and ἐν are proclitics."
+            },
+            {
+              "text": "καί, δέ, γάρ",
+              "correct": false,
+              "feedback": "Review: These article forms and ἐν are proclitics."
+            },
+            {
+              "text": "ὁ, ἡ, ἐν",
+              "correct": true,
+              "feedback": "Correct. These article forms and ἐν are proclitics."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-proclitics-7",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics",
+          "prompt": "Which spelling retains the correct breathing and accent?",
+          "choices": [
+            {
+              "text": "ὅ φίλος",
+              "correct": false,
+              "feedback": "Review: The article has rough breathing and normally no accent."
+            },
+            {
+              "text": "ο φίλος",
+              "correct": false,
+              "feedback": "Review: The article has rough breathing and normally no accent."
+            },
+            {
+              "text": "ὁ φίλος",
+              "correct": true,
+              "feedback": "Correct. The article has rough breathing and normally no accent."
+            },
+            {
+              "text": "ό φίλος",
+              "correct": false,
+              "feedback": "Review: The article has rough breathing and normally no accent."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-proclitics-8",
+          "type": "multiple-choice",
+          "topic": "proclitics",
+          "category": "Proclitics",
+          "prompt": "Why is τόν accented while ὁ is not?",
+          "choices": [
+            {
+              "text": "All Greek accents are optional.",
+              "correct": false,
+              "feedback": "Review: ὁ, ἡ, οἱ, and αἱ are the four proclitic article forms."
+            },
+            {
+              "text": "Only certain article forms are proclitic.",
+              "correct": true,
+              "feedback": "Correct. ὁ, ἡ, οἱ, and αἱ are the four proclitic article forms."
+            },
+            {
+              "text": "Every accusative has a circumflex.",
+              "correct": false,
+              "feedback": "Review: ὁ, ἡ, οἱ, and αἱ are the four proclitic article forms."
+            },
+            {
+              "text": "ὁ is not an article.",
+              "correct": false,
+              "feedback": "Review: ὁ, ἡ, οἱ, and αἱ are the four proclitic article forms."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-final-reading-market",
+          "type": "multiple-choice",
+          "topic": "reading",
+          "category": "Reading",
+          "prompt": "Where is Xenophon hurrying at the start of the reading?",
+          "choices": [
+            {
+              "text": "To the marketplace.",
+              "correct": true,
+              "feedback": "Correct: He hurries toward the marketplace for bread."
+            },
+            {
+              "text": "To the gymnasium.",
+              "correct": false,
+              "feedback": "Review: He hurries toward the marketplace for bread."
+            },
+            {
+              "text": "To Delphi.",
+              "correct": false,
+              "feedback": "Review: He hurries toward the marketplace for bread."
+            },
+            {
+              "text": "To a battlefield.",
+              "correct": false,
+              "feedback": "Review: He hurries toward the marketplace for bread."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-final-reading-staff",
+          "type": "multiple-choice",
+          "topic": "reading",
+          "category": "Reading",
+          "prompt": "What does Socrates extend across the narrow lane?",
+          "choices": [
+            {
+              "text": "His walking staff.",
+              "correct": true,
+              "feedback": "Correct: Socrates extends his staff to stop Xenophon."
+            },
+            {
+              "text": "A scroll.",
+              "correct": false,
+              "feedback": "Review: Socrates extends his staff to stop Xenophon."
+            },
+            {
+              "text": "A shield.",
+              "correct": false,
+              "feedback": "Review: Socrates extends his staff to stop Xenophon."
+            },
+            {
+              "text": "A loaf of bread.",
+              "correct": false,
+              "feedback": "Review: Socrates extends his staff to stop Xenophon."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-final-reading-seller",
+          "type": "multiple-choice",
+          "topic": "reading",
+          "category": "Reading",
+          "prompt": "Who offers Xenophon bread during the exchange?",
+          "choices": [
+            {
+              "text": "The female bread seller.",
+              "correct": true,
+              "feedback": "Correct: The bread seller offers bread and joins the exchange."
+            },
+            {
+              "text": "Proxenus.",
+              "correct": false,
+              "feedback": "Review: The bread seller offers bread and joins the exchange."
+            },
+            {
+              "text": "A soldier.",
+              "correct": false,
+              "feedback": "Review: The bread seller offers bread and joins the exchange."
+            },
+            {
+              "text": "A teacher.",
+              "correct": false,
+              "feedback": "Review: The bread seller offers bread and joins the exchange."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-final-reading-question",
+          "type": "multiple-choice",
+          "topic": "reading",
+          "category": "Reading",
+          "prompt": "What deeper question does Socrates ask after asking about bread, wine, and shoes?",
+          "choices": [
+            {
+              "text": "Where people become good and honorable.",
+              "correct": true,
+              "feedback": "Correct: Socrates turns a market question toward goodness."
+            },
+            {
+              "text": "Where soldiers train.",
+              "correct": false,
+              "feedback": "Review: Socrates turns a market question toward goodness."
+            },
+            {
+              "text": "Where ships are built.",
+              "correct": false,
+              "feedback": "Review: Socrates turns a market question toward goodness."
+            },
+            {
+              "text": "Where horses are sold.",
+              "correct": false,
+              "feedback": "Review: Socrates turns a market question toward goodness."
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-final-reading-invitation",
+          "type": "multiple-choice",
+          "topic": "reading",
+          "category": "Reading",
+          "prompt": "How does Socrates invite Xenophon to continue?",
+          "choices": [
+            {
+              "text": "Follow and learn.",
+              "correct": true,
+              "feedback": "Correct: Socrates says, “ἕπου τοίνυν καὶ μάνθανε.”"
+            },
+            {
+              "text": "Go home and sleep.",
+              "correct": false,
+              "feedback": "Review: Socrates says, “ἕπου τοίνυν καὶ μάνθανε.”"
+            },
+            {
+              "text": "Buy more wine.",
+              "correct": false,
+              "feedback": "Review: Socrates says, “ἕπου τοίνυν καὶ μάνθανε.”"
+            },
+            {
+              "text": "Write a letter.",
+              "correct": false,
+              "feedback": "Review: Socrates says, “ἕπου τοίνυν καὶ μάνθανε.”"
+            }
+          ]
+        },
+        {
+          "id": "lesson-5-final-reading-source",
+          "type": "multiple-choice",
+          "topic": "reading",
+          "category": "Reading",
+          "prompt": "Which detail is an invention of this course retelling?",
+          "choices": [
+            {
+              "text": "The bread seller and expanded dialogue.",
+              "correct": true,
+              "feedback": "Correct: The introduction labels the bread seller and expanded dialogue as invented."
+            },
+            {
+              "text": "The ancient anecdote’s narrow lane.",
+              "correct": false,
+              "feedback": "Review: The introduction labels the bread seller and expanded dialogue as invented."
+            },
+            {
+              "text": "Socrates blocking the way with a staff.",
+              "correct": false,
+              "feedback": "Review: The introduction labels the bread seller and expanded dialogue as invented."
+            },
+            {
+              "text": "Socrates inviting Xenophon to follow.",
+              "correct": false,
+              "feedback": "Review: The introduction labels the bread seller and expanded dialogue as invented."
+            }
+          ]
+        }
+      ],
+      "instructions": "Answer every question. Score at least 80% to finish Lesson 5 and continue to Lesson 6.",
+      "revision": "lesson-5-final-quiz-v1",
+      "pointsPossible": 30
+    }
+  },
+  "previousLesson": {
+    "id": "lesson-4",
+    "title": "Gryllus Rides to War",
+    "fallbackUrl": "lesson.html?lesson=4&page=1"
+  },
+  "nextLesson": {
+    "id": "lesson-6",
+    "title": "The Search for Knowledge",
+    "fallbackUrl": "lesson.html?lesson=6&page=1"
+  },
+  "culture": {
+    "title": "The Athens Agora",
+    "banner": {
+      "image": "assets/lesson-5-agora-banner.png",
+      "alt": "Artist’s reconstruction of a busy Classical Athenian agora, with market stalls, walkers, colonnades, and the Acropolis beyond.",
+      "caption": "Artist’s reconstruction of the Athenian Agora in the Classical period."
+    },
+    "body": [
+      "Imagine following Xenophon out of the narrow lane and into the wide open space below the Acropolis. Voices rise from the stalls: someone asks the price of bread, a seller calls out to a customer, and neighbors stop to exchange news. This is the agora. The Greek word ἀγορά can mean both a gathering place and a marketplace, and in Athens it was the busy center of daily public life.",
+      "Trade was only one reason to come. Athenians bought food and household goods, met friends, heard announcements, and passed the workshops and shops around the square. Covered colonnades called stoas offered places to walk and talk out of the sun. The Panathenaic Way crossed the agora on its route toward the Acropolis; during the city’s great festival for Athena, a procession traveled along it. Altars and shrines made religion part of this same public landscape.",
+      "Government was close at hand. On the western side stood the Bouleuterion, where the Council of Five Hundred prepared business for the city, and the round Tholos, used by council members on duty. Public notices and monuments helped citizens see what their city valued and decided. The larger citizen Assembly usually met on the Pnyx hill, not in the agora, but the square remained a place where politics, law, and ordinary conversation met.",
+      "The people moving through this space did not all have the same rights. Adult male citizens held formal political power; women, resident foreigners, and enslaved people also formed part of Athens’s working and social life. A trip through the agora might therefore reveal both the energy of the city and the limits of its democracy.",
+      "For Socrates, a crowded place was also a place to ask questions. Xenophon later wrote that Socrates could be seen in the marketplace when it was full, speaking where others could listen (Memorabilia 1.1.10). That detail helps us picture why a conversation about bread could lead toward a larger question: where should someone go to learn how to live well? The bread seller in our reading is invented, but the agora was a real setting in which commerce and inquiry could meet."
+    ],
+    "plan": {
+      "title": "Plan of the Classical Athenian Agora",
+      "image": "assets/lesson-5-agora-plan.svg",
+      "alt": "Numbered plan of the Classical Athenian Agora, showing the Panathenaic Way crossing the square and civic buildings grouped along its western side.",
+      "placeholder": "Plan image to be added here.",
+      "caption": "Map key: 7 Bouleuterion; 13 New Bouleuterion; 14 Tholos; 11 Painted Stoa; 12 Temple of Hephaistos. The Panathenaic Way crosses the square diagonally.",
+      "credit": "Unmodified plan by Tomisti (2016), Wikimedia Commons, CC BY-SA 4.0.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plan_Agora_of_Athens_Classical_colored.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "sources": [
+      {
+        "title": "American School of Classical Studies at Athens: Athenian Agora",
+        "url": "https://www.ascsa.edu.gr/excavations/athenian-agora"
+      },
+      {
+        "title": "American School of Classical Studies at Athens: An Ancient Shopping Center",
+        "url": "https://www.ascsa.edu.gr/publications/book/?i=9780876616352"
+      },
+      {
+        "title": "Xenophon, Memorabilia 1.1.10 (Perseus Digital Library)",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Xen.+Mem.+1.1.10"
+      },
+      {
+        "title": "American School of Classical Studies at Athens: Women in the Athenian Agora",
+        "url": "https://www.ascsa.edu.gr/uploads/media/WomenInTheAthenianAgora.pdf"
+      },
+      {
+        "title": "Tomisti: Plan of the Classical Athenian Agora (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Plan_Agora_of_Athens_Classical_colored.svg"
+      }
+    ]
+  }
+};
+  // END GENERATED LESSON 5
+
   // BEGIN GENERATED LESSON 6
   LESSONS["lesson-6"] = {
   "id": "lesson-6",
@@ -22392,207 +34449,333 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "ὁ Ξενοφῶν καὶ ὁ Κλεινίας ἄριστοι φίλοι εἰσίν. πολλάκις εἰς τὸ γυμνάσιον βαδίζουσιν. ἐκεῖ οἱ νέοι τὰ σώματα γυμνάζουσιν.",
         "gloss": [
           {
             "greek": "ὁ Κλεινίας",
-            "english": "Clinias, Xenophon's friend in this reconstructed scene"
+            "lemma": "",
+            "english": "Clinias, Xenophon's friend in this reconstructed scene",
+            "displayForm": "ὁ Κλεινίας",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἄριστοι",
-            "english": "closest, very good; nominative plural of ἄριστος"
+            "lemma": "",
+            "english": "closest, very good; nominative plural of ἄριστος",
+            "displayForm": "ἄριστοι",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐκεῖ",
-            "english": "there"
+            "lemma": "",
+            "english": "there",
+            "displayForm": "ἐκεῖ",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὰ σώματα",
-            "english": "their bodies; supplied third-declension plural"
+            "lemma": "",
+            "english": "their bodies; supplied third-declension plural",
+            "displayForm": "τὰ σώματα",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν καὶ ὁ Κλεινίας ἄριστοι φίλοι εἰσίν. πολλάκις εἰς τὸ γυμνάσιον βαδίζουσιν. ἐκεῖ οἱ νέοι τὰ σώματα γυμνάζουσιν."
       },
       {
-        "greek": "σήμερον οἱ δύο φίλοι παλαίουσιν· ἔπειτα τὸ παγκράτιον ἀσκοῦσιν. οἱ ἄλλοι νέοι τοὺς φίλους βλέπουσιν. ὁ Σωκράτης τὴν πάλην τῶν φίλων βλέπει. οἱ νέοι τοῖς φίλοις λέγουσιν· «καλῶς παλαίετε!»",
         "gloss": [
           {
             "greek": "οἱ δύο φίλοι",
-            "english": "the two friends; nominative plural"
+            "lemma": "",
+            "english": "the two friends; nominative plural",
+            "displayForm": "οἱ δύο φίλοι",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἀσκοῦσιν",
-            "english": "they practice; contract verb form, supplied"
+            "lemma": "",
+            "english": "they practice; contract verb form, supplied",
+            "displayForm": "ἀσκοῦσιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοὺς φίλους",
-            "english": "the friends; accusative plural"
+            "lemma": "",
+            "english": "the friends; accusative plural",
+            "displayForm": "τοὺς φίλους",
+            "partOfSpeech": ""
           },
           {
             "greek": "τῶν φίλων",
-            "english": "of the friends; genitive plural"
+            "lemma": "",
+            "english": "of the friends; genitive plural",
+            "displayForm": "τῶν φίλων",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοῖς φίλοις",
-            "english": "to the friends; dative plural"
+            "lemma": "",
+            "english": "to the friends; dative plural",
+            "displayForm": "τοῖς φίλοις",
+            "partOfSpeech": ""
           },
           {
             "greek": "καλῶς παλαίετε",
-            "english": "you are wrestling well; plural you"
+            "lemma": "",
+            "english": "you are wrestling well; plural you",
+            "displayForm": "καλῶς παλαίετε",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "σήμερον οἱ δύο φίλοι παλαίουσιν· ἔπειτα τὸ παγκράτιον ἀσκοῦσιν. οἱ ἄλλοι νέοι τοὺς φίλους βλέπουσιν. ὁ Σωκράτης τὴν πάλην τῶν φίλων βλέπει. οἱ νέοι τοῖς φίλοις λέγουσιν· «καλῶς παλαίετε!»"
       },
       {
-        "greek": "ἐν τῇ στοᾷ ὁ Σωκράτης καὶ ὁ Ἐπιγένης κάθηνται. ὁ Ἐπιγένης νέος ἐστίν, ἀλλὰ τὸ σῶμα αὐτοῦ οὐκ ἰσχυρόν ἐστιν. ὁ Κλεινίας καὶ ὁ Ξενοφῶν παρὰ τῷ Σωκράτει ἵστανται καὶ ἀκούουσιν.",
         "gloss": [
           {
             "greek": "ἐν τῇ στοᾷ",
-            "english": "in the covered colonnade"
+            "lemma": "",
+            "english": "in the covered colonnade",
+            "displayForm": "ἐν τῇ στοᾷ",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὁ Ἐπιγένης",
-            "english": "Epigenes"
+            "lemma": "",
+            "english": "Epigenes",
+            "displayForm": "ὁ Ἐπιγένης",
+            "partOfSpeech": ""
           },
           {
             "greek": "κάθηνται",
-            "english": "they sit; middle form, supplied"
+            "lemma": "",
+            "english": "they sit; middle form, supplied",
+            "displayForm": "κάθηνται",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὸ σῶμα αὐτοῦ",
-            "english": "his body"
+            "lemma": "",
+            "english": "his body",
+            "displayForm": "τὸ σῶμα αὐτοῦ",
+            "partOfSpeech": ""
           },
           {
             "greek": "παρὰ τῷ Σωκράτει",
-            "english": "beside Socrates"
+            "lemma": "",
+            "english": "beside Socrates",
+            "displayForm": "παρὰ τῷ Σωκράτει",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἵστανται",
-            "english": "they stand; supplied verb form"
+            "lemma": "",
+            "english": "they stand; supplied verb form",
+            "displayForm": "ἵστανται",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ἐν τῇ στοᾷ ὁ Σωκράτης καὶ ὁ Ἐπιγένης κάθηνται. ὁ Ἐπιγένης νέος ἐστίν, ἀλλὰ τὸ σῶμα αὐτοῦ οὐκ ἰσχυρόν ἐστιν. ὁ Κλεινίας καὶ ὁ Ξενοφῶν παρὰ τῷ Σωκράτει ἵστανται καὶ ἀκούουσιν."
       },
       {
-        "greek": "«ὦ Ἐπίγενες,» λέγει ὁ Σωκράτης, «σὺ νέος μὲν εἶ, τὸ δὲ σῶμά σου οὐκ ἰσχυρόν ἐστιν. διὰ τί οὐ γυμνάζεις τὸ σῶμα;» ὁ δὲ Ἐπιγένης ἀποκρίνεται· «οὐκ εἰμὶ ἀθλητής, ὦ Σώκρατες· ἰδιώτης εἰμί.»",
         "gloss": [
           {
             "greek": "ὦ Ἐπίγενες",
-            "english": "Epigenes!; form used when addressing him"
+            "lemma": "",
+            "english": "Epigenes!; form used when addressing him",
+            "displayForm": "ὦ Ἐπίγενες",
+            "partOfSpeech": ""
           },
           {
             "greek": "νέος μὲν … τὸ δὲ σῶμα",
-            "english": "you are young, but your body …"
+            "lemma": "",
+            "english": "you are young, but your body …",
+            "displayForm": "νέος μὲν … τὸ δὲ σῶμα",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὸ σῶμά σου",
-            "english": "your body"
+            "lemma": "",
+            "english": "your body",
+            "displayForm": "τὸ σῶμά σου",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἀποκρίνεται",
-            "english": "he answers; middle form, supplied"
+            "lemma": "",
+            "english": "he answers; middle form, supplied",
+            "displayForm": "ἀποκρίνεται",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὦ Σώκρατες",
-            "english": "Socrates!; form used when addressing him"
+            "lemma": "",
+            "english": "Socrates!; form used when addressing him",
+            "displayForm": "ὦ Σώκρατες",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἰδιώτης",
-            "english": "ordinary private person, not a professional competitor"
+            "lemma": "",
+            "english": "ordinary private person, not a professional competitor",
+            "displayForm": "ἰδιώτης",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "«ὦ Ἐπίγενες,» λέγει ὁ Σωκράτης, «σὺ νέος μὲν εἶ, τὸ δὲ σῶμά σου οὐκ ἰσχυρόν ἐστιν. διὰ τί οὐ γυμνάζεις τὸ σῶμα;» ὁ δὲ Ἐπιγένης ἀποκρίνεται· «οὐκ εἰμὶ ἀθλητής, ὦ Σώκρατες· ἰδιώτης εἰμί.»"
       },
       {
-        "greek": "ὁ Σωκράτης λέγει· «οἱ ἐν Ὀλυμπίᾳ ἀθληταὶ ἀγωνίζονται· καὶ οἱ Ἀθηναῖοι ἐν τοῖς πολέμοις ἀγωνίζονται. οἱ ἰσχυροὶ ἄνθρωποι τοῖς φίλοις βοηθοῦσιν καὶ τὴν πόλιν ὠφελοῦσιν.»",
         "gloss": [
           {
             "greek": "οἱ ἐν Ὀλυμπίᾳ ἀθληταί",
-            "english": "the athletes at Olympia; first-declension masculine plural supplied"
+            "lemma": "",
+            "english": "the athletes at Olympia; first-declension masculine plural supplied",
+            "displayForm": "οἱ ἐν Ὀλυμπίᾳ ἀθληταί",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἀγωνίζονται",
-            "english": "they compete or struggle; middle form, supplied"
+            "lemma": "",
+            "english": "they compete or struggle; middle form, supplied",
+            "displayForm": "ἀγωνίζονται",
+            "partOfSpeech": ""
           },
           {
             "greek": "οἱ Ἀθηναῖοι",
-            "english": "the Athenians"
+            "lemma": "",
+            "english": "the Athenians",
+            "displayForm": "οἱ Ἀθηναῖοι",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐν τοῖς πολέμοις",
-            "english": "in wars; dative plural"
+            "lemma": "",
+            "english": "in wars; dative plural",
+            "displayForm": "ἐν τοῖς πολέμοις",
+            "partOfSpeech": ""
           },
           {
             "greek": "βοηθοῦσιν",
-            "english": "they help; contract verb form, supplied"
+            "lemma": "",
+            "english": "they help; contract verb form, supplied",
+            "displayForm": "βοηθοῦσιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὴν πόλιν",
-            "english": "the city; supplied third-declension accusative"
+            "lemma": "",
+            "english": "the city; supplied third-declension accusative",
+            "displayForm": "τὴν πόλιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὠφελοῦσιν",
-            "english": "they benefit; contract verb form, supplied"
+            "lemma": "",
+            "english": "they benefit; contract verb form, supplied",
+            "displayForm": "ὠφελοῦσιν",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης λέγει· «οἱ ἐν Ὀλυμπίᾳ ἀθληταὶ ἀγωνίζονται· καὶ οἱ Ἀθηναῖοι ἐν τοῖς πολέμοις ἀγωνίζονται. οἱ ἰσχυροὶ ἄνθρωποι τοῖς φίλοις βοηθοῦσιν καὶ τὴν πόλιν ὠφελοῦσιν.»"
       },
       {
-        "greek": "ὁ Ἐπιγένης ἐρωτᾷ· «καὶ ἐν εἰρήνῃ χρήσιμόν ἐστι τὸ σῶμα;» ὁ Σωκράτης λέγει· «ναί· τὸ σῶμα πρὸς πάντα τὰ ἔργα τῶν ἀνθρώπων χρήσιμόν ἐστιν. καὶ ὁ νοῦς ἐν ἀγαθῷ σώματι καλῶς μανθάνει.»",
         "gloss": [
           {
             "greek": "ἐρωτᾷ",
-            "english": "he asks; contract verb form, supplied"
+            "lemma": "",
+            "english": "he asks; contract verb form, supplied",
+            "displayForm": "ἐρωτᾷ",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐν εἰρήνῃ",
-            "english": "in peacetime"
+            "lemma": "",
+            "english": "in peacetime",
+            "displayForm": "ἐν εἰρήνῃ",
+            "partOfSpeech": ""
           },
           {
             "greek": "χρήσιμόν ἐστι",
-            "english": "is useful; χρήσιμον gains an extra accent before ἐστι"
+            "lemma": "",
+            "english": "is useful; χρήσιμον gains an extra accent before ἐστι",
+            "displayForm": "χρήσιμόν ἐστι",
+            "partOfSpeech": ""
           },
           {
             "greek": "πρὸς πάντα τὰ ἔργα",
-            "english": "for all the tasks; πάντα is supplied"
+            "lemma": "",
+            "english": "for all the tasks; πάντα is supplied",
+            "displayForm": "πρὸς πάντα τὰ ἔργα",
+            "partOfSpeech": ""
           },
           {
             "greek": "τῶν ἀνθρώπων",
-            "english": "of people; genitive plural, with shifting accent"
+            "lemma": "",
+            "english": "of people; genitive plural, with shifting accent",
+            "displayForm": "τῶν ἀνθρώπων",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὁ νοῦς",
-            "english": "the mind; supplied noun"
+            "lemma": "",
+            "english": "the mind; supplied noun",
+            "displayForm": "ὁ νοῦς",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐν ἀγαθῷ σώματι",
-            "english": "in a healthy body; σώματι is a supplied third-declension form"
+            "lemma": "",
+            "english": "in a healthy body; σώματι is a supplied third-declension form",
+            "displayForm": "ἐν ἀγαθῷ σώματι",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Ἐπιγένης ἐρωτᾷ· «καὶ ἐν εἰρήνῃ χρήσιμόν ἐστι τὸ σῶμα;» ὁ Σωκράτης λέγει· «ναί· τὸ σῶμα πρὸς πάντα τὰ ἔργα τῶν ἀνθρώπων χρήσιμόν ἐστιν. καὶ ὁ νοῦς ἐν ἀγαθῷ σώματι καλῶς μανθάνει.»"
       },
       {
-        "greek": "«μὴ ἀμέλει τοῦ σώματος, ὦ Ἐπίγενες. οὐ γιγνώσκεις ἔτι τὴν δύναμιν τοῦ σώματός σου.» ὁ Ἐπιγένης τοὺς νέους βλέπει. ὁ Ξενοφῶν καὶ ὁ Κλεινίας τὸν Σωκράτη ἀκούουσιν.",
         "gloss": [
           {
             "greek": "μὴ ἀμέλει",
-            "english": "do not neglect; singular command, contract verb supplied"
+            "lemma": "",
+            "english": "do not neglect; singular command, contract verb supplied",
+            "displayForm": "μὴ ἀμέλει",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοῦ σώματος",
-            "english": "your body; literally 'of the body,' supplied third-declension genitive"
+            "lemma": "",
+            "english": "your body; literally 'of the body,' supplied third-declension genitive",
+            "displayForm": "τοῦ σώματος",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἔτι",
-            "english": "yet"
+            "lemma": "",
+            "english": "yet",
+            "displayForm": "ἔτι",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὴν δύναμιν",
-            "english": "the strength or potential; supplied third-declension accusative"
+            "lemma": "",
+            "english": "the strength or potential; supplied third-declension accusative",
+            "displayForm": "τὴν δύναμιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοῦ σώματός σου",
-            "english": "of your body"
+            "lemma": "",
+            "english": "of your body",
+            "displayForm": "τοῦ σώματός σου",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοὺς νέους",
-            "english": "the young men; accusative plural"
+            "lemma": "",
+            "english": "the young men; accusative plural",
+            "displayForm": "τοὺς νέους",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "«μὴ ἀμέλει τοῦ σώματος, ὦ Ἐπίγενες. οὐ γιγνώσκεις ἔτι τὴν δύναμιν τοῦ σώματός σου.» ὁ Ἐπιγένης τοὺς νέους βλέπει. ὁ Ξενοφῶν καὶ ὁ Κλεινίας τοῦ Σωκράτους ἀκούουσιν."
       }
     ],
     "translation": "Xenophon and Clinias are very close friends. They often walk to the gymnasium. There the young men train their bodies.\n\nToday the two friends wrestle; then they practice pankration. The other young men watch the friends. Socrates watches the friends' wrestling. The young men say to the friends, ‘You are wrestling well!’\n\nSocrates and Epigenes sit in the covered colonnade. Epigenes is young, but his body is not strong. Clinias and Xenophon stand beside Socrates and listen.\n\n‘Epigenes,’ says Socrates, ‘you are young, but your body is not strong. Why do you not train your body?’ Epigenes answers, ‘I am not an athlete, Socrates; I am an ordinary person.’\n\nSocrates says, ‘The athletes at Olympia compete; the Athenians also struggle in wars. Strong people help their friends and benefit the city.’\n\nEpigenes asks, ‘Is the body useful even in peacetime?’ Socrates says, ‘Yes; the body is useful for all the tasks people do. The mind also learns well in a healthy body.’\n\n‘Do not neglect your body, Epigenes. You do not yet know the potential of your body.’ Epigenes looks at the young men. Xenophon and Clinias listen to Socrates.",
@@ -29243,7 +41426,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "ἐν ταῖς Ἀθήναις οἱ ἄνθρωποι τὴν πομπὴν βλέπουσιν. ἡ πομπὴ διὰ τῆς Ἱερᾶς Πύλης πρὸς τὴν Ἐλευσῖνα βαδίζει. ὁ Ξενοφῶν καὶ ὁ Κλεινίας μετὰ τῶν ἄλλων βαδίζουσιν.",
         "gloss": [
           {
             "greek": "ἐν ταῖς Ἀθήναις",
@@ -29261,10 +41443,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "μετὰ τῶν ἄλλων",
             "english": "with the others; μετά takes the genitive here"
           }
-        ]
+        ],
+        "greek": "ἐν ταῖς Ἀθήναις οἱ ἄνθρωποι τὴν πομπὴν βλέπουσιν. ἡ πομπὴ διὰ τῆς Ἱερᾶς Πύλης πρὸς τὴν Ἐλευσῖνα βαδίζει. ὁ Ξενοφῶν καὶ ὁ Κλεινίας μετὰ τῶν ἄλλων βαδίζουσιν."
       },
       {
-        "greek": "ἡ Μυρρίνη καὶ ἡ ἀδελφὴ αὐτῆς ἐν τῇ πομπῇ εἰσίν. ἡ Μυρρίνη ἄρτον καὶ ὕδωρ φέρει· ἡ ἀδελφὴ καλάθιον φέρει. ἡ Μυρρίνη τὴν ἀδελφὴν ἄγει.",
         "gloss": [
           {
             "greek": "ἡ Μυρρίνη",
@@ -29282,10 +41464,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἄγει",
             "english": "leads or guides"
           }
-        ]
+        ],
+        "greek": "ἡ Μυρρίνη καὶ ἡ ἀδελφὴ αὐτῆς ἐν τῇ πομπῇ εἰσίν. ἡ Μυρρίνη ἄρτον καὶ ὕδωρ φέρει· ἡ ἀδελφὴ καλάθιον φέρει. ἡ Μυρρίνη τὴν ἀδελφὴν ἄγει."
       },
       {
-        "greek": "ὁ Ξενοφῶν λέγει· «ὦ Μυρρίνη, διὰ τί πρὸς τὴν Ἐλευσῖνα βαδίζεις;» ἡ δὲ Μυρρίνη λέγει· «ἡ μήτηρ μου ἐν τῇ χώρᾳ ἐστίν. ἡ γῆ σῖτον φέρει. ἐγὼ τῇ θεᾷ δῶρα φέρω.»",
         "gloss": [
           {
             "greek": "ὦ Μυρρίνη",
@@ -29311,10 +41493,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "δῶρα",
             "english": "gifts; neuter plural"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν λέγει· «ὦ Μυρρίνη, διὰ τί πρὸς τὴν Ἐλευσῖνα βαδίζεις;» ἡ δὲ Μυρρίνη λέγει· «ἡ μήτηρ μου ἐν τῇ χώρᾳ ἐστίν. ἡ γῆ σῖτον φέρει. ἐγὼ τῇ θεᾷ δῶρα φέρω.»"
       },
       {
-        "greek": "ὁ Κλεινίας λέγει· «ἐγὼ τὴν πύλην βλέπω· σὺ τὴν πομπὴν βλέπεις, ὦ Ξενοφῶν;» ὁ Ξενοφῶν λέγει· «ναί· ἡ πομπὴ βαδίζει. ἡμεῖς μετὰ τῆς πομπῆς βαδίζομεν. ὑμεῖς, ὦ φίλαι, βαδίζετε;»",
         "gloss": [
           {
             "greek": "ἐγὼ … βλέπω",
@@ -29336,10 +41518,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ὦ φίλαι",
             "english": "female friends!; plural form of direct address"
           }
-        ]
+        ],
+        "greek": "ὁ Κλεινίας λέγει· «ἐγὼ τὴν πύλην βλέπω· σὺ τὴν πομπὴν βλέπεις, ὦ Ξενοφῶν;» ὁ Ξενοφῶν λέγει· «ναί· ἡ πομπὴ βαδίζει. ἡμεῖς μετὰ τῆς πομπῆς βαδίζομεν. ὑμεῖς, ὦ φίλαι, βαδίζετε;»"
       },
       {
-        "greek": "ἡ Μυρρίνη λέγει· «ναί· αἱ φίλαι βαδίζουσιν. ἡ ἀδελφή μου τὴν καλὴν πομπὴν βλέπει· ἐγὼ δὲ τὴν μακρὰν ὁδὸν βλέπω. ἡμεῖς ὕδωρ φέρομεν.»",
         "gloss": [
           {
             "greek": "αἱ φίλαι",
@@ -29357,10 +41539,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "φέρομεν",
             "english": "we carry"
           }
-        ]
+        ],
+        "greek": "ἡ Μυρρίνη λέγει· «ναί· αἱ φίλαι βαδίζουσιν. ἡ ἀδελφή μου τὴν καλὴν πομπὴν βλέπει· ἐγὼ δὲ τὴν μακρὰν ὁδὸν βλέπω. ἡμεῖς ὕδωρ φέρομεν.»"
       },
       {
-        "greek": "ἐπὶ τῇ Ἱερᾷ Ὁδῷ οἱ ἄνθρωποι πρὸς τὴν Ἐλευσῖνα βαδίζουσιν. ἡ Μυρρίνη τῇ ἀδελφῇ λέγει· «ἡ Δήμητρα τὴν Κόρην ζητεῖ. ἡμεῖς πρὸς τὸ ἱερὸν βαδίζομεν.»",
         "gloss": [
           {
             "greek": "ἐπὶ τῇ Ἱερᾷ Ὁδῷ",
@@ -29371,7 +41553,7 @@ Xenophon is young, but he wants to become wise.`;
             "english": "to her sister; dative singular"
           },
           {
-            "greek": "ἡ Δήμητρα",
+            "greek": "ἡ Δημήτηρ",
             "english": "Demeter; name forms supplied"
           },
           {
@@ -29382,10 +41564,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τὸ ἱερόν",
             "english": "sanctuary"
           }
-        ]
+        ],
+        "greek": "ἐπὶ τῇ Ἱερᾷ Ὁδῷ οἱ ἄνθρωποι πρὸς τὴν Ἐλευσῖνα βαδίζουσιν. ἡ Μυρρίνη τῇ ἀδελφῇ λέγει· «ἡ Δημήτηρ τὴν Κόρην ζητεῖ. ἡμεῖς πρὸς τὸ ἱερὸν βαδίζομεν.»"
       },
       {
-        "greek": "πρὸ τῶν πυλῶν τοῦ ἱεροῦ ἡ πομπὴ μένει. ἡ Μυρρίνη τὴν ἀδελφὴν βλέπει· ὁ Ξενοφῶν καὶ ὁ Κλεινίας τὴν Μυρρίνην ἀκούουσιν. ἡ ὁδὸς μακρά ἐστιν, ἀλλὰ ἡ πομπὴ καλή.",
         "gloss": [
           {
             "greek": "πρὸ τῶν πυλῶν",
@@ -29400,14 +41582,15 @@ Xenophon is young, but he wants to become wise.`;
             "english": "stays or pauses"
           },
           {
-            "greek": "τὴν Μυρρίνην",
-            "english": "Myrrhine as direct object"
+            "greek": "τῆς Μυρρίνης",
+            "english": "Myrrhine; genitive of the person listened to"
           },
           {
             "greek": "ἡ ὁδός",
             "english": "the road; feminine noun of the second declension, formally studied in Lesson 8"
           }
-        ]
+        ],
+        "greek": "πρὸ τῶν πυλῶν τοῦ ἱεροῦ ἡ πομπὴ μένει. ἡ Μυρρίνη τὴν ἀδελφὴν βλέπει· ὁ Ξενοφῶν καὶ ὁ Κλεινίας τῆς Μυρρίνης ἀκούουσιν. ἡ ὁδὸς μακρά ἐστιν, ἀλλὰ ἡ πομπὴ καλή."
       }
     ],
     "translation": "In Athens people watch the procession. The procession walks through the Sacred Gate toward Eleusis. Xenophon and Clinias walk with the others.\n\nMyrrhine and her sister are in the procession. Myrrhine carries bread and water; her sister carries a small basket. Myrrhine guides her sister.\n\nXenophon says, “Myrrhine, why do you walk toward Eleusis?” Myrrhine says, “My mother is in the countryside. The earth bears grain. I bring gifts to the goddess.”\n\nClinias says, “I see the gate; do you see the procession, Xenophon?” Xenophon says, “Yes; the procession is moving. We walk with the procession. Are you walking, friends?”\n\nMyrrhine says, “Yes; the women friends are walking. My sister watches the beautiful procession, but I watch the long road. We carry water.”\n\nOn the Sacred Way the people walk toward Eleusis. Myrrhine says to her sister, “Demeter looks for Kore. We walk toward the sanctuary.”\n\nBefore the gates of the sanctuary the procession pauses. Myrrhine looks at her sister; Xenophon and Clinias listen to Myrrhine. The road is long, but the procession is beautiful.",
@@ -32594,7 +44777,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "alpha-feminines",
           "category": "Grammar",
-          "prompt": "Which vowels commonly precede long retained α in this pattern?",
+          "prompt": "Which letters commonly precede long retained α in this pattern?",
           "choices": [
             {
               "text": "η, ω, ου",
@@ -34489,212 +46672,338 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "ὕστερον ἐν ταῖς Ἀθήναις στάσις ἐστίν. οἱ πολέμιοι τὴν γῆν τοῦ Ἀριστάρχου ἔχουσιν. ἐν τῇ οἰκίᾳ αἱ ἀδελφαὶ καὶ αἱ ἄλλαι συγγενεῖς οἰκοῦσιν. πολλοὶ ἄνθρωποι, ὀλίγος δὲ σῖτος.",
         "gloss": [
           {
             "greek": "ὕστερον",
-            "english": "later; this marks a time jump after the Eleusis reading"
+            "lemma": "",
+            "english": "later; this marks a time jump after the Eleusis reading",
+            "displayForm": "ὕστερον",
+            "partOfSpeech": ""
           },
           {
             "greek": "στάσις",
-            "english": "civil strife; supplied third-declension noun"
+            "lemma": "",
+            "english": "civil strife; supplied third-declension noun",
+            "displayForm": "στάσις",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοῦ Ἀριστάρχου",
-            "english": "of Aristarchus"
+            "lemma": "",
+            "english": "of Aristarchus",
+            "displayForm": "τοῦ Ἀριστάρχου",
+            "partOfSpeech": ""
           },
           {
             "greek": "αἱ ἄλλαι συγγενεῖς",
-            "english": "the other female relatives; supplied form"
+            "lemma": "",
+            "english": "the other female relatives; supplied form",
+            "displayForm": "αἱ ἄλλαι συγγενεῖς",
+            "partOfSpeech": ""
           },
           {
             "greek": "οἰκοῦσιν",
-            "english": "they live; contracted verb, supplied"
+            "lemma": "",
+            "english": "they live; contracted verb, supplied",
+            "displayForm": "οἰκοῦσιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὀλίγος δὲ σῖτος",
-            "english": "but little grain; δέ marks contrast"
+            "lemma": "",
+            "english": "but little grain; δέ marks contrast",
+            "displayForm": "ὀλίγος δὲ σῖτος",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὕστερον ἐν ταῖς Ἀθήναις στάσις ἐστίν. οἱ πολέμιοι τὴν γῆν τοῦ Ἀριστάρχου ἔχουσιν. ἐν τῇ οἰκίᾳ αἱ ἀδελφαὶ καὶ αἱ ἄλλαι συγγενεῖς οἰκοῦσιν. πολλοὶ ἄνθρωποι, ὀλίγος δὲ σῖτος."
       },
       {
-        "greek": "ὁ Σωκράτης τὸν Ἀρίσταρχον βλέπει. «διὰ τί σκυθρωπὸς εἶ, ὦ Ἀρίσταρχε;» ὁ δὲ λέγει· «πολλαὶ γυναῖκες ἐν τῇ οἰκίᾳ εἰσίν. οἱ πολέμιοι τὴν γῆν ἔχουσιν. πῶς ἄρτον παρέχω;»",
         "gloss": [
           {
             "greek": "σκυθρωπὸς εἶ",
-            "english": "you are gloomy"
+            "lemma": "",
+            "english": "you are gloomy",
+            "displayForm": "σκυθρωπὸς εἶ",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὦ Ἀρίσταρχε",
-            "english": "Aristarchus!; direct address"
+            "lemma": "",
+            "english": "Aristarchus!; direct address",
+            "displayForm": "ὦ Ἀρίσταρχε",
+            "partOfSpeech": ""
           },
           {
             "greek": "γυναῖκες",
-            "english": "women; supplied third-declension form"
+            "lemma": "",
+            "english": "women; supplied third-declension form",
+            "displayForm": "γυναῖκες",
+            "partOfSpeech": ""
           },
           {
             "greek": "οἱ πολέμιοι",
-            "english": "the enemies"
+            "lemma": "",
+            "english": "the enemies",
+            "displayForm": "οἱ πολέμιοι",
+            "partOfSpeech": ""
           },
           {
             "greek": "πῶς ἄρτον παρέχω;",
-            "english": "How do I provide bread?; παρέχω is supplied"
+            "lemma": "",
+            "english": "How do I provide bread?; παρέχω is supplied",
+            "displayForm": "πῶς ἄρτον παρέχω;",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης τὸν Ἀρίσταρχον βλέπει. «διὰ τί σκυθρωπὸς εἶ, ὦ Ἀρίσταρχε;» ὁ δὲ λέγει· «πολλαὶ γυναῖκες ἐν τῇ οἰκίᾳ εἰσίν. οἱ πολέμιοι τὴν γῆν ἔχουσιν. πῶς ἄρτον παρέχω;»"
       },
       {
-        "greek": "ὁ Σωκράτης λέγει· «αἱ γυναῖκες ἱμάτια καλὰ ποιοῦσιν;» ὁ Ἀρίσταρχος λέγει· «ναί· καλῶς ποιοῦσιν.» ὁ Σωκράτης λέγει· «ἔριον φέρε. τὸ ἔργον αὐταῖς χρήσιμόν ἐστιν.»",
         "gloss": [
           {
             "greek": "ἱμάτια",
-            "english": "clothes; neuter plural"
+            "lemma": "",
+            "english": "clothes; neuter plural",
+            "displayForm": "ἱμάτια",
+            "partOfSpeech": ""
           },
           {
             "greek": "καλῶς",
-            "english": "well; adverb describing how they work"
+            "lemma": "",
+            "english": "well; adverb describing how they work",
+            "displayForm": "καλῶς",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἔριον",
-            "english": "wool"
+            "lemma": "",
+            "english": "wool",
+            "displayForm": "ἔριον",
+            "partOfSpeech": ""
           },
           {
             "greek": "αὐταῖς",
-            "english": "to them; supplied pronoun"
+            "lemma": "",
+            "english": "to them; supplied pronoun",
+            "displayForm": "αὐταῖς",
+            "partOfSpeech": ""
           },
           {
             "greek": "χρήσιμόν ἐστιν",
-            "english": "it is useful"
+            "lemma": "",
+            "english": "it is useful",
+            "displayForm": "χρήσιμόν ἐστιν",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης λέγει· «αἱ γυναῖκες ἱμάτια καλὰ ποιοῦσιν;» ὁ Ἀρίσταρχος λέγει· «ναί· καλῶς ποιοῦσιν.» ὁ Σωκράτης λέγει· «ἔριον φέρε. τὸ ἔργον αὐταῖς χρήσιμόν ἐστιν.»"
       },
       {
-        "greek": "ὁ Ἀρίσταρχος ἔριον φέρει. ἐν τῇ οἰκίᾳ ἡ Μέλιττα, ἀδελφὴ τοῦ Ἀριστάρχου, τὸ ἔριον βλέπει. «τὸ ἔριον ἀγαθόν ἐστιν. τί λέγεις, ὦ Θάλεια;» ἡ Θάλεια, ἀδελφιδῆ τοῦ Ἀριστάρχου, λέγει· «ἐγὼ νήθω ταχέως.»",
         "gloss": [
           {
             "greek": "ἡ Μέλιττα",
-            "english": "Melitta; an invented name for an unnamed sister"
+            "lemma": "",
+            "english": "Melitta; an invented name for an unnamed sister",
+            "displayForm": "ἡ Μέλιττα",
+            "partOfSpeech": ""
           },
           {
             "greek": "τί λέγεις, ὦ Θάλεια;",
-            "english": "What do you say, Thaleia?"
+            "lemma": "",
+            "english": "What do you say, Thaleia?",
+            "displayForm": "τί λέγεις, ὦ Θάλεια;",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἡ Θάλεια",
-            "english": "Thaleia; an invented name for an unnamed niece"
+            "lemma": "",
+            "english": "Thaleia; an invented name for an unnamed niece",
+            "displayForm": "ἡ Θάλεια",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἀδελφιδῆ τοῦ Ἀριστάρχου",
-            "english": "Aristarchus’s niece; ἀδελφιδῆ is a supplied kinship word"
+            "lemma": "",
+            "english": "Aristarchus’s niece; ἀδελφιδῆ is a supplied kinship word",
+            "displayForm": "ἀδελφιδῆ τοῦ Ἀριστάρχου",
+            "partOfSpeech": ""
           },
           {
             "greek": "νήθω",
-            "english": "I spin wool"
+            "lemma": "",
+            "english": "I spin wool",
+            "displayForm": "νήθω",
+            "partOfSpeech": ""
           },
           {
             "greek": "ταχέως",
-            "english": "quickly; adverb, supplied as a whole word"
+            "lemma": "",
+            "english": "quickly; adverb, supplied as a whole word",
+            "displayForm": "ταχέως",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Ἀρίσταρχος ἔριον φέρει. ἐν τῇ οἰκίᾳ ἡ Μέλιττα, ἀδελφὴ τοῦ Ἀριστάρχου, τὸ ἔριον βλέπει. «τὸ ἔριον ἀγαθόν ἐστιν. τί λέγεις, ὦ Θάλεια;» ἡ Θάλεια, ἀδελφιδῆ τοῦ Ἀριστάρχου, λέγει· «ἐγὼ νήθω ταχέως.»"
       },
       {
-        "greek": "ἡ Μέλιττα λέγει· «σὺ μὲν ἔριον νήθεις, ἐγὼ δὲ ἱμάτιον ὑφαίνω. αἱ ἄλλαι τὰ ἱμάτια βλέπουσιν· τὰ καλὰ μένει, τὰ κακὰ πάλιν ὑφαίνομεν.» αἱ γυναῖκες τὴν γνώμην ἀκούουσιν καὶ τὸ ἔργον αὐταὶ διαιροῦσιν.",
         "gloss": [
           {
             "greek": "σὺ μὲν … ἐγὼ δὲ",
-            "english": "you on one hand … I on the other; paired contrast"
+            "lemma": "",
+            "english": "you on one hand … I on the other; paired contrast",
+            "displayForm": "σὺ μὲν … ἐγὼ δὲ",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὑφαίνω",
-            "english": "I weave"
+            "lemma": "",
+            "english": "I weave",
+            "displayForm": "ὑφαίνω",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὰ καλὰ … τὰ κακὰ",
-            "english": "the good pieces … the bad pieces; adjective used as a noun"
+            "lemma": "",
+            "english": "the good pieces … the bad pieces; adjective used as a noun",
+            "displayForm": "τὰ καλὰ … τὰ κακὰ",
+            "partOfSpeech": ""
           },
           {
             "greek": "πάλιν",
-            "english": "again"
+            "lemma": "",
+            "english": "again",
+            "displayForm": "πάλιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὴν γνώμην",
-            "english": "the proposal or judgment"
+            "lemma": "",
+            "english": "the proposal or judgment",
+            "displayForm": "τὴν γνώμην",
+            "partOfSpeech": ""
           },
           {
             "greek": "αὐταὶ διαιροῦσιν",
-            "english": "they themselves divide; both forms supplied"
+            "lemma": "",
+            "english": "they themselves divide; both forms supplied",
+            "displayForm": "αὐταὶ διαιροῦσιν",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ἡ Μέλιττα λέγει· «σὺ μὲν ἔριον νήθεις, ἐγὼ δὲ ἱμάτιον ὑφαίνω. αἱ ἄλλαι τὰ ἱμάτια βλέπουσιν· τὰ καλὰ μένει, τὰ κακὰ πάλιν ὑφαίνομεν.» αἱ γυναῖκες τὴν γνώμην ἀκούουσιν καὶ τὸ ἔργον αὐταὶ διαιροῦσιν."
       },
       {
-        "greek": "ἡ Θάλεια ταχέως νήθει· ἡ Μέλιττα καλῶς ὑφαίνει. αἱ ἄλλαι γυναῖκες τὰ μικρὰ καὶ τὰ μεγάλα ἱμάτια βλέπουσιν. «τὸ μικρὸν ἱμάτιον καλόν,» λέγει μία, «τὸ δὲ μέγα ἱμάτιον οὔπω καλόν.»",
         "gloss": [
           {
             "greek": "νήθει",
-            "english": "she spins"
+            "lemma": "",
+            "english": "she spins",
+            "displayForm": "νήθει",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὑφαίνει",
-            "english": "she weaves"
+            "lemma": "",
+            "english": "she weaves",
+            "displayForm": "ὑφαίνει",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὰ μικρὰ καὶ τὰ μεγάλα ἱμάτια",
-            "english": "the small and large garments; note irregular μεγάλα"
+            "lemma": "",
+            "english": "the small and large garments; note irregular μεγάλα",
+            "displayForm": "τὰ μικρὰ καὶ τὰ μεγάλα ἱμάτια",
+            "partOfSpeech": ""
           },
           {
             "greek": "μία",
-            "english": "one woman; supplied form"
+            "lemma": "",
+            "english": "one woman; supplied form",
+            "displayForm": "μία",
+            "partOfSpeech": ""
           },
           {
             "greek": "οὔπω",
-            "english": "not yet"
+            "lemma": "",
+            "english": "not yet",
+            "displayForm": "οὔπω",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ἡ Θάλεια ταχέως νήθει· ἡ Μέλιττα καλῶς ὑφαίνει. αἱ ἄλλαι γυναῖκες τὰ μικρὰ καὶ τὰ μεγάλα ἱμάτια βλέπουσιν. «τὸ μικρὸν ἱμάτιον καλόν,» λέγει μία, «τὸ δὲ μέγα ἱμάτιον οὔπω καλόν.»"
       },
       {
-        "greek": "ὕστερον πολλὰ ἱμάτια ἐν τῇ οἰκίᾳ ἐστίν. ὁ οἶκος νῦν ἄρτον ἔχει. ἡ Μέλιττα λέγει· «τὸ ἔριον οὐκ ἄρτος ἐστίν, ἀλλὰ τὸ καλὸν ἔργον ἄρτον φέρει.» ἡ Θάλεια τὴν ἀδελφὴν τοῦ Ἀριστάρχου ἀκούει καὶ γελᾷ.",
         "gloss": [
           {
             "greek": "ὕστερον",
-            "english": "later"
+            "lemma": "",
+            "english": "later",
+            "displayForm": "ὕστερον",
+            "partOfSpeech": ""
           },
           {
             "greek": "πολλὰ ἱμάτια",
-            "english": "many garments; irregular πολύς in the neuter plural"
+            "lemma": "",
+            "english": "many garments; irregular πολύς in the neuter plural",
+            "displayForm": "πολλὰ ἱμάτια",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὁ οἶκος",
-            "english": "the household"
+            "lemma": "",
+            "english": "the household",
+            "displayForm": "ὁ οἶκος",
+            "partOfSpeech": ""
           },
           {
             "greek": "νῦν",
-            "english": "now"
+            "lemma": "",
+            "english": "now",
+            "displayForm": "νῦν",
+            "partOfSpeech": ""
           },
           {
             "greek": "γελᾷ",
-            "english": "she laughs; contracted verb, supplied"
+            "lemma": "",
+            "english": "she laughs; contracted verb, supplied",
+            "displayForm": "γελᾷ",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὕστερον πολλὰ ἱμάτια ἐν τῇ οἰκίᾳ ἐστίν. ὁ οἶκος νῦν ἄρτον ἔχει. ἡ Μέλιττα λέγει· «τὸ ἔριον οὐκ ἄρτος ἐστίν, ἀλλὰ τὸ καλὸν ἔργον ἄρτον φέρει.» ἡ Θάλεια τὴν ἀδελφὴν τοῦ Ἀριστάρχου ἀκούει καὶ γελᾷ."
       },
       {
-        "greek": "ὁ Ἀρίσταρχος τὰς γυναῖκας βλέπει. «ὑμεῖς καλῶς ἐργάζεσθε,» λέγει. ἡ δὲ Θάλεια λέγει· «ἡμεῖς ἐργαζόμεθα· σὺ δὲ τί ποιεῖς;» αἱ γυναῖκες γελῶσιν. ὁ Ἀρίσταρχος πρὸς τὸν Σωκράτην βαδίζει καὶ περὶ τοῦ οἴκου λέγει.",
         "gloss": [
           {
             "greek": "ἐργάζεσθε",
-            "english": "you all work; middle-form verb supplied"
+            "lemma": "",
+            "english": "you all work; middle-form verb supplied",
+            "displayForm": "ἐργάζεσθε",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐργαζόμεθα",
-            "english": "we work; middle-form verb supplied"
+            "lemma": "",
+            "english": "we work; middle-form verb supplied",
+            "displayForm": "ἐργαζόμεθα",
+            "partOfSpeech": ""
           },
           {
             "greek": "γελῶσιν",
-            "english": "they laugh; contracted verb, supplied"
+            "lemma": "",
+            "english": "they laugh; contracted verb, supplied",
+            "displayForm": "γελῶσιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "περὶ τοῦ οἴκου",
-            "english": "about the household; περί with the genitive here"
+            "lemma": "",
+            "english": "about the household; περί with the genitive here",
+            "displayForm": "περὶ τοῦ οἴκου",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Ἀρίσταρχος τὰς γυναῖκας βλέπει. «ὑμεῖς καλῶς ἐργάζεσθε,» λέγει. ἡ δὲ Θάλεια λέγει· «ἡμεῖς ἐργαζόμεθα· σὺ δὲ τί ποιεῖς;» αἱ γυναῖκες γελῶσιν. ὁ Ἀρίσταρχος πρὸς τὸν Σωκράτην βαδίζει καὶ περὶ τοῦ οἴκου λέγει."
       }
     ],
     "translation": "Later, there is civil strife in Athens. Enemies hold Aristarchus’s land. His sisters and other female relatives live in the house. There are many people, but little grain.\n\nSocrates sees Aristarchus. “Why are you gloomy, Aristarchus?” He replies, “Many women are in the house. Our enemies hold the land. How can I provide bread?”\n\nSocrates asks, “Do the women make good clothes?” Aristarchus says, “Yes, they make them well.” Socrates says, “Bring wool. The work is useful to them.”\n\nAristarchus brings wool. At home Melitta, his sister, looks at it. “The wool is good. What do you say, Thaleia?” Thaleia, his niece, says, “I spin quickly.”\n\nMelitta says, “You spin wool; I weave a garment. The others inspect the clothes: the good pieces stay; we weave the bad pieces again.” The women hear her proposal and divide the work themselves.\n\nThaleia spins quickly; Melitta weaves well. The other women inspect the small and large garments. “The small garment is good,” one says, “but the large garment is not yet good.”\n\nLater there are many garments in the house, and the household now has bread. Melitta says, “Wool is not bread, but good work brings bread.” Thaleia hears Aristarchus’s sister and laughs.\n\nAristarchus sees the women. “You work well,” he says. Thaleia replies, “We work; what do you do?” The women laugh. Aristarchus goes to Socrates and tells him about the household.",
@@ -38371,7 +50680,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "adverbs",
           "category": "Grammar",
-          "prompt": "Which asks how the woman works?",
+          "prompt": "Which tells how the woman works?",
           "choices": [
             {
               "text": "καλῶς",
@@ -40324,7 +52633,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "μετὰ τὸ δεῖπνον ὁ Σωκράτης καὶ οἱ φίλοι ἐν οἰκίᾳ φίλου εἰσίν. ὁ Πλάτων, ὁ Ἀντισθένης, καὶ ὁ Κριτόβουλος ἐπὶ κλινῶν κεῖνται. ὁ Ξενοφῶν παρὰ τῷ Σωκράτει κεῖται καὶ ἀκούει.",
         "gloss": [
           {
             "greek": "μετὰ τὸ δεῖπνον",
@@ -40350,10 +52658,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "παρὰ τῷ Σωκράτει",
             "english": "beside Socrates; supplied phrase"
           }
-        ]
+        ],
+        "greek": "μετὰ τὸ δεῖπνον ὁ Σωκράτης καὶ οἱ φίλοι ἐν οἰκίᾳ φίλου εἰσίν. ὁ Πλάτων, ὁ Ἀντισθένης, καὶ ὁ Κριτόβουλος ἐπὶ κλινῶν κεῖνται. ὁ Ξενοφῶν παρὰ τῷ Σωκράτει κεῖται καὶ ἀκούει."
       },
       {
-        "greek": "ὁ Σωκράτης ἐρωτᾷ· «ὦ Κριτόβουλε, τίς ἐστι φίλος ἀγαθός;» ὁ Κριτόβουλος λέγει· «ὁ φίλος τὸν φίλον τιμᾷ καὶ ἐν κακοῖς οὐκ ἀπολείπει. ἐγὼ τοῦτον φίλον ἀγαθὸν νομίζω.»",
         "gloss": [
           {
             "greek": "ἐρωτᾷ",
@@ -40383,10 +52691,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "νομίζω",
             "english": "I consider; supplied verb"
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης ἐρωτᾷ· «ὦ Κριτόβουλε, τίς ἐστι φίλος ἀγαθός;» ὁ Κριτόβουλος λέγει· «ὁ φίλος τὸν φίλον τιμᾷ καὶ ἐν κακοῖς οὐκ ἀπολείπει. ἐγὼ τοῦτον φίλον ἀγαθὸν νομίζω.»"
       },
       {
-        "greek": "ὁ Πλάτων λέγει· «σὺ τὴν πίστιν τιμᾷς, ὦ Κριτόβουλε. ἀλλ᾽ ὁ φίλος καὶ ἀγαθὸς ἔστω. ἄνθρωπος κακὸς τὸν φίλον βλάπτει.» ὁ Κριτόβουλος ἐρωτᾷ· «οὐκ ἔστιν ἡ πίστις ἀγαθή;»",
         "gloss": [
           {
             "greek": "τὴν πίστιν",
@@ -40408,10 +52716,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "βλάπτει",
             "english": "harms; supplied verb"
           }
-        ]
+        ],
+        "greek": "ὁ Πλάτων λέγει· «σὺ τὴν πίστιν τιμᾷς, ὦ Κριτόβουλε. ἀλλ᾽ ὁ φίλος καὶ ἀγαθὸς ἔστω. ἄνθρωπος κακὸς τὸν φίλον βλάπτει.» ὁ Κριτόβουλος ἐρωτᾷ· «οὐκ ἔστιν ἡ πίστις ἀγαθή;»"
       },
       {
-        "greek": "ὁ Ἀντισθένης λέγει· «καὶ ἡ χρεία μεγάλη ἐστίν. ὁ φίλος ὠφελεῖ τὸν φίλον· ἔργον ἀγαθὸν ποιεῖ.» ὁ Πλάτων λέγει· «ναί· ἀλλ᾽ ἄνευ ἀρετῆς τὸ ἔργον οὐκ ἀρκεῖ.»",
         "gloss": [
           {
             "greek": "ἡ χρεία",
@@ -40429,10 +52737,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "οὐκ ἀρκεῖ",
             "english": "is not enough; supplied verb"
           }
-        ]
+        ],
+        "greek": "ὁ Ἀντισθένης λέγει· «καὶ ἡ χρεία μεγάλη ἐστίν. ὁ φίλος ὠφελεῖ τὸν φίλον· ἔργον ἀγαθὸν ποιεῖ.» ὁ Πλάτων λέγει· «ναί· ἀλλ᾽ ἄνευ ἀρετῆς τὸ ἔργον οὐκ ἀρκεῖ.»"
       },
       {
-        "greek": "ὁ Ξενοφῶν ἐρωτᾷ· «ὦ Ἀντίσθενες, ὁ πλούσιος φίλος ὠφελεῖ, ἀλλ᾽ οὐ τιμᾷ. φίλος ἀγαθός ἐστιν;» ὁ Ἀντισθένης λέγει· «οὐ πάντως. τὸ χρήσιμον μόνον οὐκ ἀρκεῖ.»",
         "gloss": [
           {
             "greek": "ὦ Ἀντίσθενες",
@@ -40450,10 +52758,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τὸ χρήσιμον μόνον",
             "english": "usefulness alone; adjective used as a noun"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν ἐρωτᾷ· «ὦ Ἀντίσθενες, ὁ πλούσιος φίλος ὠφελεῖ, ἀλλ᾽ οὐ τιμᾷ. φίλος ἀγαθός ἐστιν;» ὁ Ἀντισθένης λέγει· «οὐ πάντως. τὸ χρήσιμον μόνον οὐκ ἀρκεῖ.»"
       },
       {
-        "greek": "ὁ Κριτόβουλος λέγει· «ἐγὼ τοὺς φίλους ἀγαπῶ. σὺ τοὺς φίλους ἀγαπᾷς, ὦ Πλάτων;» ὁ Πλάτων λέγει· «ναί· καὶ τὰ καλά ἔργα τιμῶ.» ὁ Ἀντισθένης γελᾷ· «πολλὰ ἐρωτᾶτε, ὦ φίλοι.»",
         "gloss": [
           {
             "greek": "ἀγαπῶ",
@@ -40475,10 +52783,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐρωτᾶτε",
             "english": "you all ask; from ἐρωτάω"
           }
-        ]
+        ],
+        "greek": "ὁ Κριτόβουλος λέγει· «ἐγὼ τοὺς φίλους ἀγαπῶ. σὺ τοὺς φίλους ἀγαπᾷς, ὦ Πλάτων;» ὁ Πλάτων λέγει· «ναί· καὶ τὰ καλά ἔργα τιμῶ.» ὁ Ἀντισθένης γελᾷ· «πολλὰ ἐρωτᾶτε, ὦ φίλοι.»"
       },
       {
-        "greek": "ὁ Σωκράτης λέγει· «οἱ φίλοι οὐ μόνον ὠφελοῦσιν, ἀλλὰ καὶ ἀλλήλους τιμῶσιν. ἡμεῖς φίλους ἀγαθοὺς ζητοῦμεν· πρῶτον δὲ αὐτοὶ ἀγαθοὶ φίλοι ἐσμέν;» οἱ ἄλλοι σιγῶσιν.",
         "gloss": [
           {
             "greek": "οὐ μόνον",
@@ -40512,10 +52820,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "σιγῶσιν",
             "english": "they fall silent; supplied verb"
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης λέγει· «οἱ φίλοι οὐ μόνον ὠφελοῦσιν, ἀλλὰ καὶ ἀλλήλους τιμῶσιν. ἡμεῖς φίλους ἀγαθοὺς ζητοῦμεν· πρῶτον δὲ αὐτοὶ ἀγαθοὶ φίλοι ἐσμέν;» οἱ ἄλλοι σιγῶσιν."
       },
       {
-        "greek": "ὁ Ξενοφῶν τὸν Σωκράτην βλέπει καὶ λέγει· «σὺ ἡμᾶς ἐρωτᾷς, ἡμεῖς δὲ νῦν ἑαυτοὺς ἐρωτῶμεν.» ὁ Σωκράτης γελᾷ. ὁ Κριτόβουλος λέγει· «ἀπ᾽ ἀρχῆς ἄρχομαι· φίλος ἀγαθὸς εἶναι βούλομαι.»",
         "gloss": [
           {
             "greek": "ἡμᾶς",
@@ -40541,7 +52849,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "εἶναι βούλομαι",
             "english": "I want to be; supplied phrase"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν τὸν Σωκράτην βλέπει καὶ λέγει· «σὺ ἡμᾶς ἐρωτᾷς, ἡμεῖς δὲ νῦν ἑαυτοὺς ἐρωτῶμεν.» ὁ Σωκράτης γελᾷ. ὁ Κριτόβουλος λέγει· «ἀπ᾽ ἀρχῆς ἄρχομαι· φίλος ἀγαθὸς εἶναι βούλομαι.»"
       }
     ],
     "translation": "After dinner Socrates and his friends are in a friend’s house. Plato, Antisthenes, and Critobulus recline on couches. Xenophon reclines beside Socrates and listens.\n\nSocrates asks, “Critobulus, who is a good friend?” Critobulus says, “A friend honors a friend and does not abandon him in trouble. I consider this person a good friend.”\n\nPlato says, “You honor loyalty, Critobulus. But let the friend also be good. A bad person harms his friend.” Critobulus asks, “Is loyalty not good?”\n\nAntisthenes says, “Practical need matters greatly too. A friend helps a friend; he does a good deed.” Plato says, “Yes, but without good character the deed is not enough.”\n\nXenophon asks, “Antisthenes, a wealthy friend helps but does not honor his friend. Is he a good friend?” Antisthenes says, “Not necessarily. Usefulness alone is not enough.”\n\nCritobulus says, “I care for my friends. Do you care for your friends, Plato?” Plato says, “Yes, and I honor good deeds.” Antisthenes laughs: “You ask many questions, friends.”\n\nSocrates says, “Friends do not only help; they also honor one another. We seek good friends; but are we ourselves good friends first?” The others fall silent.\n\nXenophon looks at Socrates and says, “You question us, and now we question ourselves.” Socrates laughs. Critobulus says, “I begin at the beginning: I want to be a good friend.”",
@@ -40721,7 +53030,7 @@ Xenophon is young, but he wants to become wise.`;
         "title": "3. Verb Accent and the Contracted Vowel",
         "practiceTopic": "contract-accent",
         "body": [
-          "In most finite Greek verbs, the accent retreats as far toward the beginning as the ending permits. The familiar λύομεν has its accent on the first syllable; λύουσι has it on the next-to-last syllable.",
+          "In most finite Greek verbs, the accent retreats as far toward the beginning as the ending permits. The familiar λύομεν and λύουσι both have an acute on the antepenult. The final ι in -ουσι(ν) is short; the long ου in the penult does not prevent recessive accent on the antepenult.",
           "Contracted verbs have an added rule: when an accented vowel contracts with the next vowel, the resulting long vowel often takes a circumflex. Thus τιμάω appears as τιμῶ and τιμᾷς in the actual written forms.",
           "For this lesson, recognize the contrast between an uncontracted dictionary form such as τιμάω and a contracted form such as τιμῶ. Do not move the accent mechanically after contraction."
         ],
@@ -43481,7 +55790,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "contract-accent",
           "category": "Grammar",
-          "prompt": "Which written form means “I ask”?",
+          "prompt": "Which contracted form means “I ask”?",
           "choices": [
             {
               "text": "ἐρωτᾶτε",
@@ -45943,11 +58252,11 @@ Xenophon is young, but he wants to become wise.`;
           "audioPlaceholder": true
         },
         {
-          "greek": "ὁ Προξένος",
+          "greek": "ὁ Πρόξενος",
           "english": "Proxenus",
-          "dictionaryForm": "Προξένος, Προξένου, ὁ",
+          "dictionaryForm": "Πρόξενος, Προξένου, ὁ",
           "status": "reading vocabulary",
-          "lemma": "Προξένος",
+          "lemma": "Πρόξενος",
           "audioPlaceholder": true
         },
         {
@@ -46117,7 +58426,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὅτε ὁ Ξενοφῶν ἐν Ἀθήναις μένει, γράμμα παρὰ Προξένου τοῦ Θηβαίου, παλαιοῦ ξένου, αὐτῷ ἥκει. ἐπεὶ δὲ τὸ γράμμα ἀναγιγνώσκει, μανθάνει ὅτι ὁ ξένος αὐτὸν πρὸς Κῦρον καλεῖ.",
         "gloss": [
           {
             "greek": "Ὅτε",
@@ -46167,10 +58475,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "καλεῖ",
             "english": "invites"
           }
-        ]
+        ],
+        "greek": "Ὅτε ὁ Ξενοφῶν ἐν Ἀθήναις μένει, γράμμα παρὰ Προξένου τοῦ Θηβαίου, παλαιοῦ ξένου, αὐτῷ ἥκει. ἐπεὶ δὲ τὸ γράμμα ἀναγιγνώσκει, μανθάνει ὅτι ὁ ξένος αὐτὸν πρὸς Κῦρον καλεῖ."
       },
       {
-        "greek": "ὁ Προξένος γράφει· «ὦ Ξενοφῶν, ἐλθὲ πρὸς ἐμέ· σὺ μὲν ἐμοὶ ξένος εἶ, ἐγὼ δὲ σὲ τῷ Κύρῳ, ᾧ φίλος εἰμί, φίλον ποιήσω. ἐμοὶ γὰρ οὗτος τῆς πατρίδος τιμιώτερός ἐστιν.»",
         "gloss": [
           {
             "greek": "ἐλθὲ",
@@ -46216,10 +58524,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τιμιώτερός ἐστιν",
             "english": "is more valuable"
           }
-        ]
+        ],
+        "greek": "ὁ Πρόξενος γράφει· «ὦ Ξενοφῶν, ἐλθὲ πρὸς ἐμέ· σὺ μὲν ἐμοὶ ξένος εἶ, ἐγὼ δὲ σὲ τῷ Κύρῳ, ᾧ φίλος εἰμί, φίλον ποιήσω. ἐμοὶ γὰρ οὗτος τῆς πατρίδος τιμιώτερός ἐστιν.»"
       },
       {
-        "greek": "ὁ Ξενοφῶν χαίρει μὲν ὅτι ὁ παλαιὸς φίλος αὐτὸν καλεῖ, θαυμάζει δὲ ὅτι ὁ Προξένος τὸν Κῦρον τῆς πατρίδος προτιμᾷ. «ὁ ἐμὸς φίλος με καλεῖ», φησίν, «ἀλλ᾽ ἡ ἐμὴ πόλις Ἀθῆναί ἐστιν· πῶς ἅμα τῷ φίλῳ καὶ τῇ πόλει πιστὸς ἔσομαι;»",
         "gloss": [
           {
             "greek": "χαίρει μὲν ὅτι",
@@ -46269,10 +58577,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "πιστὸς ἔσομαι",
             "english": "will I be loyal?; future form"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν χαίρει μὲν ὅτι ὁ παλαιὸς φίλος αὐτὸν καλεῖ, θαυμάζει δὲ ὅτι ὁ Πρόξενος τὸν Κῦρον τῆς πατρίδος προτιμᾷ. «ὁ ἐμὸς φίλος με καλεῖ», φησίν, «ἀλλ᾽ ἡ ἐμὴ πόλις Ἀθῆναί ἐστιν· πῶς ἅμα τῷ φίλῳ καὶ τῇ πόλει πιστὸς ἔσομαι;»"
       },
       {
-        "greek": "ὁ Ξενοφῶν οὔπω τῷ Προξένῳ ἀποκρίνεται, ἀλλὰ τὸ γράμμα πρὸς τὸν Σωκράτην φέρει. «ὁ παλαιὸς φίλος μου», λέγει, «με πρὸς Κῦρον καλεῖ· σὺ δὲ τί περὶ ταύτης τῆς ὁδοῦ νομίζεις;»",
         "gloss": [
           {
             "greek": "οὔπω",
@@ -46306,10 +58614,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "νομίζεις",
             "english": "do you think?"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν οὔπω τῷ Προξένῳ ἀποκρίνεται, ἀλλὰ τὸ γράμμα πρὸς τὸν Σωκράτην φέρει. «ὁ παλαιὸς φίλος μου», λέγει, «με πρὸς Κῦρον καλεῖ· σὺ δὲ τί περὶ ταύτης τῆς ὁδοῦ νομίζεις;»"
       },
       {
-        "greek": "ὁ Σωκράτης, ἐπεὶ τὸ γράμμα ἀναγιγνώσκει, οὐ περὶ τοῦ Προξένου πρῶτον ἐρωτᾷ, ἀλλὰ περὶ τοῦ Κύρου· «οὐ νομίζουσιν οἱ Ἀθηναῖοι ὅτι ὁ Κῦρος τοῖς Λακεδαιμονίοις ἐν τῷ πολέμῳ ἐβοήθησεν;» «ναί», ἀποκρίνεται ὁ Ξενοφῶν, «καὶ τούτου οὐκ ἐπιλανθάνονται.»",
         "gloss": [
           {
             "greek": "ἐπεὶ",
@@ -46347,10 +58655,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τούτου οὐκ ἐπιλανθάνονται",
             "english": "they do not forget this; genitive with middle verb"
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης, ἐπεὶ τὸ γράμμα ἀναγιγνώσκει, οὐ περὶ τοῦ Προξένου πρῶτον ἐρωτᾷ, ἀλλὰ περὶ τοῦ Κύρου· «οὐ νομίζουσιν οἱ Ἀθηναῖοι ὅτι ὁ Κῦρος τοῖς Λακεδαιμονίοις ἐν τῷ πολέμῳ ἐβοήθησεν;» «ναί», ἀποκρίνεται ὁ Ξενοφῶν, «καὶ τούτου οὐκ ἐπιλανθάνονται.»"
       },
       {
-        "greek": "«φοβοῦμαι οὖν», φησὶν ὁ Σωκράτης, «μὴ οἱ συμπολῖταί σου σε αἰτιάσωνται, ἐὰν Κύρῳ φίλος γένῃ. ὁ μὲν Προξένος φίλος σός ἐστιν· τῆς δὲ σῆς πατρίδος μὴ ἐπιλανθάνου.»",
         "gloss": [
           {
             "greek": "φοβοῦμαι",
@@ -46384,10 +58692,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "μὴ ἐπιλανθάνου",
             "english": "do not forget; middle command"
           }
-        ]
+        ],
+        "greek": "«φοβοῦμαι οὖν», φησὶν ὁ Σωκράτης, «μὴ οἱ συμπολῖταί σου σε αἰτιάσωνται, ἐὰν Κύρῳ φίλος γένῃ. ὁ μὲν Πρόξενος φίλος σός ἐστιν· τῆς δὲ σῆς πατρίδος μὴ ἐπιλανθάνου.»"
       },
       {
-        "greek": "ὁ Ξενοφῶν ἐρωτᾷ· «τί οὖν ποιῶ;» ὁ δὲ Σωκράτης ἀποκρίνεται· «οὐ μικρὸν τὸ βούλευμά σου ἐστίν. πρὶν οὖν τῷ Προξένῳ ἀποκρίνεσθαι, πρὸς Δελφοὺς πορεύου καὶ τὸν Ἀπόλλωνα περὶ ταύτης τῆς ὁδοῦ ἐρώτα.»",
         "gloss": [
           {
             "greek": "τί οὖν ποιῶ",
@@ -46425,10 +58733,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐρώτα",
             "english": "ask, consult; command"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν ἐρωτᾷ· «τί οὖν ποιῶ;» ὁ δὲ Σωκράτης ἀποκρίνεται· «οὐ μικρὸν τὸ βούλευμά σου ἐστίν. πρὶν οὖν τῷ Προξένῳ ἀποκρίνεσθαι, πρὸς Δελφοὺς πορεύου καὶ τὸν Ἀπόλλωνα περὶ ταύτης τῆς ὁδοῦ ἐρώτα.»"
       },
       {
-        "greek": "ὁ Ξενοφῶν τὸ γράμμα αὖθις ἀναγιγνώσκει καὶ τὰ τοῦ Σωκράτους ἐν νῷ ἔχει. «τὸ μὲν γράμμα παρὰ τοῦ φίλου μου ἐστίν», φησίν, «τὸ δὲ βούλευμα ἐμόν· πρῶτον τὸν θεὸν ἐρωτήσω.»",
         "gloss": [
           {
             "greek": "αὖθις",
@@ -46462,7 +58770,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐρωτήσω",
             "english": "I shall ask; future form"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν τὸ γράμμα αὖθις ἀναγιγνώσκει καὶ τὰ τοῦ Σωκράτους ἐν νῷ ἔχει. «τὸ μὲν γράμμα παρὰ τοῦ φίλου μου ἐστίν», φησίν, «τὸ δὲ βούλευμα ἐμόν· πρῶτον τὸν θεὸν ἐρωτήσω.»"
       }
     ],
     "translation": "While Xenophon is staying in Athens, a letter comes to him from Proxenus of Thebes, a longstanding guest friend. As he reads it, he learns that his guest friend is inviting him to join Cyrus.\n\nProxenus writes: “Xenophon, come to me. You are my guest friend, and I will make you a friend of Cyrus, whose friend I am. To me, Cyrus is more valuable than my homeland.”\n\nXenophon is pleased that his old friend is inviting him, but astonished that Proxenus puts Cyrus before his homeland. “My friend is calling me,” he says, “but my city is Athens. How can I be loyal to both my friend and my city?”\n\nXenophon does not yet reply to Proxenus. Instead, he takes the letter to Socrates. “My old friend is inviting me to Cyrus,” he says. “What do you think of this journey?”\n\nAfter reading the letter, Socrates asks first about Cyrus, rather than Proxenus: “Don’t the Athenians believe that Cyrus helped the Spartans during the war?” “Yes,” Xenophon replies, “and they have not forgotten it.”\n\n“I fear, then,” Socrates says, “that your fellow citizens may accuse you if you become Cyrus’s friend. Proxenus is your friend, but do not forget your homeland.”\n\n“What, then, should I do?” Xenophon asks. Socrates replies, “Your decision is no small matter. Before answering Proxenus, go to Delphi and consult Apollo about this journey.”\n\nXenophon reads the letter again and keeps Socrates’s words in mind. “The letter is from my friend,” he says, “but the decision is mine. First I shall consult the god.”",
@@ -46557,7 +58866,7 @@ Xenophon is young, but he wants to become wise.`;
         ],
         "examples": [
           {
-            "greek": "ἐγώ σε καλέω· σὺ με ἀκούεις.",
+            "greek": "ἐγώ σε καλῶ· σὺ ἐμοῦ ἀκούεις.",
             "english": "I call you; you hear me."
           }
         ]
@@ -46906,7 +59215,7 @@ Xenophon is young, but he wants to become wise.`;
           "answer": "Cyrus the Younger"
         },
         {
-          "prompt": "ὁ Προξένος",
+          "prompt": "ὁ Πρόξενος",
           "answer": "Proxenus"
         },
         {
@@ -47575,7 +59884,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "vocabulary",
           "category": "Vocabulary",
-          "prompt": "What does ἐγώ / με / μου mean?",
+          "prompt": "Give the meanings of all three forms in order: ἐγώ / με / μου.",
           "choices": [
             {
               "text": "my",
@@ -47633,7 +59942,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "vocabulary",
           "category": "Vocabulary",
-          "prompt": "What does σύ / σε / σου mean?",
+          "prompt": "Give the meanings of all three forms in order: σύ / σε / σου.",
           "choices": [
             {
               "text": "you / you / your",
@@ -48428,7 +60737,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of σε in ἐγώ σε καλέω?",
+          "prompt": "What is the job of σε in ἐγώ σε καλῶ?",
           "choices": [
             {
               "text": "adjective",
@@ -48486,7 +60795,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of ἐγώ in ἐγώ σε καλέω?",
+          "prompt": "What is the job of ἐγώ in ἐγώ σε καλῶ?",
           "choices": [
             {
               "text": "direct object",
@@ -48515,7 +60824,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of σύ in σὺ με ἀκούεις?",
+          "prompt": "What is the job of σύ in σὺ ἐμοῦ ἀκούεις?",
           "choices": [
             {
               "text": "subject",
@@ -50092,7 +62401,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of σε in ἐγώ σε καλέω?",
+          "prompt": "What is the job of σε in ἐγώ σε καλῶ?",
           "choices": [
             {
               "text": "possessor",
@@ -50121,7 +62430,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of σύ in σὺ με ἀκούεις?",
+          "prompt": "What is the job of σύ in σὺ ἐμοῦ ἀκούεις?",
           "choices": [
             {
               "text": "direct object",
@@ -51718,11 +64027,11 @@ Xenophon is young, but he wants to become wise.`;
           "audioPlaceholder": true
         },
         {
-          "greek": "αἱ Δελφοί",
+          "greek": "οἱ Δελφοί",
           "english": "Delphi",
-          "dictionaryForm": "Δελφοί, Δελφῶν, αἱ",
+          "dictionaryForm": "Δελφοί, Δελφῶν, οἱ",
           "status": "reading vocabulary",
-          "lemma": "αἱ Δελφοί",
+          "lemma": "οἱ Δελφοί",
           "audioPlaceholder": true
         },
         {
@@ -51860,7 +64169,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν ἐξ Ἀθηνῶν πρὸς Δελφοὺς πορεύεται. τὸ γράμμα τοῦ Προξένου φέρει, καὶ τὴν τοῦ Σωκράτους συμβουλὴν ἐν νῷ ἔχει. ἤδη δὲ βούλεται πρὸς Κῦρον πορεύεσθαι.",
         "gloss": [
           {
             "greek": "ἐξ Ἀθηνῶν",
@@ -51898,10 +64206,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "πορεύεσθαι",
             "english": "to travel; middle infinitive"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν ἐξ Ἀθηνῶν πρὸς Δελφοὺς πορεύεται. τὸ γράμμα τοῦ Προξένου φέρει, καὶ τὴν τοῦ Σωκράτους συμβουλὴν ἐν νῷ ἔχει. ἤδη δὲ βούλεται πρὸς Κῦρον πορεύεσθαι."
       },
       {
-        "greek": "Ἡ ὁδὸς μακρά ἐστιν. ὁ Ξενοφῶν παρὰ ὄρη καὶ ἐλαίας βαδίζει· ὁ δὲ Παρνασσὸς ὑπὲρ τῆς ὁδοῦ φαίνεται. ἄλλοι ὁδοιπόροι πρὸς τὸ ἱερὸν πορεύονται.",
         "gloss": [
           {
             "greek": "παρὰ ὄρη καὶ ἐλαίας",
@@ -51927,10 +64235,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τὸ ἱερὸν",
             "english": "the sanctuary"
           }
-        ]
+        ],
+        "greek": "Ἡ ὁδὸς μακρά ἐστιν. ὁ Ξενοφῶν παρὰ ὄρη καὶ ἐλαίας βαδίζει· ὁ δὲ Παρνασσὸς ὑπὲρ τῆς ὁδοῦ φαίνεται. ἄλλοι ὁδοιπόροι πρὸς τὸ ἱερὸν πορεύονται."
       },
       {
-        "greek": "Ὅτε εἰς Δελφοὺς ἀφικνεῖται, τὰ ἱερὰ οἰκήματα ἐν ταῖς κλιτύσιν ὁρᾷ. ἡ ἱερὰ ὁδὸς ἀναβαίνει πρὸς τὸν τοῦ Ἀπόλλωνος ναόν. ἐκεῖ ὁ Ξενοφῶν ἵσταται καὶ τὸν ναὸν βλέπει.",
         "gloss": [
           {
             "greek": "Ὅτε",
@@ -51964,10 +64272,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἵσταται",
             "english": "stands; middle form"
           }
-        ]
+        ],
+        "greek": "Ὅτε εἰς Δελφοὺς ἀφικνεῖται, τὰ ἱερὰ οἰκήματα ἐν ταῖς κλιτύσιν ὁρᾷ. ἡ ἱερὰ ὁδὸς ἀναβαίνει πρὸς τὸν τοῦ Ἀπόλλωνος ναόν. ἐκεῖ ὁ Ξενοφῶν ἵσταται καὶ τὸν ναὸν βλέπει."
       },
       {
-        "greek": "Πολλοὶ ἄνθρωποι πρὸς τὸν θεὸν ἔρχονται. οἱ μὲν δῶρα φέρουσιν, οἱ δὲ περὶ τῶν πραγμάτων μαντεύονται. ὁ Ξενοφῶν τὸν θόρυβον ἀκούει, ἀλλὰ ἡ γνώμη αὐτοῦ πρὸς τὴν ὁδὸν τοῦ Κύρου τρέπεται.",
         "gloss": [
           {
             "greek": "οἱ μὲν",
@@ -52001,10 +64309,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "πρὸς τὴν ὁδὸν τοῦ Κύρου τρέπεται",
             "english": "turns to the journey to Cyrus"
           }
-        ]
+        ],
+        "greek": "Πολλοὶ ἄνθρωποι πρὸς τὸν θεὸν ἔρχονται. οἱ μὲν δῶρα φέρουσιν, οἱ δὲ περὶ τῶν πραγμάτων μαντεύονται. ὁ Ξενοφῶν τὸν θόρυβον ἀκούει, ἀλλὰ ἡ γνώμη αὐτοῦ πρὸς τὴν ὁδὸν τοῦ Κύρου τρέπεται."
       },
       {
-        "greek": "Ὁ Ξενοφῶν σκέπτεται· «ὁ Σωκράτης με πρὸς τὸν θεὸν πέμπει. ἐγὼ δὲ ἤδη βούλομαι πρὸς τὸν φίλον μου ἰέναι. τί οὖν τὸν Ἀπόλλωνα ἐρωτῶ;»",
         "gloss": [
           {
             "greek": "σκέπτεται",
@@ -52038,10 +64346,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐρωτῶ",
             "english": "do I ask?; contracted active verb"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν σκέπτεται· «ὁ Σωκράτης με πρὸς τὸν θεὸν πέμπει. ἐγὼ δὲ ἤδη βούλομαι πρὸς τὸν φίλον μου ἰέναι. τί οὖν τὸν Ἀπόλλωνα ἐρωτῶ;»"
       },
       {
-        "greek": "Πρὸς τὸ μαντεῖον ἔρχεται καὶ τὸν Ἀπόλλωνα ἐρωτᾷ· «τίσι θεοῖς δεῖ με θύειν καὶ εὔχεσθαι; βούλομαι καλῶς πορεύεσθαι καὶ σῷος οἴκαδε ἀφικνεῖσθαι.»",
         "gloss": [
           {
             "greek": "τὸ μαντεῖον",
@@ -52079,10 +64387,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἀφικνεῖσθαι",
             "english": "to arrive; contracted middle infinitive"
           }
-        ]
+        ],
+        "greek": "Πρὸς τὸ μαντεῖον ἔρχεται καὶ τὸν Ἀπόλλωνα ἐρωτᾷ· «τίσι θεοῖς δεῖ με θύειν καὶ εὔχεσθαι; βούλομαι καλῶς πορεύεσθαι καὶ σῷος οἴκαδε ἀφικνεῖσθαι.»"
       },
       {
-        "greek": "Ἡ ἀπόκρισις ἔρχεται· ὁ Ἀπόλλων δηλοῖ τίσι θεοῖς δεῖ θύειν. ὁ Ξενοφῶν ἀκούει καὶ τὴν ἀπόκρισιν δέχεται. τὰ ὀνόματα τῶν θεῶν ἐν τῇ διηγήσει αὐτοῦ οὐ σώζεται.",
         "gloss": [
           {
             "greek": "Ἡ ἀπόκρισις",
@@ -52112,10 +64420,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "οὐ σώζεται",
             "english": "are not preserved; singular verb with neuter plural subject"
           }
-        ]
+        ],
+        "greek": "Ἡ ἀπόκρισις ἔρχεται· ὁ Ἀπόλλων δηλοῖ τίσι θεοῖς δεῖ θύειν. ὁ Ξενοφῶν ἀκούει καὶ τὴν ἀπόκρισιν δέχεται. τὰ ὀνόματα τῶν θεῶν ἐν τῇ διηγήσει αὐτοῦ οὐ σώζεται."
       },
       {
-        "greek": "Ὁ Ξενοφῶν ἀπὸ τοῦ ἱεροῦ ἀπέρχεται. τὸ ὄρος ἔτι ὑπὲρ αὐτοῦ φαίνεται, ἡ δὲ ὁδὸς πρὸς Ἀθήνας ἔμπροσθεν κεῖται. τὴν τοῦ θεοῦ ἀπόκρισιν ἐν νῷ ἔχει.",
         "gloss": [
           {
             "greek": "ἀπὸ τοῦ ἱεροῦ",
@@ -52145,7 +64453,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐν νῷ ἔχει",
             "english": "keeps in mind"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν ἀπὸ τοῦ ἱεροῦ ἀπέρχεται. τὸ ὄρος ἔτι ὑπὲρ αὐτοῦ φαίνεται, ἡ δὲ ὁδὸς πρὸς Ἀθήνας ἔμπροσθεν κεῖται. τὴν τοῦ θεοῦ ἀπόκρισιν ἐν νῷ ἔχει."
       }
     ],
     "translation": "Xenophon travels from Athens toward Delphi. He carries Proxenus’s letter and keeps Socrates’s advice in mind. Yet he already wants to travel to Cyrus.\n\nThe road is long. Xenophon walks past mountains and olive trees, while Parnassus appears above the road. Other travelers are also heading to the sanctuary.\n\nWhen he arrives at Delphi, he sees sacred buildings on the slopes. The Sacred Way climbs toward Apollo’s temple. There Xenophon stops and looks at the temple.\n\nMany people come to the god. Some bring gifts; others seek an oracle about their concerns. Xenophon hears the bustle, but his thoughts turn to the journey to Cyrus.\n\nXenophon reflects: “Socrates sends me to the god. But I already want to go to my friend. What, then, do I ask Apollo?”\n\nHe comes to the oracle and asks Apollo: “To which gods should I sacrifice and pray? I want to make the journey successfully and return home safely.”\n\nThe response comes: Apollo indicates to which gods he must sacrifice. Xenophon listens and receives the answer. The gods’ names are not preserved in his account.\n\nXenophon leaves the sanctuary. The mountain still rises above him, and the road toward Athens lies ahead. He keeps the god’s response in mind.",
@@ -52607,7 +64916,7 @@ Xenophon is young, but he wants to become wise.`;
           "answer": "temple"
         },
         {
-          "prompt": "αἱ Δελφοί",
+          "prompt": "οἱ Δελφοί",
           "answer": "Delphi"
         },
         {
@@ -52683,7 +64992,7 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "What does πορεύομαι mean?",
           "choices": [
             {
-              "text": "ask, question",
+              "text": "response, answer",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
@@ -52693,12 +65002,12 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Correct: πορεύομαι means travel, go."
             },
             {
-              "text": "come, go",
+              "text": "road, journey",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
             {
-              "text": "temple",
+              "text": "consider, reflect",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             }
@@ -52712,7 +65021,7 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "Which Greek entry means “travel, go”?",
           "choices": [
             {
-              "text": "τὸ μαντεῖον",
+              "text": "θύω",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
@@ -52722,12 +65031,12 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Correct: πορεύομαι means travel, go."
             },
             {
-              "text": "ἀπέρχομαι",
+              "text": "τὸ ἱερόν",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
             {
-              "text": "βούλομαι",
+              "text": "μαντεύομαι",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             }
@@ -52799,17 +65108,17 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "What does ἔρχομαι mean?",
           "choices": [
             {
-              "text": "road, journey",
+              "text": "temple",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
             {
-              "text": "consider, reflect",
+              "text": "ask, question",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
             {
-              "text": "response, answer",
+              "text": "pray",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
@@ -52828,17 +65137,17 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "Which Greek entry means “come, go”?",
           "choices": [
             {
-              "text": "τὸ ἱερόν",
+              "text": "βούλομαι",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
             {
-              "text": "μαντεύομαι",
+              "text": "τὸ μαντεῖον",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
             {
-              "text": "θύω",
+              "text": "δέχομαι",
               "correct": false,
               "feedback": "Review: ἔρχομαι means come, go."
             },
@@ -52862,17 +65171,17 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Correct: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "sanctuary",
+              "text": "want, wish",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "consult an oracle",
+              "text": "oracle",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "sacrifice",
+              "text": "receive",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             }
@@ -52891,17 +65200,17 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Correct: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "ὁ ναός",
+              "text": "σκέπτομαι",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "ἐρωτάω",
+              "text": "ἡ ἀπόκρισις",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             },
             {
-              "text": "εὔχομαι",
+              "text": "ὁ θεός",
               "correct": false,
               "feedback": "Review: ἀπέρχομαι means go away, depart."
             }
@@ -56684,17 +68993,17 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "What does πορεύομαι mean?",
           "choices": [
             {
-              "text": "come, go",
+              "text": "road, journey",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
             {
-              "text": "sanctuary",
+              "text": "want, wish",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
             {
-              "text": "consider, reflect",
+              "text": "ask, question",
               "correct": false,
               "feedback": "Review: πορεύομαι means travel, go."
             },
@@ -57567,7 +69876,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν πάλιν εἰς τὰς Ἀθήνας ἔρχεται. ὁ δὲ Σωκράτης περὶ τῆς μαντείας ἀκούει.",
         "gloss": [
           {
             "greek": "πάλιν",
@@ -57593,10 +69901,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἀκούει",
             "english": "he hears"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν πάλιν εἰς τὰς Ἀθήνας ἔρχεται. ὁ δὲ Σωκράτης περὶ τῆς μαντείας ἀκούει."
       },
       {
-        "greek": "ἐπεὶ δὲ πάλιν ἦλθε, λέγει τὴν μαντείαν τῷ Σωκράτει.",
         "gloss": [
           {
             "greek": "ἐπεὶ",
@@ -57618,10 +69926,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τῷ Σωκράτει",
             "english": "to Socrates; dative recipient"
           }
-        ]
+        ],
+        "greek": "ἐπεὶ δὲ πάλιν ἦλθε, λέγει τὴν μαντείαν τῷ Σωκράτει."
       },
       {
-        "greek": "ὁ δ᾽ ἀκούσας ᾐτιᾶτο αὐτὸν ὅτι οὐ τοῦτο πρῶτον ἠρώτα· πότερον λῷον εἴη αὐτῷ πορεύεσθαι ἢ μένειν;",
         "gloss": [
           {
             "greek": "ὁ δ᾽",
@@ -57663,10 +69971,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "πορεύεσθαι ἢ μένειν",
             "english": "to travel or to stay; infinitives"
           }
-        ]
+        ],
+        "greek": "ὁ δ᾽ ἀκούσας ᾐτιᾶτο αὐτὸν ὅτι οὐ τοῦτο πρῶτον ἠρώτα· πότερον λῷον εἴη αὐτῷ πορεύεσθαι ἢ μένειν;"
       },
       {
-        "greek": "ἀλλ᾽ αὐτὸς κρίνας ἰτέον εἶναι τοῦτ᾽ ἐπυνθάνετο· ὅπως ἂν κάλλιστα πορευθείη.",
         "gloss": [
           {
             "greek": "ἀλλ᾽",
@@ -57696,10 +70004,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "πορευθείη",
             "english": "he might travel; aorist optative"
           }
-        ]
+        ],
+        "greek": "ἀλλ᾽ αὐτὸς κρίνας ἰτέον εἶναι τοῦτ᾽ ἐπυνθάνετο· ὅπως ἂν κάλλιστα πορευθείη."
       },
       {
-        "greek": "ἐπεὶ μέντοι οὕτως ἤρου, ταῦτ᾽, ἔφη, χρὴ ποιεῖν ὅσα ὁ θεὸς ἐκέλευσεν.",
         "gloss": [
           {
             "greek": "ἐπεὶ μέντοι",
@@ -57729,10 +70037,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ὁ θεὸς ἐκέλευσεν",
             "english": "the god instructed; aorist"
           }
-        ]
+        ],
+        "greek": "ἐπεὶ μέντοι οὕτως ἤρου, ταῦτ᾽, ἔφη, χρὴ ποιεῖν ὅσα ὁ θεὸς ἐκέλευσεν."
       },
       {
-        "greek": "ὁ μὲν δὴ Ξενοφῶν οὕτω θυσάμενος οἷς ἀνεῖλεν ὁ θεὸς ἐξέπλει,",
         "gloss": [
           {
             "greek": "ὁ μὲν δὴ Ξενοφῶν",
@@ -57754,10 +70062,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐξέπλει",
             "english": "he sailed away; imperfect"
           }
-        ]
+        ],
+        "greek": "ὁ μὲν δὴ Ξενοφῶν οὕτω θυσάμενος οἷς ἀνεῖλεν ὁ θεὸς ἐξέπλει,"
       },
       {
-        "greek": "καὶ καταλαμβάνει ἐν Σάρδεσι Πρόξενον καὶ Κῦρον μέλλοντας ἤδη ὁρμᾶν τὴν ἄνω ὁδόν, καὶ συνεστάθη Κύρῳ.",
         "gloss": [
           {
             "greek": "καταλαμβάνει",
@@ -57783,10 +70091,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "συνεστάθη Κύρῳ",
             "english": "he was introduced to Cyrus; dative of person"
           }
-        ]
+        ],
+        "greek": "καὶ καταλαμβάνει ἐν Σάρδεσι Πρόξενον καὶ Κῦρον μέλλοντας ἤδη ὁρμᾶν τὴν ἄνω ὁδόν, καὶ συνεστάθη Κύρῳ."
       },
       {
-        "greek": "Ὁ Ξενοφῶν οὖν σὺν τῷ Προξένῳ πρὸς Κῦρον πορεύεται. ἡ ἄνω ὁδὸς ἤδη ἄρχεται.",
         "gloss": [
           {
             "greek": "Ὁ Ξενοφῶν οὖν",
@@ -57812,7 +70120,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἤδη ἄρχεται",
             "english": "is now beginning; middle form"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν οὖν σὺν τῷ Προξένῳ πρὸς Κῦρον πορεύεται. ἡ ἄνω ὁδὸς ἤδη ἄρχεται."
       }
     ],
     "translation": "Xenophon comes back to Athens. Socrates hears about the oracle.\n\nWhen he had returned, he reports the oracle’s response to Socrates.\n\nAfter hearing him, Socrates reproached him because he had not first asked this: was it better for him to go or to stay?\n\nInstead, having decided himself that he must go, he asked this: how he might travel as well as possible.\n\nNevertheless, since you asked in this way, he said, you must do what the god instructed.\n\nXenophon, then, sacrificed as the god had directed and sailed away.\n\nHe finds Proxenus and Cyrus at Sardis already about to set out on the journey inland, and he is introduced to Cyrus.\n\nSo Xenophon travels with Proxenus toward Cyrus. The journey inland is now beginning.",
@@ -62417,7 +74726,7 @@ Xenophon is young, but he wants to become wise.`;
           "explanation": "πορεύομαι means travel, go.",
           "choices": [
             {
-              "text": "come, go",
+              "text": "receive, accept",
               "correct": false,
               "feedback": "Correct answer: travel, go. πορεύομαι means travel, go."
             },
@@ -63976,7 +76285,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν εἰς Σάρδεις ἀφικνεῖται. ἐκεῖ ὁ Κῦρος καὶ ὁ Πρόξενος τὴν στρατιὰν παρασκευάζονται. ὁ Ξενοφῶν πρὸς τὸν φίλον ἔρχεται· νῦν ἡ μακρὰ ὁδὸς ἄρχεται.",
         "gloss": [
           {
             "greek": "εἰς Σάρδεις",
@@ -63994,10 +76302,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἄρχεται",
             "english": "begins; middle form"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν εἰς Σάρδεις ἀφικνεῖται. ἐκεῖ ὁ Κῦρος καὶ ὁ Πρόξενος τὴν στρατιὰν παρασκευάζονται. ὁ Ξενοφῶν πρὸς τὸν φίλον ἔρχεται· νῦν ἡ μακρὰ ὁδὸς ἄρχεται."
       },
       {
-        "greek": "Ὁ Πρόξενος τὸν Ξενοφῶντα δέχεται καὶ λέγει· «ὦ φίλε, χαίρειν. ὅδε ὁ στρατηγὸς Κῦρός ἐστιν.» ὁ Κῦρος τὸν Ξενοφῶντα δέχεται καὶ πρὸς τὴν στρατιὰν καλεῖ.",
         "gloss": [
           {
             "greek": "τὸν Ξενοφῶντα",
@@ -64023,10 +76331,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "καλεῖ",
             "english": "invites; contracted active"
           }
-        ]
+        ],
+        "greek": "Ὁ Πρόξενος τὸν Ξενοφῶντα δέχεται καὶ λέγει· «ὦ φίλε, χαίρειν. ὅδε ὁ στρατηγὸς Κῦρός ἐστιν.» ὁ Κῦρος τὸν Ξενοφῶντα δέχεται καὶ πρὸς τὴν στρατιὰν καλεῖ."
       },
       {
-        "greek": "Ὁ Ξενοφῶν οὔτε στρατηγός ἐστιν οὔτε λοχαγὸς οὔτε στρατιώτης. διὰ τὴν φιλίαν τοῦ Προξένου πάρεστιν. φίλος στρατηγοῦ ἐστιν, ἀλλὰ τῶν στρατιωτῶν οὐκ ἄρχει.",
         "gloss": [
           {
             "greek": "οὔτε",
@@ -64048,10 +76356,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τῶν στρατιωτῶν οὐκ ἄρχει",
             "english": "does not command the soldiers; ἄρχω takes genitive"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν οὔτε στρατηγός ἐστιν οὔτε λοχαγὸς οὔτε στρατιώτης. διὰ τὴν φιλίαν τοῦ Προξένου πάρεστιν. φίλος στρατηγοῦ ἐστιν, ἀλλὰ τῶν στρατιωτῶν οὐκ ἄρχει."
       },
       {
-        "greek": "Πολλοὶ Ἕλληνες ἐν Σάρδεσιν εἰσίν. ὁ μὲν Ξενίας ὁπλίτας ἄγει, ὁ δὲ Πρόξενος ὁπλίτας καὶ ψιλοὺς ἔχει. ἄλλοι στρατηγοὶ τὰ ἑαυτῶν στρατεύματα ἄγουσιν· οὐ πάντες ἐκ τῆς αὐτῆς χώρας ἔρχονται.",
         "gloss": [
           {
             "greek": "Ἕλληνες",
@@ -64085,10 +76393,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐκ τῆς αὐτῆς χώρας",
             "english": "from the same country"
           }
-        ]
+        ],
+        "greek": "Πολλοὶ Ἕλληνες ἐν Σάρδεσιν εἰσίν. ὁ μὲν Ξενίας ὁπλίτας ἄγει, ὁ δὲ Πρόξενος ὁπλίτας καὶ ψιλοὺς ἔχει. ἄλλοι στρατηγοὶ τὰ ἑαυτῶν στρατεύματα ἄγουσιν· οὐ πάντες ἐκ τῆς αὐτῆς χώρας ἔρχονται."
       },
       {
-        "greek": "Ὁ Ξενοφῶν τοὺς φύλακας καὶ τὰ ὅπλα βλέπει. οἱ φύλακες τὰ σώματα γυμνάζουσι καὶ τὰ τοῦ στρατοπέδου πράγματα φυλάττουσιν. οἱ ἀνδρεῖοι οὐ μόνον ἑαυτοὺς σῴζουσιν, ἀλλὰ καὶ τοὺς φίλους.",
         "gloss": [
           {
             "greek": "τοὺς φύλακας",
@@ -64118,10 +76426,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "σῴζουσιν",
             "english": "save; protect"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν τοὺς φύλακας καὶ τὰ ὅπλα βλέπει. οἱ φύλακες τὰ σώματα γυμνάζουσι καὶ τὰ τοῦ στρατοπέδου πράγματα φυλάττουσιν. οἱ ἀνδρεῖοι οὐ μόνον ἑαυτοὺς σῴζουσιν, ἀλλὰ καὶ τοὺς φίλους."
       },
       {
-        "greek": "Ὁ Κῦρος περὶ τῶν Πισιδῶν λέγει. ὁ Ξενοφῶν τὸν λόγον ἀκούει, ἀλλὰ τὸν ἀληθῆ σκοπὸν τῆς πορείας οὐ γιγνώσκει. ἡ φιλία τοῦ Προξένου οὐ πάντα δηλοῖ.",
         "gloss": [
           {
             "greek": "περὶ τῶν Πισιδῶν",
@@ -64147,10 +76455,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "δηλοῖ",
             "english": "reveals; contracted verb"
           }
-        ]
+        ],
+        "greek": "Ὁ Κῦρος περὶ τῶν Πισιδῶν λέγει. ὁ Ξενοφῶν τὸν λόγον ἀκούει, ἀλλὰ τὸν ἀληθῆ σκοπὸν τῆς πορείας οὐ γιγνώσκει. ἡ φιλία τοῦ Προξένου οὐ πάντα δηλοῖ."
       },
       {
-        "greek": "Ἐν τῷ στρατοπέδῳ ὁ Ξενοφῶν σκέπτεται· «ἐγὼ ἐμαυτὸν παρασκευάζω. ὁ δὲ στρατηγὸς οὐ μόνον ἑαυτοῦ ἐπιμελεῖται. τοὺς ἄλλους φυλάττει. ἆρα ὁ ἀγαθὸς στρατηγὸς καὶ ἀγαθὸς φύλαξ ἐστίν;»",
         "gloss": [
           {
             "greek": "σκέπτεται",
@@ -64176,10 +76484,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "φύλαξ",
             "english": "guardian"
           }
-        ]
+        ],
+        "greek": "Ἐν τῷ στρατοπέδῳ ὁ Ξενοφῶν σκέπτεται· «ἐγὼ ἐμαυτὸν παρασκευάζω. ὁ δὲ στρατηγὸς οὐ μόνον ἑαυτοῦ ἐπιμελεῖται. τοὺς ἄλλους φυλάττει. ἆρα ὁ ἀγαθὸς στρατηγὸς καὶ ἀγαθὸς φύλαξ ἐστίν;»"
       },
       {
-        "greek": "Ἕτερος λόγος τοῦ Σωκράτους περὶ ἀρχῆς ἐστιν. ὁ Σωκράτης τὸν στρατηγὸν ποιμένα τῶν στρατιωτῶν καλεῖ. ὁ ποιμὴν τὰ πρόβατα σῴζει· ὁ δὲ στρατηγὸς τοὺς στρατιώτας φυλάττει καὶ τροφὴν παρασκευάζει. οἱ ἀγαθοὶ τῶν ἄλλων ἐπιμελοῦνται.",
         "gloss": [
           {
             "greek": "Ἕτερος λόγος",
@@ -64213,7 +76521,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τῶν ἄλλων ἐπιμελοῦνται",
             "english": "care for others; contracted deponent plus genitive"
           }
-        ]
+        ],
+        "greek": "Ἕτερος λόγος τοῦ Σωκράτους περὶ ἀρχῆς ἐστιν. ὁ Σωκράτης τὸν στρατηγὸν ποιμένα τῶν στρατιωτῶν καλεῖ. ὁ ποιμὴν τὰ πρόβατα σῴζει· ὁ δὲ στρατηγὸς τοὺς στρατιώτας φυλάττει καὶ τροφὴν παρασκευάζει. οἱ ἀγαθοὶ τῶν ἄλλων ἐπιμελοῦνται."
       }
     ],
     "translation": "Xenophon arrives at Sardis. There Cyrus and Proxenus are preparing the army. Xenophon comes to his friend; now the long journey begins.\n\nProxenus welcomes Xenophon and says: “Greetings, my friend. This commander is Cyrus.” Cyrus welcomes Xenophon and invites him to join the army.\n\nXenophon is neither a general nor a captain nor an ordinary soldier. He is present because of his friendship with Proxenus. He is a friend of a general, but he does not command the soldiers.\n\nMany Greeks are at Sardis. Xenias leads hoplites, while Proxenus has hoplites and light-armed men. Other generals lead their own contingents; they do not all come from the same country.\n\nXenophon sees the guards and the weapons. The guards train their bodies and protect the camp’s possessions. The brave protect not only themselves but also their friends.\n\nCyrus speaks about the Pisidians. Xenophon hears the account, but does not know the journey’s true objective. Friendship with Proxenus does not reveal everything.\n\nIn the camp Xenophon reflects: “I prepare myself. But the general does not look after only himself. He protects the others. Is a good general also a good guardian?”\n\nA separate account of Socrates concerns leadership. Socrates calls the general a shepherd of the soldiers. A shepherd keeps the sheep safe; a general protects the soldiers and provides food. Good people care for others.",
@@ -68596,7 +80905,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ἐν Ἀθήναις ὁ Νικομαχίδης ἀπὸ τῶν ἀρχαιρεσιῶν ἔρχεται. ὁ Σωκράτης αὐτὸν ὁρᾷ καὶ ἐρωτᾷ· «τίς στρατηγός ἐστιν; τί λέγουσιν οἱ πολῖται;»",
         "gloss": [
           {
             "greek": "Ἐν Ἀθήναις",
@@ -68622,10 +80930,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τί",
             "english": "what?; neuter interrogative"
           }
-        ]
+        ],
+        "greek": "Ἐν Ἀθήναις ὁ Νικομαχίδης ἀπὸ τῶν ἀρχαιρεσιῶν ἔρχεται. ὁ Σωκράτης αὐτὸν ὁρᾷ καὶ ἐρωτᾷ· «τίς στρατηγός ἐστιν; τί λέγουσιν οἱ πολῖται;»"
       },
       {
-        "greek": "Ὁ Νικομαχίδης λέγει· «ὁ Ἀντισθένης στρατηγός ἐστιν. ἐγὼ δὲ τῶν στρατιωτικῶν ἔργων ἐμπειρίαν ἔχω. πολλὰ τραύματα ἐν τῷ σώματι ἔχω.» καὶ τὰ τραύματα τῷ Σωκράτει δεικνύει.",
         "gloss": [
           {
             "greek": "Ἀντισθένης",
@@ -68655,10 +80963,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "δεικνύει",
             "english": "shows; irregular present, recognition only"
           }
-        ]
+        ],
+        "greek": "Ὁ Νικομαχίδης λέγει· «ὁ Ἀντισθένης στρατηγός ἐστιν. ἐγὼ δὲ τῶν στρατιωτικῶν ἔργων ἐμπειρίαν ἔχω. πολλὰ τραύματα ἐν τῷ σώματι ἔχω.» καὶ τὰ τραύματα τῷ Σωκράτει δεικνύει."
       },
       {
-        "greek": "«Ὁ δὲ Ἀντισθένης», λέγει, «χρήματα συλλέγει. ἆρα ἔμπορός τις ἱκανός ἐστιν ἄρχειν στρατιωτῶν;» ὁ Σωκράτης ἀποκρίνεται· «ὁ στρατηγὸς καὶ τροφὴν καὶ χρήματα παρασκευάζει.»",
         "gloss": [
           {
             "greek": "χρήματα",
@@ -68688,10 +80996,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἀποκρίνεται",
             "english": "replies; deponent"
           }
-        ]
+        ],
+        "greek": "«Ὁ δὲ Ἀντισθένης», λέγει, «χρήματα συλλέγει. ἆρα ἔμπορός τις ἱκανός ἐστιν ἄρχειν στρατιωτῶν;» ὁ Σωκράτης ἀποκρίνεται· «ὁ στρατηγὸς καὶ τροφὴν καὶ χρήματα παρασκευάζει.»"
       },
       {
-        "greek": "Ὁ Σωκράτης πάλιν ἐρωτᾷ· «τίς τοὺς χοροὺς καλῶς παρασκευάζει; ὁ Ἀντισθένης τοὺς ἐμπείρους ζητεῖ καὶ τοῖς ἐμπείροις τὰ ἔργα δίδωσιν.» ὁ Νικομαχίδης λέγει· «ἀλλὰ χορός τις οὐ στρατός ἐστιν.»",
         "gloss": [
           {
             "greek": "τοὺς χοροὺς",
@@ -68717,10 +81025,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "στρατός",
             "english": "army"
           }
-        ]
+        ],
+        "greek": "Ὁ Σωκράτης πάλιν ἐρωτᾷ· «τίς τοὺς χοροὺς καλῶς παρασκευάζει; ὁ Ἀντισθένης τοὺς ἐμπείρους ζητεῖ καὶ τοῖς ἐμπείροις τὰ ἔργα δίδωσιν.» ὁ Νικομαχίδης λέγει· «ἀλλὰ χορός τις οὐ στρατός ἐστιν.»"
       },
       {
-        "greek": "«Τίνος ἔργον», ὁ Σωκράτης λέγει, «τοὺς ἱκανοὺς ἄνδρας ζητεῖν καὶ τὰ χρήσιμα παρασκευάζειν; ὁ σώφρων ἄρχων οὐ μόνος πάντα πράττει. τοὺς ἀγαθοὺς βοηθοὺς αἱρεῖται.»",
         "gloss": [
           {
             "greek": "Τίνος",
@@ -68750,10 +81058,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "αἱρεῖται",
             "english": "chooses; contracted middle"
           }
-        ]
+        ],
+        "greek": "«Τίνος ἔργον», ὁ Σωκράτης λέγει, «τοὺς ἱκανοὺς ἄνδρας ζητεῖν καὶ τὰ χρήσιμα παρασκευάζειν; ὁ σώφρων ἄρχων οὐ μόνος πάντα πράττει. τοὺς ἀγαθοὺς βοηθοὺς αἱρεῖται.»"
       },
       {
-        "greek": "Ὁ Νικομαχίδης ἀκούει. ὁ δὲ Σωκράτης λέγει· «ὁ τοῦ οἴκου φύλαξ καὶ ὁ τοῦ στρατοῦ ἄρχων τῶν ἀνθρώπων ἐπιμελοῦνται. καὶ φίλους ζητοῦσι καὶ τὰ χρήματα φυλάττουσιν. οὐ μόνον πόνος, ἀλλὰ καὶ γνώμη χρήσιμός ἐστιν.»",
         "gloss": [
           {
             "greek": "ὁ τοῦ οἴκου φύλαξ",
@@ -68783,10 +81091,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "χρήσιμός",
             "english": "useful; accent added before enclitic ἐστιν"
           }
-        ]
+        ],
+        "greek": "Ὁ Νικομαχίδης ἀκούει. ὁ δὲ Σωκράτης λέγει· «ὁ τοῦ οἴκου φύλαξ καὶ ὁ τοῦ στρατοῦ ἄρχων τῶν ἀνθρώπων ἐπιμελοῦνται. καὶ φίλους ζητοῦσι καὶ τὰ χρήματα φυλάττουσιν. οὐ μόνον πόνος, ἀλλὰ καὶ γνώμη χρήσιμός ἐστιν.»"
       },
       {
-        "greek": "Ἕτερος λόγος τοῦ Σωκράτους καὶ περὶ παρασκευῆς ἐστιν. ὁ στρατηγὸς τὴν τροφὴν καὶ τὰ ὅπλα παρασκευάζει, τοὺς στρατιώτας τάττει καὶ τὴν ὁδὸν σκοπεῖ. οὐκ ἀρκεῖ μόνον τὴν τάξιν γιγνώσκειν.",
         "gloss": [
           {
             "greek": "Ἕτερος λόγος",
@@ -68812,10 +81120,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τὴν τάξιν γιγνώσκειν",
             "english": "to know the formation; infinitive"
           }
-        ]
+        ],
+        "greek": "Ἕτερος λόγος τοῦ Σωκράτους καὶ περὶ παρασκευῆς ἐστιν. ὁ στρατηγὸς τὴν τροφὴν καὶ τὰ ὅπλα παρασκευάζει, τοὺς στρατιώτας τάττει καὶ τὴν ὁδὸν σκοπεῖ. οὐκ ἀρκεῖ μόνον τὴν τάξιν γιγνώσκειν."
       },
       {
-        "greek": "Νῦν πάλιν τὴν τοῦ Κύρου στρατιὰν σκοποῦμεν. ὁ ἡγεμὼν τοῖς στρατιώταις ὁδὸν δείκνυσιν· ὁ δὲ σώφρων στρατηγὸς τῶν στρατιωτῶν ἐπιμελεῖται. τίνος ἡ στρατιὰ χρῄζει; τίς ἱκανός ἐστιν ἄρχειν;",
         "gloss": [
           {
             "greek": "σκοποῦμεν",
@@ -68841,7 +81149,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἄρχειν",
             "english": "to lead"
           }
-        ]
+        ],
+        "greek": "Νῦν πάλιν τὴν τοῦ Κύρου στρατιὰν σκοποῦμεν. ὁ ἡγεμὼν τοῖς στρατιώταις ὁδὸν δείκνυσιν· ὁ δὲ σώφρων στρατηγὸς τῶν στρατιωτῶν ἐπιμελεῖται. τίνος ἡ στρατιὰ χρῄζει; τίς ἱκανός ἐστιν ἄρχειν;"
       }
     ],
     "translation": "In Athens Nicomachides comes from the elections. Socrates sees him and asks: “Who is general? What do the citizens say?”\n\nNicomachides says: “Antisthenes is general. But I have experience of military work. I have many wounds on my body.” And he shows the wounds to Socrates.\n\n“Antisthenes,” he says, “collects money. Is some merchant capable of commanding soldiers?” Socrates replies: “A general also provides food and money.”\n\nSocrates asks again: “Who prepares the choruses well? Antisthenes seeks experienced people and assigns the tasks to them.” Nicomachides says: “But a chorus is not an army.”\n\n“Whose task,” Socrates says, “is it to seek capable men and provide what is useful? The prudent leader does not do everything alone. He chooses good helpers.”\n\nNicomachides listens. Socrates says: “The guardian of a household and the leader of an army care for people. They both seek friends and protect resources. Not only effort, but also judgment is useful.”\n\nAnother account of Socrates also concerns preparation. The general provides food and weapons, organizes the soldiers, and examines the route. It is not enough to know only the formation.\n\nNow we examine Cyrus’s army again. A guide shows the soldiers a route; a prudent general cares for the soldiers. What does the army need? Who is capable of leading?",
@@ -69009,7 +81318,7 @@ Xenophon is young, but he wants to become wise.`;
         },
         "examples": [
           {
-            "greek": "τὸν ῥήτορα ἀκούουσιν.",
+            "greek": "τοῦ ῥήτορος ἀκούουσιν.",
             "english": "They listen to the speaker."
           },
           {
@@ -73509,7 +85818,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Κῦρος ἀπὸ Σάρδεων πορεύεται, καὶ ἡ στρατιὰ διὰ τῆς Λυδίας βαδίζει. οἱ πορευόμενοι τὰ ὅπλα φέρουσιν. ὁ Ξενοφῶν μετὰ τοῦ Προξένου τὴν ὁδὸν σκοπεῖ.",
         "gloss": [
           {
             "greek": "ἀπὸ Σάρδεων",
@@ -73531,10 +85839,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "σκοπεῖ",
             "english": "examines; contracted verb"
           }
-        ]
+        ],
+        "greek": "Ὁ Κῦρος ἀπὸ Σάρδεων πορεύεται, καὶ ἡ στρατιὰ διὰ τῆς Λυδίας βαδίζει. οἱ πορευόμενοι τὰ ὅπλα φέρουσιν. ὁ Ξενοφῶν μετὰ τοῦ Προξένου τὴν ὁδὸν σκοπεῖ."
       },
       {
-        "greek": "Ἡ στρατιὰ πρὸς τὸν Μαίανδρον ἀφικνεῖται. ἐπὶ τοῦ ποταμοῦ γέφυρα ἐκ πλοίων ἐστίν. οἱ στρατιῶται ἐπὶ τῆς γεφύρας βαδίζουσιν· οἱ παρασκευαζόμενοι τὰ ὅπλα καὶ τὰ χρήματα φυλάττουσιν.",
         "gloss": [
           {
             "greek": "τὸν Μαίανδρον",
@@ -73556,10 +85864,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "οἱ παρασκευαζόμενοι",
             "english": "those preparing; middle participle"
           }
-        ]
+        ],
+        "greek": "Ἡ στρατιὰ πρὸς τὸν Μαίανδρον ἀφικνεῖται. ἐπὶ τοῦ ποταμοῦ γέφυρα ἐκ πλοίων ἐστίν. οἱ στρατιῶται ἐπὶ τῆς γεφύρας βαδίζουσιν· οἱ παρασκευαζόμενοι τὰ ὅπλα καὶ τὰ χρήματα φυλάττουσιν."
       },
       {
-        "greek": "Ἐν Φρυγίᾳ ἡ στρατιὰ πρὸς Κολοσσὰς πορεύεται, ἔπειτα δὲ εἰς Κελαινὰς ἀφικνεῖται. ἐνταῦθα ὁ Κῦρος οἰκήματα καὶ παράδεισον ἔχει. ὁ Μαίανδρος διὰ τοῦ παραδείσου ῥεῖ.",
         "gloss": [
           {
             "greek": "Ἐν Φρυγίᾳ",
@@ -73593,10 +85901,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ῥεῖ",
             "english": "flows; contracted present"
           }
-        ]
+        ],
+        "greek": "Ἐν Φρυγίᾳ ἡ στρατιὰ πρὸς Κολοσσὰς πορεύεται, ἔπειτα δὲ εἰς Κελαινὰς ἀφικνεῖται. ἐνταῦθα ὁ Κῦρος οἰκήματα καὶ παράδεισον ἔχει. ὁ Μαίανδρος διὰ τοῦ παραδείσου ῥεῖ."
       },
       {
-        "greek": "Ἄλλα στρατεύματα πρὸς Κῦρον ἔρχονται. ὁ Κλέαρχος ὁπλίτας καὶ πελταστὰς καὶ τοξότας ἄγει. οἱ στρατιῶται οἱ παρασκευαζόμενοι ἐν τῷ παραδείσῳ εἰσίν, καὶ ὁ Κῦρος τὴν στρατιὰν ἐξετάζει.",
         "gloss": [
           {
             "greek": "Κλέαρχος",
@@ -73618,10 +85926,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐξετάζει",
             "english": "reviews; inspects"
           }
-        ]
+        ],
+        "greek": "Ἄλλα στρατεύματα πρὸς Κῦρον ἔρχονται. ὁ Κλέαρχος ὁπλίτας καὶ πελταστὰς καὶ τοξότας ἄγει. οἱ στρατιῶται οἱ παρασκευαζόμενοι ἐν τῷ παραδείσῳ εἰσίν, καὶ ὁ Κῦρος τὴν στρατιὰν ἐξετάζει."
       },
       {
-        "greek": "Ὁ Ξενοφῶν πορευόμενος τοὺς φίλους ὁρᾷ. οἱ φίλοι διαλέγονται περὶ τῆς ὁδοῦ· «ἡ στρατιὰ μεγάλῃ παρασκευῇ χρῆται», λέγουσιν. ἄλλοι δὲ τὰ ἑαυτῶν πράγματα παρασκευάζονται.",
         "gloss": [
           {
             "greek": "πορευόμενος",
@@ -73639,10 +85947,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τὰ ἑαυτῶν πράγματα",
             "english": "their own belongings"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν πορευόμενος τοὺς φίλους ὁρᾷ. οἱ φίλοι διαλέγονται περὶ τῆς ὁδοῦ· «ἡ στρατιὰ μεγάλῃ παρασκευῇ χρῆται», λέγουσιν. ἄλλοι δὲ τὰ ἑαυτῶν πράγματα παρασκευάζονται."
       },
       {
-        "greek": "Ἡ στρατιὰ εἰς Πέλτας ἀφικνεῖται. ὁ Ξενίας θυσίαν καὶ ἀγῶνας παρασκευάζει πρὸς τιμὴν τοῦ Λυκαίου Διός. οἱ ἀθληταὶ ἀγωνίζονται, καὶ ὁ Κῦρος τοὺς ἀγῶνας θεᾶται. χρυσαῖ στλεγγίδες ἆθλά εἰσιν.",
         "gloss": [
           {
             "greek": "εἰς Πέλτας",
@@ -73668,10 +85976,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἆθλά",
             "english": "prizes; accent before enclitic εἰσιν"
           }
-        ]
+        ],
+        "greek": "Ἡ στρατιὰ εἰς Πέλτας ἀφικνεῖται. ὁ Ξενίας θυσίαν καὶ ἀγῶνας παρασκευάζει πρὸς τιμὴν τοῦ Λυκαίου Διός. οἱ ἀθληταὶ ἀγωνίζονται, καὶ ὁ Κῦρος τοὺς ἀγῶνας θεᾶται. χρυσαῖ στλεγγίδες ἆθλά εἰσιν."
       },
       {
-        "greek": "Οἱ ἀγωνιζόμενοι τοὺς φίλους χαίρειν ποιοῦσιν, ἀλλὰ οἱ στρατιῶται καὶ μισθὸν ζητοῦσιν. εἰς Καΰστρου πεδίον ἀφικνοῦνται. ἐκεῖ ὁ Κῦρος τὸν μισθὸν πλείω ἢ τριῶν μηνῶν ὀφείλει.",
         "gloss": [
           {
             "greek": "Οἱ ἀγωνιζόμενοι",
@@ -73697,10 +86005,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ὀφείλει",
             "english": "owes"
           }
-        ]
+        ],
+        "greek": "Οἱ ἀγωνιζόμενοι τοὺς φίλους χαίρειν ποιοῦσιν, ἀλλὰ οἱ στρατιῶται καὶ μισθὸν ζητοῦσιν. εἰς Καΰστρου πεδίον ἀφικνοῦνται. ἐκεῖ ὁ Κῦρος τὸν μισθὸν πλείω ἢ τριῶν μηνῶν ὀφείλει."
       },
       {
-        "greek": "Οἱ στρατιῶται πρὸς τὸν Κῦρον πολλάκις ἔρχονται καὶ τὸν μισθὸν αἰτοῦσιν. ὁ Κῦρος ἐλπίδας λέγει, ἀλλὰ τὰ χρήματα οὔπω πάρεστιν. ὁ Ξενοφῶν βλέπει τὸν τῶν στρατιωτῶν πόνον· οἱ πορευόμενοι τροφῆς καὶ μισθοῦ χρῄζουσιν.",
         "gloss": [
           {
             "greek": "πολλάκις",
@@ -73722,7 +86030,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τροφῆς καὶ μισθοῦ χρῄζουσιν",
             "english": "need food and pay; χρῄζω with genitive"
           }
-        ]
+        ],
+        "greek": "Οἱ στρατιῶται πρὸς τὸν Κῦρον πολλάκις ἔρχονται καὶ τὸν μισθὸν αἰτοῦσιν. ὁ Κῦρος ἐλπίδας λέγει, ἀλλὰ τὰ χρήματα οὔπω πάρεστιν. ὁ Ξενοφῶν βλέπει τὸν τῶν στρατιωτῶν πόνον· οἱ πορευόμενοι τροφῆς καὶ μισθοῦ χρῄζουσιν."
       }
     ],
     "translation": "Cyrus travels from Sardis, and the army marches through Lydia. Those traveling carry their weapons. Xenophon examines the route with Proxenus.\n\nThe army arrives at the Maeander. Over the river is a bridge made of boats. The soldiers walk over the bridge; those preparing keep watch over weapons and resources.\n\nIn Phrygia the army travels to Colossae and then arrives at Celaenae. There Cyrus has buildings and a park. The Maeander flows through the park.\n\nOther contingents come to Cyrus. Clearchus leads hoplites, peltasts, and archers. The soldiers who are preparing are in the park, and Cyrus reviews the army.\n\nWhile traveling, Xenophon sees his friends. The friends discuss the route: “The army uses extensive preparation,” they say. Others prepare their own belongings.\n\nThe army arrives at Peltae. Xenias prepares a sacrifice and games in honor of Lycaean Zeus. The athletes compete, and Cyrus watches the games. Golden strigils are the prizes.\n\nThose competing make their friends rejoice, but the soldiers also ask for pay. They arrive at Caystru-pedion. There Cyrus owes more than three months’ pay.\n\nThe soldiers repeatedly come to Cyrus and ask for their pay. Cyrus speaks of hopes, but the money is not yet available. Xenophon sees the soldiers’ effort; those marching need food and pay.",
@@ -78558,7 +90867,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Κῦρος τὸν μισθὸν ὀφείλει, καὶ οἱ στρατιῶται πολλάκις αἰτοῦσι τὰ χρήματα. τότε ἡ Ἐπύαξα πρὸς τὸν Κῦρον ἔρχεται. ἡ γυνὴ τοῦ Συεννέσιος, τοῦ τῶν Κιλίκων ἄρχοντος, σὺν φύλαξι πορεύεται.",
         "gloss": [
           {
             "greek": "τότε",
@@ -78580,10 +90888,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "σὺν φύλαξι",
             "english": "with guards; dative plural"
           }
-        ]
+        ],
+        "greek": "Ὁ Κῦρος τὸν μισθὸν ὀφείλει, καὶ οἱ στρατιῶται πολλάκις αἰτοῦσι τὰ χρήματα. τότε ἡ Ἐπύαξα πρὸς τὸν Κῦρον ἔρχεται. ἡ γυνὴ τοῦ Συεννέσιος, τοῦ τῶν Κιλίκων ἄρχοντος, σὺν φύλαξι πορεύεται."
       },
       {
-        "greek": "Λέγεται ὅτι ἡ Ἐπύαξα τῷ Κύρῳ πολλὰ χρήματα παρέχει. ὁ δὲ Κῦρος τότε τῇ στρατιᾷ μισθὸν τεττάρων μηνῶν δίδωσιν. ἡ μὲν τῶν χρημάτων δόσις λόγος ἐστίν, ὁ δὲ τῶν τεττάρων μηνῶν μισθὸς ἐν τῇ διηγήσει σαφῶς δηλοῦται.",
         "gloss": [
           {
             "greek": "Λέγεται ὅτι",
@@ -78617,10 +90925,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "σαφῶς δηλοῦται",
             "english": "is stated clearly; passive contract form"
           }
-        ]
+        ],
+        "greek": "Λέγεται ὅτι ἡ Ἐπύαξα τῷ Κύρῳ πολλὰ χρήματα παρέχει. ὁ δὲ Κῦρος τότε τῇ στρατιᾷ μισθὸν τεττάρων μηνῶν δίδωσιν. ἡ μὲν τῶν χρημάτων δόσις λόγος ἐστίν, ὁ δὲ τῶν τεττάρων μηνῶν μισθὸς ἐν τῇ διηγήσει σαφῶς δηλοῦται."
       },
       {
-        "greek": "Ἡ στρατιὰ πρὸς Τυριαῖον πορεύεται καὶ ἐκεῖ τρεῖς ἡμέρας μένει. λέγεται ὅτι ἡ Ἐπύαξα τὴν στρατιὰν ἰδεῖν βούλεται. ὁ Κῦρος πᾶσαν τὴν στρατιὰν ἐν τῷ πεδίῳ τάττει.",
         "gloss": [
           {
             "greek": "πρὸς Τυριαῖον",
@@ -78646,10 +90954,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τάττει",
             "english": "draws up; organizes"
           }
-        ]
+        ],
+        "greek": "Ἡ στρατιὰ πρὸς Τυριαῖον πορεύεται καὶ ἐκεῖ τρεῖς ἡμέρας μένει. λέγεται ὅτι ἡ Ἐπύαξα τὴν στρατιὰν ἰδεῖν βούλεται. ὁ Κῦρος πᾶσαν τὴν στρατιὰν ἐν τῷ πεδίῳ τάττει."
       },
       {
-        "greek": "Οἱ Ἕλληνες τὰ ὅπλα ἔχουσιν. πᾶς ὁπλίτης ἀσπίδα φέρει, καὶ οἱ στρατηγοὶ τὰ ἑαυτῶν στρατεύματα τάττουσιν. ὁ Κῦρος καὶ ἡ Ἐπύαξα ἐν ἁμάξαις τὴν τάξιν θεῶνται.",
         "gloss": [
           {
             "greek": "πᾶς ὁπλίτης",
@@ -78675,10 +90983,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "θεῶνται",
             "english": "watch; alpha-contract deponent plural"
           }
-        ]
+        ],
+        "greek": "Οἱ Ἕλληνες τὰ ὅπλα ἔχουσιν. πᾶς ὁπλίτης ἀσπίδα φέρει, καὶ οἱ στρατηγοὶ τὰ ἑαυτῶν στρατεύματα τάττουσιν. ὁ Κῦρος καὶ ἡ Ἐπύαξα ἐν ἁμάξαις τὴν τάξιν θεῶνται."
       },
       {
-        "greek": "Ἡ σάλπιγξ σημαίνει, καὶ πάντες οἱ Ἕλληνες πρὸς τὸ στρατόπεδον τρέχουσιν. ἡ Ἐπύαξα φοβεῖται καὶ ἐν τῇ ἁμάξῃ φεύγει. οἱ δὲ ἐν τῇ ἀγορᾷ τὰ χρήματα καταλείπουσι καὶ φεύγουσιν.",
         "gloss": [
           {
             "greek": "Ἡ σάλπιγξ",
@@ -78712,10 +91020,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "καταλείπουσι",
             "english": "leave behind"
           }
-        ]
+        ],
+        "greek": "Ἡ σάλπιγξ σημαίνει, καὶ πάντες οἱ Ἕλληνες πρὸς τὸ στρατόπεδον τρέχουσιν. ἡ Ἐπύαξα φοβεῖται καὶ ἐν τῇ ἁμάξῃ φεύγει. οἱ δὲ ἐν τῇ ἀγορᾷ τὰ χρήματα καταλείπουσι καὶ φεύγουσιν."
       },
       {
-        "greek": "Οἱ μὲν στρατιῶται γελῶσιν, οἱ δὲ ἔμποροι φόβον ἔχουσιν. αἱ χεῖρες τῶν στρατιωτῶν τὰ ὅπλα φέρουσιν· αἱ δὲ τῶν ἐμπόρων χεῖρες τὰ πράγματα οὐκέτι κρατοῦσιν. ἡ αὐτὴ παρασκευὴ τοῖς μὲν καλὴ φαίνεται, τοῖς δὲ φοβερά.",
         "gloss": [
           {
             "greek": "γελῶσιν",
@@ -78749,10 +91057,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "φοβερά",
             "english": "frightening"
           }
-        ]
+        ],
+        "greek": "Οἱ μὲν στρατιῶται γελῶσιν, οἱ δὲ ἔμποροι φόβον ἔχουσιν. αἱ χεῖρες τῶν στρατιωτῶν τὰ ὅπλα φέρουσιν· αἱ δὲ τῶν ἐμπόρων χεῖρες τὰ πράγματα οὐκέτι κρατοῦσιν. ἡ αὐτὴ παρασκευὴ τοῖς μὲν καλὴ φαίνεται, τοῖς δὲ φοβερά."
       },
       {
-        "greek": "Ὕστερον ἡ Ἐπύαξα εἰς Ταρσοὺς πρὸ τοῦ Κύρου ἀφικνεῖται. ἡ στρατιὰ τὴν Κιλικίαν ταράττει, καὶ οἱ ἄνθρωποι φόβον ἔχουσιν. ὁ Συέννεσις τῷ Κύρῳ οὐ προσέρχεται· ἡ δὲ γυνὴ πείθει τὸν ἄνδρα. ὁ δὲ Συέννεσις πιστὰ λαμβάνει.",
         "gloss": [
           {
             "greek": "Ὕστερον",
@@ -78786,10 +91094,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "πιστὰ λαμβάνει",
             "english": "receives assurances"
           }
-        ]
+        ],
+        "greek": "Ὕστερον ἡ Ἐπύαξα εἰς Ταρσοὺς πρὸ τοῦ Κύρου ἀφικνεῖται. ἡ στρατιὰ τὴν Κιλικίαν ταράττει, καὶ οἱ ἄνθρωποι φόβον ἔχουσιν. ὁ Συέννεσις τῷ Κύρῳ οὐ προσέρχεται· ἡ δὲ γυνὴ πείθει τὸν ἄνδρα. ὁ δὲ Συέννεσις πιστὰ λαμβάνει."
       },
       {
-        "greek": "Ὁ Συέννεσις καὶ ὁ Κῦρος εἰς λόγους ἔρχονται. ὁ μὲν χρήματα τῇ στρατιᾷ παρέχει, ὁ δὲ δῶρα δίδωσι καὶ περὶ τῆς χώρας ὑπισχνεῖται. ἡ Ἐπύαξα οὐ μόνον θεᾶται· πρὸς τὴν συνουσίαν βοηθεῖ. τὴν γνώμην τῆς γυναικὸς ὁ λόγος οὐ δηλοῖ.",
         "gloss": [
           {
             "greek": "εἰς λόγους ἔρχονται",
@@ -78815,7 +91123,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ὁ λόγος οὐ δηλοῖ",
             "english": "the account does not reveal; limitation of the evidence"
           }
-        ]
+        ],
+        "greek": "Ὁ Συέννεσις καὶ ὁ Κῦρος εἰς λόγους ἔρχονται. ὁ μὲν χρήματα τῇ στρατιᾷ παρέχει, ὁ δὲ δῶρα δίδωσι καὶ περὶ τῆς χώρας ὑπισχνεῖται. ἡ Ἐπύαξα οὐ μόνον θεᾶται· πρὸς τὴν συνουσίαν βοηθεῖ. τὴν γνώμην τῆς γυναικὸς ὁ λόγος οὐ δηλοῖ."
       }
     ],
     "translation": "Cyrus owes the pay, and the soldiers repeatedly request the money. Then Epyaxa comes to Cyrus. The wife of Syennesis, the ruler of the Cilicians, travels with guards.\n\nIt is reported that Epyaxa provides Cyrus with much money. At that time Cyrus gives the army four months’ pay. The gift of money is a report, whereas the four months’ pay is stated clearly in the account.\n\nThe army travels to Tyriaeum and stays there for three days. It is reported that Epyaxa wants to see the army. Cyrus draws up the whole army on the plain.\n\nThe Greeks have their weapons. Every hoplite carries a shield, and the generals arrange their own contingents. Cyrus and Epyaxa observe the formation from vehicles.\n\nThe trumpet signals, and all the Greeks run toward the camp. Epyaxa is frightened and flees in her carriage. The people in the market leave their goods behind and flee.\n\nThe soldiers laugh, but the traders are afraid. The soldiers’ hands carry weapons, while the traders’ hands no longer hold their belongings. The same display appears impressive to some and frightening to others.\n\nLater Epyaxa arrives at Tarsus before Cyrus. The army disrupts Cilicia, and the inhabitants are afraid. Syennesis does not approach Cyrus; but his wife persuades her husband. Syennesis receives assurances.\n\nSyennesis and Cyrus come to discussions. One provides money for the army; the other gives gifts and makes promises concerning the country. Epyaxa does more than watch: she helps bring about the meeting. The account does not reveal the woman’s private intention.",
@@ -83746,7 +96055,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Σωκράτης καὶ ὁ Λάχης καὶ ὁ Νικίας περὶ ἀνδρείας διαλέγονται. ὁ Σωκράτης ἐρωτᾷ· «τί ἐστιν ἀνδρεία;» ὁ δὲ Λάχης ἀκούων σκέπτεται περὶ τῶν ἐν τῇ μάχῃ στρατιωτῶν.",
         "gloss": [
           {
             "greek": "Ὁ Σωκράτης",
@@ -83780,10 +96088,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τῶν ἐν τῇ μάχῃ στρατιωτῶν",
             "english": "the soldiers in battle"
           }
-        ]
+        ],
+        "greek": "Ὁ Σωκράτης καὶ ὁ Λάχης καὶ ὁ Νικίας περὶ ἀνδρείας διαλέγονται. ὁ Σωκράτης ἐρωτᾷ· «τί ἐστιν ἀνδρεία;» ὁ δὲ Λάχης ἀκούων σκέπτεται περὶ τῶν ἐν τῇ μάχῃ στρατιωτῶν."
       },
       {
-        "greek": "Ὁ Λάχης λέγει· «ὁ ἐν τῇ τάξει μένων καὶ πρὸς τοὺς πολεμίους μαχόμενος ἀνδρεῖός ἐστιν. οὗτος οὐ φεύγει, ἀλλὰ τοὺς φίλους σῴζει.» ὁ Σωκράτης τὸν λέγοντα βλέπει.",
         "gloss": [
           {
             "greek": "ἐν τῇ τάξει",
@@ -83813,10 +96121,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "βλέπει",
             "english": "watches"
           }
-        ]
+        ],
+        "greek": "Ὁ Λάχης λέγει· «ὁ ἐν τῇ τάξει μένων καὶ πρὸς τοὺς πολεμίους μαχόμενος ἀνδρεῖός ἐστιν. οὗτος οὐ φεύγει, ἀλλὰ τοὺς φίλους σῴζει.» ὁ Σωκράτης τὸν λέγοντα βλέπει."
       },
       {
-        "greek": "Ὁ Σωκράτης ἐρωτᾷ· «τί δὲ οἱ φεύγοντες; οἱ Σκύθαι καὶ φεύγοντες καὶ διώκοντες μάχονται. οἱ ὑποχωροῦντες ἱππεῖς οὐ πάντες δειλοί εἰσιν.» ὁ Λάχης περὶ τῶν ἱππέων ὁμολογεῖ.",
         "gloss": [
           {
             "greek": "οἱ φεύγοντες",
@@ -83850,10 +96158,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ὁμολογεῖ",
             "english": "agrees"
           }
-        ]
+        ],
+        "greek": "Ὁ Σωκράτης ἐρωτᾷ· «τί δὲ οἱ φεύγοντες; οἱ Σκύθαι καὶ φεύγοντες καὶ διώκοντες μάχονται. οἱ ὑποχωροῦντες ἱππεῖς οὐ πάντες δειλοί εἰσιν.» ὁ Λάχης περὶ τῶν ἱππέων ὁμολογεῖ."
       },
       {
-        "greek": "Ὁ Σωκράτης καὶ περὶ τῶν Λακεδαιμονίων λέγει· «οἱ ὑποχωροῦντες στρατιῶται πάλιν μάχονται.» ὁ Λάχης τὸ παράδειγμα δέχεται. οὐ γὰρ μόνον οἱ μένοντες, ἀλλὰ καὶ οἱ ὑποχωροῦντες ἀνδρεῖοι φαίνονται.",
         "gloss": [
           {
             "greek": "τῶν Λακεδαιμονίων",
@@ -83883,10 +96191,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "φαίνονται",
             "english": "appear; middle forms"
           }
-        ]
+        ],
+        "greek": "Ὁ Σωκράτης καὶ περὶ τῶν Λακεδαιμονίων λέγει· «οἱ ὑποχωροῦντες στρατιῶται πάλιν μάχονται.» ὁ Λάχης τὸ παράδειγμα δέχεται. οὐ γὰρ μόνον οἱ μένοντες, ἀλλὰ καὶ οἱ ὑποχωροῦντες ἀνδρεῖοι φαίνονται."
       },
       {
-        "greek": "Ὁ Σωκράτης οὐ μόνον περὶ πολέμου ἐρωτᾷ. «ὁ τὴν νόσον φέρων καὶ ὁ ἐν πενίᾳ μένων καὶ ὁ ἐν τῇ πόλει λέγων πολλάκις κινδύνους ἔχει. τί κοινὸν ἔχουσιν οἱ ἀνδρεῖοι;»",
         "gloss": [
           {
             "greek": "περὶ πολέμου",
@@ -83916,10 +96224,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τί κοινὸν",
             "english": "what in common"
           }
-        ]
+        ],
+        "greek": "Ὁ Σωκράτης οὐ μόνον περὶ πολέμου ἐρωτᾷ. «ὁ τὴν νόσον φέρων καὶ ὁ ἐν πενίᾳ μένων καὶ ὁ ἐν τῇ πόλει λέγων πολλάκις κινδύνους ἔχει. τί κοινὸν ἔχουσιν οἱ ἀνδρεῖοι;»"
       },
       {
-        "greek": "Ὁ Λάχης πάλιν λέγει· «ἡ ἀνδρεία καρτερία τις.» ὁ Σωκράτης ἐρωτᾷ· «πᾶσα καρτερία καλή ἐστιν; ἡ μετὰ φρονήσεως καρτερία καλή ἐστιν· ἡ δὲ ἄνευ φρονήσεως;» οἱ ἀκούοντες τὴν ἐρώτησιν σκέπτονται.",
         "gloss": [
           {
             "greek": "καρτερία τις",
@@ -83949,10 +96257,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "σκέπτονται",
             "english": "consider; present middle"
           }
-        ]
+        ],
+        "greek": "Ὁ Λάχης πάλιν λέγει· «ἡ ἀνδρεία καρτερία τις.» ὁ Σωκράτης ἐρωτᾷ· «πᾶσα καρτερία καλή ἐστιν; ἡ μετὰ φρονήσεως καρτερία καλή ἐστιν· ἡ δὲ ἄνευ φρονήσεως;» οἱ ἀκούοντες τὴν ἐρώτησιν σκέπτονται."
       },
       {
-        "greek": "Ὁ λόγος ἔτι προχωρεῖ· οἱ διαλεγόμενοι οὐ παύονται ζητοῦντες. ὁ μὲν Λάχης τὸν ἐν τῇ τάξει μένοντα θαυμάζει, ὁ δὲ Σωκράτης καὶ τὴν γνώμην ἐξετάζει. ἆρα ὁ καρτερῶν ἀεὶ ὀρθῶς πράττει;",
         "gloss": [
           {
             "greek": "προχωρεῖ",
@@ -83986,7 +96294,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ὀρθῶς πράττει",
             "english": "acts rightly"
           }
-        ]
+        ],
+        "greek": "Ὁ λόγος ἔτι προχωρεῖ· οἱ διαλεγόμενοι οὐ παύονται ζητοῦντες. ὁ μὲν Λάχης τὸν ἐν τῇ τάξει μένοντα θαυμάζει, ὁ δὲ Σωκράτης καὶ τὴν γνώμην ἐξετάζει. ἆρα ὁ καρτερῶν ἀεὶ ὀρθῶς πράττει;"
       }
     ],
     "translation": "Socrates, Laches, and Nicias discuss courage. Socrates asks, “What is courage?” Laches listens and considers the soldiers in battle.\n\nLaches says, “The man remaining in his position and fighting against the enemies is brave. He does not flee but saves his friends.” Socrates watches the speaker.\n\nSocrates asks, “And what of those fleeing? The Scythians fight both while fleeing and while pursuing. The retreating horsemen are not all cowardly.” Laches agrees about the horsemen.\n\nSocrates also speaks about the Spartans: “The retreating soldiers fight again.” Laches accepts the example. For not only those remaining but also those retreating appear brave.\n\nSocrates does not ask only about war. “The person bearing illness, the person living in poverty, and the person speaking in the city often face dangers. What do brave people have in common?”\n\nLaches speaks again: “Courage is a kind of endurance.” Socrates asks, “Is all endurance good? Endurance with judgment is good; but what of endurance without judgment?” The listeners consider the question.\n\nThe discussion still proceeds; those conversing do not stop investigating. Laches admires the man remaining in his position, while Socrates also examines his judgment. Does the person persisting always act rightly?\n",
@@ -88745,7 +101054,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Κῦρος καὶ οἱ στρατιῶται ἐν Ταρσοῖς μένουσιν. ἡ πόλις ἐν Κιλικίᾳ ἐστίν. οἱ δὲ στρατιῶται οὐκ ἐθέλουσι πορεύεσθαι· ὑποπτεύουσι γὰρ πόλεμον πρὸς τὸν μέγαν βασιλέα.",
         "gloss": [
           {
             "greek": "ἐν Ταρσοῖς",
@@ -88771,10 +101079,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "πρὸς τὸν μέγαν βασιλέα",
             "english": "against the Great King"
           }
-        ]
+        ],
+        "greek": "Ὁ Κῦρος καὶ οἱ στρατιῶται ἐν Ταρσοῖς μένουσιν. ἡ πόλις ἐν Κιλικίᾳ ἐστίν. οἱ δὲ στρατιῶται οὐκ ἐθέλουσι πορεύεσθαι· ὑποπτεύουσι γὰρ πόλεμον πρὸς τὸν μέγαν βασιλέα."
       },
       {
-        "greek": "Τῶν στρατιωτῶν οἱ μὲν λέγουσιν· «οὐ πρὸς τὸν βασιλέα στρατευόμεθα· οὐκ ἐπὶ τοῦτο μισθούμεθα.» ὁ Κλέαρχος πρῶτον βίᾳ ἄγει τοὺς ἑαυτοῦ στρατιώτας. οἱ δὲ λίθους βάλλουσιν εἰς αὐτὸν καὶ τὰ ὑποζύγια.",
         "gloss": [
           {
             "greek": "Τῶν στρατιωτῶν",
@@ -88808,10 +101116,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τὰ ὑποζύγια",
             "english": "the pack animals"
           }
-        ]
+        ],
+        "greek": "Τῶν στρατιωτῶν οἱ μὲν λέγουσιν· «οὐ πρὸς τὸν βασιλέα στρατευόμεθα· οὐκ ἐπὶ τοῦτο μισθούμεθα.» ὁ Κλέαρχος πρῶτον βίᾳ ἄγει τοὺς ἑαυτοῦ στρατιώτας. οἱ δὲ λίθους βάλλουσιν εἰς αὐτὸν καὶ τὰ ὑποζύγια."
       },
       {
-        "greek": "Ἡ βία οὐκ ὠφελεῖ. ὁ Κλέαρχος τῶν ἑαυτοῦ στρατιωτῶν ἐκκλησίαν ποιεῖ καὶ δακρύει. οἱ παρόντες σιωπῶσιν. ὁ δὲ λέγει· «ὑμεῖς ἐμοὶ φίλοι καὶ σύμμαχοί ἐστε· ἐγὼ μεθ᾽ ὑμῶν μένω.»",
         "gloss": [
           {
             "greek": "ὠφελεῖ",
@@ -88845,10 +101153,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "μεθ᾽ ὑμῶν",
             "english": "with you; elided μετά"
           }
-        ]
+        ],
+        "greek": "Ἡ βία οὐκ ὠφελεῖ. ὁ Κλέαρχος τῶν ἑαυτοῦ στρατιωτῶν ἐκκλησίαν ποιεῖ καὶ δακρύει. οἱ παρόντες σιωπῶσιν. ὁ δὲ λέγει· «ὑμεῖς ἐμοὶ φίλοι καὶ σύμμαχοί ἐστε· ἐγὼ μεθ᾽ ὑμῶν μένω.»"
       },
       {
-        "greek": "Οἱ ἀκούοντες ἐπαινοῦσι τὸν Κλέαρχον. πολλοὶ τῶν ἄλλων στρατιωτῶν πρὸς αὐτὸν ἔρχονται. ὁ δὲ Κῦρος αὐτὸν καλεῖ· ὁ Κλέαρχος οὐκ ἔρχεται, ἀλλὰ λάθρᾳ ἄγγελον πέμπει. τῷ Κύρῳ ἀγγέλλει· «θάρρει· τὰ πράγματα καλῶς ἔχει.»",
         "gloss": [
           {
             "greek": "ἐπαινοῦσι",
@@ -88878,10 +101186,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τὰ πράγματα καλῶς ἔχει",
             "english": "matters are going well; neuter plural with singular verb"
           }
-        ]
+        ],
+        "greek": "Οἱ ἀκούοντες ἐπαινοῦσι τὸν Κλέαρχον. πολλοὶ τῶν ἄλλων στρατιωτῶν πρὸς αὐτὸν ἔρχονται. ὁ δὲ Κῦρος αὐτὸν καλεῖ· ὁ Κλέαρχος οὐκ ἔρχεται, ἀλλὰ λάθρᾳ ἄγγελον πέμπει. τῷ Κύρῳ ἀγγέλλει· «θάρρει· τὰ πράγματα καλῶς ἔχει.»"
       },
       {
-        "greek": "Ἐν τῇ ἐκκλησίᾳ οἱ μὲν τὴν οἴκαδε ὁδὸν ζητοῦσιν, οἱ δὲ περὶ πλοίων καὶ ἡγεμόνων λέγουσιν. χαλεπὸν δέ ἐστιν ἄνευ τῆς Κύρου γνώμης ἀπιέναι. τὰ ἐπιτήδεια ἐν τῇ τοῦ Κύρου ἀγορᾷ ἐστίν.",
         "gloss": [
           {
             "greek": "οἱ μὲν",
@@ -88911,10 +101219,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐν τῇ τοῦ Κύρου ἀγορᾷ",
             "english": "in Cyrus’s market"
           }
-        ]
+        ],
+        "greek": "Ἐν τῇ ἐκκλησίᾳ οἱ μὲν τὴν οἴκαδε ὁδὸν ζητοῦσιν, οἱ δὲ περὶ πλοίων καὶ ἡγεμόνων λέγουσιν. χαλεπὸν δέ ἐστιν ἄνευ τῆς Κύρου γνώμης ἀπιέναι. τὰ ἐπιτήδεια ἐν τῇ τοῦ Κύρου ἀγορᾷ ἐστίν."
       },
       {
-        "greek": "Οἱ στρατιῶται πρέσβεις πρὸς τὸν Κῦρον πέμπουσιν. οἱ πρέσβεις ἐρωτῶσι· «τί βούλει;» ὁ δὲ λέγει· «Ἀβροκόμας ἐχθρός μοί ἐστιν· πρὸς τοῦτον βούλομαι πορεύεσθαι.» οἱ πρέσβεις τὴν ἀπόκρισιν τοῖς στρατιώταις ἀγγέλλουσιν.",
         "gloss": [
           {
             "greek": "πρέσβεις",
@@ -88944,10 +101252,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τὴν ἀπόκρισιν",
             "english": "the answer"
           }
-        ]
+        ],
+        "greek": "Οἱ στρατιῶται πρέσβεις πρὸς τὸν Κῦρον πέμπουσιν. οἱ πρέσβεις ἐρωτῶσι· «τί βούλει;» ὁ δὲ λέγει· «Ἀβροκόμας ἐχθρός μοί ἐστιν· πρὸς τοῦτον βούλομαι πορεύεσθαι.» οἱ πρέσβεις τὴν ἀπόκρισιν τοῖς στρατιώταις ἀγγέλλουσιν."
       },
       {
-        "greek": "Οἱ στρατιῶται ἔτι ὑποπτεύουσι τὸν πρὸς τὸν βασιλέα πόλεμον, ὅμως δὲ ἕπεσθαι δοκεῖ αὐτοῖς. πλείονα μισθὸν αἰτοῦσιν, καὶ ὁ Κῦρος ὑπισχνεῖται ἡμιόλιον μισθόν. οὔπω δὲ φανερῶς λέγει ὅτι πρὸς τὸν βασιλέα ἄγει.",
         "gloss": [
           {
             "greek": "ἔτι",
@@ -88981,7 +101289,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "οὔπω δὲ φανερῶς",
             "english": "but not yet openly"
           }
-        ]
+        ],
+        "greek": "Οἱ στρατιῶται ἔτι ὑποπτεύουσι τὸν πρὸς τὸν βασιλέα πόλεμον, ὅμως δὲ ἕπεσθαι δοκεῖ αὐτοῖς. πλείονα μισθὸν αἰτοῦσιν, καὶ ὁ Κῦρος ὑπισχνεῖται ἡμιόλιον μισθόν. οὔπω δὲ φανερῶς λέγει ὅτι πρὸς τὸν βασιλέα ἄγει."
       }
     ],
     "translation": "Cyrus and the soldiers remain at Tarsus. The city is in Cilicia. The soldiers are unwilling to march; for they suspect a war against the Great King.\n\nSome of the soldiers say, “We are not serving against the King; we are not hired for this.” Clearchus first leads his own soldiers by force. They throw stones at him and the pack animals.\n\nForce does not help. Clearchus holds an assembly of his own soldiers and weeps. Those present are silent. He says, “You are my friends and allies; I remain with you.”\n\nThe listeners praise Clearchus. Many of the other soldiers come to him. Cyrus summons him; Clearchus does not come but secretly sends a messenger. He reports to Cyrus, “Take heart; matters are going well.”\n\nIn the assembly some seek the road home, while others speak about boats and guides. It is difficult to depart without Cyrus’s agreement. Supplies are in Cyrus’s market.\n\nThe soldiers send representatives to Cyrus. The representatives ask, “What do you want?” He says, “Abrocomas is my enemy; I want to march against him.” The representatives report the answer to the soldiers.\n\nThe soldiers still suspect the war against the King, but nevertheless decide to follow. They ask for greater pay, and Cyrus promises pay half as large again. Yet he does not openly state that he is leading them against the King.\n",
@@ -93799,7 +106108,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Κῦρος καὶ οἱ Ἕλληνες πρὸς τὴν Θάψακον ἔρχονται. ἡ πόλις παρὰ τῷ Εὐφράτῃ ποταμῷ ἐστίν. ἐνταῦθα ὁ Κῦρος φανερῶς λέγει· «πρὸς τὸν μέγαν βασιλέα πορευσόμεθα.»",
         "gloss": [
           {
             "greek": "πρὸς τὴν Θάψακον",
@@ -93825,10 +106133,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "πορευσόμεθα",
             "english": "we shall march; middle future"
           }
-        ]
+        ],
+        "greek": "Ὁ Κῦρος καὶ οἱ Ἕλληνες πρὸς τὴν Θάψακον ἔρχονται. ἡ πόλις παρὰ τῷ Εὐφράτῃ ποταμῷ ἐστίν. ἐνταῦθα ὁ Κῦρος φανερῶς λέγει· «πρὸς τὸν μέγαν βασιλέα πορευσόμεθα.»"
       },
       {
-        "greek": "Οἱ στρατηγοὶ τοῖς στρατιώταις ἀγγέλλουσι τὸν τοῦ Κύρου λόγον. οἱ δὲ ὀργίζονται· «νῦν τὸν πόλεμον μανθάνομεν. οὐκ ἀκολουθήσομεν ἄνευ χρημάτων.» χρήματα οὖν αἰτοῦσι πρὸς τὸν μακρὸν δρόμον.",
         "gloss": [
           {
             "greek": "ἀγγέλλουσι",
@@ -93858,10 +106166,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "πρὸς τὸν μακρὸν δρόμον",
             "english": "for the long journey"
           }
-        ]
+        ],
+        "greek": "Οἱ στρατηγοὶ τοῖς στρατιώταις ἀγγέλλουσι τὸν τοῦ Κύρου λόγον. οἱ δὲ ὀργίζονται· «νῦν τὸν πόλεμον μανθάνομεν. οὐκ ἀκολουθήσομεν ἄνευ χρημάτων.» χρήματα οὖν αἰτοῦσι πρὸς τὸν μακρὸν δρόμον."
       },
       {
-        "greek": "Ὁ Κῦρος ὑπισχνεῖται πέντε μνᾶς ἑκάστῳ στρατιώτῃ ἐν Βαβυλῶνι. «δώσω ὑμῖν χρήματα· καὶ μισθὸν παρέξω μέχρι τῆς εἰς τὴν Ἰωνίαν ἀφίξεως.» οἱ στρατιῶται τὴν ὑπόσχεσιν ἀκούουσιν.",
         "gloss": [
           {
             "greek": "πέντε μνᾶς",
@@ -93891,10 +106199,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τὴν ὑπόσχεσιν",
             "english": "the promise"
           }
-        ]
+        ],
+        "greek": "Ὁ Κῦρος ὑπισχνεῖται πέντε μνᾶς ἑκάστῳ στρατιώτῃ ἐν Βαβυλῶνι. «δώσω ὑμῖν χρήματα· καὶ μισθὸν παρέξω μέχρι τῆς εἰς τὴν Ἰωνίαν ἀφίξεως.» οἱ στρατιῶται τὴν ὑπόσχεσιν ἀκούουσιν."
       },
       {
-        "greek": "Οἱ Ἕλληνες διαβαίνουσι τὸν Εὐφράτην. οἱ δὲ τῆς πόλεως ἄνθρωποι τὴν διάβασιν θαυμάζουσιν· τὸ ὕδωρ οὐ βαθύ ἐστιν. ἡ στρατιὰ νῦν προχωρεῖ, καὶ ὁ πρὸς τὸν βασιλέα πόλεμος φανερός ἐστιν.",
         "gloss": [
           {
             "greek": "διαβαίνουσι",
@@ -93928,10 +106236,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "φανερός",
             "english": "openly known"
           }
-        ]
+        ],
+        "greek": "Οἱ Ἕλληνες διαβαίνουσι τὸν Εὐφράτην. οἱ δὲ τῆς πόλεως ἄνθρωποι τὴν διάβασιν θαυμάζουσιν· τὸ ὕδωρ οὐ βαθύ ἐστιν. ἡ στρατιὰ νῦν προχωρεῖ, καὶ ὁ πρὸς τὸν βασιλέα πόλεμος φανερός ἐστιν."
       },
       {
-        "greek": "Ἐν ἄλλῳ τόπῳ, ὀλίγῳ χρόνῳ πρὸ τῆς μάχης, ὁ Κῦρος τοὺς στρατηγοὺς καὶ τοὺς λοχαγοὺς καλεῖ. λέγει· «ἄνδρες Ἕλληνες, ὑμᾶς τιμῶ καὶ τὴν ὑμετέραν ἐλευθερίαν θαυμάζω. νῦν περὶ τῆς μάχης βουλευσόμεθα.»",
         "gloss": [
           {
             "greek": "Ἐν ἄλλῳ τόπῳ",
@@ -93957,10 +106265,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "βουλευσόμεθα",
             "english": "we shall deliberate; middle future"
           }
-        ]
+        ],
+        "greek": "Ἐν ἄλλῳ τόπῳ, ὀλίγῳ χρόνῳ πρὸ τῆς μάχης, ὁ Κῦρος τοὺς στρατηγοὺς καὶ τοὺς λοχαγοὺς καλεῖ. λέγει· «ἄνδρες Ἕλληνες, ὑμᾶς τιμῶ καὶ τὴν ὑμετέραν ἐλευθερίαν θαυμάζω. νῦν περὶ τῆς μάχης βουλευσόμεθα.»"
       },
       {
-        "greek": "«Οἱ πολέμιοι πολλοί εἰσι καὶ μετὰ πολλῆς κραυγῆς μαχοῦνται. ὑμεῖς δὲ θαρρήσετε. ἐπὶ τῇ νίκῃ τοὺς φίλους πλουσίους ποιήσω καὶ χρυσοῦς στεφάνους δώσω.» οὕτως ὁ Κῦρος τοὺς ἀκούοντας θαρρύνει.",
         "gloss": [
           {
             "greek": "μετὰ πολλῆς κραυγῆς",
@@ -93998,10 +106306,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "θαρρύνει",
             "english": "encourages"
           }
-        ]
+        ],
+        "greek": "«Οἱ πολέμιοι πολλοί εἰσι καὶ μετὰ πολλῆς κραυγῆς μαχοῦνται. ὑμεῖς δὲ θαρρήσετε. ἐπὶ τῇ νίκῃ τοὺς φίλους πλουσίους ποιήσω καὶ χρυσοῦς στεφάνους δώσω.» οὕτως ὁ Κῦρος τοὺς ἀκούοντας θαρρύνει."
       },
       {
-        "greek": "Οἱ μὲν χαίρουσιν, οἱ δὲ περὶ τῶν ὑποσχέσεων ἐρωτῶσιν· «ἆρα ὁ Κῦρος τὰ χρήματα παρέξει; τί ἕκαστος λήψεται;» οἱ στρατηγοὶ αὐτὸν κελεύουσι μὴ μάχεσθαι, ἀλλ᾽ ὄπισθεν μένειν. ἡ νίκη οὔπω βεβαία ἐστίν.",
         "gloss": [
           {
             "greek": "τῶν ὑποσχέσεων",
@@ -94035,7 +106343,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "οὔπω βεβαία",
             "english": "not yet certain"
           }
-        ]
+        ],
+        "greek": "Οἱ μὲν χαίρουσιν, οἱ δὲ περὶ τῶν ὑποσχέσεων ἐρωτῶσιν· «ἆρα ὁ Κῦρος τὰ χρήματα παρέξει; τί ἕκαστος λήψεται;» οἱ στρατηγοὶ αὐτὸν κελεύουσι μὴ μάχεσθαι, ἀλλ᾽ ὄπισθεν μένειν. ἡ νίκη οὔπω βεβαία ἐστίν."
       }
     ],
     "translation": "Cyrus and the Greeks come to Thapsacus. The city is beside the Euphrates River. Here Cyrus says openly, “We shall march against the Great King.”\n\nThe generals report Cyrus’s statement to the soldiers. They are angry: “Now we learn of the war. We shall not follow without money.” So they request money for the long journey.\n\nCyrus promises five minas to each soldier at Babylon. “I shall give you money, and I shall provide pay until the arrival back in Ionia.” The soldiers hear the promise.\n\nThe Greeks cross the Euphrates. The people of the city marvel at the crossing; the water is not deep. The army now advances, and the war against the King is openly known.\n\nIn another place, a short time before the battle, Cyrus summons the generals and captains. He says, “Men of Greece, I honor you and admire your freedom. Now we shall deliberate about the battle.”\n\n“The enemies are numerous and will fight with much shouting. But you will take courage. Upon victory I shall make my friends wealthy and give golden crowns.” In this way Cyrus encourages his listeners.\n\nSome rejoice, while others ask about the promises: “Will Cyrus provide the money? What will each person receive?” The generals urge him not to fight but to remain behind. Victory is not yet certain.\n",
@@ -98807,7 +111116,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Νῦν ὁ λόγος περὶ Ἀθηνῶν ἐστιν, οὐ περὶ τῆς Κύρου ὁδοῦ. μετὰ τὴν ἐν Μουνυχίᾳ μάχην οἱ πολῖται τοὺς νεκροὺς φέρουσιν. ὁ Κλεόκριτος, ὁ τῶν μυστῶν κῆρυξ, πρὸς τοὺς ἄλλους πολίτας ἔρχεται.",
         "gloss": [
           {
             "greek": "περὶ Ἀθηνῶν",
@@ -98833,10 +111141,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ὁ τῶν μυστῶν κῆρυξ",
             "english": "the herald of the initiates; religious office"
           }
-        ]
+        ],
+        "greek": "Νῦν ὁ λόγος περὶ Ἀθηνῶν ἐστιν, οὐ περὶ τῆς Κύρου ὁδοῦ. μετὰ τὴν ἐν Μουνυχίᾳ μάχην οἱ πολῖται τοὺς νεκροὺς φέρουσιν. ὁ Κλεόκριτος, ὁ τῶν μυστῶν κῆρυξ, πρὸς τοὺς ἄλλους πολίτας ἔρχεται."
       },
       {
-        "greek": "Ὁ Κλεόκριτος ἔρχεται ἀγγελῶν τὴν γνώμην αὐτοῦ. καλὴν φωνὴν ἔχει, καὶ οἱ πολῖται σιωπῶσιν. «ὦ πολῖται,» λέγει, «τί ἡμᾶς ἐκ τῆς πόλεως ἐλαύνετε; διὰ τί βούλεσθε ἡμᾶς ἀποκτείνειν;»",
         "gloss": [
           {
             "greek": "ἀγγελῶν",
@@ -98870,10 +111178,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἀποκτείνειν",
             "english": "to kill; infinitive"
           }
-        ]
+        ],
+        "greek": "Ὁ Κλεόκριτος ἔρχεται ἀγγελῶν τὴν γνώμην αὐτοῦ. καλὴν φωνὴν ἔχει, καὶ οἱ πολῖται σιωπῶσιν. «ὦ πολῖται,» λέγει, «τί ἡμᾶς ἐκ τῆς πόλεως ἐλαύνετε; διὰ τί βούλεσθε ἡμᾶς ἀποκτείνειν;»"
       },
       {
-        "greek": "«Κοινὰ ἔχομεν ἱερὰ καὶ θυσίας καὶ ἑορτάς. ἐν ταῖς ἑορταῖς σὺν ἀλλήλοις χορεύομεν, καὶ τὴν αὐτὴν παιδείαν ἔχομεν. καὶ ἐν πολέμῳ σύμμαχοι ἐσμεν· τὴν κοινὴν ἐλευθερίαν φυλάττομεν.»",
         "gloss": [
           {
             "greek": "Κοινὰ ἔχομεν",
@@ -98907,10 +111215,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "φυλάττομεν",
             "english": "we guard; Attic -ττ- form"
           }
-        ]
+        ],
+        "greek": "«Κοινὰ ἔχομεν ἱερὰ καὶ θυσίας καὶ ἑορτάς. ἐν ταῖς ἑορταῖς σὺν ἀλλήλοις χορεύομεν, καὶ τὴν αὐτὴν παιδείαν ἔχομεν. καὶ ἐν πολέμῳ σύμμαχοι ἐσμεν· τὴν κοινὴν ἐλευθερίαν φυλάττομεν.»"
       },
       {
-        "greek": "«Ἡ συγγένεια πολλοὺς ἡμῶν συνδεῖ, καὶ ἡ φιλία ἰσχυρά ἐστιν. τῶν δὲ νεκρῶν οἱ μὲν ἡμέτεροι, οἱ δὲ ὑμέτεροί εἰσιν. ἡμεῖς καὶ ἐπὶ τοῖς ὑμετέροις δακρύομεν. οὐκ ἐχθροὺς, ἀλλὰ πολίτας ὑμᾶς νομίζομεν.»",
         "gloss": [
           {
             "greek": "Ἡ συγγένεια",
@@ -98948,10 +111256,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ὑμᾶς νομίζομεν",
             "english": "we regard you"
           }
-        ]
+        ],
+        "greek": "«Ἡ συγγένεια πολλοὺς ἡμῶν συνδεῖ, καὶ ἡ φιλία ἰσχυρά ἐστιν. τῶν δὲ νεκρῶν οἱ μὲν ἡμέτεροι, οἱ δὲ ὑμέτεροί εἰσιν. ἡμεῖς καὶ ἐπὶ τοῖς ὑμετέροις δακρύομεν. οὐκ ἐχθροὺς, ἀλλὰ πολίτας ὑμᾶς νομίζομεν.»"
       },
       {
-        "greek": "«Δεῖ τὴν πατρίδα σῴζειν· χρὴ μὴ πείθεσθαι τοῖς τριάκοντα. οἱ γὰρ τριάκοντα τὴν ἰδίαν ὠφέλειαν ζητοῦσιν. ἡμεῖς τὴν κοινὴν σωτηρίαν ζητήσομεν καὶ περὶ τοῦ δικαίου κρινοῦμεν.»",
         "gloss": [
           {
             "greek": "Δεῖ",
@@ -98985,10 +111293,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "κρινοῦμεν",
             "english": "we shall judge; liquid/nasal future, adapted wording"
           }
-        ]
+        ],
+        "greek": "«Δεῖ τὴν πατρίδα σῴζειν· χρὴ μὴ πείθεσθαι τοῖς τριάκοντα. οἱ γὰρ τριάκοντα τὴν ἰδίαν ὠφέλειαν ζητοῦσιν. ἡμεῖς τὴν κοινὴν σωτηρίαν ζητήσομεν καὶ περὶ τοῦ δικαίου κρινοῦμεν.»"
       },
       {
-        "greek": "Ὁ Κλεόκριτος τὸν λόγον λέγει· οἱ δὲ ἄρχοντες τοὺς ἑαυτῶν ἄνδρας ἀπάγουσιν. οὐ πάντες εὐθὺς φίλοι γίγνονται. οἱ μὲν ἀκούουσι, οἱ δὲ ἀπέρχονται· ἡ πόλις ἔτι ἐν κινδύνῳ ἐστίν.",
         "gloss": [
           {
             "greek": "οἱ δὲ ἄρχοντες",
@@ -99018,10 +111326,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐν κινδύνῳ",
             "english": "in danger"
           }
-        ]
+        ],
+        "greek": "Ὁ Κλεόκριτος τὸν λόγον λέγει· οἱ δὲ ἄρχοντες τοὺς ἑαυτῶν ἄνδρας ἀπάγουσιν. οὐ πάντες εὐθὺς φίλοι γίγνονται. οἱ μὲν ἀκούουσι, οἱ δὲ ἀπέρχονται· ἡ πόλις ἔτι ἐν κινδύνῳ ἐστίν."
       },
       {
-        "greek": "Πάλιν περὶ τῶν ἡγεμόνων σκοποῦμεν. τίνος ἕνεκα οἱ πολῖται πορεύονται; τίνος ἕνεκα οἱ στρατιῶται μαχοῦνται; «εἶμι περὶ τῆς σωτηρίας ἐρωτήσων» ἐστὶ λόγος τοῦ ζητοῦντος, οὐ λόγος τοῦ Κλεοκρίτου. οὐχ ὁ αὐτὸς σκοπὸς ἑκάστῳ ἡγεμόνι ἐστίν.",
         "gloss": [
           {
             "greek": "σκοποῦμεν",
@@ -99055,7 +111363,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἑκάστῳ ἡγεμόνι",
             "english": "for every leader"
           }
-        ]
+        ],
+        "greek": "Πάλιν περὶ τῶν ἡγεμόνων σκοποῦμεν. τίνος ἕνεκα οἱ πολῖται πορεύονται; τίνος ἕνεκα οἱ στρατιῶται μαχοῦνται; «εἶμι περὶ τῆς σωτηρίας ἐρωτήσων» ἐστὶ λόγος τοῦ ζητοῦντος, οὐ λόγος τοῦ Κλεοκρίτου. οὐχ ὁ αὐτὸς σκοπὸς ἑκάστῳ ἡγεμόνι ἐστίν."
       }
     ],
     "translation": "Now the account concerns Athens, not Cyrus’s journey. After the battle at Munychia the citizens carry the dead. Cleocritus, the herald of the initiates, approaches the other citizens.\n\nCleocritus comes to announce his judgment. He has a fine voice, and the citizens are silent. “Fellow citizens,” he says, “why do you drive us from the city? Why do you want to kill us?”\n\n“We share rites, sacrifices, and festivals. At the festivals we dance together, and we share the same education. In war too we are comrades; we guard our common freedom.”\n\n“Kinship binds many of us, and friendship is strong. Some of the dead are ours, others yours. We weep also for your dead. We regard you as citizens, not enemies.”\n\n“It is necessary to save our homeland; we must not obey the Thirty. For the Thirty seek their private advantage. We shall seek our common safety and judge what is just.”\n\nCleocritus delivers his speech, but the officials lead their own men away. Not everyone immediately becomes a friend. Some listen, others depart; the city is still in danger.\n\nAgain we consider leaders. For what purpose do the citizens go? For what purpose will the soldiers fight? “I shall go to ask about safety” is a statement of the person inquiring, not a statement of Cleocritus. Not every leader has the same purpose.\n",
@@ -104032,11 +116341,11 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Οἱ Ἕλληνες βουλὴν ἔλαβον περὶ τῆς σωτηρίας. τὸν μὲν ἀγῶνα τὸν παρ᾽ ἑαυτοῖς ἐνίκησαν, τὸν δὲ Κῦρον ἀπώλεσαν. νῦν δεῖ αὐτοὺς ὁδὸν πρὸς τὴν Ἑλλάδα ζητεῖν.",
+        "greek": "Οἱ Ἕλληνες ἐβουλεύοντο περὶ τῆς σωτηρίας. τὸν μὲν ἀγῶνα τὸν παρ᾽ ἑαυτοῖς ἐνίκησαν, τὸν δὲ Κῦρον ἀπώλεσαν. νῦν δεῖ αὐτοὺς ὁδὸν πρὸς τὴν Ἑλλάδα ζητεῖν.",
         "gloss": [
           {
-            "greek": "βουλὴν ἔλαβον",
-            "english": "took counsel; second aorist of λαμβάνω"
+            "greek": "ἐβουλεύοντο",
+            "english": "were deliberating; imperfect middle of βουλεύομαι, supported background action"
           },
           {
             "greek": "τὸν μὲν ἀγῶνα τὸν παρ᾽ ἑαυτοῖς",
@@ -104061,7 +116370,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       }
     ],
-    "translation": "The Greeks advanced toward their opponents. The opponents fled; the Greeks pursued them, but told one another to keep their formation.\n\nThe Greeks defeated the opponents in front of them; Cyrus, however, sought his brother. The Greeks’ victory did not decide the whole battle.\n\nCyrus saw the king and rushed toward him. A few friends went with him. There Cyrus fell and died.\n\nThe Greeks did not see Cyrus dying. They considered the victory in their own sector great. They had not yet learned what had happened to Cyrus.\n\nOn the next day messengers came to the Greeks. They said Cyrus was dead. On hearing the report, the soldiers learned of the disaster.\n\nThe Greeks took counsel about survival. They won the struggle in their own sector, but lost Cyrus. Now they must seek a route toward Greece.",
+    "translation": "The Greeks advanced toward their opponents. The opponents fled; the Greeks pursued them, but told one another to keep their formation.\n\nThe Greeks defeated the opponents in front of them; Cyrus, however, sought his brother. The Greeks’ victory did not decide the whole battle.\n\nCyrus saw the king and rushed toward him. A few friends went with him. There Cyrus fell and died.\n\nThe Greeks did not see Cyrus dying. They considered the victory in their own sector great. They had not yet learned what had happened to Cyrus.\n\nOn the next day messengers came to the Greeks. They said Cyrus was dead. On hearing the report, the soldiers learned of the disaster.\n\nThe Greeks were deliberating about survival. They won the struggle in their own sector, but lost Cyrus. Now they must seek a route toward Greece.",
     "sourceCitation": "Xenophon, Anabasis 1.8.17–29; 2.1.1–4. https://cais-soas.com/CAIS/History/hakhamaneshian/xenophon/anabasis/xeno_anbs_book_1.htm https://cais-soas.com/CAIS/History/hakhamaneshian/xenophon/anabasis/xeno_anbs_book_2.htm",
     "notesMarkdown": "The simplified Greek is newly composed for this course. It preserves the source distinctions explained above while reducing sentence complexity. The English translation aligns paragraph for paragraph. Supplementary grammar examples and commands illustrate forms and are not additional historical claims."
   },
@@ -104074,7 +116383,7 @@ Xenophon is young, but he wants to become wise.`;
         "body": [
           "νίκη means victory, while συμφορά means disaster. In this lesson both words describe the same battlefield at different scales. The possessive phrase ἡ τῶν Ἑλλήνων νίκη identifies whose local success is meant; it does not assert Cyrus’s accession.",
           "ἄγγελος is a messenger and ἀγγελία a report. Follow the message from arrival to learning: ἦλθον, then ἔμαθον. These whole-event forms move the narrative through a change in knowledge.",
-          "σωτηρία, survival or deliverance, becomes the army’s new concern. βουλὴν λαμβάνειν means to take counsel: the reading uses the aorist βουλὴν ἔλαβον. Distinguish a verb’s lexical meaning from the event’s effect on the story."
+          "σωτηρία, survival or deliverance, becomes the army’s new concern. ἐβουλεύοντο means they were deliberating: this imperfect middle of βουλεύομαι supplies background action. Contrast it with the whole-event second aorists ἦλθον and ἔμαθον; the grammar example uses ἔλαβον literally with τὰ δῶρα."
         ],
         "display": [
           {
@@ -104090,8 +116399,8 @@ Xenophon is young, but he wants to become wise.`;
             "english": "messenger / report"
           },
           {
-            "greek": "βουλὴν ἔλαβον",
-            "english": "they took counsel"
+            "greek": "ἐβουλεύοντο",
+            "english": "they were deliberating"
           },
           {
             "greek": "σωτηρία",
@@ -104157,8 +116466,8 @@ Xenophon is young, but he wants to become wise.`;
         },
         "examples": [
           {
-            "greek": "οἱ στρατιῶται τὴν βουλὴν ἔλαβον.",
-            "english": "The soldiers took counsel."
+            "greek": "οἱ στρατιῶται τὰ δῶρα ἔλαβον.",
+            "english": "The soldiers took the gifts."
           }
         ],
         "checks": [
@@ -105954,28 +118263,28 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "topic": "word-study",
           "category": "Grammar",
-          "prompt": "What does βουλὴν ἔλαβον mean?",
-          "explanation": "The noun and verb form an idiom about deliberation.",
+          "prompt": "What does ἐβουλεύοντο mean?",
+          "explanation": "The imperfect middle describes deliberation in progress, not a second-aorist event.",
           "choices": [
             {
               "text": "they fled the battle",
               "correct": false,
-              "feedback": "Review: The noun and verb form an idiom about deliberation."
+              "feedback": "Review: The imperfect middle describes deliberation in progress, not a second-aorist event."
             },
             {
-              "text": "they took counsel",
+              "text": "they were deliberating",
               "correct": true,
-              "feedback": "Correct: The noun and verb form an idiom about deliberation."
+              "feedback": "Correct: The imperfect middle describes deliberation in progress, not a second-aorist event."
             },
             {
               "text": "they saw the king",
               "correct": false,
-              "feedback": "Review: The noun and verb form an idiom about deliberation."
+              "feedback": "Review: The imperfect middle describes deliberation in progress, not a second-aorist event."
             },
             {
               "text": "they died",
               "correct": false,
-              "feedback": "Review: The noun and verb form an idiom about deliberation."
+              "feedback": "Review: The imperfect middle describes deliberation in progress, not a second-aorist event."
             }
           ]
         },
@@ -109149,7 +121458,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ἀκούσαντες οἱ Ἕλληνες πρὸς τὰ ὅπλα ἔδραμον. οἱ στρατηγοὶ οὐκέτι ἐν τῷ στρατοπέδῳ εἰσίν, οἱ δὲ στρατιῶται ἔτι ὅπλα ἔχουσιν. δεῖ νέαν βουλὴν λαβεῖν.",
+        "greek": "Ἀκούσαντες οἱ Ἕλληνες πρὸς τὰ ὅπλα ἔδραμον. οἱ στρατηγοὶ οὐκέτι ἐν τῷ στρατοπέδῳ εἰσίν, οἱ δὲ στρατιῶται ἔτι ὅπλα ἔχουσιν. δεῖ πάλιν βουλεύεσθαι.",
         "gloss": [
           {
             "greek": "Ἀκούσαντες",
@@ -109172,13 +121481,13 @@ Xenophon is young, but he wants to become wise.`;
             "english": "it is necessary"
           },
           {
-            "greek": "λαβεῖν",
-            "english": "to take; unaugmented second-aorist infinitive"
+            "greek": "πάλιν βουλεύεσθαι",
+            "english": "to deliberate again; present middle infinitive, supported exposure"
           }
         ]
       }
     ],
-    "translation": "After Cyrus’s death, the Greeks entered negotiations with Tissaphernes. Clearchus spoke about the route and trust. Tissaphernes invited the generals.\n\nSome of the soldiers saw the danger. They said to Clearchus: “All the leaders must not go together.” Clearchus, however, trusted Tissaphernes.\n\nFive generals and twenty captains came to the doors. The generals entered, while the captains remained outside. Socrates the Achaean went with the generals; this man is not the Athenian philosopher.\n\nThe captains remained at the doors. The enemies seized the generals and killed the captains. Xenophon speaks elsewhere about the generals’ later deaths.\n\nThe soldiers in camp saw the horsemen. They did not learn what had happened immediately. Nicarchus came to them wounded and told the news.\n\nOn hearing the news, the Greeks ran to their arms. The generals are no longer in camp, but the soldiers still have weapons. They must take new counsel.",
+    "translation": "After Cyrus’s death, the Greeks entered negotiations with Tissaphernes. Clearchus spoke about the route and trust. Tissaphernes invited the generals.\n\nSome of the soldiers saw the danger. They said to Clearchus: “All the leaders must not go together.” Clearchus, however, trusted Tissaphernes.\n\nFive generals and twenty captains came to the doors. The generals entered, while the captains remained outside. Socrates the Achaean went with the generals; this man is not the Athenian philosopher.\n\nThe captains remained at the doors. The enemies seized the generals and killed the captains. Xenophon speaks elsewhere about the generals’ later deaths.\n\nThe soldiers in camp saw the horsemen. They did not learn what had happened immediately. Nicarchus came to them wounded and told the news.\n\nOn hearing the news, the Greeks ran to their arms. The generals are no longer in camp, but the soldiers still have weapons. They must deliberate again.",
     "sourceCitation": "Xenophon, Anabasis 2.5.25–35; 2.6 for the generals’ later fates. https://cais-soas.com/CAIS/History/hakhamaneshian/xenophon/anabasis/xeno_anbs_book_2.htm",
     "notesMarkdown": "The simplified Greek is newly composed for this course. It preserves the source distinctions explained above while reducing sentence complexity. The English translation aligns paragraph for paragraph. Supplementary grammar examples and commands illustrate forms and are not additional historical claims."
   },
@@ -113682,7 +125991,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Νυκτὸς ὁ Ξενοφῶν ὀλίγον ἐκάθευδεν. ὄναρ εἶδεν· πῦρ περὶ τὴν πατρῴαν οἰκίαν ἐφάνη. ἐγερθεὶς τὸ ὄναρ ἐσκέψατο.",
         "gloss": [
           {
             "greek": "Νυκτὸς",
@@ -113712,10 +126020,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐσκέψατο",
             "english": "considered; first aorist middle of σκέπτομαι"
           }
-        ]
+        ],
+        "greek": "Νυκτὸς ὁ Ξενοφῶν ὀλίγον ἐκάθευδεν. ὄναρ εἶδεν· πῦρ περὶ τὴν πατρῴαν οἰκίαν ἐφάνη. ἐγερθεὶς τὸ ὄναρ ἐσκέψατο."
       },
       {
-        "greek": "Τὸ μὲν φῶς ἐλπίδα αὐτῷ παρέσχεν, τὸ δὲ πῦρ φόβον. ὁ Ξενοφῶν οὐ βεβαίαν ἐπαγγελίαν τῆς σωτηρίας ἔλαβεν. περὶ τοῦ κινδύνου ἐλογίσατο.",
         "gloss": [
           {
             "greek": "Τὸ μὲν φῶς",
@@ -113737,10 +126045,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τῆς σωτηρίας",
             "english": "of survival"
           }
-        ]
+        ],
+        "greek": "Τὸ μὲν φῶς ἐλπίδα αὐτῷ παρέσχεν, τὸ δὲ πῦρ φόβον. ὁ Ξενοφῶν οὐ βεβαίαν ἐπαγγελίαν τῆς σωτηρίας ἔλαβεν. περὶ τοῦ κινδύνου ἐλογίσατο."
       },
       {
-        "greek": "Ἔπειτα ἀνέστη καὶ τοὺς τοῦ Προξένου λοχαγοὺς ἐκάλεσεν. οἱ δὲ λοχαγοὶ συνῆλθον. ὁ Ξενοφῶν λέγειν πρὸς αὐτοὺς ἤρξατο.",
         "gloss": [
           {
             "greek": "ἀνέστη",
@@ -113766,10 +126074,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἤρξατο",
             "english": "began; first aorist middle of ἄρχομαι"
           }
-        ]
+        ],
+        "greek": "Ἔπειτα ἀνέστη καὶ τοὺς τοῦ Προξένου λοχαγοὺς ἐκάλεσεν. οἱ δὲ λοχαγοὶ συνῆλθον. ὁ Ξενοφῶν λέγειν πρὸς αὐτοὺς ἤρξατο."
       },
       {
-        "greek": "Ὁ Ξενοφῶν περὶ τῶν στρατιωτῶν ἐφρόντισεν. «δεῖ ἡμᾶς παρασκευάζεσθαι», εἶπεν. οἱ λοχαγοὶ ἀκούσαντες καὶ σκεψάμενοι τὴν βουλὴν ἐδέξαντο.",
         "gloss": [
           {
             "greek": "ἐφρόντισεν",
@@ -113795,10 +126103,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἐδέξαντο",
             "english": "accepted; middle first aorist of δέχομαι"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν περὶ τῶν στρατιωτῶν ἐφρόντισεν. «δεῖ ἡμᾶς παρασκευάζεσθαι», εἶπεν. οἱ λοχαγοὶ ἀκούσαντες καὶ σκεψάμενοι τὴν βουλὴν ἐδέξαντο."
       },
       {
-        "greek": "Καλέσαντες καὶ τοὺς ἄλλους ἡγεμόνας, οἱ λοχαγοὶ βουλὴν ἐποίησαν. πολλοὶ περὶ τῆς σωτηρίας ἐβουλεύσαντο. οὐ μόνος ὁ Ξενοφῶν ἔπραξεν.",
         "gloss": [
           {
             "greek": "Καλέσαντες",
@@ -113820,10 +126128,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἔπραξεν",
             "english": "acted; first aorist of πράττω"
           }
-        ]
+        ],
+        "greek": "Καλέσαντες καὶ τοὺς ἄλλους ἡγεμόνας, οἱ λοχαγοὶ βουλὴν ἐποίησαν. πολλοὶ περὶ τῆς σωτηρίας ἐβουλεύσαντο. οὐ μόνος ὁ Ξενοφῶν ἔπραξεν."
       },
       {
-        "greek": "Οἱ ἡγεμόνες νέους στρατηγοὺς εἵλοντο. ὁ Ξενοφῶν ἀντὶ τοῦ Προξένου στρατηγὸς ἐγένετο. καὶ ἄλλοι ἄνδρες τὴν ἀρχὴν ἔλαβον· ἡ σωτηρία κοινὸν ἔργον ἐστίν.",
         "gloss": [
           {
             "greek": "εἵλοντο",
@@ -113845,10 +126153,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "κοινὸν ἔργον",
             "english": "a shared task"
           }
-        ]
+        ],
+        "greek": "Οἱ ἡγεμόνες νέους στρατηγοὺς εἵλοντο. ὁ Ξενοφῶν ἀντὶ τοῦ Προξένου στρατηγὸς ἐγένετο. καὶ ἄλλοι ἄνδρες τὴν ἀρχὴν ἔλαβον· ἡ σωτηρία κοινὸν ἔργον ἐστίν."
       },
       {
-        "greek": "Ἐν ἄλλῳ λόγῳ ὁ Σωκράτης τὸν Εὐθύδημον περὶ ἀνδρείας ἐρωτᾷ. ὁ τὸν κίνδυνον ἀγνοῶν οὐ διὰ τοῦτο ἀνδρεῖός ἐστιν. δεῖ τὸν ἀνδρεῖον τὰ δεινὰ γιγνώσκειν.",
         "gloss": [
           {
             "greek": "Ἐν ἄλλῳ λόγῳ",
@@ -113874,7 +126182,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "γιγνώσκειν",
             "english": "to understand"
           }
-        ]
+        ],
+        "greek": "Ἐν ἄλλῳ λόγῳ ὁ Σωκράτης τὸν Εὐθύδημον περὶ ἀνδρείας ἐρωτᾷ. ὁ τὸν κίνδυνον ἀγνοῶν οὐ διὰ τοῦτο ἀνδρεῖός ἐστιν. δεῖ τὸν ἀνδρεῖον τὰ δεινὰ γιγνώσκειν."
       }
     ],
     "translation": "During the night Xenophon slept a little. He saw a dream: fire appeared around his father’s house. On waking, he considered the dream.\n\nThe light gave him hope, but the fire gave him fear. Xenophon did not receive a certain promise of survival. He reasoned about the danger.\n\nThen he got up and summoned Proxenus’s captains. The captains came together. Xenophon began a speech to them.\n\nXenophon took thought for the soldiers. “We must prepare,” he said. After hearing and considering, the captains accepted the proposal.\n\nAfter summoning the other leaders too, the captains held a council. Many deliberated about survival. Xenophon did not act alone.\n\nThe officers chose new generals. Xenophon became a general in Proxenus’s place. Other men too took command: survival is a shared task.\n\nIn a different account Socrates questions Euthydemus about courage. A person ignorant of danger is not courageous for that reason. The courageous person must understand dangers.",
@@ -118411,7 +130720,6 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Οἱ Ἕλληνες τὸν ποταμὸν διέβησαν καὶ τῆς πορείας ἤρξαντο. τὰ σκευοφόρα ἐν μέσῳ ἔταξαν. οἱ δὲ πολέμιοι ἱππέας καὶ τοξότας ἔπεμψαν.",
         "gloss": [
           {
             "greek": "διέβησαν",
@@ -118437,10 +130745,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τοξότας",
             "english": "archers"
           }
-        ]
+        ],
+        "greek": "Οἱ Ἕλληνες τὸν ποταμὸν διέβησαν καὶ τῆς πορείας ἤρξαντο. τὰ σκευοφόρα ἐν μέσῳ ἔταξαν. οἱ δὲ πολέμιοι ἱππέας καὶ τοξότας ἔπεμψαν."
       },
       {
-        "greek": "Οἱ πολέμιοι μακρόθεν ἔβαλλον. οἱ δὲ Ἕλληνες αὐτοὺς ἐδίωξαν, ἀλλὰ οὐκ ἔλαβον. ὁ Ξενοφῶν τοὺς στρατιώτας πάλιν πρὸς τὸ στρατόπεδον ἤγαγεν.",
         "gloss": [
           {
             "greek": "μακρόθεν",
@@ -118466,10 +130774,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἤγαγεν",
             "english": "led; second aorist of ἄγω"
           }
-        ]
+        ],
+        "greek": "Οἱ πολέμιοι μακρόθεν ἔβαλλον. οἱ δὲ Ἕλληνες αὐτοὺς ἐδίωξαν, ἀλλὰ οὐκ ἔλαβον. ὁ Ξενοφῶν τοὺς στρατιώτας πάλιν πρὸς τὸ στρατόπεδον ἤγαγεν."
       },
       {
-        "greek": "Οἱ ἄλλοι στρατηγοὶ τὸν Ξενοφῶντα ἐμέμψαντο. ὁ δὲ ἀκούσας τὴν αἰτίαν ἐδέξατο. οὐ γὰρ ἡ δίωξις τοὺς στρατιώτας ἔσωσεν· δεῖ ἄλλην παρασκευὴν ποιεῖν.",
         "gloss": [
           {
             "greek": "ἐμέμψαντο",
@@ -118495,10 +130803,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "παρασκευὴν",
             "english": "preparation"
           }
-        ]
+        ],
+        "greek": "Οἱ ἄλλοι στρατηγοὶ τὸν Ξενοφῶντα ἐμέμψαντο. ὁ δὲ ἀκούσας τὴν αἰτίαν ἐδέξατο. οὐ γὰρ ἡ δίωξις τοὺς στρατιώτας ἔσωσεν· δεῖ ἄλλην παρασκευὴν ποιεῖν."
       },
       {
-        "greek": "Ὁ Ξενοφῶν περὶ τῶν Ῥοδίων εἶπεν. οὗτοι σφενδόνας ἔχουσι καὶ μολύβδῳ χρῶνται. οἱ στρατηγοὶ τοὺς δυναμένους σφενδονᾶν ἔκριναν καὶ χρήματα αὐτοῖς ἔνειμαν.",
         "gloss": [
           {
             "greek": "τῶν Ῥοδίων",
@@ -118524,10 +130832,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἔνειμαν",
             "english": "allocated; liquid/nasal first aorist of νέμω"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν περὶ τῶν Ῥοδίων εἶπεν. οὗτοι σφενδόνας ἔχουσι καὶ μολύβδῳ χρῶνται. οἱ στρατηγοὶ τοὺς δυναμένους σφενδονᾶν ἔκριναν καὶ χρήματα αὐτοῖς ἔνειμαν."
       },
       {
-        "greek": "Διακόσιοι σφενδονῆται παρεσκευάσαντο. οἱ δὲ στρατηγοὶ καὶ ἵππους συνέλεξαν. τῇ ὑστεραίᾳ πεντήκοντα ἱππέας ἔταξαν· Λύκιος τῆς ἵππου ἦρξεν.",
         "gloss": [
           {
             "greek": "Διακόσιοι σφενδονῆται",
@@ -118553,10 +130861,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "τῆς ἵππου ἦρξεν",
             "english": "commanded the cavalry; ἄρχω with genitive"
           }
-        ]
+        ],
+        "greek": "Διακόσιοι σφενδονῆται παρεσκευάσαντο. οἱ δὲ στρατηγοὶ καὶ ἵππους συνέλεξαν. τῇ ὑστεραίᾳ πεντήκοντα ἱππέας ἔταξαν· Λύκιος τῆς ἵππου ἦρξεν."
       },
       {
-        "greek": "Οἱ Ἕλληνες τὴν παρασκευὴν ἐποίησαν καὶ ἔμειναν. οὔπω πρὸς τὴν θάλατταν ἦλθον, οὐδὲ οἴκαδε ἀφίκοντο. τὴν δὲ ὁδὸν ἤδη κοινῇ βουλῇ παρασκευάζουσιν.",
         "gloss": [
           {
             "greek": "ἔμειναν",
@@ -118578,10 +130886,10 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "κοινῇ βουλῇ",
             "english": "by shared deliberation; dative of means"
           }
-        ]
+        ],
+        "greek": "Οἱ Ἕλληνες τὴν παρασκευὴν ἐποίησαν καὶ ἔμειναν. οὔπω πρὸς τὴν θάλατταν ἦλθον, οὐδὲ οἴκαδε ἀφίκοντο. τὴν δὲ ὁδὸν ἤδη κοινῇ βουλῇ παρασκευάζουσιν."
       },
       {
-        "greek": "Ἐν τοῖς Ἀπομνημονεύμασιν ὁ Σωκράτης περὶ στρατηγοῦ λέγει. δεῖ τὸν ἡγεμόνα τῶν ἄλλων ἐπιμελεῖσθαι. οὐ μόνον αὐτὸς εὖ πράττειν βούλεται, ἀλλὰ καὶ τοὺς ἑπομένους εὖ πράττειν.",
         "gloss": [
           {
             "greek": "Ἐν τοῖς Ἀπομνημονεύμασιν",
@@ -118607,7 +130915,8 @@ Xenophon is young, but he wants to become wise.`;
             "greek": "ἀλλὰ καὶ",
             "english": "but also"
           }
-        ]
+        ],
+        "greek": "Ἐν τοῖς Ἀπομνημονεύμασιν ὁ Σωκράτης περὶ στρατηγοῦ λέγει. δεῖ τὸν ἡγεμόνα τῶν ἄλλων ἐπιμελεῖσθαι. οὐ μόνον αὐτὸς εὖ πράττειν βούλεται, ἀλλὰ καὶ τοὺς ἑπομένους εὖ πράττειν."
       }
     ],
     "translation": "The Greeks crossed the river and began the march. They placed the baggage animals in the middle. Their enemies sent horsemen and archers.\n\nThe enemies kept shooting from a distance. The Greeks pursued them, but did not catch them. Xenophon led the soldiers back toward the army’s main body.\n\nThe other generals criticized Xenophon. On hearing, he accepted the criticism. The pursuit had not saved the soldiers; a different preparation was necessary.\n\nXenophon spoke about the Rhodians. These men have slings and use lead. The generals identified those able to sling and allocated money to them.\n\nTwo hundred slingers prepared themselves. The generals also gathered horses. On the next day they organized fifty horsemen; Lycius commanded the cavalry.\n\nThe Greeks made their preparations and remained. They had not yet reached the sea or arrived home. Now they prepare the route through shared deliberation.\n\nIn Memorabilia Socrates speaks about a general. A leader must care for the others. He wants not only to fare well himself, but also for those following him to fare well.",
@@ -139031,7 +151340,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "«Τίνες τὸν σῖτον παρασκευάζουσιν; πόθεν τὰ χρήματα;» ταύτας τὰς ἐρωτήσεις ὁ ἀναγινώσκων νῦν ἐρωτᾷ. ἡ μὲν ἐπαγγελία ἡδεῖά ἐστιν· ἡ δὲ ἐργασία τίνος;",
+        "greek": "«Τίνες τὸν σῖτον παρασκευάζουσιν; πόθεν τὰ χρήματα;» ταύτας τὰς ἐρωτήσεις ὁ ἀναγιγνώσκων νῦν ἐρωτᾷ. ἡ μὲν ἐπαγγελία ἡδεῖά ἐστιν· ἡ δὲ ἐργασία τίνος;",
         "gloss": [
           {
             "greek": "Τίνες",
@@ -139046,7 +151355,7 @@ Xenophon is young, but he wants to become wise.`;
             "english": "these questions"
           },
           {
-            "greek": "ὁ ἀναγινώσκων",
+            "greek": "ὁ ἀναγιγνώσκων",
             "english": "the reader"
           },
           {
@@ -166051,10 +178360,10 @@ Xenophon is young, but he wants to become wise.`;
           "audioPlaceholder": true
         },
         {
-          "greek": "ἡ προσοχή",
-          "english": "attention",
-          "dictionaryForm": "προσοχή, προσοχῆς, ἡ",
-          "lemma": "προσοχή",
+          "greek": "προσέχω",
+          "english": "pay attention",
+          "dictionaryForm": "προσέχω",
+          "lemma": "προσέχω",
           "status": "required vocabulary",
           "audioPlaceholder": true
         },
@@ -166280,7 +178589,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Τί δίδομεν τοῖς φίλοις; τί τίθεμεν ἐν μέσῳ; οὐ ποτὸν μόνον, ἀλλὰ καὶ λόγον καὶ προσοχήν. ὁ δὲ τοῦ σώματος κύριος καὶ τοῦ ἄλλου ἀκούει.",
+        "greek": "Τί δίδομεν τοῖς φίλοις; τί τίθεμεν ἐν μέσῳ; οὐ ποτὸν μόνον, ἀλλὰ καὶ λόγον. καὶ ἀλλήλοις τὸν νοῦν προσέχομεν. ὁ δὲ τοῦ σώματος κύριος καὶ τοῦ ἄλλου ἀκούει.",
         "gloss": [
           {
             "greek": "δίδομεν",
@@ -166291,8 +178600,8 @@ Xenophon is young, but he wants to become wise.`;
             "english": "we place"
           },
           {
-            "greek": "προσοχήν",
-            "english": "attention"
+            "greek": "προσέχομεν",
+            "english": "we pay attention"
           },
           {
             "greek": "τοῦ σώματος",
@@ -166710,8 +179019,8 @@ Xenophon is young, but he wants to become wise.`;
           "answer": "quantity, multitude — πλῆθος, πλήθους, τό"
         },
         {
-          "prompt": "ἡ προσοχή",
-          "answer": "attention — προσοχή, προσοχῆς, ἡ"
+          "prompt": "προσέχω",
+          "answer": "pay attention — προσέχω"
         },
         {
           "prompt": "δίδωμι",
@@ -167295,7 +179604,7 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Correct. κραυγή, κραυγῆς, ἡ"
             },
             {
-              "text": "attention",
+              "text": "pay attention",
               "correct": false,
               "feedback": "Reconsider: shouting. κραυγή, κραυγῆς, ἡ"
             }
@@ -167319,7 +179628,7 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Reconsider: ἡ κραυγή. κραυγή, κραυγῆς, ἡ"
             },
             {
-              "text": "ἡ προσοχή",
+              "text": "προσέχω",
               "correct": false,
               "feedback": "Reconsider: ἡ κραυγή. κραυγή, κραυγῆς, ἡ"
             },
@@ -167348,7 +179657,7 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Reconsider: gathering, company. συνουσία, συνουσίας, ἡ"
             },
             {
-              "text": "attention",
+              "text": "pay attention",
               "correct": false,
               "feedback": "Reconsider: gathering, company. συνουσία, συνουσίας, ἡ"
             },
@@ -167377,7 +179686,7 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Correct. συνουσία, συνουσίας, ἡ"
             },
             {
-              "text": "ἡ προσοχή",
+              "text": "προσέχω",
               "correct": false,
               "feedback": "Reconsider: ἡ συνουσία. συνουσία, συνουσίας, ἡ"
             },
@@ -167396,7 +179705,7 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "What does τὸ πλῆθος mean as a dictionary entry?",
           "choices": [
             {
-              "text": "attention",
+              "text": "pay attention",
               "correct": false,
               "feedback": "Reconsider: quantity, multitude. πλῆθος, πλήθους, τό"
             },
@@ -167425,7 +179734,7 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "Which entry means “quantity, multitude”?",
           "choices": [
             {
-              "text": "ἡ προσοχή",
+              "text": "προσέχω",
               "correct": false,
               "feedback": "Reconsider: τὸ πλῆθος. πλῆθος, πλήθους, τό"
             },
@@ -167451,27 +179760,27 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "category": "Vocabulary",
           "topic": "vocabulary",
-          "prompt": "What does ἡ προσοχή mean as a dictionary entry?",
+          "prompt": "What does προσέχω mean as a dictionary entry?",
           "choices": [
             {
-              "text": "attention",
+              "text": "pay attention",
               "correct": true,
-              "feedback": "Correct. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Correct. προσέχω"
             },
             {
               "text": "give",
               "correct": false,
-              "feedback": "Reconsider: attention. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: pay attention. προσέχω"
             },
             {
               "text": "put, place",
               "correct": false,
-              "feedback": "Reconsider: attention. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: pay attention. προσέχω"
             },
             {
               "text": "harm",
               "correct": false,
-              "feedback": "Reconsider: attention. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: pay attention. προσέχω"
             }
           ]
         },
@@ -167480,27 +179789,27 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "category": "Vocabulary",
           "topic": "vocabulary",
-          "prompt": "Which entry means “attention”?",
+          "prompt": "Which entry means “pay attention”?",
           "choices": [
             {
               "text": "δίδωμι",
               "correct": false,
-              "feedback": "Reconsider: ἡ προσοχή. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: προσέχω. προσέχω"
             },
             {
-              "text": "ἡ προσοχή",
+              "text": "προσέχω",
               "correct": true,
-              "feedback": "Correct. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Correct. προσέχω"
             },
             {
               "text": "τίθημι",
               "correct": false,
-              "feedback": "Reconsider: ἡ προσοχή. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: προσέχω. προσέχω"
             },
             {
               "text": "βλάπτω",
               "correct": false,
-              "feedback": "Reconsider: ἡ προσοχή. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: προσέχω. προσέχω"
             }
           ]
         },
@@ -179892,7 +192201,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. δίκη means “judgment, justice”; δίκαιος means “just”; δικαστής means “judge”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -180242,7 +192551,7 @@ Xenophon is young, but he wants to become wise.`;
       "items": [
         "Identify the genre, purpose, and source boundary of Cyropaedia.",
         "Parse and interpret subjunctives, rewrite a factual sentence as a deliberative question, and defend a judgment using evidence from the passage. Score the reasoning, not agreement with a preferred answer.",
-        "Explain the lesson’s grammar using an example from your 253-word translation."
+        "Explain the lesson’s grammar using an example from your 265-word translation."
       ]
     },
     "sources": [
@@ -184429,7 +196738,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. δίδωμι means “give”; παραδίδωμι means “hand over”; λόγον διδόναι means “give an account”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -184771,7 +197080,7 @@ Xenophon is young, but he wants to become wise.`;
       "items": [
         "Identify the genre, purpose, and source boundary of Oeconomicus.",
         "Choose and produce appropriate -μι subjunctives, explain the purpose of a proposed rule, and identify one limitation of the owner’s perspective.",
-        "Explain the lesson’s grammar using an example from your 253-word translation."
+        "Explain the lesson’s grammar using an example from your 279-word translation."
       ]
     },
     "sources": [
@@ -188942,7 +201251,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. κατηγορία means “accusation”; ἀπολογία means “defense”; μαρτυρία means “testimony”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -193284,7 +205593,7 @@ Xenophon is young, but he wants to become wise.`;
     "title": "Ἡ νίκη καὶ ἡ κρίσις",
     "audioPlaceholder": "Reading audio has not yet been recorded.",
     "introduction": [
-      "Xenophon, Hellenica 1.7.1–15; outcome summarized from 1.7.34–35. 280 Greek words in 5 paragraphs.",
+      "Xenophon, Hellenica 1.7.1–15; outcome summarized from 1.7.34–35. 277 Greek words in 5 paragraphs.",
       "A connected adaptation of Hellenica 1.7.1–15 with the outcome summarized from 1.7.34–35. The present reporting frame is composed for instruction. The generals’ explanation is identified as their account; Socrates’ procedural objection did not prevent the executions.",
       "Read once for the argument, then translate paragraph by paragraph. Use the glosses during the first pass; translate the closing paragraph continuously. Submit your connected English translation using the reading submission box.",
       "The vocabulary panel separates new required entries from review words. Paragraph glosses supply additional reading support; a gloss alone does not make a word or an advanced construction a production requirement."
@@ -193353,11 +205662,11 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ὁ ἀναγνώστης ἀκούει τοὺς μὲν λέγοντας τάδε, τοὺς δὲ ἄλλα. ὁ συγγραφεὺς δείκνυσι τὸν δῆμον ὀργιζόμενον καὶ τοὺς ῥήτορας διαφερομένους. οὐ ταὐτόν ἐστι τὸ ἀκούειν τοῦ λόγου καὶ τὸ εἰδέναι τὴν ἀλήθειαν. τίς οὖν τοὺς μάρτυρας ἐξετάζει; πόσος χρόνος δίδοται τῷ κατηγορουμένῳ; τὸ χωρὶς ἕκαστον κρίνειν ἔχει σημασίαν πρὸς τὸ δίκαιον.",
+        "greek": "Ὁ ἀναγιγνώσκων ἀκούει τοὺς μὲν λέγοντας τάδε, τοὺς δὲ ἄλλα. ὁ συγγραφεὺς δείκνυσι τὸν δῆμον ὀργιζόμενον καὶ τοὺς ῥήτορας διαφερομένους. οὐ ταὐτόν ἐστι τὸ ἀκούειν τοῦ λόγου καὶ τὸ εἰδέναι τὴν ἀλήθειαν. τίς οὖν τοὺς μάρτυρας ἐξετάζει; πόσος χρόνος δίδοται τῷ κατηγορουμένῳ; τὸ χωρὶς ἕκαστον κρίνειν πολὺ διαφέρει.",
         "gloss": [
           {
-            "greek": "ἀναγνώστης",
-            "english": "reader"
+            "greek": "ἀναγιγνώσκων",
+            "english": "reading; with the article, the reader; present active participle of ἀναγιγνώσκω"
           },
           {
             "greek": "συγγραφεὺς",
@@ -193377,7 +205686,7 @@ Xenophon is young, but he wants to become wise.`;
           },
           {
             "greek": "χωρὶς",
-            "english": "separately"
+            "english": "separately; πολὺ διαφέρει means makes a great difference"
           }
         ]
       },
@@ -193402,7 +205711,7 @@ Xenophon is young, but he wants to become wise.`;
           },
           {
             "greek": "ποιήσειν",
-            "english": "to do; future infinitive"
+            "english": "to do; future infinitive after a verb of willing, emphasizing future action (Smyth 1869)"
           },
           {
             "greek": "κατὰ τὸν νόμον",
@@ -193452,7 +205761,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       }
     ],
-    "translation": "After the naval battle near Arginusae the Athenians have victory, yet they do not simply rejoice. Many soldiers have perished, and anger arises over those not rescued. Relatives ask who is responsible. The generals come to the city and give an account. Victory does not remove the need to examine what has been done.\n\nThe generals say that a storm prevented the rescue. They say that they ordered others to recover the wrecks, while they themselves sailed toward the enemy. The sea was rough, and it was not easy to carry out the orders. The accusers do not say the same things. Each tries to make his own account credible to the citizens.\n\nThe reader hears some saying one thing and others something else. The writer shows the people becoming angry and the speakers disagreeing. Hearing an account is not the same as knowing the truth. Who therefore examines the witnesses? How much time is given to the accused? Trying each person separately has significance for justice.\n\nA proposal is made to judge all the generals by a single vote. Some say that this is contrary to the laws. The presiding officials at first refuse to put the vote; then most give way out of fear. Socrates says that he will not agree. He is willing to act only according to law. Xenophon writes this account about him.\n\nSocrates’ objection nevertheless did not save the generals. Later the six who were present were condemned and died. Xenophon also narrates the people’s regret. Let us therefore distinguish the battle, the accusation, and the judgment. An account of victory does not resolve everything concerning those who perished; anger is not a substitute for proof. Let us compare the oath in the earlier lesson: “They swore not to hold past wrongs against one another.” There the infinitive denotes a future action, whereas here “to have ordered” denotes an earlier action.\n",
+    "translation": "After the naval battle near Arginusae the Athenians have victory, yet they do not simply rejoice. Many soldiers have perished, and anger arises over those not rescued. Relatives ask who is responsible. The generals come to the city and give an account. Victory does not remove the need to examine what has been done.\n\nThe generals say that a storm prevented the rescue. They say that they ordered others to recover the wrecks, while they themselves sailed toward the enemy. The sea was rough, and it was not easy to carry out the orders. The accusers do not say the same things. Each tries to make his own account credible to the citizens.\n\nThe reader hears some saying one thing and others something else. The writer shows the people becoming angry and the speakers disagreeing. Hearing an account is not the same as knowing the truth. Who therefore examines the witnesses? How much time is given to the accused? Trying each person separately makes a great difference.\n\nA proposal is made to judge all the generals by a single vote. Some say that this is contrary to the laws. The presiding officials at first refuse to put the vote; then most give way out of fear. Socrates says that he will not agree. He is willing to act only according to law. Xenophon writes this account about him.\n\nSocrates’ objection nevertheless did not save the generals. Later the six who were present were condemned and died. Xenophon also narrates the people’s regret. Let us therefore distinguish the battle, the accusation, and the judgment. An account of victory does not resolve everything concerning those who perished; anger is not a substitute for proof. Let us compare the oath in the earlier lesson: “They swore not to hold past wrongs against one another.” There the infinitive denotes a future action, whereas here “to have ordered” denotes an earlier action.\n",
     "sourceCitation": "Xenophon, Hellenica 1.7.1–15; outcome summarized from 1.7.34–35. Independently composed course adaptation, not a verbatim quotation. https://www.gutenberg.org/files/1174/1174-h/1174-h.htm",
     "notesMarkdown": "A connected adaptation of Hellenica 1.7.1–15 with the outcome summarized from 1.7.34–35. The present reporting frame is composed for instruction. The generals’ explanation is identified as their account; Socrates’ procedural objection did not prevent the executions."
   },
@@ -193464,7 +205773,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. φημί means “say”; ὁμολογέω means “agree, acknowledge”; ἀντιλέγω means “object”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -193560,7 +205869,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "participle-finite-report",
         "body": [
           "Verbs of perception or knowledge often take a supplementary participle agreeing with the person or thing perceived: ὁρῶ τὸν δῆμον ὀργιζόμενον, “I see the people becoming angry.” The participle is part of the complement, not merely an optional circumstantial addition. Its case agrees with the relevant noun.",
-          "Verbs of saying and knowing can also introduce finite clauses with ὅτι or ὡς. Do not substitute infinitives, participles, and finite clauses mechanically after every verb: the governing verb and intended meaning matter. Compare hearing a person speaking, hearing the report that something happened, and asserting that it happened."
+          "Verbs of saying and knowing can also introduce finite clauses with ὅτι or ὡς. Do not substitute infinitives, participles, and finite clauses mechanically after every verb: the governing verb and intended meaning matter. Compare hearing a person speaking, hearing the report that something happened, and asserting that it happened. For direct hearing, use the genitive: ἀκούω τοῦ ἀνδρὸς λέγοντος, “I hear the man speaking.” With an accusative participle, ἀκούω τὸν ἄνδρα λέγοντα means that I hear a report that the man is speaking (Smyth §§2112, 2145)."
         ],
         "table": {
           "title": "2. Perception participles and finite reports",
@@ -193585,7 +205894,7 @@ Xenophon is young, but he wants to become wise.`;
               "I see that the man has arrived; aorist participle."
             ],
             [
-              "ἀκούω τὸν ἄνδρα λέγοντα.",
+              "ἀκούω τοῦ ἀνδρὸς λέγοντος.",
               "I hear the man speaking; perceived action."
             ],
             [
@@ -193865,7 +206174,7 @@ Xenophon is young, but he wants to become wise.`;
       "items": [
         "Identify the genre, purpose, and source boundary of Hellenica.",
         "Follow speaker and subject through three reporting constructions; analyze an articular infinitive; resolve a relative antecedent; explain one compound form. Finish with a brief evidence-based account of Socrates’ objection.",
-        "Explain the lesson’s grammar using an example from your 258-word translation."
+        "Explain the lesson’s grammar using an example from your 277-word translation."
       ]
     },
     "sources": [
@@ -195134,7 +207443,7 @@ Xenophon is young, but he wants to become wise.`;
           "answer": "I see that the man has arrived; aorist participle. — 2. Perception participles and finite reports"
         },
         {
-          "prompt": "ἀκούω τὸν ἄνδρα λέγοντα.",
+          "prompt": "ἀκούω τοῦ ἀνδρὸς λέγοντος.",
           "answer": "I hear the man speaking; perceived action. — 2. Perception participles and finite reports"
         },
         {
@@ -195657,7 +207966,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "category": "Grammar",
           "topic": "participle-finite-report",
-          "prompt": "Analyze or translate: ἀκούω τὸν ἄνδρα λέγοντα.",
+          "prompt": "Analyze or translate: ἀκούω τοῦ ἀνδρὸς λέγοντος.",
           "choices": [
             {
               "text": "I see the people becoming angry; supplementary participle.",
@@ -196539,7 +208848,7 @@ Xenophon is young, but he wants to become wise.`;
           "type": "multiple-choice",
           "category": "Grammar",
           "topic": "participle-finite-report",
-          "prompt": "Analyze or translate: ἀκούω τὸν ἄνδρα λέγοντα.",
+          "prompt": "Analyze or translate: ἀκούω τοῦ ἀνδρὸς λέγοντος.",
           "choices": [
             {
               "text": "I see the people becoming angry; supplementary participle.",
@@ -198359,15 +210668,15 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ταῦτα ὁ Σιμωνίδης συμβουλεύει. ὁ δὲ ἀναγνώστης ζητεῖ τίς τῶν προτάσεων ὠφελεῖται. ὁ γεωργὸς λαμβάνει τιμήν, ἡ πόλις πλείονα ἔργα, ὁ δὲ ἄρχων ἀσφαλεστέραν ἀρχήν. ἀλλὰ τίς κρίνει τὸν ἄρχοντα; τίς τῷ ἀδικούμενῳ βοηθεῖ; ταῦτα δεῖ ἐξετάζειν πρὶν τὴν εὐεργεσίαν τῇ δικαιοσύνῃ ταὐτὴν νομίζειν. ἡ γὰρ τῶν κτημάτων αὔξησις οὐ πᾶσαν περὶ τοῦ δικαίου ἐρώτησιν λύει.",
+        "greek": "Ταῦτα ὁ Σιμωνίδης συμβουλεύει. ὁ δὲ ἀναγιγνώσκων ζητεῖ τίνα αἱ προτάσεις ὠφελοῦσιν. ὁ γεωργὸς λαμβάνει τιμήν, ἡ πόλις πλείονα ἔργα, ὁ δὲ ἄρχων ἀσφαλεστέραν ἀρχήν. ἀλλὰ τίς κρίνει τὸν ἄρχοντα; τίς τῷ ἀδικούμενῳ βοηθεῖ; ταῦτα δεῖ ἐξετάζειν πρὶν τὴν εὐεργεσίαν τῇ δικαιοσύνῃ ταὐτὴν νομίζειν. ἡ γὰρ τῶν κτημάτων αὔξησις οὐ πᾶσαν περὶ τοῦ δικαίου ἐρώτησιν λύει.",
         "gloss": [
           {
             "greek": "συμβουλεύει",
             "english": "advises"
           },
           {
-            "greek": "προτάσεων",
-            "english": "proposals"
+            "greek": "προτάσεις",
+            "english": "proposals; nominative plural"
           },
           {
             "greek": "ἀσφαλεστέραν",
@@ -198388,7 +210697,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Τὸν λόγον οὖν ὡς συμβουλὴν ἀναγινώσκωμεν, οὐχ ὡς μαρτυρίαν ὅτι πάντα οὕτως ἐγένετο. ὁ συγγραφεὺς δύο φωνὰς ἡμῖν παρέχει, ἵνα συγκρίνωμεν τὸ φοβεῖσθαι καὶ τὸ φιλεῖσθαι. ἡ τοῦ ἄρχοντος εὐδαιμονία πρὸς τὴν τῆς πόλεως εὐδαιμονίαν ἀναφέρεται· ἀλλὰ καὶ τὸ τῆς ἐξουσίας μέτρον ἔτι ζητητέον ἐστίν.",
+        "greek": "Τὸν λόγον οὖν ὡς συμβουλὴν ἀναγιγνώσκωμεν, οὐχ ὡς μαρτυρίαν ὅτι πάντα οὕτως ἐγένετο. ὁ συγγραφεὺς δύο φωνὰς ἡμῖν παρέχει, ἵνα συγκρίνωμεν τὸ φοβεῖσθαι καὶ τὸ φιλεῖσθαι. ἡ τοῦ ἄρχοντος εὐδαιμονία πρὸς τὴν τῆς πόλεως εὐδαιμονίαν ἀναφέρεται· ἀλλὰ καὶ τὸ τῆς ἐξουσίας μέτρον ἔτι ζητητέον ἐστίν.",
         "gloss": [
           {
             "greek": "συμβουλὴν",
@@ -198433,7 +210742,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. κοινός means “common, shared”; ἴδιος means “private, one’s own”; συμφέρον means “advantage”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -202845,7 +215154,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ὁ Ἱππίας ἐρωτᾷ πῶς τοῦτο λέγει. οἱ γὰρ πολῖται τοὺς νόμους τίθενται, ἔπειτα δὲ μεταβάλλουσιν. πῶς οὖν τοῖς νόμοις πιστεύωμεν, ὅταν οἱ θέμενοι αὐτοὶ μὴ μένωσιν ἐν τοῖς αὐτοῖς; ἡ ἐρώτησις οὐ μικρά ἐστιν. ἄλλο γάρ ἐστι νόμῳ πείθεσθαι, ἄλλο δὲ τὸν νόμον ἀεὶ βέλτιστον νομίζειν. τὴν διαφορὰν ταύτην ὁ ἀναγνώστης ἐξετάζει.",
+        "greek": "Ὁ Ἱππίας ἐρωτᾷ πῶς τοῦτο λέγει. οἱ γὰρ πολῖται τοὺς νόμους τίθενται, ἔπειτα δὲ μεταβάλλουσιν. πῶς οὖν τοῖς νόμοις πιστεύωμεν, ὅταν οἱ θέμενοι αὐτοὶ μὴ μένωσιν ἐν τοῖς αὐτοῖς; ἡ ἐρώτησις οὐ μικρά ἐστιν. ἄλλο γάρ ἐστι νόμῳ πείθεσθαι, ἄλλο δὲ τὸν νόμον ἀεὶ βέλτιστον νομίζειν. τὴν διαφορὰν ταύτην ὁ ἀναγιγνώσκων ἐξετάζει.",
         "gloss": [
           {
             "greek": "μεταβάλλουσιν",
@@ -202932,7 +215241,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ἡ περὶ δικαιοσύνης ζήτησις οὐ τελευτᾷ ἑνὶ λόγῳ. ὁ ἀναγνώστης μνημονεύει τοῦ Σωκράτους πρὸς τὴν ἄνομον ψῆφον ἀντειπόντος. ἐκεῖνος νόμῳ βοηθεῖν ἐβούλετο, οὐ τῇ τῶν πολλῶν ὀργῇ. νόμος δὲ καὶ τὸ ὑπὸ δυνατοῦ ἀνδρὸς κελευόμενον οὐκ ἀεὶ ταὐτόν ἐστιν. τοῦτο σκοποῖμεν ἄν, ἵνα μὴ τὴν τῆς πόλεως δύναμιν ἄνευ κρίσεως ἐπαινῶμεν. Ἐν ἀσκήσει συγκρίνομεν· ὁ Σωκράτης τὸ κελευόμενον ἐξετάζει, ἵνα οἱ πολῖται δικαίως κρίνωσιν· ὁ Σωκράτης τὸ κελευόμενον ἐξήταζεν, ἵνα οἱ πολῖται δικαίως κρίνοιεν.",
+        "greek": "Ἡ περὶ δικαιοσύνης ζήτησις οὐ τελευτᾷ ἑνὶ λόγῳ. ὁ ἀναγιγνώσκων μνημονεύει τοῦ Σωκράτους πρὸς τὴν ἄνομον ψῆφον ἀντειπόντος. ἐκεῖνος νόμῳ βοηθεῖν ἐβούλετο, οὐ τῇ τῶν πολλῶν ὀργῇ. νόμος δὲ καὶ τὸ ὑπὸ δυνατοῦ ἀνδρὸς κελευόμενον οὐκ ἀεὶ ταὐτόν ἐστιν. τοῦτο σκοποῖμεν ἄν, ἵνα μὴ τὴν τῆς πόλεως δύναμιν ἄνευ κρίσεως ἐπαινῶμεν. Ἐν ἀσκήσει συγκρίνομεν· ὁ Σωκράτης τὸ κελευόμενον ἐξετάζει, ἵνα οἱ πολῖται δικαίως κρίνωσιν· ὁ Σωκράτης τὸ κελευόμενον ἐξήταζεν, ἵνα οἱ πολῖται δικαίως κρίνοιεν.",
         "gloss": [
           {
             "greek": "τελευτᾷ",
@@ -202985,7 +215294,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. νόμος means “law, custom”; νόμιμος means “lawful”; εὐνομία means “good legal order”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -203332,7 +215641,7 @@ Xenophon is young, but he wants to become wise.`;
       "items": [
         "Identify the genre, purpose, and source boundary of Memorabilia.",
         "Distinguish wish, potentiality, and assertion; form optatives; explain Hippias’ objection fairly before evaluating Socrates’ answer.",
-        "Explain the lesson’s grammar using an example from your 305-word translation."
+        "Explain the lesson’s grammar using an example from your 328-word translation."
       ]
     },
     "sources": [
@@ -207491,7 +219800,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ἐν τῇ ἡμετέρᾳ ἀσκήσει ἐρωτῶμεν τίς τὴν ψῆφον δοίη, τίς τὸν νόμον θείη, καὶ τίς τὸν φυλακῆς δεόμενον ἀφείη. ταῦτα οὐ νέαι μαρτυρίαι εἰσίν, ἀλλὰ τῆς διηγήσεως ἐξέτασις. ἡ γὰρ ὀρθὴ γραμματικὴ δεῖ καὶ τοὺς ποιοῦντας σαφεῖς ποιεῖν. μὴ τὸ «ἐκρίθη» λέγωμεν οὕτως, ὥστε κρύπτειν τίς ἔκρινεν καὶ τίς τὴν κρίσιν ἐκώλυσεν. Συγκρίνομεν δὲ δύο ἐρωτήσεις· τίς ἂν τοὺς νόμους τιθείη; τίς ἂν τόνδε τὸν νόμον θείη; ἡ μὲν πρώτη περὶ τοῦ νόμους τιθέναι πολλάκις ἐρωτᾷ, ἡ δὲ δευτέρα μίαν πρᾶξιν ὡς ὅλην σκοπεῖ.",
+        "greek": "Ἐν τῇ ἡμετέρᾳ ἀσκήσει ἐρωτῶμεν τίς τὴν ψῆφον δοίη, τίς τὸν νόμον θείη, καὶ τίς τὸν φυλακῆς δεόμενον ἀφείη. ταῦτα οὐ νέαι μαρτυρίαι εἰσίν, ἀλλὰ τῆς διηγήσεως ἐξέτασις. τὴν γὰρ ὀρθὴν γραμματικὴν δεῖ καὶ τοὺς ποιοῦντας σαφεῖς ποιεῖν. μὴ τὸ «ἐκρίθη» λέγωμεν οὕτως, ὥστε κρύπτειν τίς ἔκρινεν καὶ τίς τὴν κρίσιν ἐκώλυσεν. Συγκρίνομεν δὲ δύο ἐρωτήσεις· τίς ἂν τοὺς νόμους τιθείη; τίς ἂν τόνδε τὸν νόμον θείη; ἡ μὲν πρώτη περὶ τοῦ νόμους τιθέναι πολλάκις ἐρωτᾷ, ἡ δὲ δευτέρα μίαν πρᾶξιν ὡς ὅλην σκοπεῖ.",
         "gloss": [
           {
             "greek": "δοίη",
@@ -207544,7 +219853,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. γράφω means “write”; κατάλογος means “list”; ἐξαλείφω means “erase”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -207891,7 +220200,7 @@ Xenophon is young, but he wants to become wise.`;
       "items": [
         "Identify the genre, purpose, and source boundary of Hellenica.",
         "Parse -μι optatives, explain indirect questions in historical sequence, and identify where a procedural claim masks coercion.",
-        "Explain the lesson’s grammar using an example from your 307-word translation."
+        "Explain the lesson’s grammar using an example from your 339-word translation."
       ]
     },
     "sources": [
@@ -212087,7 +224396,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. ὅρκος means “oath”; ἐμμένω means “abide by”; μνησικακέω means “hold past wrongs against someone”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -212702,7 +225011,7 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Review: truce, agreement"
             },
             {
-              "text": "agreement",
+              "text": "punishment",
               "correct": false,
               "feedback": "Review: truce, agreement"
             }
@@ -212730,7 +225039,7 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Review: αἱ σπονδαί"
             },
             {
-              "text": "ἡ συμφωνία",
+              "text": "ἡ τιμωρία",
               "correct": false,
               "feedback": "Review: αἱ σπονδαί"
             }
@@ -212855,12 +225164,12 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "What does ἡ συμφωνία mean?",
           "choices": [
             {
-              "text": "truce, agreement",
+              "text": "oath",
               "correct": false,
               "feedback": "Review: agreement"
             },
             {
-              "text": "oath",
+              "text": "constitution",
               "correct": false,
               "feedback": "Review: agreement"
             },
@@ -212870,7 +225179,7 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Correct. συμφωνία, συμφωνίας, ἡ"
             },
             {
-              "text": "constitution",
+              "text": "punishment",
               "correct": false,
               "feedback": "Review: agreement"
             }
@@ -212883,17 +225192,17 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "Which entry means “agreement”?",
           "choices": [
             {
-              "text": "αἱ σπονδαί",
-              "correct": false,
-              "feedback": "Review: ἡ συμφωνία"
-            },
-            {
               "text": "ὁ ὅρκος",
               "correct": false,
               "feedback": "Review: ἡ συμφωνία"
             },
             {
               "text": "ἡ πολιτεία",
+              "correct": false,
+              "feedback": "Review: ἡ συμφωνία"
+            },
+            {
+              "text": "ἡ τιμωρία",
               "correct": false,
               "feedback": "Review: ἡ συμφωνία"
             },
@@ -216409,7 +228718,7 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Correct. σπονδαί, σπονδῶν, αἱ"
             },
             {
-              "text": "agreement",
+              "text": "punishment",
               "correct": false,
               "feedback": "Review: truce, agreement"
             }
@@ -216478,7 +228787,7 @@ Xenophon is young, but he wants to become wise.`;
           "prompt": "What does ἡ συμφωνία mean?",
           "choices": [
             {
-              "text": "truce, agreement",
+              "text": "oath",
               "correct": false,
               "feedback": "Review: agreement"
             },
@@ -216488,12 +228797,12 @@ Xenophon is young, but he wants to become wise.`;
               "feedback": "Correct. συμφωνία, συμφωνίας, ἡ"
             },
             {
-              "text": "oath",
+              "text": "constitution",
               "correct": false,
               "feedback": "Review: agreement"
             },
             {
-              "text": "constitution",
+              "text": "punishment",
               "correct": false,
               "feedback": "Review: agreement"
             }
@@ -217514,7 +229823,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. παρασκευή means “preparation”; πείθω means “persuade”; πέπεισμαι means “I am convinced”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -217605,7 +229914,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "reduplication",
         "body": [
           "A simple consonant often reduplicates with ε: λύω → λέλυμαι. Aspirated consonants use the corresponding unaspirated sound in reduplication: θύω → τέθυμαι, not an initial θ twice. Initial vowels commonly lengthen: ἀδικέω → ἠδίκημαι. Clusters and irregular verbs require principal parts; do not generate every perfect by repeating the first written letter.",
-          "Consonant stems change at the junction with endings: γράφω gives γέγραμμαι, γέγραψαι, γέγραπται; πράττω gives πέπραγμαι, πέπραξαι, πέπρακται. Dental stems often yield σ before the ending, as πεπείσμαι. Consonant-stem third plurals frequently use a participle with εἰσί: γεγραμμένοι εἰσί."
+          "Consonant stems change at the junction with endings: γράφω gives γέγραμμαι, γέγραψαι, γέγραπται; πράττω gives πέπραγμαι, πέπραξαι, πέπρακται. Dental stems often yield σ before the ending, as πέπεισμαι. Consonant-stem third plurals frequently use a participle with εἰσί: γεγραμμένοι εἰσί."
         ],
         "table": {
           "title": "2. Reduplication, vowels, and consonant stems",
@@ -222352,7 +234661,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ἐν ἑτέρῳ δὲ βιβλίῳ, τοῖς Ἀπομνημονεύμασιν, ὁ Ξενοφῶν περὶ Κριτίου καὶ Ἀλκιβιάδου γράφει. οὗτοι τῷ Σωκράτει συνεγένοντο, ἔπειτα δὲ πολλὰ κακὰ τῇ πόλει ἐποίησαν. ὁ κατηγορῶν τὴν συνουσίαν αἰτίαν ποιεῖται· ὁ δὲ Ξενοφῶν ἀπολογεῖται καὶ ἐξετάζει πῶς ἐχρῶντο τῇ παιδείᾳ. οὐ τὸν αὐτὸν λόγον ἐν τοῖς δύο βιβλίοις ἀναγινώσκομεν.",
+        "greek": "Ἐν ἑτέρῳ δὲ βιβλίῳ, τοῖς Ἀπομνημονεύμασιν, ὁ Ξενοφῶν περὶ Κριτίου καὶ Ἀλκιβιάδου γράφει. οὗτοι τῷ Σωκράτει συνεγένοντο, ἔπειτα δὲ πολλὰ κακὰ τῇ πόλει ἐποίησαν. ὁ κατηγορῶν τὴν συνουσίαν αἰτίαν ποιεῖται· ὁ δὲ Ξενοφῶν ἀπολογεῖται καὶ ἐξετάζει πῶς ἐχρῶντο τῇ παιδείᾳ. οὐ τὸν αὐτὸν λόγον ἐν τοῖς δύο βιβλίοις ἀναγιγνώσκομεν.",
         "gloss": [
           {
             "greek": "Ἀπομνημονεύμασιν",
@@ -222468,7 +234777,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ἡ δὲ δικαιοσύνη τῆς κρίσεως καὶ ἀκρίβειαν τῶν λόγων αἰτεῖ. ἄλλο «ὁ ἀνὴρ τούτοις συνῆν», ἄλλο «ὁ ἀνὴρ πάντα τὰ ἐκείνων ἔργα δεδίδαχεν». τὸ δεύτερον πλείω ἀπόδειξιν δεῖται. οὕτω καὶ τὸν Σωκράτη καὶ τοὺς ἀντιλέγοντας ἀκούομεν, μὴ τὴν φιλίαν ἀντὶ τοῦ τεκμηρίου τιθέντες μηδὲ τὴν ὀργὴν ἀντὶ τοῦ λόγου.",
+        "greek": "Ἡ δὲ δικαιοσύνη τῆς κρίσεως καὶ ἀκρίβειαν τῶν λόγων αἰτεῖ. ἄλλο «ὁ ἀνὴρ τούτοις συνῆν», ἄλλο «ὁ ἀνὴρ πάντα τὰ ἐκείνων ἔργα δεδίδαχεν». τὸ δεύτερον πλείονος ἀποδείξεως δεῖται. οὕτω καὶ τὸν Σωκράτη καὶ τοὺς ἀντιλέγοντας ἀκούομεν, μὴ τὴν φιλίαν ἀντὶ τοῦ τεκμηρίου τιθέντες μηδὲ τὴν ὀργὴν ἀντὶ τοῦ λόγου.",
         "gloss": [
           {
             "greek": "ἀκρίβειαν",
@@ -222509,7 +234818,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. οἶδα means “know”; οἴομαι means “suppose”; τεκμήριον means “evidence”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -227296,7 +239605,7 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν τὴν τοῦ Σωκράτους ἀπολογίαν διηγεῖται καὶ τὰς αἰτίας προτίθησιν. ὁ κατήγορος φησὶ τὸν Σωκράτη τοὺς μὲν τῆς πόλεως θεοὺς οὐ νομίζειν, καινὰ δὲ δαιμόνια εἰσφέρειν καὶ τοὺς νέους διαφθείρειν. ταῦτα κατηγορίαι εἰσίν, οὐχ ὑπὸ τοῦ ἀναγνώστου ἤδη ὁμολογούμενα. πρῶτον οὖν ἀκριβῶς ἀκούσωμεν τί ἕκαστος λέγει, ἔπειτα δὲ πῶς ἀποκρίνεται ὁ Σωκράτης.",
+        "greek": "Ὁ Ξενοφῶν τὴν τοῦ Σωκράτους ἀπολογίαν διηγεῖται καὶ τὰς αἰτίας προτίθησιν. ὁ κατήγορος φησὶ τὸν Σωκράτη τοὺς μὲν τῆς πόλεως θεοὺς οὐ νομίζειν, καινὰ δὲ δαιμόνια εἰσφέρειν καὶ τοὺς νέους διαφθείρειν. ταῦτα κατηγορίαι εἰσίν, οὐχ ὑπὸ τοῦ ἀναγιγνώσκοντος ἤδη ὁμολογούμενα. πρῶτον οὖν ἀκριβῶς ἀκούσωμεν τί ἕκαστος λέγει, ἔπειτα δὲ πῶς ἀποκρίνεται ὁ Σωκράτης.",
         "gloss": [
           {
             "greek": "προτίθησιν",
@@ -227354,7 +239663,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ὁ μὲν κατήγορος καινὰ εἰσφέρειν αὐτὸν λέγει, ὁ δὲ Σωκράτης τὴν ἑαυτοῦ πρᾶξιν ταῖς τῶν ἄλλων συγκρίνει. ἐνταῦθα δεῖ τὸν ἀναγνώστην δύο φωνὰς διακρίνειν. ὁ Ξενοφῶν γράφει ὅτι ὁ Σωκράτης φησὶ τοὺς θεοὺς αὐτῷ σημαίνειν. ὁ συγγραφεὺς τὸν λόγον παραδίδωσιν· ὁ Σωκράτης τὴν ἀπόκρισιν ποιεῖται· οἱ θεοὶ τῆς ἐν τῇ ἀποκρίσει πράξεως ὑποκείμενόν εἰσιν.",
+        "greek": "Ὁ μὲν κατήγορος καινὰ εἰσφέρειν αὐτὸν λέγει, ὁ δὲ Σωκράτης τὴν ἑαυτοῦ πρᾶξιν ταῖς τῶν ἄλλων συγκρίνει. ἐνταῦθα δεῖ τὸν ἀναγιγνώσκοντα δύο φωνὰς διακρίνειν. ὁ Ξενοφῶν γράφει ὅτι ὁ Σωκράτης φησὶ τοὺς θεοὺς αὐτῷ σημαίνειν. ὁ συγγραφεὺς τὸν λόγον παραδίδωσιν· ὁ Σωκράτης τὴν ἀπόκρισιν ποιεῖται· οἱ θεοὶ τῆς ἐν τῇ ἀποκρίσει πράξεως ὑποκείμενόν εἰσιν.",
         "gloss": [
           {
             "greek": "ἐνταῦθα",
@@ -227408,7 +239717,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ὅταν γὰρ περὶ ὑγιείας ζητῶμεν, τῷ ἰατρῷ πειθόμεθα· περὶ δὲ πορείας τῷ τὴν ὁδὸν ἐπισταμένῳ. οὐ διὰ τοῦτο τοὺς γονέας ἀτιμάζομεν. οὕτως ὁ Σωκράτης ἀξιοῖ τὴν παιδείαν κρίνεσθαι. ὁ δὲ ἀναγνώστης ἐξετάζει εἰ τὸ παράδειγμα πάντα τὰ περὶ τῶν νέων λύει. τὸν λόγον πιστῶς ἀναφέρειν δεῖ, καὶ ὅταν μὴ πάντα αὐτῷ συγχωρῶμεν.",
+        "greek": "Ὅταν γὰρ περὶ ὑγιείας ζητῶμεν, τῷ ἰατρῷ πειθόμεθα· περὶ δὲ πορείας τῷ τὴν ὁδὸν ἐπισταμένῳ. οὐ διὰ τοῦτο τοὺς γονέας ἀτιμάζομεν. οὕτως ὁ Σωκράτης ἀξιοῖ τὴν παιδείαν κρίνεσθαι. ὁ δὲ ἀναγιγνώσκων ἐξετάζει εἰ τὸ παράδειγμα πάντα τὰ περὶ τῶν νέων λύει. τὸν λόγον πιστῶς ἀναφέρειν δεῖ, καὶ ὅταν μὴ πάντα αὐτῷ συγχωρῶμεν.",
         "gloss": [
           {
             "greek": "ὑγιείας",
@@ -227424,7 +239733,7 @@ Xenophon is young, but he wants to become wise.`;
           },
           {
             "greek": "ἀτιμάζομεν",
-            "english": "dishonor"
+            "english": "we dishonor"
           },
           {
             "greek": "πιστῶς",
@@ -227437,7 +239746,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Οἱ δικασταὶ οὐ πάντες πείθονται, καὶ ὁ Σωκράτης κατακρίνεται. ὁ Ξενοφῶν διηγεῖται ὅτι ὁ ἀνὴρ οὐκ ἐθέλει τιμὴν ἑαυτῷ θανάτου ἀντιτιμᾶσθαι· νομίζει γὰρ τοῦτο ὁμολογίαν ἀδικίας εἶναι. τὸν τοῦ Ξενοφῶντος λόγον ἐνταῦθα ἀναγινώσκομεν. ἄλλα βιβλία ἄλλους λόγους παραδίδωσιν, καὶ οὐ δεῖ αὐτοὺς εἰς μίαν ἀπολογίαν ἄνευ σημείου συνάπτειν.",
+        "greek": "Οἱ δικασταὶ οὐ πάντες πείθονται, καὶ ὁ Σωκράτης κατακρίνεται. ὁ Ξενοφῶν διηγεῖται ὅτι ὁ ἀνὴρ οὐκ ἐθέλει τιμὴν ἑαυτῷ θανάτου ἀντιτιμᾶσθαι· νομίζει γὰρ τοῦτο ὁμολογίαν ἀδικίας εἶναι. τὸν τοῦ Ξενοφῶντος λόγον ἐνταῦθα ἀναγιγνώσκομεν. ἄλλα βιβλία ἄλλους λόγους παραδίδωσιν, καὶ οὐ δεῖ αὐτοὺς εἰς μίαν ἀπολογίαν ἄνευ σημείου συνάπτειν.",
         "gloss": [
           {
             "greek": "κατακρίνεται",
@@ -227466,7 +239775,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Οἱ φίλοι λυποῦνται, ὁ δὲ Σωκράτης τὴν ἑαυτοῦ γνώμην διαφυλάττει. ὁ συγγραφεὺς δείκνυσιν αὐτὸν οὐ τὸ ζῆν μόνον ἀλλὰ τὸ καλῶς ζῆν προτιμῶντα. ἡμεῖς δὲ τὸν λόγον ἀναφέροντες μὴ λανθάνωμεν τὸν ἀκούοντα περὶ τοῦ τίς λέγει. ὁ κατήγορος αἰτιᾶται, ὁ Σωκράτης ἀποκρίνεται, ὁ Ξενοφῶν ἐξηγεῖται, ὁ δὲ ἀναγνώστης κρίνει. ἐν τούτῳ καὶ ἡ γραμματικὴ καὶ ἡ δικαιοσύνη ἀκρίβειαν αἰτοῦσιν.",
+        "greek": "Οἱ φίλοι λυποῦνται, ὁ δὲ Σωκράτης τὴν ἑαυτοῦ γνώμην διαφυλάττει. ὁ συγγραφεὺς δείκνυσιν αὐτὸν οὐ τὸ ζῆν μόνον ἀλλὰ τὸ καλῶς ζῆν προτιμῶντα. ἡμεῖς δὲ τὸν λόγον ἀναφέροντες μὴ λανθάνωμεν τὸν ἀκούοντα περὶ τοῦ τίς λέγει. ὁ κατήγορος αἰτιᾶται, ὁ Σωκράτης ἀποκρίνεται, ὁ Ξενοφῶν ἐξηγεῖται, ὁ δὲ ἀναγιγνώσκων κρίνει. ἐν τούτῳ καὶ ἡ γραμματικὴ καὶ ἡ δικαιοσύνη ἀκρίβειαν αἰτοῦσιν.",
         "gloss": [
           {
             "greek": "λυποῦνται",
@@ -227507,7 +239816,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. κρίνω means “judge”; κατακρίνω means “condemn”; ἀπολογέομαι means “defend oneself”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -231935,7 +244244,7 @@ Xenophon is young, but he wants to become wise.`;
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν ἐν τέλει τῶν Ἀπομνημονευμάτων τὸν Σωκράτους βίον ἐξετάζει. οὐ μόνον τὸν θάνατον διηγεῖται, ἀλλὰ πῶς ὁ ἀνὴρ ἔζη καὶ πῶς τοὺς συνόντας ὠφέλει. ἔγραφεν ὅτι ὁ Σωκράτης εὐσεβὴς καὶ δίκαιος εἴη, καὶ τῶν ἡδονῶν ἐγκρατὴς γένοιτο. ταῦτα ἐπαίνου λόγοι εἰσίν· τὸν δὲ ἀναγνώστην δεῖ καὶ τὰ τεκμήρια τῆς κρίσεως ἀναμιμνῄσκεσθαι.",
+        "greek": "Ὁ Ξενοφῶν ἐν τέλει τῶν Ἀπομνημονευμάτων τὸν Σωκράτους βίον ἐξετάζει. οὐ μόνον τὸν θάνατον διηγεῖται, ἀλλὰ πῶς ὁ ἀνὴρ ἔζη καὶ πῶς τοὺς συνόντας ὠφέλει. ἔγραφεν ὅτι ὁ Σωκράτης εὐσεβὴς καὶ δίκαιος εἴη, καὶ τῶν ἡδονῶν ἐγκρατὴς γένοιτο. ταῦτα ἐπαίνου λόγοι εἰσίν· τὸν δὲ ἀναγιγνώσκοντα δεῖ καὶ τὰ τεκμήρια τῆς κρίσεως ἀναμιμνῄσκεσθαι.",
         "gloss": [
           {
             "greek": "εὐσεβὴς",
@@ -232022,7 +244331,7 @@ Xenophon is young, but he wants to become wise.`;
         ]
       },
       {
-        "greek": "Ὁ Ξενοφῶν ἔλεγεν τὸν Σωκράτη τοὺς φίλους ὠφεληκέναι. ἡ ὠφέλεια πρὸ τοῦ λόγου γέγονεν, τὸ δὲ ἔργον ἔτι πρὸς τὴν κρίσιν διαφέρει. ἔγραφεν αὐτὸν μετὰ τὴν κρίσιν θαρροῦντα φαίνεσθαι. ἐνταῦθα δεῖ σκοπεῖν τίς ὠφέλησε, τίς ἔγραψε, καὶ πρὸς τίνα χρόνον ἕκαστον λέγεται. ὁ ἀκριβὴς ἀναγνώστης οὐ τὰς καταλήξεις μόνον ἀριθμεῖ, ἀλλὰ τὰς πράξεις συνάπτει.",
+        "greek": "Ὁ Ξενοφῶν ἔλεγεν τὸν Σωκράτη τοὺς φίλους ὠφεληκέναι. ἡ ὠφέλεια πρὸ τοῦ λόγου γέγονεν, τὸ δὲ ἔργον ἔτι πρὸς τὴν κρίσιν διαφέρει. ἔγραφεν αὐτὸν μετὰ τὴν κρίσιν θαρροῦντα φαίνεσθαι. ἐνταῦθα δεῖ σκοπεῖν τίς ὠφέλησε, τίς ἔγραψε, καὶ πρὸς τίνα χρόνον ἕκαστον λέγεται. ὁ ἀκριβὴς ἀναγιγνώσκων οὐ τὰς καταλήξεις μόνον ἀριθμεῖ, ἀλλὰ τὰς πράξεις συνάπτει.",
         "gloss": [
           {
             "greek": "ὠφεληκέναι",
@@ -232171,7 +244480,7 @@ Xenophon is young, but he wants to become wise.`;
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. ψυχή means “soul, character”; προαίρεσις means “choice”; πίστις means “trust”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -245136,6 +257445,293 @@ Xenophon is young, but he wants to become wise.`;
     if (key === 'topic-practice') activity.translationPerDirection = 2;
   });
   // END LESSON 1 TRANSLATION PILOT
+
+  // BEGIN GENERATED LESSON 1 READING
+  LESSONS['lesson-1'].reading = {
+  "title": "Ὁ Ξενοφῶν ἐν τῷ οἴκῳ",
+  "paragraphs": [
+    {
+      "gloss": [
+        {
+          "greek": "ἐπὶ λόφου",
+          "lemma": "",
+          "english": "on a hill",
+          "displayForm": "ἐπὶ λόφου",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ὁ λόφος",
+          "lemma": "",
+          "english": "hill",
+          "displayForm": "ὁ λόφος",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ἐλαῖαι",
+          "lemma": "",
+          "english": "olive trees",
+          "displayForm": "ἐλαῖαι",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "περὶ τὸν οἶκον",
+          "lemma": "",
+          "english": "around the house",
+          "displayForm": "περὶ τὸν οἶκον",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "αὐτοῦ",
+          "lemma": "",
+          "english": "his",
+          "displayForm": "αὐτοῦ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ἱππεύς",
+          "lemma": "",
+          "english": "cavalryman, horseman",
+          "displayForm": "ἱππεύς",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ἐν τῷ ἱππικῷ",
+          "lemma": "",
+          "english": "in the cavalry",
+          "displayForm": "ἐν τῷ ἱππικῷ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "τῶν Ἀθηναίων",
+          "lemma": "",
+          "english": "of the Athenians",
+          "displayForm": "τῶν Ἀθηναίων",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "βλέπει",
+          "lemma": "",
+          "english": "looks",
+          "displayForm": "βλέπει",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ὁ υἱός",
+          "lemma": "",
+          "english": "son",
+          "displayForm": "ὁ υἱός",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "πρὸς τὸν υἱόν",
+          "lemma": "",
+          "english": "toward his son",
+          "displayForm": "πρὸς τὸν υἱόν",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ὕδωρ",
+          "lemma": "",
+          "english": "water",
+          "displayForm": "ὕδωρ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "σῖτος",
+          "lemma": "",
+          "english": "grain",
+          "displayForm": "σῖτος",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "πρὸς τὸν ἵππον",
+          "lemma": "",
+          "english": "to the horse",
+          "displayForm": "πρὸς τὸν ἵππον",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "καλῶς ποιεῖς",
+          "lemma": "",
+          "english": "you do well",
+          "displayForm": "καλῶς ποιεῖς",
+          "partOfSpeech": ""
+        }
+      ],
+      "greek": "ὁ Ξενοφῶν νέος ἐστιν. οἰκεῖ δὲ οὐκ ἐν ταῖς Ἀθήναις, ἀλλὰ ἐν τῇ Ἐρχίᾳ. ὁ οἶκος ἐπὶ λόφου ἐστίν. καλός ἐστιν ὁ οἶκος, καὶ ἐλαῖαι περὶ τὸν οἶκόν εἰσιν. ὁ Γρύλλος πατὴρ αὐτοῦ ἐστιν. Ἀθηναῖος ἱππεύς ἐστιν· ἐν γὰρ τῷ ἱππικῷ τῶν Ἀθηναίων ἐστίν. ἔχει οὖν ἵππον καλὸν καὶ ἰσχυρόν. ὁ Ξενοφῶν τὸν ἵππον θεραπεύει. φέρει ὕδωρ καὶ σῖτον πρὸς τὸν ἵππον. ὁ Γρύλλος βλέπει πρὸς τὸν υἱὸν καὶ λέγει· “καλῶς ποιεῖς, ὦ παῖ. ὁ ἀγαθὸς ἱππεὺς τὸν ἵππον θεραπεύει.”"
+    },
+    {
+      "gloss": [
+        {
+          "greek": "ἐν τῇ θύρᾳ",
+          "lemma": "",
+          "english": "in the doorway",
+          "displayForm": "ἐν τῇ θύρᾳ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "μένει",
+          "lemma": "",
+          "english": "stands, stays",
+          "displayForm": "μένει",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ὁ ἀνήρ",
+          "lemma": "",
+          "english": "man, husband",
+          "displayForm": "ὁ ἀνήρ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "τὸν ἄνδρα",
+          "lemma": "",
+          "english": "her husband",
+          "displayForm": "τὸν ἄνδρα",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ἐλθὲ δεῦρο",
+          "lemma": "",
+          "english": "come here",
+          "displayForm": "ἐλθὲ δεῦρο",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "τὸ δεῖπνον",
+          "lemma": "",
+          "english": "meal",
+          "displayForm": "τὸ δεῖπνον",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "τὸ δεῖπνον πάρεστιν",
+          "lemma": "",
+          "english": "the meal is ready",
+          "displayForm": "τὸ δεῖπνον πάρεστιν",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ἐλθὲ καὶ σύ",
+          "lemma": "",
+          "english": "come, you too",
+          "displayForm": "ἐλθὲ καὶ σύ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "τῷ υἱῷ",
+          "lemma": "",
+          "english": "to his son",
+          "displayForm": "τῷ υἱῷ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ἄγε",
+          "lemma": "",
+          "english": "lead!",
+          "displayForm": "ἄγε",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ἄγει",
+          "lemma": "",
+          "english": "leads",
+          "displayForm": "ἄγει",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "εἶτα",
+          "lemma": "",
+          "english": "then",
+          "displayForm": "εἶτα",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ἐλθέ",
+          "lemma": "",
+          "english": "come!",
+          "displayForm": "ἐλθέ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ὁ μὲν οὖν Γρύλλος",
+          "lemma": "",
+          "english": "so Gryllus, on the one hand",
+          "displayForm": "ὁ μὲν οὖν Γρύλλος",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "πρὸς τὴν θύραν",
+          "lemma": "",
+          "english": "toward the door",
+          "displayForm": "πρὸς τὴν θύραν",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "πρὸς τὸν ἀγρόν",
+          "lemma": "",
+          "english": "to the field",
+          "displayForm": "πρὸς τὸν ἀγρόν",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "τὸν κύνα",
+          "lemma": "",
+          "english": "the dog",
+          "displayForm": "τὸν κύνα",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ὑλακτεῖ",
+          "lemma": "",
+          "english": "barks",
+          "displayForm": "ὑλακτεῖ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ἕπεται",
+          "lemma": "",
+          "english": "follows",
+          "displayForm": "ἕπεται",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "τέλος δέ",
+          "lemma": "",
+          "english": "finally",
+          "displayForm": "τέλος δέ",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "ὁ νεανίας",
+          "lemma": "",
+          "english": "the young man",
+          "displayForm": "ὁ νεανίας",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "πρὸς τὸν οἶκον",
+          "lemma": "",
+          "english": "toward the house",
+          "displayForm": "πρὸς τὸν οἶκον",
+          "partOfSpeech": ""
+        },
+        {
+          "greek": "χαίρει",
+          "lemma": "",
+          "english": "rejoices, is glad",
+          "displayForm": "χαίρει",
+          "partOfSpeech": ""
+        }
+      ],
+      "greek": "ἡ μήτηρ ἐν τῇ θύρᾳ μένει καὶ τὸν ἄνδρα καλεῖ· “ἐλθὲ δεῦρο, ὦ Γρύλλε. τὸ δεῖπνον πάρεστιν.” καλεῖ δὲ καὶ τὸν Ξενοφῶντα· “ἐλθὲ καὶ σύ, ὦ παῖ.” ὁ δὲ πατὴρ λέγει τῷ υἱῷ· “ἄγε τὸν ἵππον πρὸς τὸν ἀγρόν, εἶτα ἐλθέ.” ὁ μὲν οὖν Γρύλλος πρὸς τὴν θύραν βαδίζει. ὁ δὲ Ξενοφῶν λύει τὸν ἵππον καὶ ἄγει αὐτὸν πρὸς τὸν ἀγρόν.  τὸν κύνα καλεῖ. ὁ κύων ὑλακτεῖ καὶ ἕπεται. τέλος δὲ ὁ νεανίας πρὸς τὸν οἶκον βαδίζει καὶ χαίρει."
+    }
+  ],
+  "translation": "Xenophon is young. He does not live in Athens, but in Erchia. The house is on a hill. The house is beautiful, and olive trees are around the house. Gryllus is his father. He is an Athenian horseman, for he is in the cavalry of the Athenians. Therefore he has a beautiful and strong horse. Xenophon tends the horse. He carries water and grain to the horse. Gryllus looks toward his son and says, “You are doing well, boy. The good horseman tends the horse.”\n\nThe mother stays in the doorway and calls her husband: “Come here, Gryllus. Dinner is ready.” She also calls Xenophon: “Come too, boy.” The father says to his son, “Lead the horse to the field, then come.” So Gryllus walks toward the door. Xenophon unties the horse and leads it toward the field. He calls the dog. The dog barks and follows. Finally the young man walks toward the house and rejoices.",
+  "notesMarkdown": "## Glosses\n\nThe paragraph glosses are stored with the published reading block. This note intentionally replaces an older Socrates/agora glossary that no longer belongs to Lesson 1.",
+  "sourceCitation": ""
+};
+  // END GENERATED LESSON 1 READING
 
   window.xenophonLessonData = {
     lessons: LESSONS,

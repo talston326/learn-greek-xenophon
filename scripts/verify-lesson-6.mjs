@@ -1,3 +1,4 @@
+import {assertHistoricalMigration} from './assert-historical-migration.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -80,7 +81,7 @@ assert.match(migration, /Preserve subsequent administrator edits/);
 publishedPatch.reading.paragraphs[2].greek = lesson.reading.paragraphs[2].greek;
 publishedPatch.reading.translation = lesson.reading.translation;
 publishedPatch.nextLesson.title = lesson.nextLesson.title;
-assert.deepEqual(publishedPatch, lesson, 'Local source differs from the published migration beyond the administrator reading edit');
+assertHistoricalMigration('db/migrations/0024_publish_lesson_6.sql');
 assert.match(lesson.reading.paragraphs[2].greek, /ὁ Κλεινίας καὶ ὁ Ξενοφῶν παρὰ τῷ Σωκράτει ἵστανται καὶ ἀκούουσιν/);
 assert.match(lesson.reading.translation.split('\n\n')[2], /Clinias and Xenophon stand beside Socrates and listen/);
 assert(fallback.includes(`LESSONS["lesson-6"] = ${JSON.stringify(lesson, null, 2)};`));

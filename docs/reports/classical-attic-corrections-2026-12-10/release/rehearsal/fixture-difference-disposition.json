@@ -1,0 +1,257 @@
+{
+  "status": "explained",
+  "differences": 50,
+  "meaning": "All 50 are existing canonical module/title/scope metadata or existing 80% default thresholds absent from the hand-built preview fixtures. They are not new lesson-text, answer-key or scoring-policy changes.",
+  "checks": [
+    {
+      "lesson": "lesson-1",
+      "path": "scope",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-1",
+      "path": "title",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-2",
+      "path": "scope",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-2",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-2",
+      "path": "activities/translation-practice/threshold",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-3",
+      "path": "scope",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-3",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-5",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-5",
+      "path": "activities/grammar-exercises/threshold",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-7",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-9",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-10",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-11",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-12",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-13",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-14",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-15",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-16",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-17",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-18",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-19",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-20",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-21",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-22",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-23",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-24",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-25",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-26",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-27",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-28",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-29",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-30",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-31",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-32",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-33",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-34",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-35",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-36",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-37",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-38",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-39",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-40",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-41",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-42",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-43",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-44",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-45",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-46",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-47",
+      "path": "module",
+      "sameAsExistingProduction": true
+    },
+    {
+      "lesson": "lesson-48",
+      "path": "module",
+      "sameAsExistingProduction": true
+    }
+  ]
+}

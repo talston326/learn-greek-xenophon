@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "canonicalHead": "fd9d320993bee2d9b559099db6211d6da690529a",
+  "proofs": [
+    {
+      "data": "lessons",
+      "canonicalChangesPreserved": true,
+      "mergedEqualsValidatedReleaseData": true
+    },
+    {
+      "data": "module3",
+      "canonicalChangesPreserved": true,
+      "mergedEqualsValidatedReleaseData": true
+    },
+    {
+      "data": "module4",
+      "canonicalChangesPreserved": true,
+      "mergedEqualsValidatedReleaseData": true
+    }
+  ],
+  "resolvedOverlap": [
+    {
+      "path": "lessons/lesson-43/reading/paragraphs/5/greek",
+      "decision": "Preserve complete canonical published paragraph and apply only A14 accusative correction."
+    },
+    {
+      "path": "module4/43/paragraphs/5/greek",
+      "decision": "Preserve complete canonical published paragraph and apply only A14 accusative correction."
+    },
+    {
+      "path": "content/lessons/lesson-43.json/reading/paragraphs/5/greek",
+      "decision": "Preserve complete canonical published paragraph and apply only A14 accusative correction."
+    }
+  ],
+  "preservedPackageEntries": [
+    "db:migrate including 0049_audited_module_3_4_readings.sql",
+    "sync:audited-readings",
+    "verify:audited-readings:live"
+  ],
+  "instructionalAndRuntimeSource": "Identical to validated release; package script map preserves extra canonical entries.",
+  "canonicalCheckoutModified": false
+}

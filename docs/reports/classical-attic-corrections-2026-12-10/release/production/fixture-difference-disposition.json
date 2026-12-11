@@ -1,0 +1,10 @@
+[
+  {
+    "lesson": 2,
+    "path": "activities.translation-practice.threshold",
+    "fixture": "omitted when reprojecting private questions",
+    "actual": 80,
+    "currentProductionBeforeRelease": 80,
+    "disposition": "existing server default; no scoring-policy change"
+  }
+]

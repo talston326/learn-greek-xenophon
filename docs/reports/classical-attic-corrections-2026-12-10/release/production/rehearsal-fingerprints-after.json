@@ -1,0 +1,217 @@
+[
+  {
+    "table": "achievements",
+    "count": 25,
+    "fingerprint": "c469bb5534d678295309b7e31fcd915d"
+  },
+  {
+    "table": "activity_events",
+    "count": 165,
+    "fingerprint": "94eafaad92a794bfd233d5ee8708ea75"
+  },
+  {
+    "table": "announcements",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "audio_assets",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "course_feedback",
+    "count": 9,
+    "fingerprint": "17506fb6379b0e16d097078bbfdfb70e"
+  },
+  {
+    "table": "course_memberships",
+    "count": 29,
+    "fingerprint": "ff0e972ce5273907f47fee244b1772f0"
+  },
+  {
+    "table": "course_site_settings",
+    "count": 1,
+    "fingerprint": "0442adaffdbe6ce9106c4165cec71d87"
+  },
+  {
+    "table": "course_site_settings_history",
+    "count": 1,
+    "fingerprint": "b256358215afe495bf5b19cd64d53851"
+  },
+  {
+    "table": "courses",
+    "count": 1,
+    "fingerprint": "da86ff949eed68bda59c16b0a2908a79"
+  },
+  {
+    "table": "discussion_posts",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "discussions",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "exercise_attempts",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "exercise_choices",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "exercises",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "flashcard_exports",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "flashcard_reviews",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "lesson_content_blocks",
+    "count": 301,
+    "fingerprint": "43e2dad0bc5207b74f6c6629176f8bf1"
+  },
+  {
+    "table": "lesson_content_drafts",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "lesson_content_overrides",
+    "count": 48,
+    "fingerprint": "2bac336f88548a7b724a7dc301d75512"
+  },
+  {
+    "table": "lesson_content_versions",
+    "count": 91,
+    "fingerprint": "be36f5408c255894d4a786d571aa74ae"
+  },
+  {
+    "table": "lesson_progress",
+    "count": 1033,
+    "fingerprint": "068765b25c201667366e89b153a827c6"
+  },
+  {
+    "table": "lesson_segments",
+    "count": 257,
+    "fingerprint": "05b7195c6403fdd9ee8b3a909b551248"
+  },
+  {
+    "table": "lesson_vocabulary",
+    "count": 1061,
+    "fingerprint": "c3763573dad4fa927d901530575d3bbb"
+  },
+  {
+    "table": "lessons",
+    "count": 49,
+    "fingerprint": "993ea7b38930a93ce3167c7079f3e9aa"
+  },
+  {
+    "table": "levels",
+    "count": 10,
+    "fingerprint": "9adfb00c766fd007158d7a22f416b96b"
+  },
+  {
+    "table": "modules",
+    "count": 5,
+    "fingerprint": "24a15595646a82f1ac0e2a8cc9470e22"
+  },
+  {
+    "table": "quiz_answer_options",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "quiz_questions",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "quizzes",
+    "count": 0,
+    "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "table": "reading_glosses",
+    "count": 1927,
+    "fingerprint": "9a60124d4aab6e53e2fe94b4cd863f64"
+  },
+  {
+    "table": "readings",
+    "count": 48,
+    "fingerprint": "5cb62a39458494702e47ee3973a4284a"
+  },
+  {
+    "table": "roles",
+    "count": 3,
+    "fingerprint": "e21183f58ce196eb66068095e77ad8f0"
+  },
+  {
+    "table": "student_lesson_test_grades",
+    "count": 301,
+    "fingerprint": "b513faf6a0099f7b236a77c02902ea4e"
+  },
+  {
+    "table": "student_progress",
+    "count": 23,
+    "fingerprint": "07a94161be860b43104169f4257ab651"
+  },
+  {
+    "table": "translation_checks",
+    "count": 98,
+    "fingerprint": "1d3b160f86dcae80ab16f3176b6e8f0d"
+  },
+  {
+    "table": "user_achievements",
+    "count": 258,
+    "fingerprint": "6025c272f8c5e1bfc7b185307e7b78c5"
+  },
+  {
+    "table": "user_credentials",
+    "count": 23,
+    "fingerprint": "46e60306311981f8a65f544bd3607df2"
+  },
+  {
+    "table": "user_notebook_notes",
+    "count": 1,
+    "fingerprint": "30b8f4aa65e99b3b38fc8496de1c4bb9"
+  },
+  {
+    "table": "user_profiles",
+    "count": 23,
+    "fingerprint": "c19669e8aa1f937b797728437e271db1"
+  },
+  {
+    "table": "user_reading_translations",
+    "count": 1,
+    "fingerprint": "342e0ffa0611bf17be1aa557101581ed"
+  },
+  {
+    "table": "user_roles",
+    "count": 26,
+    "fingerprint": "9bc95641315d21476bbe3ed85eee1901"
+  },
+  {
+    "table": "users",
+    "count": 29,
+    "fingerprint": "41dc456d6d7a38db40100cec9a6ced36"
+  },
+  {
+    "table": "vocabulary_items",
+    "count": 1025,
+    "fingerprint": "43486469044009a21e843ad24818e6b8"
+  }
+]

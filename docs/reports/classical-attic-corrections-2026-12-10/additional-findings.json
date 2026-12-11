@@ -1,0 +1,218 @@
+[
+  {
+    "id": "B01",
+    "scope": "Lesson 40 grammar table, flashcards and generated questions/feedback",
+    "classification": "Syntax / distinction between direct hearing and hearsay",
+    "current": "ἀκούω τὸν ἄνδρα λέγοντα. = I hear the man speaking; perceived action.",
+    "correction": "ἀκούω τοῦ ἀνδρὸς λέγοντος. for direct hearing; retain and explicitly explain accusative-plus-participle for hearing a report.",
+    "evidence": "Smyth §§2112a–b, 2145, https://services.perseids.org/sg/body.1_div1.4_div2.22.html",
+    "confidence": "High",
+    "status": "Corrected in grammar authoring source and structured data; assembly/regression/DB synchronization pending",
+    "relationship": "Extends A13 with a separately checked participial construction; no blanket accusative replacement."
+  },
+  {
+    "id": "B02",
+    "before": "Which vowels commonly precede long retained α in this pattern?",
+    "after": "Which letters commonly precede long retained α in this pattern?",
+    "reason": "ρ is a consonant; the answer ε, ι, ρ is unchanged.",
+    "classification": "necessary correction of instructional or assessment ambiguity",
+    "status": "Corrected active local content and source; release validation pending",
+    "locations": [
+      {
+        "finding": "B02",
+        "path": "lesson-data.js",
+        "occurrences": 1
+      },
+      {
+        "finding": "B02",
+        "path": "content/lessons/lesson-7.json",
+        "occurrences": 1
+      },
+      {
+        "finding": "B02",
+        "path": "scripts/build-lesson-7.mjs",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "id": "B03",
+    "before": "Which asks how the woman works?",
+    "after": "Which tells how the woman works?",
+    "reason": "καλῶς supplies manner; it does not ask a question.",
+    "classification": "necessary correction of instructional or assessment ambiguity",
+    "status": "Corrected active local content and source; release validation pending",
+    "locations": [
+      {
+        "finding": "B03",
+        "path": "lesson-data.js",
+        "occurrences": 1
+      },
+      {
+        "finding": "B03",
+        "path": "content/lessons/lesson-8.json",
+        "occurrences": 1
+      },
+      {
+        "finding": "B03",
+        "path": "scripts/build-lesson-8.mjs",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "id": "B04",
+    "before": "Which written form means “I ask”?",
+    "after": "Which contracted form means “I ask”?",
+    "reason": "The uncontracted dictionary form ἐρωτάω also means I ask; require contraction explicitly.",
+    "classification": "necessary correction of instructional or assessment ambiguity",
+    "status": "Corrected active local content and source; release validation pending",
+    "locations": [
+      {
+        "finding": "B04",
+        "path": "lesson-data.js",
+        "occurrences": 1
+      },
+      {
+        "finding": "B04",
+        "path": "content/lessons/lesson-9.json",
+        "occurrences": 1
+      },
+      {
+        "finding": "B04",
+        "path": "scripts/build-lesson-9.mjs",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "id": "B05",
+    "before": "is a statement rather than a command?",
+    "after": "is a third-person singular present indicative?",
+    "reason": "Second-person plural active forms can be indicative or imperative; the old distractor was also a statement.",
+    "classification": "necessary correction of instructional or assessment ambiguity",
+    "status": "Corrected active local content and source; release validation pending",
+    "locations": [
+      {
+        "finding": "B05",
+        "path": "lesson-data.js",
+        "occurrences": 20
+      },
+      {
+        "finding": "B05",
+        "path": "content/lessons/lesson-5.json",
+        "occurrences": 10
+      },
+      {
+        "finding": "B05",
+        "path": "scripts/build-lesson-5-practice.mjs",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "id": "B06",
+    "before": "ἐγώ σε καλέω",
+    "after": "ἐγώ σε καλῶ",
+    "reason": "Contract the composed finite ε-contract verb in Attic; citation καλέω is preserved.",
+    "classification": "necessary correction of instructional or assessment ambiguity",
+    "status": "Corrected active local content and source; release validation pending",
+    "locations": [
+      {
+        "finding": "B06",
+        "path": "lesson-data.js",
+        "occurrences": 4
+      },
+      {
+        "finding": "B06",
+        "path": "content/grammar-translations.json",
+        "occurrences": 1
+      },
+      {
+        "finding": "B06",
+        "path": "content/lessons/lesson-10.json",
+        "occurrences": 4
+      },
+      {
+        "finding": "B06",
+        "path": "scripts/build-lesson-10.mjs",
+        "occurrences": 3
+      }
+    ]
+  },
+  {
+    "id": "B07",
+    "classification": "necessary correction for the stated Classical Attic composition standard",
+    "before": "ἀναγινώσκ- in four composed lesson readings",
+    "after": "ἀναγιγνώσκ-",
+    "evidence": "LSJ ἀναγιγνώσκω labels the reduced present later; Smyth verb appendix γ labels γινώσκω Doric/New Ionic. Ancient quotations and learner alternatives are not normalized.",
+    "sources": [
+      "https://cld.bbaw.de/lemma/grc/ἀναγιγνώσκω",
+      "https://grammars.alpheios.net/smyth/xhtml/ppg.html"
+    ],
+    "locations": [
+      "lesson-data.js",
+      "content/lessons/lesson-28.json",
+      "content/lessons/lesson-41.json",
+      "content/lessons/lesson-47.json",
+      "content/lessons/lesson-46.json",
+      "scripts/module4/readings.mjs",
+      "scripts/module3/readings.mjs"
+    ],
+    "status": "Applied locally; database patch and validation pending"
+  },
+  {
+    "id": "B08",
+    "classification": "necessary assessment correction",
+    "scope": "Lesson 44 vocabulary practice and copied final items",
+    "before": "agreement used as a false distractor for truce, agreement, and conversely",
+    "after": "Exclude overlapping comma/semicolon gloss alternatives in the generator; regenerate choices while retaining question IDs and correct keys.",
+    "evidence": "σπονδαί and συμφωνία both admit agreement in these taught definitions.",
+    "status": "Source corrected; regeneration and release tests pending"
+  },
+  {
+    "id": "B09",
+    "classification": "necessary Apology corrections with separately identifiable editorial gloss refinements",
+    "scope": "Apology §§2–34 annotations, context notes, links and §4/24 translation; §1 self-links",
+    "evidence": "Marchant 1921 Greek preserved and read in context; LSJ and Smyth resolve morphology and contextual senses.",
+    "details": "See apology-annotation-changes.json and apology-link-changes.json. Some replacements expand a correct lemma gloss into a contextual translation; these are clarity improvements rather than grammatical errors. Misidentified case/person/tense/voice/lemma and wrong dictionary senses are necessary corrections.",
+    "status": "All 2,000 token annotations and all 34 translations/study phrase groups reviewed; final surface/ID/link regression pending"
+  },
+  {
+    "id": "B10",
+    "classification": "necessary contextual gloss correction and assessment clarification",
+    "scope": "Lesson 47 finite verb gloss; Lesson 10 pronoun sequence prompts",
+    "before": "ἀτιμάζομεν = dishonor; pronoun sequence questions ask What does … mean? while offering partial answers",
+    "after": "ἀτιμάζομεν = we dishonor; explicitly request all three pronoun meanings in order.",
+    "status": "Active local content/source corrected; release checks pending"
+  },
+  {
+    "id": "B11",
+    "title": "Published Lesson 1 example mismatched χαίρει and “writes”",
+    "classification": "Necessary translation correction",
+    "scope": "Lesson 1 published grammar; fallback already translated correctly",
+    "before": "Xenophon writes. \nὁ Ξενοφῶν is nominative because Xenophon is the subject.",
+    "after": "Xenophon rejoices. \nὁ Ξενοφῶν is nominative because Xenophon is the subject.",
+    "evidence": "χαίρω = rejoice, be glad; same lesson vocabulary and all other occurrences agree.",
+    "status": "Corrected in guarded override/block release plan."
+  },
+  {
+    "id": "B12",
+    "title": "Lesson 1 introduction overgeneralized third-person verbs",
+    "classification": "Necessary instructional correction",
+    "scope": "Lesson 1 fallback grammar introductory body",
+    "before": "every verb in the reading is third person singular",
+    "after": "most verbs are third person singular; direct speech also includes ποιεῖς in καλῶς ποιεῖς",
+    "evidence": "Current Lesson 1 reading contains καλῶς ποιεῖς, ὦ παῖ, already glossed as “You are doing well, boy.” The published grammar already says most.",
+    "status": "Corrected in fallback; published grammar retained."
+  },
+  {
+    "id": "B13",
+    "title": "Retire outdated dashboard illustration with erroneous embedded quotation",
+    "classification": "Necessary correction of active image use",
+    "scope": "course-introduction.html",
+    "before": "Student dashboard mockup embeds the malformed quotation also covered by A22.",
+    "after": "Replace active mockup with an accessible Open the Dashboard link; retain original binary as historical material.",
+    "status": "Corrected; no raster image edited."
+  }
+]

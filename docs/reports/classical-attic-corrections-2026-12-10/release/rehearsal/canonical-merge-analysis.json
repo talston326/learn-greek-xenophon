@@ -1,0 +1,32 @@
+{
+  "candidateDirectory": "/private/tmp/attic-canonical-review-candidate",
+  "jsonFilesMerged": [
+    "content/lessons/lesson-28.json",
+    "content/lessons/lesson-34.json",
+    "content/lessons/lesson-37.json",
+    "content/lessons/lesson-38.json",
+    "content/lessons/lesson-39.json",
+    "content/lessons/lesson-40.json",
+    "content/lessons/lesson-41.json",
+    "content/lessons/lesson-42.json",
+    "content/lessons/lesson-43.json",
+    "content/lessons/lesson-45.json",
+    "package.json",
+    "scripts/vocabulary-reconciliation-audit.json"
+  ],
+  "textFilesRequiringSemanticProof": [
+    "lesson-data.js",
+    "scripts/module3/readings.mjs",
+    "scripts/module4/readings.mjs"
+  ],
+  "conflicts": [
+    {
+      "path": "content/lessons/lesson-43.json/reading/paragraphs/5/greek",
+      "baseType": "str",
+      "releaseType": "str",
+      "canonicalType": "str"
+    }
+  ],
+  "status": "resolved and validated",
+  "conflictDisposition": "The sole JSON overlap, Lesson 43 paragraph 6, was resolved by retaining the complete canonical paragraph and applying only A14. See canonical-semantic-proof.json."
+}

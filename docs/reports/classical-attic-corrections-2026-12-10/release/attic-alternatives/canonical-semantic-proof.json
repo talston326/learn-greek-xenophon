@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "canonicalHead": "fd9d320993bee2d9b559099db6211d6da690529a",
+  "priorProof": "../rehearsal/canonical-semantic-proof.json",
+  "priorProofSha256": "34aaf595d13b9695bdcf0043e2295ccd8c3e97a756a31ea4d71e063f650f5b1d",
+  "priorCandidateHashesVerified": 103,
+  "newLessonDeltaExactlyMatchesReviewedPaths": 36,
+  "followupChangedSourceFiles": [
+    "content/grammar-translations.json",
+    "content/lessons/lesson-21.json",
+    "content/lessons/lesson-22.json",
+    "content/lessons/lesson-40.json",
+    "content/lessons/lesson-41.json",
+    "content/lessons/lesson-42.json",
+    "content/lessons/lesson-47.json",
+    "content/lessons/lesson-48.json",
+    "content/vocabulary/reading-form-overrides.json",
+    "content/vocabulary/reconciled.json",
+    "content/vocabulary/reconciled.mjs",
+    "docs/classical-attic-authoring-standard.md",
+    "lesson-data.js",
+    "scripts/module4/readings.mjs",
+    "scripts/render-classical-attic-sql.mjs",
+    "scripts/verify-classical-attic-browser.mjs",
+    "scripts/verify-classical-attic-linguistics.mjs",
+    "scripts/verify-classical-attic-release.mjs",
+    "scripts/vocabulary-reconciliation-audit.json",
+    "vocabulary-data.js",
+    "scripts/build-module2-21-24.mjs"
+  ],
+  "nonPackageFilesEqualCorrectedWorkspace": true,
+  "preservedPackageEntries": [
+    "db:migrate including canonical 0049",
+    "sync:audited-readings",
+    "verify:audited-readings:live"
+  ],
+  "canonicalCheckoutModified": false
+}

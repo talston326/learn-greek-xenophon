@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-11T00:05:43.414Z",
+  "target": "rehearsal",
+  "host": "ep-red-fire-amb0p8ot.c-5.us-east-1.aws.neon.tech",
+  "sqlHashes": {
+    "0050_translation_content_cache_version.sql": "42516b233197628262ccf5a9c7afcbc2a01757e0e43fe6aa79546415ff28b5dd",
+    "0051_reviewed_classical_attic_content.sql": "f196c6d1073ab4d023a23f41f3996fa033dd3730ebf2e75b3c145f306db1dfcc"
+  },
+  "before": 114,
+  "alreadyAfter": 0,
+  "total": 114,
+  "rowDrift": [],
+  "wideDrift": [],
+  "schema": []
+}

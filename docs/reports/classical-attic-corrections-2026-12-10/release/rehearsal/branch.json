@@ -1,0 +1,29 @@
+{
+  "id": "br-crimson-voice-ammhjr7z",
+  "project_id": "steep-art-72994556",
+  "parent_id": "br-hidden-bird-amzomz4b",
+  "parent_lsn": "0/7F5FFA0",
+  "name": "attic-release-rehearsal-2026-12-10",
+  "pg_version": 17,
+  "slug": "br-crimson-voice-ammhjr7z",
+  "project_slug": "steep-art-72994556",
+  "current_state": "init",
+  "pending_state": "ready",
+  "state_changed_at": "2026-12-10T23:05:24Z",
+  "creation_source": "console",
+  "primary": false,
+  "default": false,
+  "protected": false,
+  "cpu_used_sec": 0,
+  "compute_time_seconds": 0,
+  "active_time_seconds": 0,
+  "written_data_bytes": 0,
+  "data_transfer_bytes": 0,
+  "created_at": "2026-12-10T23:05:24Z",
+  "updated_at": "2026-12-10T23:05:24Z",
+  "created_by": {
+    "name": "",
+    "image": ""
+  },
+  "init_source": "parent-data"
+}

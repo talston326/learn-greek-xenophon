@@ -56,7 +56,10 @@
     "build:vocabulary": "node scripts/reconcile-vocabulary.mjs",
     "verify:vocabulary": "node scripts/verify-vocabulary.mjs",
     "sync:audited-readings": "node scripts/sync-audited-readings.mjs",
-    "verify:audited-readings:live": "node scripts/verify-audited-readings-live.mjs"
+    "verify:audited-readings:live": "node scripts/verify-audited-readings-live.mjs",
+    "verify:attic": "node --experimental-strip-types scripts/verify-classical-attic-linguistics.mjs && node --experimental-strip-types scripts/verify-classical-attic-release.mjs",
+    "verify:attic:browser": "node --experimental-strip-types scripts/verify-classical-attic-browser.mjs",
+    "db:migrate:attic": "node db/run-sql.mjs db/migrations/0050_translation_content_cache_version.sql && node db/run-sql.mjs db/migrations/0051_reviewed_classical_attic_content.sql"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.6.1"

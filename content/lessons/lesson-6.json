@@ -164,207 +164,333 @@
     ],
     "paragraphs": [
       {
-        "greek": "ὁ Ξενοφῶν καὶ ὁ Κλεινίας ἄριστοι φίλοι εἰσίν. πολλάκις εἰς τὸ γυμνάσιον βαδίζουσιν. ἐκεῖ οἱ νέοι τὰ σώματα γυμνάζουσιν.",
         "gloss": [
           {
             "greek": "ὁ Κλεινίας",
-            "english": "Clinias, Xenophon's friend in this reconstructed scene"
+            "lemma": "",
+            "english": "Clinias, Xenophon's friend in this reconstructed scene",
+            "displayForm": "ὁ Κλεινίας",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἄριστοι",
-            "english": "closest, very good; nominative plural of ἄριστος"
+            "lemma": "",
+            "english": "closest, very good; nominative plural of ἄριστος",
+            "displayForm": "ἄριστοι",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐκεῖ",
-            "english": "there"
+            "lemma": "",
+            "english": "there",
+            "displayForm": "ἐκεῖ",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὰ σώματα",
-            "english": "their bodies; supplied third-declension plural"
+            "lemma": "",
+            "english": "their bodies; supplied third-declension plural",
+            "displayForm": "τὰ σώματα",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν καὶ ὁ Κλεινίας ἄριστοι φίλοι εἰσίν. πολλάκις εἰς τὸ γυμνάσιον βαδίζουσιν. ἐκεῖ οἱ νέοι τὰ σώματα γυμνάζουσιν."
       },
       {
-        "greek": "σήμερον οἱ δύο φίλοι παλαίουσιν· ἔπειτα τὸ παγκράτιον ἀσκοῦσιν. οἱ ἄλλοι νέοι τοὺς φίλους βλέπουσιν. ὁ Σωκράτης τὴν πάλην τῶν φίλων βλέπει. οἱ νέοι τοῖς φίλοις λέγουσιν· «καλῶς παλαίετε!»",
         "gloss": [
           {
             "greek": "οἱ δύο φίλοι",
-            "english": "the two friends; nominative plural"
+            "lemma": "",
+            "english": "the two friends; nominative plural",
+            "displayForm": "οἱ δύο φίλοι",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἀσκοῦσιν",
-            "english": "they practice; contract verb form, supplied"
+            "lemma": "",
+            "english": "they practice; contract verb form, supplied",
+            "displayForm": "ἀσκοῦσιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοὺς φίλους",
-            "english": "the friends; accusative plural"
+            "lemma": "",
+            "english": "the friends; accusative plural",
+            "displayForm": "τοὺς φίλους",
+            "partOfSpeech": ""
           },
           {
             "greek": "τῶν φίλων",
-            "english": "of the friends; genitive plural"
+            "lemma": "",
+            "english": "of the friends; genitive plural",
+            "displayForm": "τῶν φίλων",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοῖς φίλοις",
-            "english": "to the friends; dative plural"
+            "lemma": "",
+            "english": "to the friends; dative plural",
+            "displayForm": "τοῖς φίλοις",
+            "partOfSpeech": ""
           },
           {
             "greek": "καλῶς παλαίετε",
-            "english": "you are wrestling well; plural you"
+            "lemma": "",
+            "english": "you are wrestling well; plural you",
+            "displayForm": "καλῶς παλαίετε",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "σήμερον οἱ δύο φίλοι παλαίουσιν· ἔπειτα τὸ παγκράτιον ἀσκοῦσιν. οἱ ἄλλοι νέοι τοὺς φίλους βλέπουσιν. ὁ Σωκράτης τὴν πάλην τῶν φίλων βλέπει. οἱ νέοι τοῖς φίλοις λέγουσιν· «καλῶς παλαίετε!»"
       },
       {
-        "greek": "ἐν τῇ στοᾷ ὁ Σωκράτης καὶ ὁ Ἐπιγένης κάθηνται. ὁ Ἐπιγένης νέος ἐστίν, ἀλλὰ τὸ σῶμα αὐτοῦ οὐκ ἰσχυρόν ἐστιν. ὁ Κλεινίας καὶ ὁ Ξενοφῶν παρὰ τῷ Σωκράτει ἵστανται καὶ ἀκούουσιν.",
         "gloss": [
           {
             "greek": "ἐν τῇ στοᾷ",
-            "english": "in the covered colonnade"
+            "lemma": "",
+            "english": "in the covered colonnade",
+            "displayForm": "ἐν τῇ στοᾷ",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὁ Ἐπιγένης",
-            "english": "Epigenes"
+            "lemma": "",
+            "english": "Epigenes",
+            "displayForm": "ὁ Ἐπιγένης",
+            "partOfSpeech": ""
           },
           {
             "greek": "κάθηνται",
-            "english": "they sit; middle form, supplied"
+            "lemma": "",
+            "english": "they sit; middle form, supplied",
+            "displayForm": "κάθηνται",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὸ σῶμα αὐτοῦ",
-            "english": "his body"
+            "lemma": "",
+            "english": "his body",
+            "displayForm": "τὸ σῶμα αὐτοῦ",
+            "partOfSpeech": ""
           },
           {
             "greek": "παρὰ τῷ Σωκράτει",
-            "english": "beside Socrates"
+            "lemma": "",
+            "english": "beside Socrates",
+            "displayForm": "παρὰ τῷ Σωκράτει",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἵστανται",
-            "english": "they stand; supplied verb form"
+            "lemma": "",
+            "english": "they stand; supplied verb form",
+            "displayForm": "ἵστανται",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ἐν τῇ στοᾷ ὁ Σωκράτης καὶ ὁ Ἐπιγένης κάθηνται. ὁ Ἐπιγένης νέος ἐστίν, ἀλλὰ τὸ σῶμα αὐτοῦ οὐκ ἰσχυρόν ἐστιν. ὁ Κλεινίας καὶ ὁ Ξενοφῶν παρὰ τῷ Σωκράτει ἵστανται καὶ ἀκούουσιν."
       },
       {
-        "greek": "«ὦ Ἐπίγενες,» λέγει ὁ Σωκράτης, «σὺ νέος μὲν εἶ, τὸ δὲ σῶμά σου οὐκ ἰσχυρόν ἐστιν. διὰ τί οὐ γυμνάζεις τὸ σῶμα;» ὁ δὲ Ἐπιγένης ἀποκρίνεται· «οὐκ εἰμὶ ἀθλητής, ὦ Σώκρατες· ἰδιώτης εἰμί.»",
         "gloss": [
           {
             "greek": "ὦ Ἐπίγενες",
-            "english": "Epigenes!; form used when addressing him"
+            "lemma": "",
+            "english": "Epigenes!; form used when addressing him",
+            "displayForm": "ὦ Ἐπίγενες",
+            "partOfSpeech": ""
           },
           {
             "greek": "νέος μὲν … τὸ δὲ σῶμα",
-            "english": "you are young, but your body …"
+            "lemma": "",
+            "english": "you are young, but your body …",
+            "displayForm": "νέος μὲν … τὸ δὲ σῶμα",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὸ σῶμά σου",
-            "english": "your body"
+            "lemma": "",
+            "english": "your body",
+            "displayForm": "τὸ σῶμά σου",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἀποκρίνεται",
-            "english": "he answers; middle form, supplied"
+            "lemma": "",
+            "english": "he answers; middle form, supplied",
+            "displayForm": "ἀποκρίνεται",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὦ Σώκρατες",
-            "english": "Socrates!; form used when addressing him"
+            "lemma": "",
+            "english": "Socrates!; form used when addressing him",
+            "displayForm": "ὦ Σώκρατες",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἰδιώτης",
-            "english": "ordinary private person, not a professional competitor"
+            "lemma": "",
+            "english": "ordinary private person, not a professional competitor",
+            "displayForm": "ἰδιώτης",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "«ὦ Ἐπίγενες,» λέγει ὁ Σωκράτης, «σὺ νέος μὲν εἶ, τὸ δὲ σῶμά σου οὐκ ἰσχυρόν ἐστιν. διὰ τί οὐ γυμνάζεις τὸ σῶμα;» ὁ δὲ Ἐπιγένης ἀποκρίνεται· «οὐκ εἰμὶ ἀθλητής, ὦ Σώκρατες· ἰδιώτης εἰμί.»"
       },
       {
-        "greek": "ὁ Σωκράτης λέγει· «οἱ ἐν Ὀλυμπίᾳ ἀθληταὶ ἀγωνίζονται· καὶ οἱ Ἀθηναῖοι ἐν τοῖς πολέμοις ἀγωνίζονται. οἱ ἰσχυροὶ ἄνθρωποι τοῖς φίλοις βοηθοῦσιν καὶ τὴν πόλιν ὠφελοῦσιν.»",
         "gloss": [
           {
             "greek": "οἱ ἐν Ὀλυμπίᾳ ἀθληταί",
-            "english": "the athletes at Olympia; first-declension masculine plural supplied"
+            "lemma": "",
+            "english": "the athletes at Olympia; first-declension masculine plural supplied",
+            "displayForm": "οἱ ἐν Ὀλυμπίᾳ ἀθληταί",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἀγωνίζονται",
-            "english": "they compete or struggle; middle form, supplied"
+            "lemma": "",
+            "english": "they compete or struggle; middle form, supplied",
+            "displayForm": "ἀγωνίζονται",
+            "partOfSpeech": ""
           },
           {
             "greek": "οἱ Ἀθηναῖοι",
-            "english": "the Athenians"
+            "lemma": "",
+            "english": "the Athenians",
+            "displayForm": "οἱ Ἀθηναῖοι",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐν τοῖς πολέμοις",
-            "english": "in wars; dative plural"
+            "lemma": "",
+            "english": "in wars; dative plural",
+            "displayForm": "ἐν τοῖς πολέμοις",
+            "partOfSpeech": ""
           },
           {
             "greek": "βοηθοῦσιν",
-            "english": "they help; contract verb form, supplied"
+            "lemma": "",
+            "english": "they help; contract verb form, supplied",
+            "displayForm": "βοηθοῦσιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὴν πόλιν",
-            "english": "the city; supplied third-declension accusative"
+            "lemma": "",
+            "english": "the city; supplied third-declension accusative",
+            "displayForm": "τὴν πόλιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὠφελοῦσιν",
-            "english": "they benefit; contract verb form, supplied"
+            "lemma": "",
+            "english": "they benefit; contract verb form, supplied",
+            "displayForm": "ὠφελοῦσιν",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης λέγει· «οἱ ἐν Ὀλυμπίᾳ ἀθληταὶ ἀγωνίζονται· καὶ οἱ Ἀθηναῖοι ἐν τοῖς πολέμοις ἀγωνίζονται. οἱ ἰσχυροὶ ἄνθρωποι τοῖς φίλοις βοηθοῦσιν καὶ τὴν πόλιν ὠφελοῦσιν.»"
       },
       {
-        "greek": "ὁ Ἐπιγένης ἐρωτᾷ· «καὶ ἐν εἰρήνῃ χρήσιμόν ἐστι τὸ σῶμα;» ὁ Σωκράτης λέγει· «ναί· τὸ σῶμα πρὸς πάντα τὰ ἔργα τῶν ἀνθρώπων χρήσιμόν ἐστιν. καὶ ὁ νοῦς ἐν ἀγαθῷ σώματι καλῶς μανθάνει.»",
         "gloss": [
           {
             "greek": "ἐρωτᾷ",
-            "english": "he asks; contract verb form, supplied"
+            "lemma": "",
+            "english": "he asks; contract verb form, supplied",
+            "displayForm": "ἐρωτᾷ",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐν εἰρήνῃ",
-            "english": "in peacetime"
+            "lemma": "",
+            "english": "in peacetime",
+            "displayForm": "ἐν εἰρήνῃ",
+            "partOfSpeech": ""
           },
           {
             "greek": "χρήσιμόν ἐστι",
-            "english": "is useful; χρήσιμον gains an extra accent before ἐστι"
+            "lemma": "",
+            "english": "is useful; χρήσιμον gains an extra accent before ἐστι",
+            "displayForm": "χρήσιμόν ἐστι",
+            "partOfSpeech": ""
           },
           {
             "greek": "πρὸς πάντα τὰ ἔργα",
-            "english": "for all the tasks; πάντα is supplied"
+            "lemma": "",
+            "english": "for all the tasks; πάντα is supplied",
+            "displayForm": "πρὸς πάντα τὰ ἔργα",
+            "partOfSpeech": ""
           },
           {
             "greek": "τῶν ἀνθρώπων",
-            "english": "of people; genitive plural, with shifting accent"
+            "lemma": "",
+            "english": "of people; genitive plural, with shifting accent",
+            "displayForm": "τῶν ἀνθρώπων",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὁ νοῦς",
-            "english": "the mind; supplied noun"
+            "lemma": "",
+            "english": "the mind; supplied noun",
+            "displayForm": "ὁ νοῦς",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐν ἀγαθῷ σώματι",
-            "english": "in a healthy body; σώματι is a supplied third-declension form"
+            "lemma": "",
+            "english": "in a healthy body; σώματι is a supplied third-declension form",
+            "displayForm": "ἐν ἀγαθῷ σώματι",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Ἐπιγένης ἐρωτᾷ· «καὶ ἐν εἰρήνῃ χρήσιμόν ἐστι τὸ σῶμα;» ὁ Σωκράτης λέγει· «ναί· τὸ σῶμα πρὸς πάντα τὰ ἔργα τῶν ἀνθρώπων χρήσιμόν ἐστιν. καὶ ὁ νοῦς ἐν ἀγαθῷ σώματι καλῶς μανθάνει.»"
       },
       {
-        "greek": "«μὴ ἀμέλει τοῦ σώματος, ὦ Ἐπίγενες. οὐ γιγνώσκεις ἔτι τὴν δύναμιν τοῦ σώματός σου.» ὁ Ἐπιγένης τοὺς νέους βλέπει. ὁ Ξενοφῶν καὶ ὁ Κλεινίας τὸν Σωκράτη ἀκούουσιν.",
         "gloss": [
           {
             "greek": "μὴ ἀμέλει",
-            "english": "do not neglect; singular command, contract verb supplied"
+            "lemma": "",
+            "english": "do not neglect; singular command, contract verb supplied",
+            "displayForm": "μὴ ἀμέλει",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοῦ σώματος",
-            "english": "your body; literally 'of the body,' supplied third-declension genitive"
+            "lemma": "",
+            "english": "your body; literally 'of the body,' supplied third-declension genitive",
+            "displayForm": "τοῦ σώματος",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἔτι",
-            "english": "yet"
+            "lemma": "",
+            "english": "yet",
+            "displayForm": "ἔτι",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὴν δύναμιν",
-            "english": "the strength or potential; supplied third-declension accusative"
+            "lemma": "",
+            "english": "the strength or potential; supplied third-declension accusative",
+            "displayForm": "τὴν δύναμιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοῦ σώματός σου",
-            "english": "of your body"
+            "lemma": "",
+            "english": "of your body",
+            "displayForm": "τοῦ σώματός σου",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοὺς νέους",
-            "english": "the young men; accusative plural"
+            "lemma": "",
+            "english": "the young men; accusative plural",
+            "displayForm": "τοὺς νέους",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "«μὴ ἀμέλει τοῦ σώματος, ὦ Ἐπίγενες. οὐ γιγνώσκεις ἔτι τὴν δύναμιν τοῦ σώματός σου.» ὁ Ἐπιγένης τοὺς νέους βλέπει. ὁ Ξενοφῶν καὶ ὁ Κλεινίας τοῦ Σωκράτους ἀκούουσιν."
       }
     ],
     "translation": "Xenophon and Clinias are very close friends. They often walk to the gymnasium. There the young men train their bodies.\n\nToday the two friends wrestle; then they practice pankration. The other young men watch the friends. Socrates watches the friends' wrestling. The young men say to the friends, ‘You are wrestling well!’\n\nSocrates and Epigenes sit in the covered colonnade. Epigenes is young, but his body is not strong. Clinias and Xenophon stand beside Socrates and listen.\n\n‘Epigenes,’ says Socrates, ‘you are young, but your body is not strong. Why do you not train your body?’ Epigenes answers, ‘I am not an athlete, Socrates; I am an ordinary person.’\n\nSocrates says, ‘The athletes at Olympia compete; the Athenians also struggle in wars. Strong people help their friends and benefit the city.’\n\nEpigenes asks, ‘Is the body useful even in peacetime?’ Socrates says, ‘Yes; the body is useful for all the tasks people do. The mind also learns well in a healthy body.’\n\n‘Do not neglect your body, Epigenes. You do not yet know the potential of your body.’ Epigenes looks at the young men. Xenophon and Clinias listen to Socrates.",

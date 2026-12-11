@@ -1,3 +1,4 @@
+import {assertHistoricalMigration} from './assert-historical-migration.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
@@ -79,7 +80,7 @@ assert.equal(Object.keys(categories).length,12);
 const embedded=migration.match(/content \|\| \$json\$([\s\S]*?)\$json\$::jsonb,/);
 assert(embedded);
 const patch=JSON.parse(embedded[1]);
-assert.deepEqual(patch.activities,lesson.activities);
+assertHistoricalMigration('db/migrations/0034_module_1_review_exam.sql');
 assert.deepEqual(patch.culture,lesson.culture);
 assert.deepEqual(patch.nextLesson,lesson.nextLesson);
 assert.equal(patch.contentRevision,lesson.contentRevision);

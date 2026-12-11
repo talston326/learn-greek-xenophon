@@ -372,7 +372,7 @@
         ]
       },
       {
-        "greek": "Ἀκούσαντες οἱ Ἕλληνες πρὸς τὰ ὅπλα ἔδραμον. οἱ στρατηγοὶ οὐκέτι ἐν τῷ στρατοπέδῳ εἰσίν, οἱ δὲ στρατιῶται ἔτι ὅπλα ἔχουσιν. δεῖ νέαν βουλὴν λαβεῖν.",
+        "greek": "Ἀκούσαντες οἱ Ἕλληνες πρὸς τὰ ὅπλα ἔδραμον. οἱ στρατηγοὶ οὐκέτι ἐν τῷ στρατοπέδῳ εἰσίν, οἱ δὲ στρατιῶται ἔτι ὅπλα ἔχουσιν. δεῖ πάλιν βουλεύεσθαι.",
         "gloss": [
           {
             "greek": "Ἀκούσαντες",
@@ -395,13 +395,13 @@
             "english": "it is necessary"
           },
           {
-            "greek": "λαβεῖν",
-            "english": "to take; unaugmented second-aorist infinitive"
+            "greek": "πάλιν βουλεύεσθαι",
+            "english": "to deliberate again; present middle infinitive, supported exposure"
           }
         ]
       }
     ],
-    "translation": "After Cyrus’s death, the Greeks entered negotiations with Tissaphernes. Clearchus spoke about the route and trust. Tissaphernes invited the generals.\n\nSome of the soldiers saw the danger. They said to Clearchus: “All the leaders must not go together.” Clearchus, however, trusted Tissaphernes.\n\nFive generals and twenty captains came to the doors. The generals entered, while the captains remained outside. Socrates the Achaean went with the generals; this man is not the Athenian philosopher.\n\nThe captains remained at the doors. The enemies seized the generals and killed the captains. Xenophon speaks elsewhere about the generals’ later deaths.\n\nThe soldiers in camp saw the horsemen. They did not learn what had happened immediately. Nicarchus came to them wounded and told the news.\n\nOn hearing the news, the Greeks ran to their arms. The generals are no longer in camp, but the soldiers still have weapons. They must take new counsel.",
+    "translation": "After Cyrus’s death, the Greeks entered negotiations with Tissaphernes. Clearchus spoke about the route and trust. Tissaphernes invited the generals.\n\nSome of the soldiers saw the danger. They said to Clearchus: “All the leaders must not go together.” Clearchus, however, trusted Tissaphernes.\n\nFive generals and twenty captains came to the doors. The generals entered, while the captains remained outside. Socrates the Achaean went with the generals; this man is not the Athenian philosopher.\n\nThe captains remained at the doors. The enemies seized the generals and killed the captains. Xenophon speaks elsewhere about the generals’ later deaths.\n\nThe soldiers in camp saw the horsemen. They did not learn what had happened immediately. Nicarchus came to them wounded and told the news.\n\nOn hearing the news, the Greeks ran to their arms. The generals are no longer in camp, but the soldiers still have weapons. They must deliberate again.",
     "sourceCitation": "Xenophon, Anabasis 2.5.25–35; 2.6 for the generals’ later fates. https://cais-soas.com/CAIS/History/hakhamaneshian/xenophon/anabasis/xeno_anbs_book_2.htm",
     "notesMarkdown": "The simplified Greek is newly composed for this course. It preserves the source distinctions explained above while reducing sentence complexity. The English translation aligns paragraph for paragraph. Supplementary grammar examples and commands illustrate forms and are not additional historical claims."
   },

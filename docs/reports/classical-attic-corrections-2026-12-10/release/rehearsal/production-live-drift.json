@@ -1,0 +1,449 @@
+{
+  "base": "https://learn-greek-xenophon.netlify.app",
+  "checkedAt": "2026-12-10T23:14:40.402Z",
+  "method": "Read-only cache-revalidated GETs compared to original audit production snapshots",
+  "resources": 55,
+  "changed": [],
+  "results": [
+    {
+      "resource": "apology-reader-data.js",
+      "type": "static",
+      "beforeSha256": "3b85bf652906c4770ad94ce40c24d0969fc092c3b27d8d5fade8a4b48bf78c74",
+      "currentSha256": "3b85bf652906c4770ad94ce40c24d0969fc092c3b27d8d5fade8a4b48bf78c74",
+      "same": true,
+      "etag": "W/\"09ec71d200836c5de6ca3f9713df4f0c-ssl\""
+    },
+    {
+      "resource": "apology-reader.js",
+      "type": "static",
+      "beforeSha256": "fbc9b95039b6908313e05171e1b02462c556c62095913c8ccb3e04a697d46ad4",
+      "currentSha256": "fbc9b95039b6908313e05171e1b02462c556c62095913c8ccb3e04a697d46ad4",
+      "same": true,
+      "etag": "W/\"d42d46e44ed6be966a01a8351ce8fd21-ssl\""
+    },
+    {
+      "resource": "forms-data.js",
+      "type": "static",
+      "beforeSha256": "4dd814757ba87c69b5cbad013aaffb345db9fc71818f4ea76b5ecd7aa5dbccf7",
+      "currentSha256": "4dd814757ba87c69b5cbad013aaffb345db9fc71818f4ea76b5ecd7aa5dbccf7",
+      "same": true,
+      "etag": "\"94e82ed6baa1c93f2dd1804cfc2cbaef-ssl\""
+    },
+    {
+      "resource": "lesson-data.js",
+      "type": "static",
+      "beforeSha256": "acab43fc7cc4fcfc4787b661ae7a24cad4f6ff6b538f7c25848891f366b021d1",
+      "currentSha256": "acab43fc7cc4fcfc4787b661ae7a24cad4f6ff6b538f7c25848891f366b021d1",
+      "same": true,
+      "etag": "W/\"f11ee11c79ccc6afd085f164f9a738f5-ssl\""
+    },
+    {
+      "resource": "lesson.js",
+      "type": "static",
+      "beforeSha256": "74179a65bae908b5988238be0dcc046968b17e479a557943ba596027d68a7b92",
+      "currentSha256": "74179a65bae908b5988238be0dcc046968b17e479a557943ba596027d68a7b92",
+      "same": true,
+      "etag": "W/\"ed00098850d01cf13bab06c265c8dbe9-ssl\""
+    },
+    {
+      "resource": "principal-parts-data.js",
+      "type": "static",
+      "beforeSha256": "1adfadc7acc0aaf327b1ad5f941128e415383a758fbed227c3fbbf349c39e12a",
+      "currentSha256": "1adfadc7acc0aaf327b1ad5f941128e415383a758fbed227c3fbbf349c39e12a",
+      "same": true,
+      "etag": "W/\"b12f17e4a057173bf8736113f694f1e7-ssl\""
+    },
+    {
+      "resource": "vocabulary-data.js",
+      "type": "static",
+      "beforeSha256": "5a0e2ff9a449ee4326f1f911568c8544ac440f5dfbbac9ca9c419c5ef3a94d14",
+      "currentSha256": "5a0e2ff9a449ee4326f1f911568c8544ac440f5dfbbac9ca9c419c5ef3a94d14",
+      "same": true,
+      "etag": "\"520cdfe0fddc8d6589b80e699ce92f9d-ssl\""
+    },
+    {
+      "resource": "lesson-2",
+      "type": "public-api",
+      "beforeSha256": "b43be5c4eebe7348861409dcad47d533c9a93f098f087aa801e091bcdddfcf53",
+      "currentSha256": "b43be5c4eebe7348861409dcad47d533c9a93f098f087aa801e091bcdddfcf53",
+      "same": true,
+      "legacyOverrideVersion": 7
+    },
+    {
+      "resource": "lesson-3",
+      "type": "public-api",
+      "beforeSha256": "8000646ff0cce14a817a266ea08359c1338dd0fa144c527a71b5dba15a6e253c",
+      "currentSha256": "8000646ff0cce14a817a266ea08359c1338dd0fa144c527a71b5dba15a6e253c",
+      "same": true,
+      "legacyOverrideVersion": 12
+    },
+    {
+      "resource": "lesson-4",
+      "type": "public-api",
+      "beforeSha256": "07ae667bbccced8dec7ea89808544280e82df4b04318041d55c9aadb2028c5d4",
+      "currentSha256": "07ae667bbccced8dec7ea89808544280e82df4b04318041d55c9aadb2028c5d4",
+      "same": true,
+      "legacyOverrideVersion": 25
+    },
+    {
+      "resource": "lesson-1",
+      "type": "public-api",
+      "beforeSha256": "9c9947ef0db4c73634e100624475429735ac531ab95cd05a43fa1622601c9b74",
+      "currentSha256": "9c9947ef0db4c73634e100624475429735ac531ab95cd05a43fa1622601c9b74",
+      "same": true,
+      "legacyOverrideVersion": 23
+    },
+    {
+      "resource": "lesson-5",
+      "type": "public-api",
+      "beforeSha256": "68a0a63fcde6d2c0c1fd829567e32e70921a21782a0f3531a05a1d721692b530",
+      "currentSha256": "68a0a63fcde6d2c0c1fd829567e32e70921a21782a0f3531a05a1d721692b530",
+      "same": true,
+      "legacyOverrideVersion": 4
+    },
+    {
+      "resource": "lesson-7",
+      "type": "public-api",
+      "beforeSha256": "cfb3b108fd2fa78c883650a9a0ea2276ce13d13148c3e003b724ab9f0191ddfe",
+      "currentSha256": "cfb3b108fd2fa78c883650a9a0ea2276ce13d13148c3e003b724ab9f0191ddfe",
+      "same": true,
+      "legacyOverrideVersion": 3
+    },
+    {
+      "resource": "lesson-6",
+      "type": "public-api",
+      "beforeSha256": "aa0f8ad4261a259b8bba9ace242459b30dcae8f0c359c85e62bfc5e300b45303",
+      "currentSha256": "aa0f8ad4261a259b8bba9ace242459b30dcae8f0c359c85e62bfc5e300b45303",
+      "same": true,
+      "legacyOverrideVersion": 4
+    },
+    {
+      "resource": "lesson-8",
+      "type": "public-api",
+      "beforeSha256": "ad998eac642c1788d813e33c276c8561de232df141010226ad6e7d0d7a52fe92",
+      "currentSha256": "ad998eac642c1788d813e33c276c8561de232df141010226ad6e7d0d7a52fe92",
+      "same": true,
+      "legacyOverrideVersion": 6
+    },
+    {
+      "resource": "lesson-9",
+      "type": "public-api",
+      "beforeSha256": "680fc3f2ec7d87e9a6a5b0edada7ae9c8c10f75609959ee0d1cccd2c7b304d4a",
+      "currentSha256": "680fc3f2ec7d87e9a6a5b0edada7ae9c8c10f75609959ee0d1cccd2c7b304d4a",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-10",
+      "type": "public-api",
+      "beforeSha256": "98dfa4e2f5491aea64e01de26ba94ac454f73e2144823dabbca99794f096988b",
+      "currentSha256": "98dfa4e2f5491aea64e01de26ba94ac454f73e2144823dabbca99794f096988b",
+      "same": true,
+      "legacyOverrideVersion": 3
+    },
+    {
+      "resource": "lesson-12",
+      "type": "public-api",
+      "beforeSha256": "4640d3c23f5748ebe8a03e515d23c2ca9613b2eccb6fd0f864a967302a575dbb",
+      "currentSha256": "4640d3c23f5748ebe8a03e515d23c2ca9613b2eccb6fd0f864a967302a575dbb",
+      "same": true,
+      "legacyOverrideVersion": 3
+    },
+    {
+      "resource": "lesson-11",
+      "type": "public-api",
+      "beforeSha256": "8a97803f4a8da51d0a2840eb0ea503fe9e55cb10bb2bc975c1639afff5cdc1cb",
+      "currentSha256": "8a97803f4a8da51d0a2840eb0ea503fe9e55cb10bb2bc975c1639afff5cdc1cb",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-14",
+      "type": "public-api",
+      "beforeSha256": "e179588b42c7e4b28a0b3448d0341aaf4d9ef4c63bc961c0017c4523adbdaf26",
+      "currentSha256": "e179588b42c7e4b28a0b3448d0341aaf4d9ef4c63bc961c0017c4523adbdaf26",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-13",
+      "type": "public-api",
+      "beforeSha256": "bdd613ff92c5ec9da0780de68efdfefb076ec59ab4e42f6b4c6c2fdbf151ddd8",
+      "currentSha256": "bdd613ff92c5ec9da0780de68efdfefb076ec59ab4e42f6b4c6c2fdbf151ddd8",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-16",
+      "type": "public-api",
+      "beforeSha256": "c5427536253d24a21b7aeba9d4bd64e159cb00a72bced06d85565139261b1859",
+      "currentSha256": "c5427536253d24a21b7aeba9d4bd64e159cb00a72bced06d85565139261b1859",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-15",
+      "type": "public-api",
+      "beforeSha256": "82891e9bc06ed2ad4cbd3f606d1619cd8ad1a619c98b547c238c455fbfe12c87",
+      "currentSha256": "82891e9bc06ed2ad4cbd3f606d1619cd8ad1a619c98b547c238c455fbfe12c87",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-17",
+      "type": "public-api",
+      "beforeSha256": "233ae6aea51167c41f1fcae684690f053e1b8b7b9e786e706b6c9348d8babd38",
+      "currentSha256": "233ae6aea51167c41f1fcae684690f053e1b8b7b9e786e706b6c9348d8babd38",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-18",
+      "type": "public-api",
+      "beforeSha256": "c460aacedce1d7399151f44589c232a4ebd01acad9db90f605d16c1c7ae3bcc1",
+      "currentSha256": "c460aacedce1d7399151f44589c232a4ebd01acad9db90f605d16c1c7ae3bcc1",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-20",
+      "type": "public-api",
+      "beforeSha256": "2ddd7911a4c05e933af5b504cd94e41d7cfd14a6076407c1177095399fac11f3",
+      "currentSha256": "2ddd7911a4c05e933af5b504cd94e41d7cfd14a6076407c1177095399fac11f3",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-19",
+      "type": "public-api",
+      "beforeSha256": "1ec881599dfb8c704901adbf41252afdf47ec47d035d809034403e2daf8fe7c7",
+      "currentSha256": "1ec881599dfb8c704901adbf41252afdf47ec47d035d809034403e2daf8fe7c7",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-22",
+      "type": "public-api",
+      "beforeSha256": "acef56e88ac527054db6a79509223ebf1830517cb710781f72d2faf0da1c9139",
+      "currentSha256": "acef56e88ac527054db6a79509223ebf1830517cb710781f72d2faf0da1c9139",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-23",
+      "type": "public-api",
+      "beforeSha256": "35742829a115a7a8ef3a5ba933adcf2d08dcd5af904295af5ba27de99e93983d",
+      "currentSha256": "35742829a115a7a8ef3a5ba933adcf2d08dcd5af904295af5ba27de99e93983d",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-21",
+      "type": "public-api",
+      "beforeSha256": "b73a57788838d22a76e2f6bc30c16b31d97a2186a189fe97142e3906ecbfca9b",
+      "currentSha256": "b73a57788838d22a76e2f6bc30c16b31d97a2186a189fe97142e3906ecbfca9b",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-24",
+      "type": "public-api",
+      "beforeSha256": "e994865f093938687d10cabd534c6a51ef8dd94d1c330f1b92f6442b950e19c7",
+      "currentSha256": "e994865f093938687d10cabd534c6a51ef8dd94d1c330f1b92f6442b950e19c7",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-25",
+      "type": "public-api",
+      "beforeSha256": "ac8381916e5622f458b3d15528c56aefb236031889deba0311394185a1d5fdc7",
+      "currentSha256": "ac8381916e5622f458b3d15528c56aefb236031889deba0311394185a1d5fdc7",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-26",
+      "type": "public-api",
+      "beforeSha256": "6d765a96c5cd2fccaf66ba5f973018458a62e72bb62ea373118006c983bfb5b0",
+      "currentSha256": "6d765a96c5cd2fccaf66ba5f973018458a62e72bb62ea373118006c983bfb5b0",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-28",
+      "type": "public-api",
+      "beforeSha256": "1f0af84959730b6b4e8d79018b112b193a6c523fcf7ab0ee1885a3f656024db1",
+      "currentSha256": "1f0af84959730b6b4e8d79018b112b193a6c523fcf7ab0ee1885a3f656024db1",
+      "same": true,
+      "legacyOverrideVersion": 3
+    },
+    {
+      "resource": "lesson-27",
+      "type": "public-api",
+      "beforeSha256": "0156eb512957954a8c42dc0327bf14513c27af4dfd3376ec48c62ad12ae361b1",
+      "currentSha256": "0156eb512957954a8c42dc0327bf14513c27af4dfd3376ec48c62ad12ae361b1",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-29",
+      "type": "public-api",
+      "beforeSha256": "5ef09f86c1d07b2e58c333035971ff49400e23298773b5d8f57cff116f91d1da",
+      "currentSha256": "5ef09f86c1d07b2e58c333035971ff49400e23298773b5d8f57cff116f91d1da",
+      "same": true,
+      "legacyOverrideVersion": 3
+    },
+    {
+      "resource": "lesson-30",
+      "type": "public-api",
+      "beforeSha256": "8f45ab22db61f67b707c24ca58cba850983e431cc55cae766e1e9a9465b05be0",
+      "currentSha256": "8f45ab22db61f67b707c24ca58cba850983e431cc55cae766e1e9a9465b05be0",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-31",
+      "type": "public-api",
+      "beforeSha256": "543561b109ac1026f8ebf3874da8e61889a944627bace06881710a0075dfa1d1",
+      "currentSha256": "543561b109ac1026f8ebf3874da8e61889a944627bace06881710a0075dfa1d1",
+      "same": true,
+      "legacyOverrideVersion": 3
+    },
+    {
+      "resource": "lesson-32",
+      "type": "public-api",
+      "beforeSha256": "ed5a8bb5735158fe6524bb0e699f0b7e8bce09eb7050f368ef5799b6cd8f88d9",
+      "currentSha256": "ed5a8bb5735158fe6524bb0e699f0b7e8bce09eb7050f368ef5799b6cd8f88d9",
+      "same": true,
+      "legacyOverrideVersion": 3
+    },
+    {
+      "resource": "lesson-33",
+      "type": "public-api",
+      "beforeSha256": "69b6a82357659e665a0c8e316b5f2df4386ae3ef0efb7b935ee7cae29c24f50c",
+      "currentSha256": "69b6a82357659e665a0c8e316b5f2df4386ae3ef0efb7b935ee7cae29c24f50c",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-34",
+      "type": "public-api",
+      "beforeSha256": "f61bb68ae84ef0d6232a68e6c39516759c0cca50ea665e9eec4cc71b1f5f85c1",
+      "currentSha256": "f61bb68ae84ef0d6232a68e6c39516759c0cca50ea665e9eec4cc71b1f5f85c1",
+      "same": true,
+      "legacyOverrideVersion": 3
+    },
+    {
+      "resource": "lesson-35",
+      "type": "public-api",
+      "beforeSha256": "5ab38ee1d1f730bfcb419e21d291744d06f1e6032b4a10404e25cd8102f89100",
+      "currentSha256": "5ab38ee1d1f730bfcb419e21d291744d06f1e6032b4a10404e25cd8102f89100",
+      "same": true,
+      "legacyOverrideVersion": 3
+    },
+    {
+      "resource": "lesson-36",
+      "type": "public-api",
+      "beforeSha256": "540da62b44b03dd2149370380bf69f844b35a081e217dc538df900b35e541459",
+      "currentSha256": "540da62b44b03dd2149370380bf69f844b35a081e217dc538df900b35e541459",
+      "same": true,
+      "legacyOverrideVersion": 4
+    },
+    {
+      "resource": "lesson-38",
+      "type": "public-api",
+      "beforeSha256": "355fb25bb1db690574d2b53dbe7503de84d3adcf3e5e68dc7b022a571401cfe8",
+      "currentSha256": "355fb25bb1db690574d2b53dbe7503de84d3adcf3e5e68dc7b022a571401cfe8",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-39",
+      "type": "public-api",
+      "beforeSha256": "f2bdca28292b4bdf61a2a979f312fe575ce10a8178a3f236be520e061fae0282",
+      "currentSha256": "f2bdca28292b4bdf61a2a979f312fe575ce10a8178a3f236be520e061fae0282",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-40",
+      "type": "public-api",
+      "beforeSha256": "3e199b8819ab65f273b0390bf2d9a63c4dd803e93d670029ccc0bb9dcf9dbc9e",
+      "currentSha256": "3e199b8819ab65f273b0390bf2d9a63c4dd803e93d670029ccc0bb9dcf9dbc9e",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-37",
+      "type": "public-api",
+      "beforeSha256": "506b081776ad54279a45e2778a45bc520146e780434d709ad12700c8b3c4e398",
+      "currentSha256": "506b081776ad54279a45e2778a45bc520146e780434d709ad12700c8b3c4e398",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-41",
+      "type": "public-api",
+      "beforeSha256": "6508de5be820c19231705e2cfe1f4ff83c92930b563135835ddb59ce48d9a31f",
+      "currentSha256": "6508de5be820c19231705e2cfe1f4ff83c92930b563135835ddb59ce48d9a31f",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-43",
+      "type": "public-api",
+      "beforeSha256": "ecc366e829af727f931a09eb8c797923bdc16510fc691d52fe9e6c165ef8d5b6",
+      "currentSha256": "ecc366e829af727f931a09eb8c797923bdc16510fc691d52fe9e6c165ef8d5b6",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-44",
+      "type": "public-api",
+      "beforeSha256": "584f2fc495c362aa5174edc8d764c812c11d75d86ec082f0abf66a9bd173a3bb",
+      "currentSha256": "584f2fc495c362aa5174edc8d764c812c11d75d86ec082f0abf66a9bd173a3bb",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-42",
+      "type": "public-api",
+      "beforeSha256": "98bb521f2a2ab2e4c25dc3c8252a5db448a2b9a8d98778038a9dbbe4db18bc9c",
+      "currentSha256": "98bb521f2a2ab2e4c25dc3c8252a5db448a2b9a8d98778038a9dbbe4db18bc9c",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-46",
+      "type": "public-api",
+      "beforeSha256": "09f64c139805c02684d6fd9c74c69fe36999126f2778daabfd7056ecc5c7ede4",
+      "currentSha256": "09f64c139805c02684d6fd9c74c69fe36999126f2778daabfd7056ecc5c7ede4",
+      "same": true,
+      "legacyOverrideVersion": 1
+    },
+    {
+      "resource": "lesson-45",
+      "type": "public-api",
+      "beforeSha256": "db29e0389eab8273128ddd1f9fccd56fbe126759f60af33e66eaab8628dfbc9a",
+      "currentSha256": "db29e0389eab8273128ddd1f9fccd56fbe126759f60af33e66eaab8628dfbc9a",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-48",
+      "type": "public-api",
+      "beforeSha256": "36317238950ec69c31f23977fd9220ef8ac5fc1f6b592b4f59cd0050e894071a",
+      "currentSha256": "36317238950ec69c31f23977fd9220ef8ac5fc1f6b592b4f59cd0050e894071a",
+      "same": true,
+      "legacyOverrideVersion": 2
+    },
+    {
+      "resource": "lesson-47",
+      "type": "public-api",
+      "beforeSha256": "92e75ba280b644d5da240231b7f18df8e9b91acb956e0e60aba5cd8798cd5baa",
+      "currentSha256": "92e75ba280b644d5da240231b7f18df8e9b91acb956e0e60aba5cd8798cd5baa",
+      "same": true,
+      "legacyOverrideVersion": 1
+    }
+  ]
+}

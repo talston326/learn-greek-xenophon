@@ -41,6 +41,7 @@ await db.exec(`CREATE TABLE translation_checks(id uuid PRIMARY KEY DEFAULT gen_r
 const migration=readFileSync('db/migrations/0049_ai_translation_usage.sql','utf8');
 await db.query("INSERT INTO translation_checks(user_id,course_id,activity_type,revision,answers) VALUES($1,$2,'topic-practice','historical','[]')",[userId,course]);
 await db.exec(migration);await db.exec(migration);
+await db.exec(readFileSync('db/migrations/0050_translation_content_cache_version.sql','utf8'));
 const historical=(await db.query('SELECT * FROM translation_checks')).rows[0];assert.equal(historical.revision,'historical');assert.equal(historical.estimated_usd,null);await db.exec('DELETE FROM translation_checks');
 let policy={...DEFAULT_SITE_POLICY},admin=true,providerCalls=0,mode='good';
 const old={query:pg.Client.prototype.query,connect:pg.Client.prototype.connect,end:pg.Client.prototype.end,fetch:globalThis.fetch,netlify:globalThis.Netlify,database:process.env.DATABASE_URL};

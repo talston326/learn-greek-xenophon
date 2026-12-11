@@ -1,0 +1,845 @@
+{
+  "bundle": "canonical-review-update.zip",
+  "bundleSha256": "8b12700122aa682cfa13c7d64926b9353448bd7aebc595f964a6be5acea829d1",
+  "canonicalHead": "fd9d320993bee2d9b559099db6211d6da690529a",
+  "sourceFiles": 103,
+  "entries": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "9f1f3ec1e79d7f0dbc5a3f06a624864526bd693b716d6b55703c4aeb99806a8e"
+    },
+    {
+      "path": "apology-reader-data.js",
+      "sha256": "7bfe614ea58aa210c31ba0d82d6c0c8f4d00ba433691d88608806bdcadac1e9e"
+    },
+    {
+      "path": "apology-reader.html",
+      "sha256": "215fc3177d02dacf9e62a1a1c8228345270fb4b2f78563a60c3255c71ced5409"
+    },
+    {
+      "path": "apology-reader.js",
+      "sha256": "18801b5d87eaedd2ddd919ba63830a7685620489a20fa4855ae759f0e96401ef"
+    },
+    {
+      "path": "apology-reading-order-data.js",
+      "sha256": "9e7468e5ab4f47ef7c2330360cdc2182baf8c75c2948d32512a586a87ea53f61"
+    },
+    {
+      "path": "content/apology/reader-sections.json",
+      "sha256": "86640c9407cc97e6116ee5e03aabb230315809acd355c647008bc579362efe9f"
+    },
+    {
+      "path": "content/grammar-translations.json",
+      "sha256": "c90ed0d0778d069b5aedf24b550ddd49bd943573cae5a092dd30fd23864e1014"
+    },
+    {
+      "path": "content/lesson-1-reading.json",
+      "sha256": "cadef1fef9319c76381bbdc5ef8d959ff8d146e13abd2a09b1c2e8d7fbdb2eb6"
+    },
+    {
+      "path": "content/lessons/lesson-10.json",
+      "sha256": "622c99fdd26e77b4b3d70861c4ad7dd320417a83ecd9b59c6caaff937bd8fc72"
+    },
+    {
+      "path": "content/lessons/lesson-11.json",
+      "sha256": "31ccd484e7b0d8b2c1302606c2a8d7ea25b6a48f74c81cbb01c8628b7f7fb046"
+    },
+    {
+      "path": "content/lessons/lesson-12.json",
+      "sha256": "453de0d44ee936199394277addf3c805ce94e0b2ce82e4879fb63c8a981b7d2a"
+    },
+    {
+      "path": "content/lessons/lesson-13.json",
+      "sha256": "dfa0b758cc8c777d3203666e6339ed5a804cae4e5520d9e000a9dd8e8a4ec610"
+    },
+    {
+      "path": "content/lessons/lesson-14.json",
+      "sha256": "600e2aa37aaab309b066447c558c320f4193b915b82e318c0350d286989116b3"
+    },
+    {
+      "path": "content/lessons/lesson-15.json",
+      "sha256": "9710dd1e5f914ae61bcb8e44e717600126a707425039379cf518a65eb137b555"
+    },
+    {
+      "path": "content/lessons/lesson-16.json",
+      "sha256": "82b913058b586c43d0e65cbb7d125acfc26bfe266f2f14e5f2350f2bd510d664"
+    },
+    {
+      "path": "content/lessons/lesson-17.json",
+      "sha256": "f3db56037c69a6acd4c609a7850511539848ac7a770505ae0fbe61dd6991bb7e"
+    },
+    {
+      "path": "content/lessons/lesson-18.json",
+      "sha256": "55e84de98798a6185cf9d40bda8161f49d3dd422003346f90a21c771990d5125"
+    },
+    {
+      "path": "content/lessons/lesson-19.json",
+      "sha256": "6bedb4a91e6352ce872483db393444fe785860cc3ba6924852a5a4d0cffe9747"
+    },
+    {
+      "path": "content/lessons/lesson-20.json",
+      "sha256": "c7468e27d13fddf186662009710a8b7301841d96fb95e72da629bb782a008efa"
+    },
+    {
+      "path": "content/lessons/lesson-21.json",
+      "sha256": "f0daeb5dd7d5a06a69c7220ad43ed1921aeae07d645b7975e98a0e02aeefa2ed"
+    },
+    {
+      "path": "content/lessons/lesson-22.json",
+      "sha256": "7bf9660ef4046706c99b1371bbfe0d404bd0fcd6e530a34232cb5aa27695946d"
+    },
+    {
+      "path": "content/lessons/lesson-23.json",
+      "sha256": "d42eb732d03ac7b0269fcb1f58ba5573359e6d75f9c05468d3a247c21083eca4"
+    },
+    {
+      "path": "content/lessons/lesson-24.json",
+      "sha256": "ba3de5ba47732f1004cfd927f9155b8d8ae69529bb34d752d7b7036ef4063841"
+    },
+    {
+      "path": "content/lessons/lesson-28.json",
+      "sha256": "9e91fca8fd1893e8ba9efad1598abcad24b678247309e73807046a56408cc52d"
+    },
+    {
+      "path": "content/lessons/lesson-34.json",
+      "sha256": "6c5c9c3d5c7f24af68337d2b91b608e2cb75bba70ae021f978c3665a58a8d5be"
+    },
+    {
+      "path": "content/lessons/lesson-37.json",
+      "sha256": "7960b13fc1c16acdf869523afde9c85772866a225ac1ae65ac2b4fe40c8d82ed"
+    },
+    {
+      "path": "content/lessons/lesson-38.json",
+      "sha256": "24c4c3351a46e6d19689fa22ba8f6ad82b2aea0a45597b5499b5c15900ed97a5"
+    },
+    {
+      "path": "content/lessons/lesson-39.json",
+      "sha256": "ca70efb7e24788ff5e6eca05c4a7009a6526c4a822897a3fc2629df75b6762b5"
+    },
+    {
+      "path": "content/lessons/lesson-40.json",
+      "sha256": "8d6ccb4f8e7253ed1f28f50881a9d09913e626ae20a0cb71d40c70b8ebee89ef"
+    },
+    {
+      "path": "content/lessons/lesson-41.json",
+      "sha256": "39701486587407bdf34f879b275b6d2388eddd52d9bc12bf03baa087933a0479"
+    },
+    {
+      "path": "content/lessons/lesson-42.json",
+      "sha256": "bc4d2f94d45d9d87839ca57795941e2514f792fe867aad376a44690102367e1f"
+    },
+    {
+      "path": "content/lessons/lesson-43.json",
+      "sha256": "09840e088d04fd444db61301fcf74957039714d76b474e3ec7f18adb68c6910b"
+    },
+    {
+      "path": "content/lessons/lesson-44.json",
+      "sha256": "8143a3757b4272f15bc1cbf0f98e010ef75ae056a000145910c59d4f0201e3fa"
+    },
+    {
+      "path": "content/lessons/lesson-45.json",
+      "sha256": "edc230fdf1ecbaedf44fbff1b39b6b9f4d7b9c141ca34e0854a086462e5e8901"
+    },
+    {
+      "path": "content/lessons/lesson-46.json",
+      "sha256": "261b8508793c32e3cfe53fc4d7d347527e17a96ab5c499ebf666406b202695c3"
+    },
+    {
+      "path": "content/lessons/lesson-47.json",
+      "sha256": "481bac1558f77fc6f48f06563316a3df5741b6cf371fc315cf4c8d43b6bea9ba"
+    },
+    {
+      "path": "content/lessons/lesson-48.json",
+      "sha256": "353cf16fc7e4e08fff4dab043c119fe513e0f4856abf302a4259624da896bd5a"
+    },
+    {
+      "path": "content/lessons/lesson-5.json",
+      "sha256": "a9000e15e202e2371488a2b3cb762ee5354d7e0d27f64546aa2b3511ecaa6c5f"
+    },
+    {
+      "path": "content/lessons/lesson-6.json",
+      "sha256": "69807619cee79d38855c3cc42187a5e77130acc6b18027e4e9ecb6203baa1da2"
+    },
+    {
+      "path": "content/lessons/lesson-7.json",
+      "sha256": "73e559b8e2589b2f8a5156f3095875a4736b7e528e1028579e2da557a6125c6a"
+    },
+    {
+      "path": "content/lessons/lesson-8.json",
+      "sha256": "60b97601bddb6239a3545cdd87c1f537ec37a50cc6f65c51c31d09128c7d95b1"
+    },
+    {
+      "path": "content/lessons/lesson-9.json",
+      "sha256": "d55e16fcc9539b1f149f0a7f871abb645d2d191d6acfad5295d59dd1a5232c44"
+    },
+    {
+      "path": "content/module-1-review.json",
+      "sha256": "6e5dce7c1cef4f0c8faf3c1ada9e1eac55b01bc351162bea557323f720e1952e"
+    },
+    {
+      "path": "content/vocabulary/reading-form-overrides.json",
+      "sha256": "11dc2aff1ed95bedcbc966ca3e034c7e814eb9aa41b69d3f5d416c0a373cdde9"
+    },
+    {
+      "path": "content/vocabulary/reconciled.json",
+      "sha256": "8d2963cdd70f9495fc8bef89640215795c54090a9c4553236bad4888af1ecb04"
+    },
+    {
+      "path": "content/vocabulary/reconciled.mjs",
+      "sha256": "1a7162a3446e3f527d4650d82c82d9bc14bcf416c91ec409db0722dc721cb4ab"
+    },
+    {
+      "path": "course-introduction.html",
+      "sha256": "b130fc5d309ba7a9f3a12a297ba29a9308d8bbb5b43b83f83a89ed48693bb78c"
+    },
+    {
+      "path": "db/migrations/0050_translation_content_cache_version.sql",
+      "sha256": "42516b233197628262ccf5a9c7afcbc2a01757e0e43fe6aa79546415ff28b5dd"
+    },
+    {
+      "path": "docs/classical-attic-authoring-standard.md",
+      "sha256": "4f3753a326634e32ae122abcb09423d49a571941ea3c1890fb78a1de3ed89ad0"
+    },
+    {
+      "path": "forms-data.js",
+      "sha256": "1d15bd739214d4813aed4ea41a91423b389942363b5f9ecf66f1ec8bc8a6d8b6"
+    },
+    {
+      "path": "index.html",
+      "sha256": "19ff79ab7839f291bcac1e28a6c6a49413b2ffcb4d38477082043dd8d403a226"
+    },
+    {
+      "path": "lesson-data.js",
+      "sha256": "fca5f189c1b249fec0a49ba9fc28d7f89a21ab9be8ee5e9152540fa33252e261"
+    },
+    {
+      "path": "netlify/functions/_shared/translation-content-version.mts",
+      "sha256": "5ed90c88d1993d6b3a65ef1a916c3b51d3896c861152ac73ee07e5efa41669ca"
+    },
+    {
+      "path": "netlify/functions/_shared/translation-rubric.mts",
+      "sha256": "809df74c4bbd8fba0767bd27fb1d5f6565e5b858431ef217513fc79e2d2c5641"
+    },
+    {
+      "path": "netlify/functions/translation-check.mts",
+      "sha256": "0fccc1a5384ac80ecbfacc06a3365c77101ca03d31417ee636686c6cec578eab"
+    },
+    {
+      "path": "package.json",
+      "sha256": "b221893f182667a02e724838ffff3694c805bd713d1e09b968aabeff69baeb5c"
+    },
+    {
+      "path": "principal-parts-data.js",
+      "sha256": "324d5ac83bfa53aab3c24842be61f6e402388804bcce6f4b3544b91fb87be2a4"
+    },
+    {
+      "path": "script.js",
+      "sha256": "36227b72a07f1449b78f34483150a210de2ab5c4059af50ad769fb66be0a5fc6"
+    },
+    {
+      "path": "scripts/assemble-lesson-fallback.mjs",
+      "sha256": "0dd1ec794623bbd48e9f87837feda6f05687e2e99629967ad445dc0a27242535"
+    },
+    {
+      "path": "scripts/assert-historical-migration.mjs",
+      "sha256": "f019380b12fca9af1212cea0677b3b225cb086e9a8f260c6488ae0ca4cbb8964"
+    },
+    {
+      "path": "scripts/build-apology-reader-data.mjs",
+      "sha256": "dfe267851fefccc75b1895a9bf31941dae91fd629c5b74e752a95f5b22ff45a2"
+    },
+    {
+      "path": "scripts/build-lesson-1-exercises.mjs",
+      "sha256": "85335fa24fe250006830abe96d4217161457c5f865e50f7534b02892a738e209"
+    },
+    {
+      "path": "scripts/build-lesson-1-translations.mjs",
+      "sha256": "1aec4c2d0898db5c360fceb08e77fb3f47ccc6c4ce0660f42a3e35adfb19d845"
+    },
+    {
+      "path": "scripts/build-lesson-10.mjs",
+      "sha256": "e0c57ca18d4feaf29dfdc8657d10c8b7901f7eff1fb44c35f8b2a2098d255fea"
+    },
+    {
+      "path": "scripts/build-lesson-11.mjs",
+      "sha256": "b2c907f4c35cc5e96a84772fee3334729d0823d57084d7e0591e2a9b367d1476"
+    },
+    {
+      "path": "scripts/build-lesson-12.mjs",
+      "sha256": "f9891f5139b473bbd0c2201cb7a2c0f8fd9b65ec8876eb73d7a451fbf50f9537"
+    },
+    {
+      "path": "scripts/build-lesson-5-practice.mjs",
+      "sha256": "36786f9a97b191e7ed568090524bda2a18fdd3d8eb254b5ca56e4f5ad1760d1f"
+    },
+    {
+      "path": "scripts/build-lesson-6.mjs",
+      "sha256": "fab8a198af92751d03c86a17b8738ce121b59eb97bb2d0343ca0afe612926bed"
+    },
+    {
+      "path": "scripts/build-lesson-7.mjs",
+      "sha256": "9fa2f184fb53d491db6d5df1b4347c48f7cd2e2766b67a71cc87010ebf20b58b"
+    },
+    {
+      "path": "scripts/build-lesson-8.mjs",
+      "sha256": "729b687331826a3d11b43eda5ac858918ea7cb2f2aeffa853121e28c0cab3561"
+    },
+    {
+      "path": "scripts/build-lesson-9.mjs",
+      "sha256": "299780a5e266e3c0935db5b77378480252ba58726e0ea772fae815d315b66498"
+    },
+    {
+      "path": "scripts/build-module-1-review.mjs",
+      "sha256": "194f5c2889b21271bc51b7e66b3691aafb4ad7d97ee6775664de64df5703af0f"
+    },
+    {
+      "path": "scripts/build-module-2.mjs",
+      "sha256": "df92371bc444f8db5fcc202eb5ef2d7bf63abd25047433edfbc501fe57968342"
+    },
+    {
+      "path": "scripts/build-module-3.mjs",
+      "sha256": "de661b6cb7a94c93da0e4dccb823289f4110857e7cd8ba16df25a9990db134ba"
+    },
+    {
+      "path": "scripts/build-module-4-content.mjs",
+      "sha256": "8dbe8538639356a9e6f4e13c0f2e1964bf33b76f003660b37170b3443505daec"
+    },
+    {
+      "path": "scripts/build-module-4.mjs",
+      "sha256": "6954c569b303371d45721bcfd58ed7bbbc1cd30161f16875ba71e9d60b4fb687"
+    },
+    {
+      "path": "scripts/build-module2-13-16.mjs",
+      "sha256": "35d7722c19af9de9e72eb454d798f57e5dbc8cda63620b1f1f085ee2e1803c9c"
+    },
+    {
+      "path": "scripts/classical-attic-review-corpus.mjs",
+      "sha256": "c44daa338d9c63c78c538478670c6b3c0c8da42728725c3891d17bfe8b699c42"
+    },
+    {
+      "path": "scripts/module3/readings.mjs",
+      "sha256": "f1a9317406820587e8d738687dc007ae3d604686e418cdce9b5286808865d43f"
+    },
+    {
+      "path": "scripts/module4/grammar.mjs",
+      "sha256": "345a06dd77758f3b9854f78228da25a79771c8acd8c958e38d34f788e5d5c753"
+    },
+    {
+      "path": "scripts/module4/readings.mjs",
+      "sha256": "814b7f56580f6a620d61ff6e05f89793f3a983aafef809e82adbc832faad75b9"
+    },
+    {
+      "path": "scripts/reconcile-vocabulary.mjs",
+      "sha256": "8e2dd103a2b7c5f5e4af117b7c3cb92e8f9020840d08d45f9836dbaeb78846a7"
+    },
+    {
+      "path": "scripts/render-classical-attic-sql.mjs",
+      "sha256": "b0b5f05c6f7070c773abff2b3dd272640288d66e5c67a65819b01b5ef3b544d0"
+    },
+    {
+      "path": "scripts/verify-ai-restoration.mjs",
+      "sha256": "5b76a974964c6fcd0a49a939727db248ab3f38a6a2f870a1c2c2dc19df8e3c92"
+    },
+    {
+      "path": "scripts/verify-classical-attic-browser.mjs",
+      "sha256": "9f7f018f8ccf2ec79f779e0cb68505bec3540e8403c4c588dd3c6b372b6f7a8c"
+    },
+    {
+      "path": "scripts/verify-classical-attic-linguistics.mjs",
+      "sha256": "b3c309911ac9dfd049e6d3598ab1d977b8e2c776815958e8c7fd97f2338d591b"
+    },
+    {
+      "path": "scripts/verify-classical-attic-release.mjs",
+      "sha256": "22a7afac8405c0e2b67823f3363a146440c0a4f6c0987ab2b9cc5365d1a7583f"
+    },
+    {
+      "path": "scripts/verify-lesson-10.mjs",
+      "sha256": "998fc5f8760563081de6070e0a670ff5ac405d2a61e0371b4c98a8ac161640fa"
+    },
+    {
+      "path": "scripts/verify-lesson-11.mjs",
+      "sha256": "952dec882b65aa8ce81d05fe3a5d00c3babf87f6887a49b1eddf5847c633befe"
+    },
+    {
+      "path": "scripts/verify-lesson-12.mjs",
+      "sha256": "a8f763955c65b5dcae45fc872b4d96dae8eb80c42718bfec371932b7c4825355"
+    },
+    {
+      "path": "scripts/verify-lesson-2-practice.mjs",
+      "sha256": "d6414b13f3d79f4536529c3203691a46b5890d6c9854d6632345a1c1f4090b59"
+    },
+    {
+      "path": "scripts/verify-lesson-2.mjs",
+      "sha256": "355d630fffec53dcaa1c619ff082a2f8168ec5e85d62a6053aa5d5efbf51eac3"
+    },
+    {
+      "path": "scripts/verify-lesson-3.mjs",
+      "sha256": "f878f008faf42137a0f15dea6374caf60d6bd049c769c733c1c823579224d0b1"
+    },
+    {
+      "path": "scripts/verify-lesson-5.mjs",
+      "sha256": "c77155e17106a42858de5f5f5cd5f4319f6606782b37f00daa016f3b16aef14a"
+    },
+    {
+      "path": "scripts/verify-lesson-6.mjs",
+      "sha256": "045ba03381d8f68804c7ccef2e6639de6e48b2eeda36f8f2c35fd4a494534c2d"
+    },
+    {
+      "path": "scripts/verify-lesson-7.mjs",
+      "sha256": "8a2c6deb1fe510d57d2e10c7192abe74e4e828cda0082cfcfb1d35ce2b3d4729"
+    },
+    {
+      "path": "scripts/verify-lesson-9.mjs",
+      "sha256": "6290186adc837c47109754623696771c0d23debf46778486deb59f3fb191bc78"
+    },
+    {
+      "path": "scripts/verify-module-2.mjs",
+      "sha256": "44ed028472242dea60e7e2d3993051e0016a3a9ba233d5f39f13277616439bb0"
+    },
+    {
+      "path": "scripts/verify-required-translations.mjs",
+      "sha256": "59763bd719229b640d1c0dbd585e2280521978fed4b7b4b9247c0b8d72532f9d"
+    },
+    {
+      "path": "scripts/vocabulary-reconciliation-audit.json",
+      "sha256": "9fa69abf46c003e41b988ea85125277f3cbf17ba4f6eb967581dc62afa42af08"
+    },
+    {
+      "path": "scripts/write-authoring-output.mjs",
+      "sha256": "d0fea3af480129e825f796d995420fe9e480198977b05a632ace831bbc638eb4"
+    },
+    {
+      "path": "styles.css",
+      "sha256": "ef3f4809fca06bef7aa610d18d5855cb59da2a426963f0fb04d5a87cdbef0d7f"
+    },
+    {
+      "path": "vocabulary-data.js",
+      "sha256": "b7e2c4e559ba0fd0aab4e289ffc2cee034fe77c4c56a62a830a49c4e2999d423"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/additional-findings.json",
+      "sha256": "e29773f923bd739f8ada554d6424e201a28f34a0a770ae37a827c94ce0eae10e"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/apology-annotation-changes.json",
+      "sha256": "de2cbb9f84e6ba99e4c457d707ab6f1b045fd35360847a4bb6da036fd89b524e"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/apology-annotation-final-diff.json",
+      "sha256": "5d0dc983605cb5f9e988b322c754c0e983acf3a0e77eea01f5525f70030136d5"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/apology-link-changes.json",
+      "sha256": "859d4486efdfeb14d8b1b569188d4ba0da4f79c18603fd99ab247a6c7d5fb7bc"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/applied-text-changes.json",
+      "sha256": "1f81911a17c43ed6844fe1148de6cb94aee5eea5a6bc68af7468b1d09cf68e62"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/audio-coverage.json",
+      "sha256": "bf875c85f9af2d34f508579ad4be1d8180ec5a68deed6116cc756fa321783aa8"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/baseline-manifest.json",
+      "sha256": "ba9b50e9318b0b2451c925974e989d66612494d56587277196b2d8e0c4e70338"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/correction-log.csv",
+      "sha256": "95e990da263fbe68ae8fc03ce33dddd4989c29a05ab2138bc96a10259121e369"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/correction-log.json",
+      "sha256": "34f7d37dfe1e21e381ae94244eead555c3c6f59878ec50fc601755e96abd4ee9"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/coverage-before.csv",
+      "sha256": "26181ef79ad112b3b6e2eb0164eb5ae9fa38faeb03ad889c0f68f69e3c198343"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/coverage-checklist.md",
+      "sha256": "4fbb9861e395c83d7242a632e3bb40e86d2fa43cc7ddad919646309540a24733"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/coverage.csv",
+      "sha256": "c686263f1ef2700efd54bf603315d2d7ea53b710217ee36f80b6083878020eb1"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/database-current-check.json",
+      "sha256": "7315ef7e843bdb082a2db53573fdfe9bbc3b8d0bfcaa8c81f0c842ad5e97e62c"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/document-archive-coverage.json",
+      "sha256": "fdf4da71a0af4de16ef7b56bfd29594a88c77169e73074119b046b996094205c"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/image-coverage.csv",
+      "sha256": "fb87e7a37be9cb4f1b4f1cfc534842bd122be7e699ce93846f937ac15b403c55"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/active-map-pdf.png",
+      "sha256": "4991d122a3d267745a078b16e367ae8634a1ed2082cfc1c44193608b7f1fbd15"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-1.jpg",
+      "sha256": "711124ca06870ced3314518e98dc848e4b4328543773805a690731fafdcde252"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-2.jpg",
+      "sha256": "fe8e5518f79f145107c7b7845383b30c1e9d7e7acaa93e1bd5606d5f08f05347"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-3.jpg",
+      "sha256": "8223235ca6e91920a6615b4f44f5f2126b178474f09c5f8c02acd020153026d0"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-4.jpg",
+      "sha256": "c0265d0aef2b41d3231cdcd3be40f6e8819de032cc708def52d9eda76a628bc2"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-5.jpg",
+      "sha256": "5a85ba0a358262aaa7559c51e9d2fa41d935224dcfc0e017835d5314e7731b05"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-6.jpg",
+      "sha256": "17821b7b9bedab124f99406a9ea2256c2175ae9c9410b489e19490f695df8152"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-7.jpg",
+      "sha256": "320de07d7a43efc9683237ef1e12f2709849a7818de8a553545a73de6cc69a56"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-8.jpg",
+      "sha256": "9b7a8be66949a06f258e018382f6969d309660b0046cc4f6e046980e25bf210d"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/preserved-published-additions.json",
+      "sha256": "c730fbcc9bdde35335cf6e19f841f97aa5e8ac032e1f8a33bbc41e9d7ee7c2e7"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/quotation-checks.json",
+      "sha256": "6ee0f0c71c7a4384fd2001c7d4bc42d9ace4da556c6569e445ad4b62379f97ab"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/0051_reviewed_classical_attic_content.sql",
+      "sha256": "5273a98349f92d42ba89ef4e4e9761fbade45a02dbc84cc0d01bff9f10ce4c99"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/README.md",
+      "sha256": "2f1999fc21461b8bf7c8f18e48782a469fd662895f281e959c95e68827e61479"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/apology-surface-baseline.json",
+      "sha256": "26a9b4fff4862d7be50217b73b280b18cdc5404c55e8e59f482868da0b23f223"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/assessment-contract.json",
+      "sha256": "f49fdd9d9bf5478d952a8687213a592c60a46a1280801b8a6e27c27ade0c037f"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/apology-desktop.png",
+      "sha256": "518e97b35299830da99055d0fc537ab76572da257a20f9938f55aac1ae7700dc"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-mobile.jpg",
+      "sha256": "60e6dd72660ddf424cf1a49aa0f9a5ec98bf3e0e55d9e7533c1f43d31e6c75e5"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-readings-1.jpg",
+      "sha256": "bdc94f224a4f14fced87d1704ca0f94137b10e5dc04bc1a846f62aadf3f02136"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-readings-2.jpg",
+      "sha256": "99780d21b07751efcd9c7f2e0d624a24be032b3857794e9af55aacddc91b7bbf"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-readings-3.jpg",
+      "sha256": "f113bfdf67a6e4b4e34e08ca2eb0015cd1847c1f104f8d1ee2b2db6d4449c460"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-readings-4.jpg",
+      "sha256": "03c455ffebdcf8bcdbb093703fd4af2f9327e47b74c02afa300157842aba9fad"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/home-quotation-desktop.png",
+      "sha256": "aa7ae64c7aabbc336ed1f6ade12197f515c1177e77039bc369da818a5e5038ca"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-1-grammar-final.png",
+      "sha256": "7d46e259793e454b578a83bed1966c78a2011c1eeafcbb7fef6e4f6fdbd6f852"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/results.json",
+      "sha256": "36b04954c206468800eae580be9adc8e4ce200922e0578458aacda4e34393907"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/changed-files.json",
+      "sha256": "e165d0f259878ff4c3bf136469d3f17ee50ef17e705e3bafa9419dccb0cc79d3"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/database-row-plan.json",
+      "sha256": "b6a344971ef1fd4ff94f4e623cf1a7edef0f3452bb8389d9a3ff80993a5cabc3"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/generator-history-guard.json",
+      "sha256": "2048c339da885f7e28f9f27400521e470aceab5e708c3cc1d4457ac536b7ac30"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/linguistic-regressions.json",
+      "sha256": "42460a9d1089c441ababcbbf96b68ebe5cf00c015a4efe8ce1d4622d30c7e3e6"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/module1-generator-check.json",
+      "sha256": "8fa2f5511faa166451d99312cd2fbf1a2f28173c943897da180132daa82ab93a"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/module2-generator-check.json",
+      "sha256": "5ce774097de2b6baeb61d3c3d6e29b38d574e154b2605875f00c8757ee52dd48"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/modules3-4-generator-check.json",
+      "sha256": "e663cd778d66c5499329e31cd43bd7bdd1aab197f5417062918c2436b7c10775"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/patch-validation.json",
+      "sha256": "b0b08eb637f25d483c0fcdb48d97fb543db691621f1ed51355f5d3bb7b6d1590"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/perfect-label-baseline.json",
+      "sha256": "6fdef595d8cd31200ceb6b613acddf11d08fda4f9f2071ce593beb91d1aaa96a"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/preview-content.json",
+      "sha256": "3000f1c2bbfedd3245153e0f99c5c549ba14efdbfa2ba2ad046119a4fe6b1d7c"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/private-assessment-contract.json",
+      "sha256": "b0a45f46c52fa21258fee5414334d7371b66479a35c55717addc794cb0972e4d"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/regression-results.json",
+      "sha256": "3888346963049eb6599e9f6f3029adfe6dde68f18100916137632af822be2b7c"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/all-content-drift-queries.json",
+      "sha256": "4a6c2d421436acddded17e848a47743b50100c9ee9e309ad16238d8247df2c64"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch-api-results.json",
+      "sha256": "aa89f3ab56498087562af25568bf45c97db3c0f56943251754b79fd05b7d08c2"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch-content-after.json",
+      "sha256": "6023771c6beb3c5543f8b6bac6ee1b8874f1f2c05247b9dc54a5bc084202aa4f"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch-content-before.json",
+      "sha256": "12a9b62fdcd7c3bf3723c5d81348c5f6783610340e50cc42876aa77bc931a4d5"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch-public-content.json",
+      "sha256": "4a809b1b4fb9cc50ecbf12648137f1754f783743585be519bf89f4a4864e407c"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch.json",
+      "sha256": "386468a2bf76086a13b5b4cb479a4e84501f66353fa42a87593e4b6096e256d6"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/browser/apology-desktop.png",
+      "sha256": "518e97b35299830da99055d0fc537ab76572da257a20f9938f55aac1ae7700dc"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/browser/contact-mobile.jpg",
+      "sha256": "4b8982bb1206a3367bd4016f51babbede00f83f7277c36153bfbd6b6873b65e7"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/browser/contact-readings-1.jpg",
+      "sha256": "a939fa22873e629d9e6d6a48fe4de512737bff7caa571c5e1ab9f4e9b1546459"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/browser/contact-readings-2.jpg",
+      "sha256": "5d85923974f2e45c27dfa409fe727682342340d903cec9fd53a70735ffde62d0"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/browser/contact-readings-3.jpg",
+      "sha256": "1ce87e9d72c273d348ce4b2f17b3f761ccf2ed54d292188b9de289925516bc1b"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/browser/contact-readings-4.jpg",
+      "sha256": "d6f4496b01190679cb3ae3487d6363c679a38a8d2f03acd82b1f4549b6823673"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/browser/home-quotation-desktop.png",
+      "sha256": "e25255646cdad761f0828727cac460e9a605b7c656cc76c693ccff01c3e0f8c1"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/browser/results.json",
+      "sha256": "58075b08432baaee162dbc5314fbeabaaff31bbe0d8b3011602e499649055efb"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-based.patch",
+      "sha256": "6268bcb98d9aeb746c9511bbae54a4067fbeceb61a7387fa3ae266f4fbc3c465"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-changed-files.json",
+      "sha256": "a8c728b2a164864a240a64efc67af12c2da273bf908796f8e9fc1f1b282ddb80"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-checkout-readonly.json",
+      "sha256": "d80a54d3ebed55c8bfea98ccd5ff714068f8cf59b45568182a054bc76d229e1c"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-difference-inventory.json",
+      "sha256": "8e1f5f29f709f1e53eafee23f4910ef7f7bf471d70a5c83e33badca78bdb41dc"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-existing-authoring-command.json",
+      "sha256": "2c055a5550bc70e7da292b9ef4ac1dbf0614270117d6fde5a59d95f4aa6db088"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-linguistic-regressions.json",
+      "sha256": "42460a9d1089c441ababcbbf96b68ebe5cf00c015a4efe8ce1d4622d30c7e3e6"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-merge-analysis.json",
+      "sha256": "6a8927a648202ddd5fcb06b265f0e4cd2a39a839654ed206f3de661a5a865ad9"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-patch-validation.json",
+      "sha256": "30d555a0157572aacdcbc39f853cc69c8ba474f37f34fb5adcd0e59593318ce5"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-regression-results.json",
+      "sha256": "3888346963049eb6599e9f6f3029adfe6dde68f18100916137632af822be2b7c"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-semantic-proof.json",
+      "sha256": "34aaf595d13b9695bdcf0043e2295ccd8c3e97a756a31ea4d71e063f650f5b1d"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/check-branch-api.mjs",
+      "sha256": "4bd5dfaba0c12d9dc2e755bfbc126eee1a418772cdcb4ec351df3951bc26a750"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/check-live-drift.mjs",
+      "sha256": "718fe1f53a05c90aea64cd78cb846c075d7aa880e5c5fa01a91280b512925539"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/checklist.md",
+      "sha256": "5d07d6224f830aca4744a39dec4dd82b28cde27635ba1f0c59c07461ae965771"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/compute.json",
+      "sha256": "a0f07f9980d4258184cc7bf0a99f227e0d63b32346f2b605989765711bfb1e1e"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/content-drift.sql",
+      "sha256": "22c2d2d53c041a32790cfd7cb922a59b491edcd6d3f9bc3fb69768f78460c961"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/database-fingerprints-after.json",
+      "sha256": "bf80128cd5acaef74ed04711e70dbb399f2b08a5d3ba5e6e34f89b8bc615d910"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/database-fingerprints-before.json",
+      "sha256": "2fa0c18274404d57423639867e846bca45dbb575b5510063626cf88d38bdaeb5"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/fixture-difference-disposition.json",
+      "sha256": "3c139af723d0ceccbc9d8fc17eba408a452fbc6da39324770529112d394f3654"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/migration-results.json",
+      "sha256": "cbf3a12f48ef9a223bbbfabdfc128c919e680438abc20433c64016dcd18c9252"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/patch-integrity.json",
+      "sha256": "d78cee17673106e14f1939fb13bc5c6a47b9871fc3827c6d2bd33c3700eb384f"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/patch-review.json",
+      "sha256": "16d5fd3698b62ffbc8a1b1e0d326527bb4a2c3f9340fb864d592f54968f9c9b8"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-drift-before.json",
+      "sha256": "7ed909b3790ef650f5b8565b6e907c9d2ba4e904ede3304ce55ac2eced2e212e"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-final-proof.json",
+      "sha256": "ea4ee67cefb8f6b946b73530ac0b23fc614c9086a9673afa6297ff07e507e532"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-live-drift.json",
+      "sha256": "3ac1e4cb4dd97480920341314cf0562e9405cd91b0b4820205f85d1d9df1d5cd"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-unmodified-proof.json",
+      "sha256": "8ac937a9fa7f27e9f3196dd079af517edb5b3c925d2de99c4e4b49e591a00c94"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-wide-content.json",
+      "sha256": "eed24a24a60818759f4272e88b74f43213ef0539c688c08de4c027df7523ed37"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/reading-translation-integration.json",
+      "sha256": "d2ac7d50c9d4c85694399b0bf34c6cd4463991da5520763b7f08120ef441800d"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/rehearse-neon.mjs",
+      "sha256": "6f72fc5caa3598cc21f5fd2a321a82c12bcfdb825e46cbebdaa8c38ccebef0f8"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/review-report.md",
+      "sha256": "43081fec43414901fc5d26f75fe7defc6613cde67d5f633742675959732bc6ef"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/schema-diff.json",
+      "sha256": "c0413b1053c5b45bd707415623537fe21aee57b2f863ed025c715bc8642a022d"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/stable-projections-after.json",
+      "sha256": "177db652f6003dd31addafa31a84ca4f62ec581ac77d9eb66b3c8f53d674bda6"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/stable-projections-before.json",
+      "sha256": "13254f7131da989b05a7bacbfbb36904620e5062b2e438a8320ba810d87b3d3d"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/verify-branch-browser.mjs",
+      "sha256": "2716c1a572a6652834ccf946d960f5d70edffb000805a2a276ed7b1fe89f6554"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/wide-content-baseline.json",
+      "sha256": "6e9dcda4c560e30938f72b5e5e5052b479d9cc21eefc01f0ca1eaddb0945764a"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/wide-content-drift.sql",
+      "sha256": "cd01be03e5ad9673d4593a555e8d6c737da6f3ce50b18f12cfb77de75c901544"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/wide-drift-comparison.json",
+      "sha256": "2d257f85a2d242c21834cef253291a37d982833b9eef4d4cad8bb1e3466f6987"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/test-suite-results.json",
+      "sha256": "98f235d543e3f8fbae85988313974df8f51c54d1800232b3f2a05eaeb48904c8"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/report.md",
+      "sha256": "97884a664c6146d63cf8f3a07f6dbd9cc23a3b5f09435931392727f249c3ea0d"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/review-corpus.json",
+      "sha256": "f11d04b048d0090ee8db930bee06560a4313da5785c0908d67b43a351035d1ba"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/source-review-log.json",
+      "sha256": "54f7628aaaa715f3ecc1ef3b7cee7219319c21cac7022878ebf4d83a630544d8"
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/uncertainties-and-evidence.md",
+      "sha256": "12e57f39ba2f7d8a596f0c0a15dffce9366778f6587da3b6df4d139c0abc9a6b"
+    }
+  ],
+  "note": "Source entries come from the canonical-based candidate, which retains the canonical package commands. Original release archives are preserved separately."
+}

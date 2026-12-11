@@ -1,0 +1,72 @@
+[
+  {
+    "path": "assets/lesson-5-agora-plan.svg",
+    "class": "Active map",
+    "review": "SVG text nodes inspected: two Latin transliterations plus numbered keys; no instructional Greek text."
+  },
+  {
+    "path": "assets/generic-profile.svg",
+    "class": "Active icon",
+    "review": "No text nodes."
+  },
+  {
+    "path": "maps/assets/Ancient-Greece-Map-Classical-and-Hellenistic-Eras-480-30-BCE-x2-v348.pdf",
+    "class": "Active downloadable map",
+    "review": "One page rendered and visually inspected; extracted Greek labels/icons retained. Map labels are not composed Attic lesson prose."
+  },
+  {
+    "path": "docs/Xenophon-Architecture-Poster.pdf",
+    "class": "Historical/admin/reference; not active Attic instruction",
+    "review": "No linguistic certification claimed; retained unchanged."
+  },
+  {
+    "path": "docs/Tom-Alston-GREK-399-Contract-Fall-2026.pdf",
+    "class": "Historical/admin/reference; not active Attic instruction",
+    "review": "No linguistic certification claimed; retained unchanged."
+  },
+  {
+    "path": "docs/undergraduate-independent-study-contract.pdf",
+    "class": "Historical/admin/reference; not active Attic instruction",
+    "review": "No linguistic certification claimed; retained unchanged."
+  },
+  {
+    "path": "docs/Learn-Ancient-Greek-with-Xenophon-Specification-v0.4.pdf",
+    "class": "Historical/admin/reference; not active Attic instruction",
+    "review": "No linguistic certification claimed; retained unchanged."
+  },
+  {
+    "path": "docs/review/lesson-1-grammar-practice-codex-ready-v2.zip",
+    "class": "Historical/admin/reference; not active Attic instruction",
+    "review": "No linguistic certification claimed; retained unchanged."
+  },
+  {
+    "path": "docs/assets/AAA - Forest Acres Diagnostic.pdf",
+    "class": "Unrelated private document; excluded",
+    "review": "No linguistic certification claimed; retained unchanged."
+  },
+  {
+    "path": "docs/reports/module-ii-progress-report-2026-10-11/Module II Progress Report.docx",
+    "class": "Historical/admin/reference; not active Attic instruction",
+    "review": "No linguistic certification claimed; retained unchanged."
+  },
+  {
+    "path": "maps/source-data/land/ne_10m_land.zip",
+    "class": "GIS source archive",
+    "review": "Geodata; no composed Greek instruction."
+  },
+  {
+    "path": "maps/source-data/coastline/ne_10m_coastline.zip",
+    "class": "GIS source archive",
+    "review": "Geodata; no composed Greek instruction."
+  },
+  {
+    "path": "maps/source-data/relief/SR_HR.zip",
+    "class": "GIS source archive",
+    "review": "Geodata; no composed Greek instruction."
+  },
+  {
+    "path": "award-assets.zip",
+    "class": "Source artwork archive",
+    "review": "Unpacked matching raster counterparts visually reviewed; archive retained unchanged."
+  }
+]

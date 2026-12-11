@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "command": "npm run sync:audited-readings",
+  "allStructuredLessonsMatchValidatedRelease": true,
+  "changedBytes": [],
+  "output": "> sync:audited-readings\n> node scripts/sync-audited-readings.mjs\n\nSynchronized approved reading fields for 28, 29, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 45"
+}

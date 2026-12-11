@@ -8,6 +8,7 @@ import {authenticatedCourseUser} from './_shared/admin-access.mts';
 import {translationBank} from './_shared/lesson-translations.mts';
 import { createDatabaseClient, getConnectionString, normalizeEmail } from './_shared/course-auth.mts';
 import { gradeTranslation, TRANSLATION_INSTRUCTIONS } from './_shared/translation-rubric.mts';
+import {translationContentVersion} from './_shared/translation-content-version.mts';
 
 function respond(body: unknown, status = 200) {
   return Response.json(body, { status, headers: { 'Cache-Control': 'no-store' } });
@@ -22,6 +23,7 @@ export default async (request: Request) => {
   const email = normalizeEmail(body?.email);
   const answers = body?.answers;
   const pilot=body?.lessonSlug===PILOT_SLUG && activityType==='translation-practice';
+  const contentVersion=translationContentVersion(questions || [], pilot ? LIST_INSTRUCTIONS : TRANSLATION_INSTRUCTIONS);
   if (!bank || body?.revision !== bank.revision || !Array.isArray(questions) || !email || typeof body.password !== 'string' ||
       !Array.isArray(answers) || !answers.length || answers.length > 10 || (pilot && (answers.length!==1 || typeof body.answerAttemptId!=='string' || typeof body.answerToken!=='string' || !/^[a-zA-Z0-9-]{1,80}$/.test(body.answerToken))) ||
       new Set(answers.map(a => a?.questionId)).size !== answers.length ||
@@ -50,7 +52,7 @@ export default async (request: Request) => {
       const version=await attachListReceipt(client,userId,user.course_id,normalized[0].questionId,normalized[0].text,body.answerToken,id,questions.findIndex(q=>q.id===normalized[0].questionId),body.answerAttemptId);
       return version===null?respond({error:'Your answer changed. Check the current text again.'},409):respond({checkId:id,results,answerStateVersion:version,answerAttemptId:body.answerAttemptId});
     };
-    const cached = await client.query(`SELECT id, results FROM public.translation_checks WHERE user_id = $1 AND activity_type = $2 AND revision = $3 AND answers = $4::jsonb AND policy_version=$5 AND course_id=$6 AND status = 'complete' ORDER BY created_at DESC LIMIT 1`, [userId, activityType, bank.revision, JSON.stringify(normalized),policyVersion,user.course_id]);
+    const cached = await client.query(`SELECT id, results FROM public.translation_checks WHERE user_id = $1 AND activity_type = $2 AND revision = $3 AND answers = $4::jsonb AND policy_version=$5 AND course_id=$6 AND content_version=$7 AND status = 'complete' ORDER BY created_at DESC LIMIT 1`, [userId, activityType, bank.revision, JSON.stringify(normalized),policyVersion,user.course_id,contentVersion]);
     if (cached.rows.length) return await deliver(cached.rows[0].id,cached.rows[0].results);
     const quickRaw=pilot ? quickTranslation(questions.find(q=>q.id===normalized[0].questionId),normalized[0].text) : null;
     const quick=quickRaw ? {...quickRaw,feedback:quickRaw.passed?'Correct':quickRaw.breathingErrors.length?'Add or correct the rough breathing shown below.':quickRaw.feedback,...(!quickRaw.passed?{correctedTranslation:questions.find(q=>q.id===normalized[0].questionId)!.greek}:{})} : null;
@@ -66,7 +68,7 @@ export default async (request: Request) => {
       await client.query('ROLLBACK');
       return respond({ error: 'The translation-checking limit has been reached. Your answers are still here; ask your instructor about further checks.' }, 429);
     }
-    const inserted = await client.query(`INSERT INTO public.translation_checks (user_id, activity_type, revision, answers, reserved_usd,course_id,policy_version) VALUES ($1,$2,$3,$4::jsonb,$5,$6,$7) RETURNING id`, [userId, activityType, bank.revision, JSON.stringify(normalized), reserve,user.course_id,policyVersion]);
+    const inserted = await client.query(`INSERT INTO public.translation_checks (user_id, activity_type, revision, answers, reserved_usd,course_id,policy_version,content_version) VALUES ($1,$2,$3,$4::jsonb,$5,$6,$7,$8) RETURNING id`, [userId, activityType, bank.revision, JSON.stringify(normalized), reserve,user.course_id,policyVersion,contentVersion]);
     checkId = inserted.rows[0].id;
     if(quick)await client.query(`UPDATE public.translation_checks SET status='complete',results=$2::jsonb,model='answer-key',input_tokens=0,cached_input_tokens=0,cache_write_tokens=0,output_tokens=0,estimated_usd=0 WHERE id=$1`,[checkId,JSON.stringify([quick])]);
     await client.query('COMMIT');

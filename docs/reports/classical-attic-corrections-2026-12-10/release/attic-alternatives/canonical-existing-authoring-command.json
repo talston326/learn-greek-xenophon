@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "command": "npm run sync:audited-readings",
+  "canonicalCheckoutModified": false,
+  "isolatedCandidate": "/tmp/attic-alternatives-canonical-candidate",
+  "contentBytesUnchanged": true
+}

@@ -15,7 +15,7 @@
     "form": "βαδίζει",
     "english": "walks",
     "issue": "exact",
-    "gloss": "walks"
+    "gloss": ""
   },
   {
     "lesson": 1,
@@ -24,7 +24,7 @@
     "form": "βλέπει",
     "english": "sees, looks",
     "issue": "exact",
-    "gloss": ""
+    "gloss": "looks"
   },
   {
     "lesson": 1,
@@ -33,7 +33,7 @@
     "form": "θεραπεύει",
     "english": "takes care of, tends",
     "issue": "exact",
-    "gloss": "tends, takes care of"
+    "gloss": ""
   },
   {
     "lesson": 1,
@@ -60,7 +60,7 @@
     "form": "καλεῖ",
     "english": "calls",
     "issue": "exact",
-    "gloss": "calls"
+    "gloss": ""
   },
   {
     "lesson": 1,
@@ -78,7 +78,7 @@
     "form": "μένει",
     "english": "remains, stays",
     "issue": "exact",
-    "gloss": "stays, remains"
+    "gloss": "stands, stays"
   },
   {
     "lesson": 1,
@@ -94,9 +94,9 @@
     "lemma": "ποιέω",
     "old": "ποιεῖ",
     "form": "ποιεῖς",
-    "english": "does, makes",
-    "issue": "gloss",
-    "gloss": "you are doing well"
+    "english": "you do, make",
+    "issue": "manual",
+    "gloss": "you do well"
   },
   {
     "lesson": 1,
@@ -123,7 +123,7 @@
     "form": "χαίρει",
     "english": "rejoices, is glad",
     "issue": "exact",
-    "gloss": "rejoices"
+    "gloss": "rejoices, is glad"
   },
   {
     "lesson": 1,
@@ -131,8 +131,8 @@
     "old": "ὁ ἀγρός",
     "form": "ἀγρόν",
     "english": "field",
-    "issue": "stem",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "to the field"
   },
   {
     "lesson": 1,
@@ -140,8 +140,8 @@
     "old": "ὁ ἀνήρ",
     "form": "ἄνδρα",
     "english": "man, husband",
-    "issue": "stem",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "her husband"
   },
   {
     "lesson": 1,
@@ -165,7 +165,7 @@
     "form": "δεῖπνον",
     "english": "meal",
     "issue": "exact",
-    "gloss": "dinner is ready"
+    "gloss": "meal"
   },
   {
     "lesson": 1,
@@ -173,8 +173,8 @@
     "old": "ἡ θύρα",
     "form": "θύρᾳ",
     "english": "door",
-    "issue": "exact",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "in the doorway"
   },
   {
     "lesson": 1,
@@ -182,8 +182,8 @@
     "old": "ὁ ἵππος",
     "form": "ἵππον",
     "english": "horse",
-    "issue": "stem",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "to the horse"
   },
   {
     "lesson": 1,
@@ -192,7 +192,7 @@
     "form": "ἱππεύς",
     "english": "cavalryman, horseman",
     "issue": "exact",
-    "gloss": "Athenian horseman"
+    "gloss": "cavalryman, horseman"
   },
   {
     "lesson": 1,
@@ -200,8 +200,8 @@
     "old": "τὸ ἱππικόν",
     "form": "ἱππικῷ",
     "english": "cavalry",
-    "issue": "stem",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "in the cavalry"
   },
   {
     "lesson": 1,
@@ -210,7 +210,7 @@
     "form": "κύων",
     "english": "dog",
     "issue": "exact",
-    "gloss": "dog"
+    "gloss": ""
   },
   {
     "lesson": 1,
@@ -218,8 +218,8 @@
     "old": "ὁ λόφος",
     "form": "λόφου",
     "english": "hill",
-    "issue": "stem",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "on a hill"
   },
   {
     "lesson": 1,
@@ -228,7 +228,7 @@
     "form": "μήτηρ",
     "english": "mother",
     "issue": "exact",
-    "gloss": "mother"
+    "gloss": ""
   },
   {
     "lesson": 1,
@@ -237,7 +237,7 @@
     "form": "νεανίας",
     "english": "young man",
     "issue": "exact",
-    "gloss": ""
+    "gloss": "the young man"
   },
   {
     "lesson": 1,
@@ -264,7 +264,7 @@
     "form": "παῖ",
     "english": "boy; vocative address",
     "issue": "manual",
-    "gloss": "O child, boy"
+    "gloss": ""
   },
   {
     "lesson": 1,
@@ -309,7 +309,7 @@
     "form": "Γρύλλος",
     "english": "Gryllus",
     "issue": "exact",
-    "gloss": "Gryllus"
+    "gloss": "so Gryllus, on the one hand"
   },
   {
     "lesson": 1,
@@ -317,7 +317,7 @@
     "old": "ἡ Ἐρχία",
     "form": "Ἐρχίᾳ",
     "english": "Erchia",
-    "issue": "exact",
+    "issue": "stem",
     "gloss": ""
   },
   {
@@ -336,7 +336,7 @@
     "form": "Ἀθηναῖος",
     "english": "Athenian",
     "issue": "exact",
-    "gloss": "Athenian horseman"
+    "gloss": ""
   },
   {
     "lesson": 1,
@@ -372,7 +372,7 @@
     "form": "ἐν",
     "english": "in",
     "issue": "exact",
-    "gloss": "in"
+    "gloss": "in the cavalry"
   },
   {
     "lesson": 1,
@@ -381,7 +381,7 @@
     "form": "ἐπὶ",
     "english": "on",
     "issue": "exact",
-    "gloss": ""
+    "gloss": "on a hill"
   },
   {
     "lesson": 1,
@@ -399,7 +399,7 @@
     "form": "οὐκ",
     "english": "not",
     "issue": "manual",
-    "gloss": "not ... but"
+    "gloss": ""
   },
   {
     "lesson": 1,
@@ -408,7 +408,7 @@
     "form": "περὶ",
     "english": "around",
     "issue": "exact",
-    "gloss": ""
+    "gloss": "around the house"
   },
   {
     "lesson": 1,
@@ -417,7 +417,7 @@
     "form": "πρὸς",
     "english": "toward, to",
     "issue": "exact",
-    "gloss": ""
+    "gloss": "toward his son"
   },
   {
     "lesson": 2,
@@ -530,7 +530,7 @@
     "lesson": 2,
     "lemma": "οἰκία",
     "old": "οἰκία, ἡ",
-    "form": "οἰκίᾳ",
+    "form": "οἰκία",
     "english": "house",
     "issue": "exact",
     "gloss": ""
@@ -690,9 +690,9 @@
   },
   {
     "lesson": 2,
-    "lemma": "φυλάσσω",
-    "old": "φυλάσσω",
-    "form": "φυλάσσει",
+    "lemma": "φυλάττω",
+    "old": "φυλάττω",
+    "form": "φυλάττει",
     "english": "he/she guards",
     "issue": "stem",
     "gloss": ""
@@ -1076,8 +1076,8 @@
   },
   {
     "lesson": 3,
-    "lemma": "φυλάσσω",
-    "old": "φυλάσσω",
+    "lemma": "φυλάττω",
+    "old": "φυλάττω",
     "issue": "repeat",
     "firstLesson": 2
   },
@@ -1137,7 +1137,7 @@
     "old": "ἡ αὐλή",
     "form": "αὐλῇ",
     "english": "courtyard",
-    "issue": "exact",
+    "issue": "stem",
     "gloss": ""
   },
   {
@@ -1268,10 +1268,10 @@
     "lesson": 5,
     "lemma": "ἀγορά",
     "old": "ἡ ἀγορά",
-    "form": "ἀγορᾷ",
+    "form": "ἀγορὰν",
     "english": "marketplace",
-    "issue": "exact",
-    "gloss": "in the marketplace"
+    "issue": "gloss",
+    "gloss": ""
   },
   {
     "lesson": 5,
@@ -1616,8 +1616,8 @@
     "lemma": "θεά",
     "old": "ἡ θεά",
     "form": "θεᾷ",
-    "english": "goddess",
-    "issue": "exact",
+    "english": "to the goddess",
+    "issue": "manual",
     "gloss": "to the goddess; dative singular of θεά"
   },
   {
@@ -1626,7 +1626,7 @@
     "old": "ἡ χώρα",
     "form": "χώρᾳ",
     "english": "countryside, land",
-    "issue": "exact",
+    "issue": "stem",
     "gloss": ""
   },
   {
@@ -2154,9 +2154,9 @@
   },
   {
     "lesson": 10,
-    "lemma": "Προξένος",
-    "old": "ὁ Προξένος",
-    "form": "Προξένος",
+    "lemma": "Πρόξενος",
+    "old": "ὁ Πρόξενος",
+    "form": "Πρόξενος",
     "english": "Proxenus",
     "issue": "exact",
     "gloss": ""
@@ -2363,7 +2363,7 @@
   {
     "lesson": 11,
     "lemma": "Δελφοί",
-    "old": "αἱ Δελφοί",
+    "old": "οἱ Δελφοί",
     "form": "Δελφοὺς",
     "english": "Delphi",
     "issue": "gloss",
@@ -2530,8 +2530,8 @@
     "lemma": "κρίνω",
     "old": "κρίνω",
     "form": "κρίνας",
-    "english": "decide, judge",
-    "issue": "gloss",
+    "english": "having decided, judged",
+    "issue": "manual",
     "gloss": "having decided himself; aorist participle"
   },
   {
@@ -2758,10 +2758,8 @@
     "lesson": 13,
     "lemma": "φυλάττω",
     "old": "φυλάττω",
-    "form": "φυλάττουσιν",
-    "english": "protect",
-    "issue": "gloss",
-    "gloss": "protect"
+    "issue": "repeat",
+    "firstLesson": 2
   },
   {
     "lesson": 13,
@@ -2802,8 +2800,8 @@
     "lemma": "ἐμαυτοῦ",
     "old": "ἐμαυτοῦ",
     "form": "ἐμαυτὸν",
-    "english": "of myself",
-    "issue": "gloss",
+    "english": "myself",
+    "issue": "manual",
     "gloss": "myself"
   },
   {
@@ -3075,7 +3073,7 @@
     "old": "ἡ Φρυγία",
     "form": "Φρυγίᾳ",
     "english": "in Phrygia",
-    "issue": "exact",
+    "issue": "gloss",
     "gloss": "in Phrygia"
   },
   {
@@ -3083,8 +3081,8 @@
     "lemma": "παρασκευάζομαι",
     "old": "παρασκευάζομαι",
     "form": "παρασκευαζόμενοι",
-    "english": "prepare for oneself",
-    "issue": "gloss",
+    "english": "preparing themselves / their equipment",
+    "issue": "manual",
     "gloss": "those preparing; middle participle"
   },
   {
@@ -3545,7 +3543,7 @@
     "old": "ἡ πενία",
     "form": "πενίᾳ",
     "english": "in poverty",
-    "issue": "exact",
+    "issue": "gloss",
     "gloss": "in poverty"
   },
   {
@@ -3636,19 +3634,19 @@
     "lesson": 18,
     "lemma": "ἐκκλησία",
     "old": "ἡ ἐκκλησία",
-    "form": "ἐκκλησίᾳ",
-    "english": "assembly",
-    "issue": "exact",
-    "gloss": ""
+    "form": "ἐκκλησίαν",
+    "english": "holds an assembly",
+    "issue": "gloss",
+    "gloss": "holds an assembly"
   },
   {
     "lesson": 18,
     "lemma": "βία",
     "old": "ἡ βία",
-    "form": "βίᾳ",
+    "form": "βία",
     "english": "force, violence",
     "issue": "exact",
-    "gloss": "by force; dative of means"
+    "gloss": ""
   },
   {
     "lesson": 18,
@@ -3812,10 +3810,10 @@
     "lesson": 19,
     "lemma": "νίκη",
     "old": "ἡ νίκη",
-    "form": "νίκῃ",
+    "form": "νίκη",
     "english": "victory",
     "issue": "exact",
-    "gloss": "upon victory; the rewards depend on success"
+    "gloss": ""
   },
   {
     "lesson": 19,
@@ -4130,7 +4128,7 @@
     "old": "ἡ Μουνυχία",
     "form": "Μουνυχίᾳ",
     "english": "Munychia",
-    "issue": "exact",
+    "issue": "gloss",
     "gloss": "at Munychia"
   },
   {
@@ -4270,10 +4268,7 @@
     "lesson": 21,
     "lemma": "βουλή",
     "old": "ἡ βουλή",
-    "form": "βουλὴν",
-    "english": "counsel",
-    "issue": "gloss",
-    "gloss": "took counsel; second aorist of λαμβάνω"
+    "issue": "absent"
   },
   {
     "lesson": 21,
@@ -5219,8 +5214,8 @@
     "lemma": "ἡσύχιος",
     "old": "ἡσύχιος",
     "form": "ἡσυχώτερον",
-    "english": "quiet",
-    "issue": "gloss",
+    "english": "more quietly",
+    "issue": "manual",
     "gloss": "more peacefully; comparative adverb"
   },
   {
@@ -5228,8 +5223,8 @@
     "lemma": "εὐδαίμων",
     "old": "εὐδαίμων",
     "form": "εὐδαιμονέστατός",
-    "english": "happy, flourishing",
-    "issue": "gloss",
+    "english": "happiest, most fortunate",
+    "issue": "manual",
     "gloss": "happiest"
   },
   {
@@ -5944,7 +5939,7 @@
     "lemma": "φυλάττω",
     "old": "φυλάττω",
     "issue": "repeat",
-    "firstLesson": 13
+    "firstLesson": 2
   },
   {
     "lesson": 31,
@@ -5969,8 +5964,8 @@
     "lemma": "σκεῦος",
     "old": "τὸ σκεῦος",
     "form": "σκεύη",
-    "english": "piece of equipment",
-    "issue": "gloss",
+    "english": "equipment, pieces of equipment",
+    "issue": "manual",
     "gloss": "equipment, objects"
   },
   {
@@ -6388,12 +6383,12 @@
   },
   {
     "lesson": 34,
-    "lemma": "προσοχή",
-    "old": "ἡ προσοχή",
-    "form": "προσοχήν",
-    "english": "attention",
+    "lemma": "προσέχω",
+    "old": "προσέχω",
+    "form": "προσέχομεν",
+    "english": "we pay attention",
     "issue": "gloss",
-    "gloss": "attention"
+    "gloss": "we pay attention"
   },
   {
     "lesson": 34,
@@ -6957,7 +6952,7 @@
     "old": "ἡ ἀταξία",
     "form": "ἀταξίᾳ",
     "english": "disorder",
-    "issue": "exact",
+    "issue": "gloss",
     "gloss": "disorder"
   },
   {
@@ -7066,7 +7061,7 @@
     "lemma": "φυλάττω",
     "old": "φυλάττω",
     "issue": "repeat",
-    "firstLesson": 13
+    "firstLesson": 2
   },
   {
     "lesson": 38,
@@ -7409,7 +7404,7 @@
     "form": "χωρὶς",
     "english": "separately",
     "issue": "exact",
-    "gloss": "separately"
+    "gloss": "separately; πολὺ διαφέρει means makes a great difference"
   },
   {
     "lesson": 40,
@@ -7511,8 +7506,8 @@
     "lemma": "κοσμέω",
     "old": "κοσμέω",
     "form": "κοσμήσουσιν",
-    "english": "they adorn",
-    "issue": "stem",
+    "english": "they will adorn",
+    "issue": "manual",
     "gloss": ""
   },
   {
@@ -7702,8 +7697,8 @@
     "lemma": "σαφής",
     "old": "σαφής",
     "form": "σαφέστερον",
-    "english": "clear",
-    "issue": "gloss",
+    "english": "clearer",
+    "issue": "manual",
     "gloss": "clearer"
   },
   {
@@ -7809,7 +7804,7 @@
     "old": "ἡ ὀλιγαρχία",
     "form": "ὀλιγαρχίᾳ",
     "english": "oligarchy",
-    "issue": "exact",
+    "issue": "stem",
     "gloss": ""
   },
   {
@@ -7827,7 +7822,7 @@
     "old": "ἡ σιωπή",
     "form": "σιωπῇ",
     "english": "silence",
-    "issue": "exact",
+    "issue": "gloss",
     "gloss": "silence"
   },
   {
@@ -7942,8 +7937,10 @@
     "lesson": 43,
     "lemma": "βουλή",
     "old": "ἡ βουλή",
-    "issue": "repeat",
-    "firstLesson": 21
+    "form": "βουλὴν",
+    "english": "the council",
+    "issue": "manual",
+    "gloss": ""
   },
   {
     "lesson": 43,
@@ -8073,10 +8070,7 @@
     "lesson": 44,
     "lemma": "κοινῇ",
     "old": "κοινῇ",
-    "form": "κοινὴ",
-    "english": "in common",
-    "issue": "exact",
-    "gloss": ""
+    "issue": "absent"
   },
   {
     "lesson": 44,
@@ -8537,9 +8531,9 @@
     "lemma": "ἀτιμάζω",
     "old": "ἀτιμάζω",
     "form": "ἀτιμάζομεν",
-    "english": "dishonor",
+    "english": "we dishonor",
     "issue": "gloss",
-    "gloss": "dishonor"
+    "gloss": "we dishonor"
   },
   {
     "lesson": 47,
@@ -8785,7 +8779,9 @@
     "lesson": 48,
     "lemma": "κοινῇ",
     "old": "κοινῇ",
-    "issue": "repeat",
-    "firstLesson": 44
+    "form": "κοινῇ",
+    "english": "together, in common",
+    "issue": "exact",
+    "gloss": ""
   }
 ]

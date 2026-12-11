@@ -1,0 +1,188 @@
+[
+  {
+    "source": "scripts/module3/grammar.mjs",
+    "sha256": "66c5e6f440a92664457209eba428646c6a1e464f4c7ba5d23ec61769921d222d",
+    "review": "All 288 task rows for Lessons 25–36 read in context, including all three distractors per row; teaching explanations/tables were reviewed in the starting audit. No additional confirmed grammatical errors in these task rows.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "66c5e6f440a92664457209eba428646c6a1e464f4c7ba5d23ec61769921d222d"
+  },
+  {
+    "source": "scripts/module3/reading-questions.mjs",
+    "sha256": "0ec809972f0ff8754a1d109053479c70fbd20962f4d0483d7794e6bf61f0aa1a",
+    "review": "All 72 reading comprehension rows and their distractors read against the reviewed adaptations.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "0ec809972f0ff8754a1d109053479c70fbd20962f4d0483d7794e6bf61f0aa1a"
+  },
+  {
+    "source": "scripts/module3/culture.mjs",
+    "sha256": "916f3a1c07d22a3f81b0bfef611fc2825a80f84d78e06a43a5943141977046d3",
+    "review": "All 72 culture assessment rows, 36 word-study expressions and word-study explanations read; full embedded quotation/media verification remains separate.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "916f3a1c07d22a3f81b0bfef611fc2825a80f84d78e06a43a5943141977046d3"
+  },
+  {
+    "source": "scripts/build-module-3-content.mjs",
+    "sha256": "28a2179e75e9f11c674ebbcfb6503f02a9b1a95a41ab253115cfbfcad92ffa8f",
+    "review": "Reviewed question/flashcard construction, correct-key placement and feedback templates. Exhaustive generated-instance consistency validation remains pending.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "28a2179e75e9f11c674ebbcfb6503f02a9b1a95a41ab253115cfbfcad92ffa8f"
+  },
+  {
+    "source": "scripts/module4/grammar.mjs",
+    "sha256": "345a06dd77758f3b9854f78228da25a79771c8acd8c958e38d34f788e5d5c753",
+    "review": "All 318 task rows for Lessons 37–48 reviewed in context, including all distractors; B01 corrects direct hearing versus hearsay in Lesson 40. Teaching explanations/paradigms were reviewed in the starting audit and changed text checked again.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "345a06dd77758f3b9854f78228da25a79771c8acd8c958e38d34f788e5d5c753"
+  },
+  {
+    "source": "scripts/module4/questions.mjs",
+    "sha256": "2b84d6d26ba20a765682d421991b0d266a6318af0a42fd20378ee93e0f22af69",
+    "review": "All 72 reading and 72 culture assessment rows, correct answers and distractors reviewed against the labeled adaptations.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "2b84d6d26ba20a765682d421991b0d266a6318af0a42fd20378ee93e0f22af69"
+  },
+  {
+    "source": "scripts/module4/culture.mjs",
+    "sha256": "216b0bf31309efd68ad51d4b61aa7c542349ff31dcc901d54a1545d671d52669",
+    "review": "All 36 word-study expressions reviewed. The root-relationship template was corrected separately (A24); image/quotation verification remains separate.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "216b0bf31309efd68ad51d4b61aa7c542349ff31dcc901d54a1545d671d52669"
+  },
+  {
+    "source": "scripts/build-module-4-content.mjs",
+    "sha256": "57f5105cce39a1c474b35529e3e5558328e6bbf2d59138ec1b2d5a9cea51f8b9",
+    "review": "Reviewed all question/flashcard/feedback templates, cumulative selection logic, and the full supported unseen Greek passage, its help glosses, model translation and rubric. Generated-instance checks remain pending.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "8dbe8538639356a9e6f4e13c0f2e1964bf33b76f003660b37170b3443505daec"
+  },
+  {
+    "source": "scripts/build-module2-13-16.mjs",
+    "sha256": "35d7722c19af9de9e72eb454d798f57e5dbc8cda63620b1f1f085ee2e1803c9c",
+    "review": "All literal Q/q constructor rows for assigned lessons, including prompts, correct keys, all distractors and explanations, reviewed contextually. Generic vocabulary constructors read separately. Main teaching bodies/tables/readings were covered by the starting audit. Generated-instance and full vocabulary-distractor validation still pending.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "35d7722c19af9de9e72eb454d798f57e5dbc8cda63620b1f1f085ee2e1803c9c"
+  },
+  {
+    "source": "scripts/build-module2-17-20.mjs",
+    "sha256": "a6f23a86fff9453714d65708e77843267520a94ab8f3dde1018854291e9e6a49",
+    "review": "All literal Q/q constructor rows for assigned lessons, including prompts, correct keys, all distractors and explanations, reviewed contextually. Generic vocabulary constructors read separately. Main teaching bodies/tables/readings were covered by the starting audit. Generated-instance and full vocabulary-distractor validation still pending.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "a6f23a86fff9453714d65708e77843267520a94ab8f3dde1018854291e9e6a49"
+  },
+  {
+    "source": "scripts/build-module2-21-24.mjs",
+    "sha256": "8b27cec1a068f29214961c643dc2c393eefd36362e114ad01f383d50556ca17d",
+    "review": "All literal Q/q constructor rows for assigned lessons, including prompts, correct keys, all distractors and explanations, reviewed contextually. Generic vocabulary constructors read separately. Main teaching bodies/tables/readings were covered by the starting audit. Generated-instance and full vocabulary-distractor validation still pending.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "8b27cec1a068f29214961c643dc2c393eefd36362e114ad01f383d50556ca17d"
+  },
+  {
+    "source": "scripts/build-lesson-1-exercises.mjs",
+    "sha256": "af07666e13cc56f3e6f0bad0a7999825166135f85b9a2e82b58a564d3eb8ba22",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "85335fa24fe250006830abe96d4217161457c5f865e50f7534b02892a738e209"
+  },
+  {
+    "source": "scripts/build-lesson-5-practice.mjs",
+    "sha256": "938ba39486c4a5332ac6a15f925c9d8f2e33b4178d066cd84828aa998f413776",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "36786f9a97b191e7ed568090524bda2a18fdd3d8eb254b5ca56e4f5ad1760d1f"
+  },
+  {
+    "source": "scripts/build-lesson-6.mjs",
+    "sha256": "4979b9ff1d0cbf66dfa68e793cc0ea167fd70c2cc10126baab37550fd9d49d2e",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "fab8a198af92751d03c86a17b8738ce121b59eb97bb2d0343ca0afe612926bed"
+  },
+  {
+    "source": "scripts/build-lesson-7.mjs",
+    "sha256": "3c32893e6c960e1a1a25e847585c908ec5f8a09be9e0e0c3592704efcbf341d8",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "9fa2f184fb53d491db6d5df1b4347c48f7cd2e2766b67a71cc87010ebf20b58b"
+  },
+  {
+    "source": "scripts/build-lesson-8.mjs",
+    "sha256": "a2984f2da1c26bea9bc1fdfdc60e7457eb96c02ecc5457ee9145a40de5e74993",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "729b687331826a3d11b43eda5ac858918ea7cb2f2aeffa853121e28c0cab3561"
+  },
+  {
+    "source": "scripts/build-lesson-9.mjs",
+    "sha256": "6050849c46658316f933f8114b1607fd8cd2a71b3aa160103e3e63cf875e9d0f",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "299780a5e266e3c0935db5b77378480252ba58726e0ea772fae815d315b66498"
+  },
+  {
+    "source": "scripts/build-lesson-10.mjs",
+    "sha256": "de23c1be61facc3718525c70ceddea1035e9ec7303373dcbc997066e5059f8c0",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "e0c57ca18d4feaf29dfdc8657d10c8b7901f7eff1fb44c35f8b2a2098d255fea"
+  },
+  {
+    "source": "scripts/build-lesson-11.mjs",
+    "sha256": "f03bb9050507911b2a3237a4774c9382b2dab5e3e7e7472a256b7529622e4416",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "b2c907f4c35cc5e96a84772fee3334729d0823d57084d7e0591e2a9b367d1476"
+  },
+  {
+    "source": "scripts/build-lesson-12.mjs",
+    "sha256": "c359401bf2392a1c79c6e044d6fc0eed4fc4a12239602c9a0c5fad10bb5c1c6c",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "f9891f5139b473bbd0c2201cb7a2c0f8fd9b65ec8876eb73d7a451fbf50f9537"
+  },
+  {
+    "source": "scripts/build-module-1-review.mjs",
+    "sha256": "6be27f92d813c90a8bc09908ba853ea05011230b1c3e04a2998666f6e32728a4",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "194f5c2889b21271bc51b7e66b3691aafb4ad7d97ee6775664de64df5703af0f"
+  },
+  {
+    "source": "script.js",
+    "sha256": "36227b72a07f1449b78f34483150a210de2ab5c4059af50ad769fb66be0a5fc6",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "36227b72a07f1449b78f34483150a210de2ab5c4059af50ad769fb66be0a5fc6"
+  },
+  {
+    "source": "content/lesson-1-exercises.json",
+    "sha256": "7fade13cb72cb24de6e0757df1b3c4f81440a14f3c2149abdadf256bb1a8289c",
+    "review": "Contextual review of early-lesson assessment rows, all choices and distinct feedback, article/noun/verb generation values and templates; Unit 0 alphabet/diphthong/consonant banks; special matching/blanks/builders and accepted alternatives reviewed. See additional findings for precise corrections. Source formulas and generated instances are checked separately.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results.",
+    "reviewedSourceSha256": "7fade13cb72cb24de6e0757df1b3c4f81440a14f3c2149abdadf256bb1a8289c"
+  },
+  {
+    "source": "scripts/module3/readings.mjs + scripts/module4/readings.mjs",
+    "review": "All later published Greek/English reading additions and additional glosses were read in context from the production snapshot and reconciled into the generators. Retained the aorist ἔγραψαν in Lesson 45 and all added supported grammar examples.",
+    "status": "Contextual source review completed; assembled instance checks recorded in release test and generator results."
+  },
+  {
+    "source": "content/apology/reader-sections.json + apology-reader.js §1",
+    "status": "Contextual review completed",
+    "review": "All 2,000 Greek word surfaces, annotations, 34 section English translations, study groups and one-based linked references reviewed. Greek surfaces preserved; 425 continuation word records have final gloss/lemma/morphology changes, five section translations changed. Related links now represent reviewed phrases, not guessed dependencies."
+  },
+  {
+    "source": "Published override teaching differences",
+    "status": "Contextual review completed",
+    "review": "All 104 unique published grammar/word-study/culture/enrichment strings absent from the fallback were read. B11 fixes the published χαίρει translation; legitimate later administrator edits remain. The published most-verbs wording in Lesson 1 is preserved; B12 corrects only the overgeneralized fallback."
+  },
+  {
+    "source": "Raw vocabulary and early grammar cards",
+    "status": "Contextual review completed",
+    "review": "All 1,061 joined raw lesson vocabulary rows and early grammar cards reviewed, including supplemental words beyond the 688 reconciled required entries."
+  },
+  {
+    "source": "Embedded quotation and media",
+    "status": "Text/image/map review completed; acoustic review inaccessible",
+    "review": "See quotation-checks.json, image-coverage.csv, audio-coverage.json and document-archive-coverage.json. No pronunciation certification claimed."
+  }
+]

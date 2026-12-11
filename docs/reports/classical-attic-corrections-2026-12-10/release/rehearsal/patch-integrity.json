@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "sourceFiles": 108,
+  "artifactFiles": 115,
+  "patchSha256": "ac496d85e1057ee2dcf0efa21c9157069c2859d91ccd355554b4a49e558422eb",
+  "sql0050Sha256": "42516b233197628262ccf5a9c7afcbc2a01757e0e43fe6aa79546415ff28b5dd",
+  "sql0051Sha256": "5273a98349f92d42ba89ef4e4e9761fbade45a02dbc84cc0d01bff9f10ce4c99",
+  "note": "Hashes match the reviewed release; rehearsal evidence is recorded separately."
+}

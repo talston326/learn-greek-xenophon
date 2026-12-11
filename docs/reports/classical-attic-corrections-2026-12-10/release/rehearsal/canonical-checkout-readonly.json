@@ -1,0 +1,16 @@
+{
+  "checkout": "/Users/tomalston/Code/MyWebApps/Learn Greek with Xenophon",
+  "exists": true,
+  "status": {
+    "exitCode": 0,
+    "output": "?? docs/reports/"
+  },
+  "head": {
+    "exitCode": 0,
+    "output": "fd9d320993bee2d9b559099db6211d6da690529a"
+  },
+  "patchCheck": {
+    "exitCode": 1,
+    "output": "error: patch failed: content/lessons/lesson-28.json:320\nerror: content/lessons/lesson-28.json: patch does not apply\nerror: patch failed: content/lessons/lesson-29.json:350\nerror: content/lessons/lesson-29.json: patch does not apply\nerror: patch failed: content/lessons/lesson-31.json:313\nerror: content/lessons/lesson-31.json: patch does not apply\nerror: patch failed: content/lessons/lesson-32.json:234\nerror: content/lessons/lesson-32.json: patch does not apply\nerror: patch failed: content/lessons/lesson-34.json:288\nerror: content/lessons/lesson-34.json: patch does not apply\nerror: patch failed: content/lessons/lesson-35.json:225\nerror: content/lessons/lesson-35.json: patch does not apply\nerror: patch failed: content/lessons/lesson-36.json:280\nerror: content/lessons/lesson-36.json: patch does not apply\nerror: patch failed: content/lessons/lesson-37.json:209\nerror: content/lessons/lesson-37.json: patch does not apply\nerror: patch failed: content/lessons/lesson-38.json:209\nerror: content/lessons/lesson-38.json: patch does not apply\nerror: patch failed: content/lessons/lesson-39.json:294\nerror: content/lessons/lesson-39.json: patch does not apply\nerror: patch failed: content/lessons/lesson-40.json:209\nerror: content/lessons/lesson-40.json: patch does not apply\nerror: patch failed: content/lessons/lesson-41.json:386\nerror: content/lessons/lesson-41.json: patch does not apply\nerror: patch failed: content/lessons/lesson-42.json:209\nerror: content/lessons/lesson-42.json: patch does not apply\nerror: patch failed: content/lessons/lesson-43.json:209\nerror: content/lessons/lesson-43.json: patch does not apply\nerror: patch failed: content/lessons/lesson-45.json:216\nerror: content/lessons/lesson-45.json: patch does not apply\nerror: patch failed: lesson-data.js:139080\nerror: lesson-data.js: patch does not apply\nerror: patch failed: package.json:54\nerror: package.json: patch does not apply\nerror: patch failed: scripts/module3/readings.mjs:84\nerror: scripts/module3/readings.mjs: patch does not apply\nerror: patch failed: scripts/module4/readings.mjs:7\nerror: scripts/module4/readings.mjs: patch does not apply\nerror: patch failed: scripts/vocabulary-reconciliation-audit.json:6723\nerror: scripts/vocabulary-reconciliation-audit.json: patch does not apply"
+  }
+}

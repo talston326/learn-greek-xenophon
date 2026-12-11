@@ -1,0 +1,962 @@
+[
+  {
+    "plan_index": 0,
+    "table_name": "lesson_content_overrides",
+    "id": "15d68c44-3d1a-4ebd-82d1-b4c1efbcc34a",
+    "slug": "lesson-1",
+    "actual_hash": "da9526974c78c1c2c390128b3b1f96fb",
+    "before_hash": "cf15b1fd0399ddec0ddf6a2ce70550d1",
+    "after_hash": "da9526974c78c1c2c390128b3b1f96fb",
+    "state": "after"
+  },
+  {
+    "plan_index": 1,
+    "table_name": "lesson_content_overrides",
+    "id": "cdba5c63-1ea6-477a-a9b7-b014cae8bec9",
+    "slug": "lesson-2",
+    "actual_hash": "6bf955d6247e62b7e7a550e1571ff019",
+    "before_hash": "11ae64ae4cae51f9dae409803f96c463",
+    "after_hash": "6bf955d6247e62b7e7a550e1571ff019",
+    "state": "after"
+  },
+  {
+    "plan_index": 2,
+    "table_name": "lesson_content_overrides",
+    "id": "c04a7b97-94f3-4c1d-9cd1-3ebf5ced1ca0",
+    "slug": "lesson-3",
+    "actual_hash": "82c0d72d54c87ab21aa91aa72bc02f9d",
+    "before_hash": "7d96fdcd4535324a81a9232313b42416",
+    "after_hash": "82c0d72d54c87ab21aa91aa72bc02f9d",
+    "state": "after"
+  },
+  {
+    "plan_index": 3,
+    "table_name": "lesson_content_overrides",
+    "id": "5eaf687e-2f87-42a5-9f84-0110c9464ed3",
+    "slug": "lesson-5",
+    "actual_hash": "b505f2e79eed29ba295110a3b2bf0be6",
+    "before_hash": "6365b1273289d27c601ddad05153f9aa",
+    "after_hash": "b505f2e79eed29ba295110a3b2bf0be6",
+    "state": "after"
+  },
+  {
+    "plan_index": 4,
+    "table_name": "lesson_content_overrides",
+    "id": "471e71c1-3b69-44e1-a1fa-df911143e3c7",
+    "slug": "lesson-6",
+    "actual_hash": "cef6003241670cc69b5038be6d488cd1",
+    "before_hash": "5d7973b4f45b04df79da32930abef8c9",
+    "after_hash": "cef6003241670cc69b5038be6d488cd1",
+    "state": "after"
+  },
+  {
+    "plan_index": 5,
+    "table_name": "lesson_content_overrides",
+    "id": "ca139fc2-b81e-4c33-9035-08ea3a9bfc1f",
+    "slug": "lesson-7",
+    "actual_hash": "8d4847bfd90457e11603f56183aa3acd",
+    "before_hash": "572ef8fae1159e17e88e9e7ca326720b",
+    "after_hash": "8d4847bfd90457e11603f56183aa3acd",
+    "state": "after"
+  },
+  {
+    "plan_index": 6,
+    "table_name": "lesson_content_overrides",
+    "id": "d52fc9b4-d610-4fda-ab8e-94224474b508",
+    "slug": "lesson-8",
+    "actual_hash": "4066a4a8a967eed1a6f255757850902a",
+    "before_hash": "0b9872a4b104ef941e65e3c8a92c8dce",
+    "after_hash": "4066a4a8a967eed1a6f255757850902a",
+    "state": "after"
+  },
+  {
+    "plan_index": 7,
+    "table_name": "lesson_content_overrides",
+    "id": "68538588-c8ea-4c95-aa3b-38cccb25966a",
+    "slug": "lesson-9",
+    "actual_hash": "fde35a4d4fb02ebf75ae3f00251c9d24",
+    "before_hash": "62d5aa04e6d05bf64fb46ec8d6d42617",
+    "after_hash": "fde35a4d4fb02ebf75ae3f00251c9d24",
+    "state": "after"
+  },
+  {
+    "plan_index": 8,
+    "table_name": "lesson_content_overrides",
+    "id": "2894c4d7-0e44-4833-a4ea-0d097a303080",
+    "slug": "lesson-10",
+    "actual_hash": "ad16b310bec7f121c967cd73b4ad1c48",
+    "before_hash": "d07ec74d98b5acf7401188e393c08f5f",
+    "after_hash": "ad16b310bec7f121c967cd73b4ad1c48",
+    "state": "after"
+  },
+  {
+    "plan_index": 9,
+    "table_name": "lesson_content_overrides",
+    "id": "56c954a2-108f-4e96-b3e5-edd943767117",
+    "slug": "lesson-11",
+    "actual_hash": "2ae1a003fb927842a20ca0fe603f252a",
+    "before_hash": "157958e59af6fd5d4c1efef2b2d8b8b7",
+    "after_hash": "2ae1a003fb927842a20ca0fe603f252a",
+    "state": "after"
+  },
+  {
+    "plan_index": 10,
+    "table_name": "lesson_content_overrides",
+    "id": "ce55068b-8d87-4d93-9507-5ade72514c23",
+    "slug": "lesson-12",
+    "actual_hash": "59ae9c6476b18c2f08192476dd8933fa",
+    "before_hash": "2e7662a9cba3f606adcc75b83c8e81be",
+    "after_hash": "59ae9c6476b18c2f08192476dd8933fa",
+    "state": "after"
+  },
+  {
+    "plan_index": 11,
+    "table_name": "lesson_content_overrides",
+    "id": "9601689e-095e-4b59-9927-23115eadbd0c",
+    "slug": "lesson-14",
+    "actual_hash": "2b298a30db0d043101a71b90880d487a",
+    "before_hash": "0e3e12caeb79854e52eee38547f699a3",
+    "after_hash": "2b298a30db0d043101a71b90880d487a",
+    "state": "after"
+  },
+  {
+    "plan_index": 12,
+    "table_name": "lesson_content_overrides",
+    "id": "5306585b-6dfe-4449-b0f4-d886072914aa",
+    "slug": "lesson-28",
+    "actual_hash": "115e87e1c0d88b75a715ced94dd070fd",
+    "before_hash": "eb0e99d75993f6fd3f8b04c18f07a599",
+    "after_hash": "115e87e1c0d88b75a715ced94dd070fd",
+    "state": "after"
+  },
+  {
+    "plan_index": 13,
+    "table_name": "lesson_content_overrides",
+    "id": "fca84f43-1149-4e3d-8525-f59e23b156dd",
+    "slug": "lesson-34",
+    "actual_hash": "dea70eb779c3354a84f6ebdcd47f1f41",
+    "before_hash": "22b6b4fc61c5315e7be0caa59b270776",
+    "after_hash": "dea70eb779c3354a84f6ebdcd47f1f41",
+    "state": "after"
+  },
+  {
+    "plan_index": 14,
+    "table_name": "lesson_content_overrides",
+    "id": "375551c6-3af2-4347-992b-1151949e64e7",
+    "slug": "lesson-37",
+    "actual_hash": "865d9f30509eb4b55393bc5011ffde6b",
+    "before_hash": "57cb26e11ac09b74c24f259d1b88c1e2",
+    "after_hash": "865d9f30509eb4b55393bc5011ffde6b",
+    "state": "after"
+  },
+  {
+    "plan_index": 15,
+    "table_name": "lesson_content_overrides",
+    "id": "a0440e4f-0114-418f-a81b-b1018f0c4de0",
+    "slug": "lesson-38",
+    "actual_hash": "9c91829f8a269c4b59e67239ff1d9d9b",
+    "before_hash": "6413c72dd8e87b100c8a8cef85ee9a76",
+    "after_hash": "9c91829f8a269c4b59e67239ff1d9d9b",
+    "state": "after"
+  },
+  {
+    "plan_index": 16,
+    "table_name": "lesson_content_overrides",
+    "id": "915cd1fd-1b29-46be-825d-8edae4c4de16",
+    "slug": "lesson-39",
+    "actual_hash": "f1d8ff3043acbff51f4e2fe2ef42265b",
+    "before_hash": "33388c02344ed9aa82423ed7273c207a",
+    "after_hash": "f1d8ff3043acbff51f4e2fe2ef42265b",
+    "state": "after"
+  },
+  {
+    "plan_index": 17,
+    "table_name": "lesson_content_overrides",
+    "id": "3e081e82-35f3-497b-b909-7ee956f1fba0",
+    "slug": "lesson-40",
+    "actual_hash": "c8f4717aae157838247ac7da7dbfe1cd",
+    "before_hash": "f8d83364eee16cd4271f4b76b57ac540",
+    "after_hash": "c8f4717aae157838247ac7da7dbfe1cd",
+    "state": "after"
+  },
+  {
+    "plan_index": 18,
+    "table_name": "lesson_content_overrides",
+    "id": "2780c91f-01de-4d23-87a1-46ba82eeb6d3",
+    "slug": "lesson-41",
+    "actual_hash": "ff2b261a721469142dd89ee6716bd8ea",
+    "before_hash": "c18d6bbdd3100dd425a7d41c3ff53c35",
+    "after_hash": "ff2b261a721469142dd89ee6716bd8ea",
+    "state": "after"
+  },
+  {
+    "plan_index": 19,
+    "table_name": "lesson_content_overrides",
+    "id": "e8264088-a21e-4995-929a-a15e38dcb9d8",
+    "slug": "lesson-42",
+    "actual_hash": "fe9e8d7ef92c3ea8ffe071c3a8b0b008",
+    "before_hash": "5fb4120aa2187a0688989014e87d0054",
+    "after_hash": "fe9e8d7ef92c3ea8ffe071c3a8b0b008",
+    "state": "after"
+  },
+  {
+    "plan_index": 20,
+    "table_name": "lesson_content_overrides",
+    "id": "a6ad178b-b8b4-4286-89b3-e2d2d171655a",
+    "slug": "lesson-43",
+    "actual_hash": "597624dd2741957d4682031b7dfcd16f",
+    "before_hash": "b5cc1f0397074b010428d8db53691249",
+    "after_hash": "597624dd2741957d4682031b7dfcd16f",
+    "state": "after"
+  },
+  {
+    "plan_index": 21,
+    "table_name": "lesson_content_overrides",
+    "id": "5d6c443f-6ad6-4e98-baad-08c689ecc4cf",
+    "slug": "lesson-44",
+    "actual_hash": "9c872c688ee552425d37bebf78c86c73",
+    "before_hash": "63c23654363d14bdba552f4859f75667",
+    "after_hash": "9c872c688ee552425d37bebf78c86c73",
+    "state": "after"
+  },
+  {
+    "plan_index": 22,
+    "table_name": "lesson_content_overrides",
+    "id": "56be121a-0d49-44e9-8b1f-dd03a9a61056",
+    "slug": "lesson-45",
+    "actual_hash": "ea45d17823e7b74f19461a8a565d5700",
+    "before_hash": "648f579ff771f794fb63bea0993468fa",
+    "after_hash": "ea45d17823e7b74f19461a8a565d5700",
+    "state": "after"
+  },
+  {
+    "plan_index": 23,
+    "table_name": "lesson_content_overrides",
+    "id": "8e39f20c-1dc0-43db-baf4-496cb0c13fdb",
+    "slug": "lesson-46",
+    "actual_hash": "e190a91d0dcee174771a84976012d0bd",
+    "before_hash": "71c2a0916c76582d73b47fb08bf3b100",
+    "after_hash": "e190a91d0dcee174771a84976012d0bd",
+    "state": "after"
+  },
+  {
+    "plan_index": 24,
+    "table_name": "lesson_content_overrides",
+    "id": "02d7e489-370c-4ca8-84c0-59a49d6025f8",
+    "slug": "lesson-47",
+    "actual_hash": "6209f3cd67b17623fd192ec99ceec7b2",
+    "before_hash": "6617afb461a395fdcc375ac773a77733",
+    "after_hash": "6209f3cd67b17623fd192ec99ceec7b2",
+    "state": "after"
+  },
+  {
+    "plan_index": 25,
+    "table_name": "lesson_content_overrides",
+    "id": "c88114f7-0dec-42ed-999e-abbc3c9f7d69",
+    "slug": "lesson-48",
+    "actual_hash": "ce77b1278e7678c92a1d0f2512944416",
+    "before_hash": "63ec8a0d9148f3b59a35080ee9c0e734",
+    "after_hash": "ce77b1278e7678c92a1d0f2512944416",
+    "state": "after"
+  },
+  {
+    "plan_index": 26,
+    "table_name": "lesson_content_blocks",
+    "id": "1e9dda6f-410b-43f8-a2c2-8dff3844e726",
+    "slug": "lesson-37",
+    "actual_hash": "bf675f4b6594df2ac47ea0c14ad5fec7",
+    "before_hash": "db4a1adb720a6f75c2f46d5ff8402f57",
+    "after_hash": "bf675f4b6594df2ac47ea0c14ad5fec7",
+    "state": "after"
+  },
+  {
+    "plan_index": 27,
+    "table_name": "lesson_content_blocks",
+    "id": "fc15e31e-c91f-407b-a687-87e549d1a7dc",
+    "slug": "lesson-1",
+    "actual_hash": "26237b1fac14578fae856be089529881",
+    "before_hash": "1bc5066cc9b86f20c8735af7eeeec7ce",
+    "after_hash": "26237b1fac14578fae856be089529881",
+    "state": "after"
+  },
+  {
+    "plan_index": 28,
+    "table_name": "lesson_content_blocks",
+    "id": "56fe7093-7954-48ca-87b1-d402796f8b05",
+    "slug": "lesson-37",
+    "actual_hash": "20d26364ea3c7fc4d193367cc75a8383",
+    "before_hash": "fa09db6b637f1b569af9f403545045b9",
+    "after_hash": "20d26364ea3c7fc4d193367cc75a8383",
+    "state": "after"
+  },
+  {
+    "plan_index": 29,
+    "table_name": "lesson_content_blocks",
+    "id": "7f326edd-cc2d-46f3-9985-f50183bbb59d",
+    "slug": "lesson-2",
+    "actual_hash": "0c004c606fbd03fa5d472a6fbbda2a88",
+    "before_hash": "2a4aa59a1a0379befea032743369aa2f",
+    "after_hash": "0c004c606fbd03fa5d472a6fbbda2a88",
+    "state": "after"
+  },
+  {
+    "plan_index": 30,
+    "table_name": "lesson_content_blocks",
+    "id": "71143a49-8405-4f53-a7cf-4cbf063168fa",
+    "slug": "lesson-38",
+    "actual_hash": "dd4872da609ca34a6652c551dd2af9e6",
+    "before_hash": "f173bc11a4c8c50c3845fe9fd2a0b8fc",
+    "after_hash": "dd4872da609ca34a6652c551dd2af9e6",
+    "state": "after"
+  },
+  {
+    "plan_index": 31,
+    "table_name": "lesson_content_blocks",
+    "id": "a9d3579c-13af-43b2-9f2a-d6846009a680",
+    "slug": "lesson-14",
+    "actual_hash": "daefbc0bc91e43f172cfa59c41b72fa6",
+    "before_hash": "4d1e1fca594827789f0faa844393ed92",
+    "after_hash": "daefbc0bc91e43f172cfa59c41b72fa6",
+    "state": "after"
+  },
+  {
+    "plan_index": 32,
+    "table_name": "lesson_content_blocks",
+    "id": "08ae2990-d721-4e33-a6de-23100d816a55",
+    "slug": "lesson-38",
+    "actual_hash": "8226c46005c86574f01562ca98a2c82d",
+    "before_hash": "3ed792b1c8480d2f53abd45575daaa8e",
+    "after_hash": "8226c46005c86574f01562ca98a2c82d",
+    "state": "after"
+  },
+  {
+    "plan_index": 33,
+    "table_name": "lesson_content_blocks",
+    "id": "e1152be4-fccd-46fc-aa63-21d6fb74890c",
+    "slug": "lesson-2",
+    "actual_hash": "ed8c6ddfbc7a56896d09980fb5c99ca6",
+    "before_hash": "e7c681f52128304003d724abdbbc758b",
+    "after_hash": "ed8c6ddfbc7a56896d09980fb5c99ca6",
+    "state": "after"
+  },
+  {
+    "plan_index": 34,
+    "table_name": "lesson_content_blocks",
+    "id": "675f2e57-12b2-4acd-a49e-3016d66c2a5a",
+    "slug": "lesson-3",
+    "actual_hash": "b17b2be8143aad46f2f50ed61a2c615e",
+    "before_hash": "a8e06579373317197f5b69a8f7effae4",
+    "after_hash": "b17b2be8143aad46f2f50ed61a2c615e",
+    "state": "after"
+  },
+  {
+    "plan_index": 35,
+    "table_name": "lesson_content_blocks",
+    "id": "5f3cccfa-1fc7-4f60-9460-805b01fe21d4",
+    "slug": "lesson-39",
+    "actual_hash": "049ad48ec41f3ca5f90f0954619d65f4",
+    "before_hash": "ec29c3cb66697c35c34cda7a346cdc0e",
+    "after_hash": "049ad48ec41f3ca5f90f0954619d65f4",
+    "state": "after"
+  },
+  {
+    "plan_index": 36,
+    "table_name": "lesson_content_blocks",
+    "id": "a625c530-39a5-4c3d-b24d-d8f30554ddc2",
+    "slug": "lesson-3",
+    "actual_hash": "39b6cf0e44a164c0f9bded23956ea994",
+    "before_hash": "79bc9e535af3a7a5ac4315668fc0a4e7",
+    "after_hash": "39b6cf0e44a164c0f9bded23956ea994",
+    "state": "after"
+  },
+  {
+    "plan_index": 37,
+    "table_name": "lesson_content_blocks",
+    "id": "87a67f7d-e768-4319-8f2d-7727dea4fcf7",
+    "slug": "lesson-3",
+    "actual_hash": "9f6cd960982eb5404f4f510299b81405",
+    "before_hash": "2c892cd94b8fb198a782379a78437984",
+    "after_hash": "9f6cd960982eb5404f4f510299b81405",
+    "state": "after"
+  },
+  {
+    "plan_index": 38,
+    "table_name": "lesson_content_blocks",
+    "id": "f421606c-120a-45a8-b914-ec977897807b",
+    "slug": "lesson-28",
+    "actual_hash": "498c52db24ebeb18e4fe2494d9cde717",
+    "before_hash": "14db96550cf492e1bbf93daac556c5dd",
+    "after_hash": "498c52db24ebeb18e4fe2494d9cde717",
+    "state": "after"
+  },
+  {
+    "plan_index": 39,
+    "table_name": "lesson_content_blocks",
+    "id": "c541032d-c8c6-43ba-8fbd-4bbe44974de8",
+    "slug": "lesson-40",
+    "actual_hash": "e827678a056e2d14f23fed8554204514",
+    "before_hash": "742475af91b2dbc932ccb500deb29314",
+    "after_hash": "e827678a056e2d14f23fed8554204514",
+    "state": "after"
+  },
+  {
+    "plan_index": 40,
+    "table_name": "lesson_content_blocks",
+    "id": "81919b7f-dd12-40ce-ae9b-dba362eaf61b",
+    "slug": "lesson-40",
+    "actual_hash": "8c0c608527b945304cc54424e9bd62b2",
+    "before_hash": "c2177b416c968e481109ffcb182d0606",
+    "after_hash": "8c0c608527b945304cc54424e9bd62b2",
+    "state": "after"
+  },
+  {
+    "plan_index": 41,
+    "table_name": "lesson_content_blocks",
+    "id": "1fa73b9a-e952-41e4-997e-280f0bdfd6ff",
+    "slug": "lesson-40",
+    "actual_hash": "16f1bd9b2645655e2bc639de11a61f34",
+    "before_hash": "c082b9ffd758d3211ea9c212dc8610dd",
+    "after_hash": "16f1bd9b2645655e2bc639de11a61f34",
+    "state": "after"
+  },
+  {
+    "plan_index": 42,
+    "table_name": "lesson_content_blocks",
+    "id": "8c50907d-e6bd-4cc9-a55a-bb158c9c2f42",
+    "slug": "lesson-40",
+    "actual_hash": "7b9e5859a54c22de44410925c0389178",
+    "before_hash": "1a4a37848fdc9d681690f834753053e7",
+    "after_hash": "7b9e5859a54c22de44410925c0389178",
+    "state": "after"
+  },
+  {
+    "plan_index": 43,
+    "table_name": "lesson_content_blocks",
+    "id": "c9e07b99-cf3b-4455-8bd2-9f08302ad346",
+    "slug": "lesson-40",
+    "actual_hash": "77b00e3289ee129ca1181a8ef2e9e4bc",
+    "before_hash": "bc8083df251b3ca91bd1c34668cdd953",
+    "after_hash": "77b00e3289ee129ca1181a8ef2e9e4bc",
+    "state": "after"
+  },
+  {
+    "plan_index": 44,
+    "table_name": "lesson_content_blocks",
+    "id": "ad342b5e-8771-4af8-abfd-ba98a2204a07",
+    "slug": "lesson-41",
+    "actual_hash": "6e977aa88cd7a676f408a45607420d83",
+    "before_hash": "4e1e8891a8dc25dc70749cea32984857",
+    "after_hash": "6e977aa88cd7a676f408a45607420d83",
+    "state": "after"
+  },
+  {
+    "plan_index": 45,
+    "table_name": "lesson_content_blocks",
+    "id": "5cb21f71-4aa9-4e9e-9839-0c0ad0e0032b",
+    "slug": "lesson-41",
+    "actual_hash": "fd281fd693c6b51009504013007eba54",
+    "before_hash": "928cd8c65dc6f4d1b9279b0c4eeb4fe1",
+    "after_hash": "fd281fd693c6b51009504013007eba54",
+    "state": "after"
+  },
+  {
+    "plan_index": 46,
+    "table_name": "lesson_content_blocks",
+    "id": "f647c0fc-1d3a-4e07-b721-ad7ec5e55988",
+    "slug": "lesson-5",
+    "actual_hash": "e43b118eb9ce15373eed741148b65a83",
+    "before_hash": "c647b157977722211c8eb7c842723ba6",
+    "after_hash": "e43b118eb9ce15373eed741148b65a83",
+    "state": "after"
+  },
+  {
+    "plan_index": 47,
+    "table_name": "lesson_content_blocks",
+    "id": "57e138f0-34c2-4fc7-a585-c823c064c85a",
+    "slug": "lesson-6",
+    "actual_hash": "ca133eb449768c6eb0ee5a65d5226d46",
+    "before_hash": "e268488856c5a556c6576d9af6f2c8b0",
+    "after_hash": "ca133eb449768c6eb0ee5a65d5226d46",
+    "state": "after"
+  },
+  {
+    "plan_index": 48,
+    "table_name": "lesson_content_blocks",
+    "id": "09117a73-f696-4f0d-badd-31f1e62af99d",
+    "slug": "lesson-42",
+    "actual_hash": "33bca4c40cd2fc3942f8f7efd468cba5",
+    "before_hash": "e1de84fcc595b6f11017dcae7951f0f6",
+    "after_hash": "33bca4c40cd2fc3942f8f7efd468cba5",
+    "state": "after"
+  },
+  {
+    "plan_index": 49,
+    "table_name": "lesson_content_blocks",
+    "id": "2823cb36-0b0b-44bd-a32a-c78b6f0e646e",
+    "slug": "lesson-42",
+    "actual_hash": "98d73716f51d6b0dcbef75e498ee78ea",
+    "before_hash": "08a0aa55ba4217a42567f02e1d25d13c",
+    "after_hash": "98d73716f51d6b0dcbef75e498ee78ea",
+    "state": "after"
+  },
+  {
+    "plan_index": 50,
+    "table_name": "lesson_content_blocks",
+    "id": "5fcdbc65-ac68-41be-8201-41d6c3cd94b4",
+    "slug": "lesson-7",
+    "actual_hash": "e40e9154a8dc7a2c9ebe5f79371343e7",
+    "before_hash": "144011130972d8b1cb5cf541f0614c17",
+    "after_hash": "e40e9154a8dc7a2c9ebe5f79371343e7",
+    "state": "after"
+  },
+  {
+    "plan_index": 51,
+    "table_name": "lesson_content_blocks",
+    "id": "4377e8ec-70c6-495f-b863-0e24d33bfd16",
+    "slug": "lesson-43",
+    "actual_hash": "87aac35633d66bfd9a749b6d6e80f1aa",
+    "before_hash": "4ca90b4f5fddeb20a65812dade431bb8",
+    "after_hash": "87aac35633d66bfd9a749b6d6e80f1aa",
+    "state": "after"
+  },
+  {
+    "plan_index": 52,
+    "table_name": "lesson_content_blocks",
+    "id": "7c406b8f-c6ab-4e37-9f40-cc45de2bbe31",
+    "slug": "lesson-43",
+    "actual_hash": "bb3f54620c209e13c974c72b85eec325",
+    "before_hash": "504a78d664ae3e43155b81b2a3785d23",
+    "after_hash": "bb3f54620c209e13c974c72b85eec325",
+    "state": "after"
+  },
+  {
+    "plan_index": 53,
+    "table_name": "lesson_content_blocks",
+    "id": "e821ec7d-0cfd-4c4a-b4bf-6959f547b4b6",
+    "slug": "lesson-43",
+    "actual_hash": "dcfadb59ed0ea3252b62a00f06a70d0a",
+    "before_hash": "dec14cea9fd0685c5e22982866ca3605",
+    "after_hash": "dcfadb59ed0ea3252b62a00f06a70d0a",
+    "state": "after"
+  },
+  {
+    "plan_index": 54,
+    "table_name": "lesson_content_blocks",
+    "id": "0fc37330-0731-4926-911a-278fcdce1a7d",
+    "slug": "lesson-7",
+    "actual_hash": "bdd115c0430dd2ed36e6bcd356031dc7",
+    "before_hash": "996f832a3318b94aec9e509c88393447",
+    "after_hash": "bdd115c0430dd2ed36e6bcd356031dc7",
+    "state": "after"
+  },
+  {
+    "plan_index": 55,
+    "table_name": "lesson_content_blocks",
+    "id": "55b5909e-6b71-40e2-8507-d95d2c7742fd",
+    "slug": "lesson-44",
+    "actual_hash": "7e0e47170587a6567d21a51675f80a5c",
+    "before_hash": "2ce0577a05a8fe80836b313bdd1feafd",
+    "after_hash": "7e0e47170587a6567d21a51675f80a5c",
+    "state": "after"
+  },
+  {
+    "plan_index": 56,
+    "table_name": "lesson_content_blocks",
+    "id": "d1ce8135-bb09-4d69-866d-76759f2cf8df",
+    "slug": "lesson-44",
+    "actual_hash": "039c0862e13e5b8731d255d32fc478b4",
+    "before_hash": "9402fadc7616dc0c31696cf0f7a7f3c3",
+    "after_hash": "039c0862e13e5b8731d255d32fc478b4",
+    "state": "after"
+  },
+  {
+    "plan_index": 57,
+    "table_name": "lesson_content_blocks",
+    "id": "a1c8d0dd-cb15-48a3-a6d0-4c5738190b2a",
+    "slug": "lesson-8",
+    "actual_hash": "fa7485b4e63151df2918973c441e608e",
+    "before_hash": "ce8ea3520885ed44b6a8aba81bb07667",
+    "after_hash": "fa7485b4e63151df2918973c441e608e",
+    "state": "after"
+  },
+  {
+    "plan_index": 58,
+    "table_name": "lesson_content_blocks",
+    "id": "e8c359bb-61cb-4630-b9db-fd9439ed6ee2",
+    "slug": "lesson-45",
+    "actual_hash": "ecc9250da2c4a0f7e08efaf745ea5fde",
+    "before_hash": "4021041e7eeb12a323d7e3851e0744c9",
+    "after_hash": "ecc9250da2c4a0f7e08efaf745ea5fde",
+    "state": "after"
+  },
+  {
+    "plan_index": 59,
+    "table_name": "lesson_content_blocks",
+    "id": "6553dad5-bbbf-4451-823b-0433bfabc518",
+    "slug": "lesson-9",
+    "actual_hash": "5b5986794016e7f7522170851fe91d61",
+    "before_hash": "9123fd882cf74a1d49ff507e97937528",
+    "after_hash": "5b5986794016e7f7522170851fe91d61",
+    "state": "after"
+  },
+  {
+    "plan_index": 60,
+    "table_name": "lesson_content_blocks",
+    "id": "ecfe5781-4f4e-4621-b219-fccab880db2f",
+    "slug": "lesson-45",
+    "actual_hash": "67668d36c8a07050705165c602c1efac",
+    "before_hash": "bc9a129efcc6e579b5fec905cdfccf8c",
+    "after_hash": "67668d36c8a07050705165c602c1efac",
+    "state": "after"
+  },
+  {
+    "plan_index": 61,
+    "table_name": "lesson_content_blocks",
+    "id": "ffa633c5-7999-4107-b8f7-a3d2a6eb228b",
+    "slug": "lesson-9",
+    "actual_hash": "031058b7732646ea520a38910ddd09c6",
+    "before_hash": "dee75823a9c47e85e0ac8b74ef28fcaa",
+    "after_hash": "031058b7732646ea520a38910ddd09c6",
+    "state": "after"
+  },
+  {
+    "plan_index": 62,
+    "table_name": "lesson_content_blocks",
+    "id": "cdd53e44-7b2d-4526-a2e3-edd8eb5b894c",
+    "slug": "lesson-10",
+    "actual_hash": "8a4a447fb67c690006bac6811bdd9f5c",
+    "before_hash": "789ce340c1bd8e7cd44ecd4dccc4d31c",
+    "after_hash": "8a4a447fb67c690006bac6811bdd9f5c",
+    "state": "after"
+  },
+  {
+    "plan_index": 63,
+    "table_name": "lesson_content_blocks",
+    "id": "9f20cf18-efce-4f11-96cf-a32c4fea1bba",
+    "slug": "lesson-34",
+    "actual_hash": "f116963bf5c21e6be9d37d2112abd3bf",
+    "before_hash": "67c0230b8a1b5923521871d2aa935a22",
+    "after_hash": "f116963bf5c21e6be9d37d2112abd3bf",
+    "state": "after"
+  },
+  {
+    "plan_index": 64,
+    "table_name": "lesson_content_blocks",
+    "id": "13b17380-3416-4fed-ae8c-4e6cbd549e2d",
+    "slug": "lesson-46",
+    "actual_hash": "4505965576a75fceb3af6efcdb7812b1",
+    "before_hash": "63859ddc1d902e6f8723d67be29c728e",
+    "after_hash": "4505965576a75fceb3af6efcdb7812b1",
+    "state": "after"
+  },
+  {
+    "plan_index": 65,
+    "table_name": "lesson_content_blocks",
+    "id": "6c489f1e-3592-4b29-b462-cb09644240c6",
+    "slug": "lesson-46",
+    "actual_hash": "0367779032588e039ce9be612ea3d611",
+    "before_hash": "6430762523c63c70679923f493067a37",
+    "after_hash": "0367779032588e039ce9be612ea3d611",
+    "state": "after"
+  },
+  {
+    "plan_index": 66,
+    "table_name": "lesson_content_blocks",
+    "id": "62b8dcfa-c863-46ef-b214-341ad0fbb666",
+    "slug": "lesson-10",
+    "actual_hash": "aa4120b74ebbbb46a934dc3dccc20ef1",
+    "before_hash": "99270aa34b782d07d72525989bb5df23",
+    "after_hash": "aa4120b74ebbbb46a934dc3dccc20ef1",
+    "state": "after"
+  },
+  {
+    "plan_index": 67,
+    "table_name": "lesson_content_blocks",
+    "id": "1132f14b-5425-475d-95ff-d5bb18b8a81e",
+    "slug": "lesson-10",
+    "actual_hash": "8960aa273b6f060d66eea5cd5f3fd26c",
+    "before_hash": "6d8731dabe52de078b0f5dcde0361b3e",
+    "after_hash": "8960aa273b6f060d66eea5cd5f3fd26c",
+    "state": "after"
+  },
+  {
+    "plan_index": 68,
+    "table_name": "lesson_content_blocks",
+    "id": "1d9c22b0-9e2f-410f-8c89-ce4b932edc9b",
+    "slug": "lesson-34",
+    "actual_hash": "7ac8c7c317bd15b1faf83460d369304d",
+    "before_hash": "a8e4da4fe594df311ed3e5f84b74447c",
+    "after_hash": "7ac8c7c317bd15b1faf83460d369304d",
+    "state": "after"
+  },
+  {
+    "plan_index": 69,
+    "table_name": "lesson_content_blocks",
+    "id": "a1aad747-6ca1-416c-b425-5c634e2e3ef1",
+    "slug": "lesson-47",
+    "actual_hash": "ae8243d90ffa7869d6ce5fca8d33ddbf",
+    "before_hash": "1f8d063d8d280da1bd6d0016f4f77dfb",
+    "after_hash": "ae8243d90ffa7869d6ce5fca8d33ddbf",
+    "state": "after"
+  },
+  {
+    "plan_index": 70,
+    "table_name": "lesson_content_blocks",
+    "id": "d2aec134-d3e5-484d-a093-61d124218e15",
+    "slug": "lesson-47",
+    "actual_hash": "6f265796681481e03aa8c77002e4f161",
+    "before_hash": "c8cfca904ea5d5b5908197855c15d1dc",
+    "after_hash": "6f265796681481e03aa8c77002e4f161",
+    "state": "after"
+  },
+  {
+    "plan_index": 71,
+    "table_name": "lesson_content_blocks",
+    "id": "7677dd58-6eb5-4e36-914e-5fd74ca8de34",
+    "slug": "lesson-11",
+    "actual_hash": "7531176ea0516879e157a1093ec1796a",
+    "before_hash": "cd3d3c430032ec75e0e6b7bd656bc9c4",
+    "after_hash": "7531176ea0516879e157a1093ec1796a",
+    "state": "after"
+  },
+  {
+    "plan_index": 72,
+    "table_name": "lesson_content_blocks",
+    "id": "cdce0bf6-4774-49b3-bad8-e7c28eee52cc",
+    "slug": "lesson-48",
+    "actual_hash": "220281385c2911c9b9cbaf08bb5a9eae",
+    "before_hash": "5df2284aad47d6bb572f7f0a0621c246",
+    "after_hash": "220281385c2911c9b9cbaf08bb5a9eae",
+    "state": "after"
+  },
+  {
+    "plan_index": 73,
+    "table_name": "readings",
+    "id": "fe6c6bb3-b77f-492d-a758-ccb5e4c17f27",
+    "slug": "lesson-2",
+    "actual_hash": "3008b55f05ffd3a0db0b72e512f7352b",
+    "before_hash": "710247aaa2592011344e6761d4c12b22",
+    "after_hash": "3008b55f05ffd3a0db0b72e512f7352b",
+    "state": "after"
+  },
+  {
+    "plan_index": 74,
+    "table_name": "readings",
+    "id": "ef9b26a8-3e30-48d1-88e7-f58ad61986f8",
+    "slug": "lesson-3",
+    "actual_hash": "f0d6ad0a950c5cfd5b65110409609cb7",
+    "before_hash": "3d752019e705bfca03fa37e120fc9748",
+    "after_hash": "f0d6ad0a950c5cfd5b65110409609cb7",
+    "state": "after"
+  },
+  {
+    "plan_index": 75,
+    "table_name": "readings",
+    "id": "25c1c086-79f3-4a2f-b04f-d91cb7365e23",
+    "slug": "lesson-28",
+    "actual_hash": "2514f17ff9b673a89dfb74f426360db7",
+    "before_hash": "89da045ebff6345b8329bcc62a57553e",
+    "after_hash": "2514f17ff9b673a89dfb74f426360db7",
+    "state": "after"
+  },
+  {
+    "plan_index": 76,
+    "table_name": "readings",
+    "id": "d92c3ad8-a103-4577-86ea-285a19f3a5bd",
+    "slug": "lesson-41",
+    "actual_hash": "154fcc82f9a015d540af95a309fd74cd",
+    "before_hash": "bfac370daa1b1d4e7173f1b251deeba7",
+    "after_hash": "154fcc82f9a015d540af95a309fd74cd",
+    "state": "after"
+  },
+  {
+    "plan_index": 77,
+    "table_name": "readings",
+    "id": "1294915e-c3fe-4e4d-9dc4-28d732c340f5",
+    "slug": "lesson-6",
+    "actual_hash": "cb456b5fd5a56f149303f924905e7042",
+    "before_hash": "0ab78df9cc339670dda0d8b0dbf76340",
+    "after_hash": "cb456b5fd5a56f149303f924905e7042",
+    "state": "after"
+  },
+  {
+    "plan_index": 78,
+    "table_name": "readings",
+    "id": "2fd28b6e-53e4-467b-aa0d-8fb7ce3e8628",
+    "slug": "lesson-7",
+    "actual_hash": "359948bfc4b2ca59741518761e9d35de",
+    "before_hash": "c75a73c92081519420ad25cecb11b2f8",
+    "after_hash": "359948bfc4b2ca59741518761e9d35de",
+    "state": "after"
+  },
+  {
+    "plan_index": 79,
+    "table_name": "readings",
+    "id": "e92211b9-b268-48da-830d-12c6a7912686",
+    "slug": "lesson-43",
+    "actual_hash": "5b55175cb54da0de8b9dcfa981dbee54",
+    "before_hash": "7be2c509495096bb09e85131b8557dc2",
+    "after_hash": "5b55175cb54da0de8b9dcfa981dbee54",
+    "state": "after"
+  },
+  {
+    "plan_index": 80,
+    "table_name": "readings",
+    "id": "a7b0d55d-96fa-440a-af0b-2200927a4983",
+    "slug": "lesson-10",
+    "actual_hash": "51facbe576001b15eda749311d171613",
+    "before_hash": "df03f170cd01b1fae939e70f27b0f639",
+    "after_hash": "51facbe576001b15eda749311d171613",
+    "state": "after"
+  },
+  {
+    "plan_index": 81,
+    "table_name": "readings",
+    "id": "cbb9d855-7a94-4c15-98be-6b77108242ab",
+    "slug": "lesson-46",
+    "actual_hash": "def419f3060f748721865cc3b9a46b3b",
+    "before_hash": "49f5a2fad279a4ece138a430fc245c1a",
+    "after_hash": "def419f3060f748721865cc3b9a46b3b",
+    "state": "after"
+  },
+  {
+    "plan_index": 82,
+    "table_name": "readings",
+    "id": "2cb62aa6-834e-4e61-8567-4bef636516e2",
+    "slug": "lesson-34",
+    "actual_hash": "279022d4ad65b8d751ecea2b4dd4274a",
+    "before_hash": "42e632df54f878cbfd75f93895ec22ce",
+    "after_hash": "279022d4ad65b8d751ecea2b4dd4274a",
+    "state": "after"
+  },
+  {
+    "plan_index": 83,
+    "table_name": "readings",
+    "id": "0c1bd202-546d-4f65-8a5c-989642d24fde",
+    "slug": "lesson-47",
+    "actual_hash": "c4eb8ab9f7c09416529df18a22406a1c",
+    "before_hash": "f580437911bb7baaa464f874d658fc8e",
+    "after_hash": "c4eb8ab9f7c09416529df18a22406a1c",
+    "state": "after"
+  },
+  {
+    "plan_index": 84,
+    "table_name": "reading_glosses",
+    "id": "9678958d-987a-44cd-9e0c-348f1e5b4868",
+    "slug": "lesson-2",
+    "actual_hash": "f63fcc6c95d0c852c95bdab4a97f5790",
+    "before_hash": "4fa859157c7124367f75dbfbfa0741cb",
+    "after_hash": "f63fcc6c95d0c852c95bdab4a97f5790",
+    "state": "after"
+  },
+  {
+    "plan_index": 85,
+    "table_name": "reading_glosses",
+    "id": "928dde76-3048-4868-9702-b8a3f9250067",
+    "slug": "lesson-28",
+    "actual_hash": "a92a3b1414720cdf97496a84aecb380c",
+    "before_hash": "2cb128a85d1a3115be43d2ffcf6840e7",
+    "after_hash": "a92a3b1414720cdf97496a84aecb380c",
+    "state": "after"
+  },
+  {
+    "plan_index": 86,
+    "table_name": "reading_glosses",
+    "id": "548ae526-5983-4f58-964e-51bc1a7d74a5",
+    "slug": "lesson-40",
+    "actual_hash": "670f2f44b73763157851d33cb639c5f5",
+    "before_hash": "326d03d16035b04540bb6d1495107357",
+    "after_hash": "670f2f44b73763157851d33cb639c5f5",
+    "state": "after"
+  },
+  {
+    "plan_index": 87,
+    "table_name": "reading_glosses",
+    "id": "e339b53d-ec36-4d35-95fb-16abd8f74513",
+    "slug": "lesson-41",
+    "actual_hash": "3ab36084858f41b3bc95fee727d0f0b8",
+    "before_hash": "06aa1e4c0e1ac7a6ea3a149f9ce9a815",
+    "after_hash": "3ab36084858f41b3bc95fee727d0f0b8",
+    "state": "after"
+  },
+  {
+    "plan_index": 88,
+    "table_name": "reading_glosses",
+    "id": "5bdf97a1-6118-43ef-b261-220582e30175",
+    "slug": "lesson-7",
+    "actual_hash": "a10940e8a7ea69d88361c3505df73ca5",
+    "before_hash": "3e5f15d2e718683c5f85e7789466d508",
+    "after_hash": "a10940e8a7ea69d88361c3505df73ca5",
+    "state": "after"
+  },
+  {
+    "plan_index": 89,
+    "table_name": "reading_glosses",
+    "id": "711718c4-84e2-4b20-9fd3-a4d838871938",
+    "slug": "lesson-7",
+    "actual_hash": "2a4d30a4ffe145dc5db356588c232d27",
+    "before_hash": "30db2a3a96f795f700174d236843efbc",
+    "after_hash": "2a4d30a4ffe145dc5db356588c232d27",
+    "state": "after"
+  },
+  {
+    "plan_index": 90,
+    "table_name": "reading_glosses",
+    "id": "84cf49b2-c117-402b-a22d-7fbdb9bc53d8",
+    "slug": "lesson-34",
+    "actual_hash": "31c1313dbcf200af72ed64fae15f97c9",
+    "before_hash": "b492871aa92dff90455abe39334980c7",
+    "after_hash": "31c1313dbcf200af72ed64fae15f97c9",
+    "state": "after"
+  },
+  {
+    "plan_index": 91,
+    "table_name": "reading_glosses",
+    "id": "9704cbfa-6e32-4952-822a-152d073c4c08",
+    "slug": "lesson-47",
+    "actual_hash": "e7ae70fa89e8e4ccd1b02282c3504312",
+    "before_hash": "2239aa5abb4690031cc2545f9a23f8b5",
+    "after_hash": "e7ae70fa89e8e4ccd1b02282c3504312",
+    "state": "after"
+  },
+  {
+    "plan_index": 92,
+    "table_name": "vocabulary_items",
+    "id": "870c0069-8b51-4158-8af6-2e5d27f82b30",
+    "slug": "lesson-2",
+    "actual_hash": "53985b8d1482c872b3fd7b9a46ce0be4",
+    "before_hash": "6b57c04f3a65e408a9c7ac0f8884c487",
+    "after_hash": "53985b8d1482c872b3fd7b9a46ce0be4",
+    "state": "after"
+  },
+  {
+    "plan_index": 93,
+    "table_name": "vocabulary_items",
+    "id": "5962b029-5b2c-4036-8ce0-02ca79e75435",
+    "slug": "lesson-10",
+    "actual_hash": "119c800af85a68fe8fb4fc6e00fe3ff0",
+    "before_hash": "291c672ae60639f320cf3570da1888e9",
+    "after_hash": "119c800af85a68fe8fb4fc6e00fe3ff0",
+    "state": "after"
+  },
+  {
+    "plan_index": 94,
+    "table_name": "vocabulary_items",
+    "id": "1e2c27bb-f517-40bd-9d6c-7afaf17da272",
+    "slug": "lesson-34",
+    "actual_hash": "778d69977c73fb6e777725e538b3cf3b",
+    "before_hash": "93c130eb69d2d1ca0715b3d8267809c6",
+    "after_hash": "778d69977c73fb6e777725e538b3cf3b",
+    "state": "after"
+  },
+  {
+    "plan_index": 95,
+    "table_name": "vocabulary_items",
+    "id": "95987a33-864b-4e06-bc53-9af9a2bd8ade",
+    "slug": "lesson-11",
+    "actual_hash": "ee8107c9d83000a614a446f06e848988",
+    "before_hash": "1eaeffe8fe96e91ab20ef706432253ce",
+    "after_hash": "ee8107c9d83000a614a446f06e848988",
+    "state": "after"
+  }
+]

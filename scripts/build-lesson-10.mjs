@@ -1,3 +1,4 @@
+import {writeAuthoringOutput} from './write-authoring-output.mjs';
 // Deterministic Lesson 10 content, fallback, and publication migration.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,10 +14,10 @@ const paragraphs=[
   {greek:'Ὅτε ὁ Ξενοφῶν ἐν Ἀθήναις μένει, γράμμα παρὰ Προξένου τοῦ Θηβαίου, παλαιοῦ ξένου, αὐτῷ ἥκει. ἐπεὶ δὲ τὸ γράμμα ἀναγιγνώσκει, μανθάνει ὅτι ὁ ξένος αὐτὸν πρὸς Κῦρον καλεῖ.',
    translation:'While Xenophon is staying in Athens, a letter comes to him from Proxenus of Thebes, a longstanding guest friend. As he reads it, he learns that his guest friend is inviting him to join Cyrus.',
    gloss:[['Ὅτε','while; time clause'],['ἐν Ἀθήναις','in Athens'],['μένει','is staying'],['παρὰ Προξένου τοῦ Θηβαίου','from Proxenus the Theban'],['παλαιοῦ ξένου','of a longstanding guest friend'],['αὐτῷ ἥκει','comes to him'],['ἐπεὶ','as, when'],['ἀναγιγνώσκει','reads'],['μανθάνει ὅτι','learns that'],['αὐτὸν','him; object pronoun'],['πρὸς Κῦρον','to Cyrus the Younger'],['καλεῖ','invites']]},
-  {greek:'ὁ Προξένος γράφει· «ὦ Ξενοφῶν, ἐλθὲ πρὸς ἐμέ· σὺ μὲν ἐμοὶ ξένος εἶ, ἐγὼ δὲ σὲ τῷ Κύρῳ, ᾧ φίλος εἰμί, φίλον ποιήσω. ἐμοὶ γὰρ οὗτος τῆς πατρίδος τιμιώτερός ἐστιν.»',
+  {greek:'ὁ Πρόξενος γράφει· «ὦ Ξενοφῶν, ἐλθὲ πρὸς ἐμέ· σὺ μὲν ἐμοὶ ξένος εἶ, ἐγὼ δὲ σὲ τῷ Κύρῳ, ᾧ φίλος εἰμί, φίλον ποιήσω. ἐμοὶ γὰρ οὗτος τῆς πατρίδος τιμιώτερός ἐστιν.»',
    translation:'Proxenus writes: “Xenophon, come to me. You are my guest friend, and I will make you a friend of Cyrus, whose friend I am. To me, Cyrus is more valuable than my homeland.”',
    gloss:[['ἐλθὲ','come!; command'],['πρὸς ἐμέ','to me'],['ἐμοὶ','to me'],['ξένος','guest friend'],['σὲ','you; object pronoun'],['τῷ Κύρῳ','to Cyrus'],['ᾧ φίλος εἰμί','whose friend I am; relative clause'],['ποιήσω','I will make'],['οὗτος','this man, Cyrus'],['τῆς πατρίδος','than my homeland; comparative genitive'],['τιμιώτερός ἐστιν','is more valuable']]},
-  {greek:'ὁ Ξενοφῶν χαίρει μὲν ὅτι ὁ παλαιὸς φίλος αὐτὸν καλεῖ, θαυμάζει δὲ ὅτι ὁ Προξένος τὸν Κῦρον τῆς πατρίδος προτιμᾷ. «ὁ ἐμὸς φίλος με καλεῖ», φησίν, «ἀλλ᾽ ἡ ἐμὴ πόλις Ἀθῆναί ἐστιν· πῶς ἅμα τῷ φίλῳ καὶ τῇ πόλει πιστὸς ἔσομαι;»',
+  {greek:'ὁ Ξενοφῶν χαίρει μὲν ὅτι ὁ παλαιὸς φίλος αὐτὸν καλεῖ, θαυμάζει δὲ ὅτι ὁ Πρόξενος τὸν Κῦρον τῆς πατρίδος προτιμᾷ. «ὁ ἐμὸς φίλος με καλεῖ», φησίν, «ἀλλ᾽ ἡ ἐμὴ πόλις Ἀθῆναί ἐστιν· πῶς ἅμα τῷ φίλῳ καὶ τῇ πόλει πιστὸς ἔσομαι;»',
    translation:'Xenophon is pleased that his old friend is inviting him, but astonished that Proxenus puts Cyrus before his homeland. “My friend is calling me,” he says, “but my city is Athens. How can I be loyal to both my friend and my city?”',
    gloss:[['χαίρει μὲν ὅτι','is pleased that; first half of a contrast'],['θαυμάζει δὲ ὅτι','but is astonished that'],['προτιμᾷ','puts before, prefers'],['τῆς πατρίδος','to his homeland; comparative genitive'],['ὁ ἐμὸς φίλος','my friend; possessive adjective'],['με','me; object pronoun'],['φησίν','he says'],['ἀλλ᾽','but; elision of ἀλλά'],['ἡ ἐμὴ πόλις','my city'],['πῶς ἅμα','how at the same time'],['τῷ φίλῳ καὶ τῇ πόλει','to my friend and city'],['πιστὸς ἔσομαι','will I be loyal?; future form']]},
   {greek:'ὁ Ξενοφῶν οὔπω τῷ Προξένῳ ἀποκρίνεται, ἀλλὰ τὸ γράμμα πρὸς τὸν Σωκράτην φέρει. «ὁ παλαιὸς φίλος μου», λέγει, «με πρὸς Κῦρον καλεῖ· σὺ δὲ τί περὶ ταύτης τῆς ὁδοῦ νομίζεις;»',
@@ -25,7 +26,7 @@ const paragraphs=[
   {greek:'ὁ Σωκράτης, ἐπεὶ τὸ γράμμα ἀναγιγνώσκει, οὐ περὶ τοῦ Προξένου πρῶτον ἐρωτᾷ, ἀλλὰ περὶ τοῦ Κύρου· «οὐ νομίζουσιν οἱ Ἀθηναῖοι ὅτι ὁ Κῦρος τοῖς Λακεδαιμονίοις ἐν τῷ πολέμῳ ἐβοήθησεν;» «ναί», ἀποκρίνεται ὁ Ξενοφῶν, «καὶ τούτου οὐκ ἐπιλανθάνονται.»',
    translation:'After reading the letter, Socrates asks first about Cyrus, rather than Proxenus: “Don’t the Athenians believe that Cyrus helped the Spartans during the war?” “Yes,” Xenophon replies, “and they have not forgotten it.”',
    gloss:[['ἐπεὶ','after, when'],['οὐ περὶ τοῦ Προξένου πρῶτον','not first about Proxenus'],['ἐρωτᾷ','asks'],['οὐ νομίζουσιν οἱ Ἀθηναῖοι ὅτι','do the Athenians not believe that?'],['τοῖς Λακεδαιμονίοις','the Spartans'],['ἐν τῷ πολέμῳ','during the war'],['ἐβοήθησεν','helped; past tense'],['ἀποκρίνεται','replies'],['τούτου οὐκ ἐπιλανθάνονται','they do not forget this; genitive with middle verb']]},
-  {greek:'«φοβοῦμαι οὖν», φησὶν ὁ Σωκράτης, «μὴ οἱ συμπολῖταί σου σε αἰτιάσωνται, ἐὰν Κύρῳ φίλος γένῃ. ὁ μὲν Προξένος φίλος σός ἐστιν· τῆς δὲ σῆς πατρίδος μὴ ἐπιλανθάνου.»',
+  {greek:'«φοβοῦμαι οὖν», φησὶν ὁ Σωκράτης, «μὴ οἱ συμπολῖταί σου σε αἰτιάσωνται, ἐὰν Κύρῳ φίλος γένῃ. ὁ μὲν Πρόξενος φίλος σός ἐστιν· τῆς δὲ σῆς πατρίδος μὴ ἐπιλανθάνου.»',
    translation:'“I fear, then,” Socrates says, “that your fellow citizens may accuse you if you become Cyrus’s friend. Proxenus is your friend, but do not forget your homeland.”',
    gloss:[['φοβοῦμαι','I fear; middle form'],['οὖν','then, therefore'],['φησὶν','he says'],['μὴ οἱ συμπολῖταί σου σε αἰτιάσωνται','that your fellow citizens may accuse you; fear clause'],['ἐὰν Κύρῳ φίλος γένῃ','if you become Cyrus’s friend; conditional clause'],['φίλος σός ἐστιν','is your friend; predicate possessive adjective'],['τῆς δὲ σῆς πατρίδος','but your homeland; genitive possessive adjective'],['μὴ ἐπιλανθάνου','do not forget; middle command']]},
   {greek:'ὁ Ξενοφῶν ἐρωτᾷ· «τί οὖν ποιῶ;» ὁ δὲ Σωκράτης ἀποκρίνεται· «οὐ μικρὸν τὸ βούλευμά σου ἐστίν. πρὶν οὖν τῷ Προξένῳ ἀποκρίνεσθαι, πρὸς Δελφοὺς πορεύου καὶ τὸν Ἀπόλλωνα περὶ ταύτης τῆς ὁδοῦ ἐρώτα.»',
@@ -41,7 +42,7 @@ const sections=[
    'ἐγώ means “I,” and σύ means “you” when one person is addressed. The verb ending can already show the person, so Greek often uses these pronouns for emphasis or contrast: ἐγώ σε φίλον ποιήσω, “I will make you a friend.”',
    'The object forms are με (“me”) and σε (“you”). The short possessive forms μου (“my, of me”) and σου (“your, of you”) appear with nouns. These are forms of personal pronouns, not adjectives.',
    'In the reading, Proxenus says ἐγὼ δὲ σὲ ... φίλον ποιήσω, while Xenophon says ὁ ἐμὸς φίλος με καλεῖ. Follow the speaker and the case of each pronoun.'
- ],table:{title:'Core first- and second-person forms',headers:['Job','First person','Second person'],greekColumns:[1,2],rows:[['subject','ἐγώ — I','σύ — you'],['direct object','με — me','σε — you'],['possessor','μου — my','σου — your']]},checks:[{prompt:'In ὁ φίλος μου με καλεῖ, who receives the action?',answer:'με means “me”; μου means “my” and belongs with φίλος.'}],examples:[{greek:'ἐγώ σε καλέω· σὺ με ἀκούεις.',english:'I call you; you hear me.'}]},
+ ],table:{title:'Core first- and second-person forms',headers:['Job','First person','Second person'],greekColumns:[1,2],rows:[['subject','ἐγώ — I','σύ — you'],['direct object','με — me','σε — you'],['possessor','μου — my','σου — your']]},checks:[{prompt:'In ὁ φίλος μου με καλεῖ, who receives the action?',answer:'με means “me”; μου means “my” and belongs with φίλος.'}],examples:[{greek:'ἐγώ σε καλῶ· σὺ ἐμοῦ ἀκούεις.',english:'I call you; you hear me.'}]},
  {id:'genitive-possession',title:'2. Possession with μου and σου',practiceTopic:'genitive-possession',body:[
    'The small genitive pronoun usually follows the noun it owns: ὁ φίλος μου, “my friend”; ἡ πόλις σου, “your city”; τὸ γράμμα σου, “your letter.” The noun keeps its own case according to its job in the sentence.',
    'The owner does not change the gender of the noun. Compare ὁ φίλος μου, ἡ ὁδός μου, and τὸ γράμμα μου: masculine, feminine, and neuter things can all belong to “me.”',
@@ -71,7 +72,7 @@ const lesson={
   banner:{image:'assets/lesson-10-letter-banner.png',alt:'A bearded Xenophon studies a papyrus letter while Socrates speaks with him in a reconstructed Athenian courtyard',caption:'Xenophon weighs Proxenus’s invitation while consulting Socrates. The scene and letter’s visible form are reconstruction.'},
   pages:[{page:1,slug:'lesson-10-page-1',title:'Reading',template:'reading',showTranslation:false},{page:2,slug:'lesson-10-page-2',title:'Language Study',template:'grammar'},{page:3,slug:'lesson-10-page-3',title:'Guest Friendship and Mercenaries',template:'culture'}],
   vocabulary:[
-    vocab('People and choices',[['ὁ φίλος','friend','φίλος, φίλου, ὁ'],['ὁ ξένος','guest friend','ξένος, ξένου, ὁ'],['ἡ πόλις','city, city-state','πόλις, πόλεως, ἡ'],['ἡ πατρίς','homeland','πατρίς, πατρίδος, ἡ'],['ὁ Κῦρος','Cyrus the Younger','Κῦρος, Κύρου, ὁ','reading vocabulary'],['ὁ Προξένος','Proxenus','Προξένος, Προξένου, ὁ','reading vocabulary'],['ὁ Θηβαῖος','Theban','Θηβαῖος, Θηβαίου, ὁ','reading vocabulary'],['τὸ βούλευμα','decision','βούλευμα, βουλεύματος, τό','reading vocabulary'],['ὁ πόλεμος','war','πόλεμος, πολέμου, ὁ']]),
+    vocab('People and choices',[['ὁ φίλος','friend','φίλος, φίλου, ὁ'],['ὁ ξένος','guest friend','ξένος, ξένου, ὁ'],['ἡ πόλις','city, city-state','πόλις, πόλεως, ἡ'],['ἡ πατρίς','homeland','πατρίς, πατρίδος, ἡ'],['ὁ Κῦρος','Cyrus the Younger','Κῦρος, Κύρου, ὁ','reading vocabulary'],['ὁ Πρόξενος','Proxenus','Πρόξενος, Προξένου, ὁ','reading vocabulary'],['ὁ Θηβαῖος','Theban','Θηβαῖος, Θηβαίου, ὁ','reading vocabulary'],['τὸ βούλευμα','decision','βούλευμα, βουλεύματος, τό','reading vocabulary'],['ὁ πόλεμος','war','πόλεμος, πολέμου, ὁ']]),
     vocab('Letters and travel',[['τὸ γράμμα','letter','γράμμα, γράμματος, τό'],['ἡ ὁδός','road, journey','ὁδός, ὁδοῦ, ἡ'],['γράφω','write','γράφω'],['καλέω','call, invite','καλέω'],['ἐρωτάω','ask, consult','ἐρωτάω'],['πορεύομαι','go, travel','πορεύομαι','reading vocabulary'],['ἀναγιγνώσκω','read','ἀναγιγνώσκω','reading vocabulary'],['ἀποκρίνομαι','reply','ἀποκρίνομαι','reading vocabulary']]),
     vocab('Pronouns and describing',[['ἐγώ / με / μου','I / me / my','ἐγώ'],['σύ / σε / σου','you / you / your','σύ'],['ἐμός, ἐμή, ἐμόν','my','ἐμός, ἐμή, ἐμόν'],['σός, σή, σόν','your','σός, σή, σόν'],['οὗτος, αὕτη, τοῦτο','this','οὗτος, αὕτη, τοῦτο'],['παλαιός, παλαιά, παλαιόν','old, longstanding','παλαιός, παλαιά, παλαιόν'],['πιστός, πιστή, πιστόν','loyal','πιστός, πιστή, πιστόν','reading vocabulary']])
   ],
@@ -154,10 +155,10 @@ const rows={
     ['Which short form means “me” as object?','με','μου','ἐγώ','σου','με is the object form.'],
     ['Which pronoun means “you” as subject?','σύ','σε','σου','μου','σύ is the subject form.'],
     ['Which short form means “you” as object?','σε','σύ','σου','με','σε is the object form.'],
-    ['What is the job of σε in ἐγώ σε καλέω?','direct object','subject','possessor','adjective','σε is the person called.'],
+    ['What is the job of σε in ἐγώ σε καλῶ?','direct object','subject','possessor','adjective','σε is the person called.'],
     ['What is the job of με in ὁ φίλος με καλεῖ?','direct object','subject','possessor','place name','με is the person called.'],
-    ['What is the job of ἐγώ in ἐγώ σε καλέω?','subject','direct object','possessor','article','ἐγώ names the speaker who acts.'],
-    ['What is the job of σύ in σὺ με ἀκούεις?','subject','direct object','possessor','adverb','σύ names the person addressed as subject.'],
+    ['What is the job of ἐγώ in ἐγώ σε καλῶ?','subject','direct object','possessor','article','ἐγώ names the speaker who acts.'],
+    ['What is the job of σύ in σὺ ἐμοῦ ἀκούεις?','subject','direct object','possessor','adverb','σύ names the person addressed as subject.'],
     ['Which pair gives first-person subject and object?','ἐγώ / με','σύ / σε','ἐγώ / σου','μου / με','ἐγώ is I; με is me.'],
     ['Which pair gives second-person subject and object?','σύ / σε','ἐγώ / με','σύ / μου','σε / σου','σύ is you as subject; σε is you as object.'],
     ['In ἐγώ σε φίλον ποιήσω, who is made a friend?','the person addressed','the speaker','Socrates','Athens','σε is the person addressed.'],
@@ -235,7 +236,7 @@ const requiredVocab=lesson.vocabulary.flatMap(g=>g.items).filter(v=>v.status==='
 const vocabPractice=requiredVocab.flatMap((v,i)=>{
   const others=requiredVocab.filter(x=>x.english!==v.english);
   const pick=steps=>steps.map(n=>others[(i+n)%others.length]);
-  return [question(`lesson-10-vocab-${i+1}-meaning`,'Vocabulary','vocabulary',`What does ${v.greek} mean?`,v.english,pick([1,5,9]).map(x=>x.english),`${v.greek} means ${v.english}.`),
+  return [question(`lesson-10-vocab-${i+1}-meaning`,'Vocabulary','vocabulary',(v.greek.includes(' / ') ? `Give the meanings of all three forms in order: ${v.greek}.` : `What does ${v.greek} mean?`),v.english,pick([1,5,9]).map(x=>x.english),`${v.greek} means ${v.english}.`),
     question(`lesson-10-vocab-${i+1}-form`,'Vocabulary','vocabulary',`Which Greek entry means “${v.english}”?`,v.greek,pick([2,6,10]).map(x=>x.greek),`${v.greek} means ${v.english}.`)];
 });
 const quiz=[];
@@ -248,7 +249,7 @@ final('Reading','What does Socrates advise?','consult Apollo at Delphi','leave i
 final('Reading','What contrast does Xenophon express at the end?','the letter is his friend’s, but the decision is his','the letter is Socrates’s, but the journey is Proxenus’s','the letter is from Sparta and the decision is Cyrus’s','he has already asked Apollo','Xenophon says the decision is his.');
 for(const v of [requiredVocab[1],requiredVocab[3],requiredVocab[5],requiredVocab[8],requiredVocab[12],requiredVocab[15]]){
   const i=requiredVocab.indexOf(v),others=requiredVocab.filter(x=>x.english!==v.english);
-  final('Vocabulary',`What does ${v.greek} mean?`,v.english,...[1,4,7].map(n=>others[(i+n)%others.length].english),`${v.greek} means ${v.english}.`);
+  final('Vocabulary',(v.greek.includes(' / ') ? `Give the meanings of all three forms in order: ${v.greek}.` : `What does ${v.greek} mean?`),v.english,...[1,4,7].map(n=>others[(i+n)%others.length].english),`${v.greek} means ${v.english}.`);
 }
 for(const [ti,indices] of [[1,[0,2,8]],[2,[0,5,11]],[3,[1,4]],[4,[0,7]],[5,[0,3]]]){
   for(const j of indices){const q=bank[ti*12+j];final('Grammar',q.prompt,q.correct,...q.wrong,q.why);}
@@ -269,7 +270,7 @@ lesson.activities={
   'lesson-quiz':{title:'Lesson 10 Final Quiz — The Letter from Proxenus',description:'Reading, vocabulary, grammar, guest friendship, and mercenaries',threshold:80,required:true,requireAllAnswers:true,revision:'lesson-10-final-quiz-v2',pointsPossible:30,instructions:'Answer all 30 questions. Score at least 80% to complete Lesson 10 and continue to Lesson 11.',questions:quiz}
 };
 
-fs.writeFileSync(at('content/lessons/lesson-10.json'),JSON.stringify(lesson,null,2)+'\n');
+writeAuthoringOutput(at('content/lessons/lesson-10.json'),JSON.stringify(lesson,null,2)+'\n');
 let fallback=fs.readFileSync(at('lesson-data.js'),'utf8');
 const manifest='{ number: 10, title: "The Letter from Proxenus", module: "σοφία — Wisdom and Socrates", moduleTheme: "Wisdom and Socrates", bannerImage: "assets/lesson-10-letter-banner.png", bannerAlt: "A bearded Xenophon studies Proxenus’s letter while speaking with Socrates", grammarFocus: "Pronouns, possession, demonstratives, and adjective placement", greekPhrase: "Τὸ παρὰ Προξένου γράμμα", sourceAnchor: "Xenophon, Anabasis 2.1.10 and 3.1.4–5", cultureLead: "Theban guest friendship and paid military service after the Peloponnesian War." }';
 const manifestPattern=/\{ number: 10, title: "[^"]+",[^\n]+\},/;
@@ -278,10 +279,10 @@ fallback=fallback.replace(manifestPattern,manifest+',');
 const generated=`  // BEGIN GENERATED LESSON 10\n  LESSONS["lesson-10"] = ${JSON.stringify(lesson,null,2)};\n  // END GENERATED LESSON 10`;
 if(fallback.includes('  // BEGIN GENERATED LESSON 10')) fallback=fallback.replace(/  \/\/ BEGIN GENERATED LESSON 10[\s\S]*?  \/\/ END GENERATED LESSON 10/g,generated);
 else fallback=fallback.replace('  // END GENERATED LESSON 9',`  // END GENERATED LESSON 9\n${generated}`);
-fs.writeFileSync(at('lesson-data.js'),fallback);
+writeAuthoringOutput(at('lesson-data.js'),fallback);
 const template=fs.readFileSync(at('db/migrations/0030_publish_lesson_10.sql'),'utf8');
 let sql=template.replace(/patch jsonb := \$json\$[\s\S]*?\$json\$::jsonb;/,`patch jsonb := $json$${JSON.stringify(lesson,null,2)}$json$::jsonb;`)
   .replace('-- Publish the complete Lesson 10 Proxenus reading and learning activities.','-- Refine Lesson 10 with the fuller reading, Theban guest friendship, and mercenary history.');
 if(!sql.includes("slug='lesson-10'")||!sql.includes("slug='lesson-9'")) throw new Error('Lesson 10 migration transformation failed');
-fs.writeFileSync(at('db/migrations/0031_refine_lesson_10_guest_friendship.sql'),sql);
+writeAuthoringOutput(at('db/migrations/0031_refine_lesson_10_guest_friendship.sql'),sql);
 console.log(`Built Lesson 10: ${paragraphs.length} reading paragraphs, ${requiredVocab.length} required words, ${topicQuestions.length} topic questions, ${grammarExercises.length} grammar exercises, and ${quiz.length} final questions.`);

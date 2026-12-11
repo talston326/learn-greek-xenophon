@@ -243,7 +243,6 @@
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Κῦρος ἀπὸ Σάρδεων πορεύεται, καὶ ἡ στρατιὰ διὰ τῆς Λυδίας βαδίζει. οἱ πορευόμενοι τὰ ὅπλα φέρουσιν. ὁ Ξενοφῶν μετὰ τοῦ Προξένου τὴν ὁδὸν σκοπεῖ.",
         "gloss": [
           {
             "greek": "ἀπὸ Σάρδεων",
@@ -265,10 +264,10 @@
             "greek": "σκοπεῖ",
             "english": "examines; contracted verb"
           }
-        ]
+        ],
+        "greek": "Ὁ Κῦρος ἀπὸ Σάρδεων πορεύεται, καὶ ἡ στρατιὰ διὰ τῆς Λυδίας βαδίζει. οἱ πορευόμενοι τὰ ὅπλα φέρουσιν. ὁ Ξενοφῶν μετὰ τοῦ Προξένου τὴν ὁδὸν σκοπεῖ."
       },
       {
-        "greek": "Ἡ στρατιὰ πρὸς τὸν Μαίανδρον ἀφικνεῖται. ἐπὶ τοῦ ποταμοῦ γέφυρα ἐκ πλοίων ἐστίν. οἱ στρατιῶται ἐπὶ τῆς γεφύρας βαδίζουσιν· οἱ παρασκευαζόμενοι τὰ ὅπλα καὶ τὰ χρήματα φυλάττουσιν.",
         "gloss": [
           {
             "greek": "τὸν Μαίανδρον",
@@ -290,10 +289,10 @@
             "greek": "οἱ παρασκευαζόμενοι",
             "english": "those preparing; middle participle"
           }
-        ]
+        ],
+        "greek": "Ἡ στρατιὰ πρὸς τὸν Μαίανδρον ἀφικνεῖται. ἐπὶ τοῦ ποταμοῦ γέφυρα ἐκ πλοίων ἐστίν. οἱ στρατιῶται ἐπὶ τῆς γεφύρας βαδίζουσιν· οἱ παρασκευαζόμενοι τὰ ὅπλα καὶ τὰ χρήματα φυλάττουσιν."
       },
       {
-        "greek": "Ἐν Φρυγίᾳ ἡ στρατιὰ πρὸς Κολοσσὰς πορεύεται, ἔπειτα δὲ εἰς Κελαινὰς ἀφικνεῖται. ἐνταῦθα ὁ Κῦρος οἰκήματα καὶ παράδεισον ἔχει. ὁ Μαίανδρος διὰ τοῦ παραδείσου ῥεῖ.",
         "gloss": [
           {
             "greek": "Ἐν Φρυγίᾳ",
@@ -327,10 +326,10 @@
             "greek": "ῥεῖ",
             "english": "flows; contracted present"
           }
-        ]
+        ],
+        "greek": "Ἐν Φρυγίᾳ ἡ στρατιὰ πρὸς Κολοσσὰς πορεύεται, ἔπειτα δὲ εἰς Κελαινὰς ἀφικνεῖται. ἐνταῦθα ὁ Κῦρος οἰκήματα καὶ παράδεισον ἔχει. ὁ Μαίανδρος διὰ τοῦ παραδείσου ῥεῖ."
       },
       {
-        "greek": "Ἄλλα στρατεύματα πρὸς Κῦρον ἔρχονται. ὁ Κλέαρχος ὁπλίτας καὶ πελταστὰς καὶ τοξότας ἄγει. οἱ στρατιῶται οἱ παρασκευαζόμενοι ἐν τῷ παραδείσῳ εἰσίν, καὶ ὁ Κῦρος τὴν στρατιὰν ἐξετάζει.",
         "gloss": [
           {
             "greek": "Κλέαρχος",
@@ -352,10 +351,10 @@
             "greek": "ἐξετάζει",
             "english": "reviews; inspects"
           }
-        ]
+        ],
+        "greek": "Ἄλλα στρατεύματα πρὸς Κῦρον ἔρχονται. ὁ Κλέαρχος ὁπλίτας καὶ πελταστὰς καὶ τοξότας ἄγει. οἱ στρατιῶται οἱ παρασκευαζόμενοι ἐν τῷ παραδείσῳ εἰσίν, καὶ ὁ Κῦρος τὴν στρατιὰν ἐξετάζει."
       },
       {
-        "greek": "Ὁ Ξενοφῶν πορευόμενος τοὺς φίλους ὁρᾷ. οἱ φίλοι διαλέγονται περὶ τῆς ὁδοῦ· «ἡ στρατιὰ μεγάλῃ παρασκευῇ χρῆται», λέγουσιν. ἄλλοι δὲ τὰ ἑαυτῶν πράγματα παρασκευάζονται.",
         "gloss": [
           {
             "greek": "πορευόμενος",
@@ -373,10 +372,10 @@
             "greek": "τὰ ἑαυτῶν πράγματα",
             "english": "their own belongings"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν πορευόμενος τοὺς φίλους ὁρᾷ. οἱ φίλοι διαλέγονται περὶ τῆς ὁδοῦ· «ἡ στρατιὰ μεγάλῃ παρασκευῇ χρῆται», λέγουσιν. ἄλλοι δὲ τὰ ἑαυτῶν πράγματα παρασκευάζονται."
       },
       {
-        "greek": "Ἡ στρατιὰ εἰς Πέλτας ἀφικνεῖται. ὁ Ξενίας θυσίαν καὶ ἀγῶνας παρασκευάζει πρὸς τιμὴν τοῦ Λυκαίου Διός. οἱ ἀθληταὶ ἀγωνίζονται, καὶ ὁ Κῦρος τοὺς ἀγῶνας θεᾶται. χρυσαῖ στλεγγίδες ἆθλά εἰσιν.",
         "gloss": [
           {
             "greek": "εἰς Πέλτας",
@@ -402,10 +401,10 @@
             "greek": "ἆθλά",
             "english": "prizes; accent before enclitic εἰσιν"
           }
-        ]
+        ],
+        "greek": "Ἡ στρατιὰ εἰς Πέλτας ἀφικνεῖται. ὁ Ξενίας θυσίαν καὶ ἀγῶνας παρασκευάζει πρὸς τιμὴν τοῦ Λυκαίου Διός. οἱ ἀθληταὶ ἀγωνίζονται, καὶ ὁ Κῦρος τοὺς ἀγῶνας θεᾶται. χρυσαῖ στλεγγίδες ἆθλά εἰσιν."
       },
       {
-        "greek": "Οἱ ἀγωνιζόμενοι τοὺς φίλους χαίρειν ποιοῦσιν, ἀλλὰ οἱ στρατιῶται καὶ μισθὸν ζητοῦσιν. εἰς Καΰστρου πεδίον ἀφικνοῦνται. ἐκεῖ ὁ Κῦρος τὸν μισθὸν πλείω ἢ τριῶν μηνῶν ὀφείλει.",
         "gloss": [
           {
             "greek": "Οἱ ἀγωνιζόμενοι",
@@ -431,10 +430,10 @@
             "greek": "ὀφείλει",
             "english": "owes"
           }
-        ]
+        ],
+        "greek": "Οἱ ἀγωνιζόμενοι τοὺς φίλους χαίρειν ποιοῦσιν, ἀλλὰ οἱ στρατιῶται καὶ μισθὸν ζητοῦσιν. εἰς Καΰστρου πεδίον ἀφικνοῦνται. ἐκεῖ ὁ Κῦρος τὸν μισθὸν πλείω ἢ τριῶν μηνῶν ὀφείλει."
       },
       {
-        "greek": "Οἱ στρατιῶται πρὸς τὸν Κῦρον πολλάκις ἔρχονται καὶ τὸν μισθὸν αἰτοῦσιν. ὁ Κῦρος ἐλπίδας λέγει, ἀλλὰ τὰ χρήματα οὔπω πάρεστιν. ὁ Ξενοφῶν βλέπει τὸν τῶν στρατιωτῶν πόνον· οἱ πορευόμενοι τροφῆς καὶ μισθοῦ χρῄζουσιν.",
         "gloss": [
           {
             "greek": "πολλάκις",
@@ -456,7 +455,8 @@
             "greek": "τροφῆς καὶ μισθοῦ χρῄζουσιν",
             "english": "need food and pay; χρῄζω with genitive"
           }
-        ]
+        ],
+        "greek": "Οἱ στρατιῶται πρὸς τὸν Κῦρον πολλάκις ἔρχονται καὶ τὸν μισθὸν αἰτοῦσιν. ὁ Κῦρος ἐλπίδας λέγει, ἀλλὰ τὰ χρήματα οὔπω πάρεστιν. ὁ Ξενοφῶν βλέπει τὸν τῶν στρατιωτῶν πόνον· οἱ πορευόμενοι τροφῆς καὶ μισθοῦ χρῄζουσιν."
       }
     ],
     "translation": "Cyrus travels from Sardis, and the army marches through Lydia. Those traveling carry their weapons. Xenophon examines the route with Proxenus.\n\nThe army arrives at the Maeander. Over the river is a bridge made of boats. The soldiers walk over the bridge; those preparing keep watch over weapons and resources.\n\nIn Phrygia the army travels to Colossae and then arrives at Celaenae. There Cyrus has buildings and a park. The Maeander flows through the park.\n\nOther contingents come to Cyrus. Clearchus leads hoplites, peltasts, and archers. The soldiers who are preparing are in the park, and Cyrus reviews the army.\n\nWhile traveling, Xenophon sees his friends. The friends discuss the route: “The army uses extensive preparation,” they say. Others prepare their own belongings.\n\nThe army arrives at Peltae. Xenias prepares a sacrifice and games in honor of Lycaean Zeus. The athletes compete, and Cyrus watches the games. Golden strigils are the prizes.\n\nThose competing make their friends rejoice, but the soldiers also ask for pay. They arrive at Caystru-pedion. There Cyrus owes more than three months’ pay.\n\nThe soldiers repeatedly come to Cyrus and ask for their pay. Cyrus speaks of hopes, but the money is not yet available. Xenophon sees the soldiers’ effort; those marching need food and pay.",

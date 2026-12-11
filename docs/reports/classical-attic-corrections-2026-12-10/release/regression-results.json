@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "contentRows": 96,
+  "archivedOverrideVersions": 26,
+  "stableAssessmentQuestions": 6838,
+  "apologyContinuationTokens": 1933,
+  "checks": [
+    "guarded local migration",
+    "idempotence",
+    "concurrent edit refusal",
+    "learner fixture preservation",
+    "cache content/rubric invalidation",
+    "stable question IDs, key positions and scoring metadata",
+    "stable private-bank IDs and revisions",
+    "unchanged scoring functions",
+    "49 historical migrations unchanged",
+    "prepared database IDs, keys and scoring metadata unchanged",
+    "Apology annotation/link bounds"
+  ]
+}

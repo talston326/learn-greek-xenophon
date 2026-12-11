@@ -217,7 +217,6 @@
     ],
     "paragraphs": [
       {
-        "greek": "ἐν ταῖς Ἀθήναις οἱ ἄνθρωποι τὴν πομπὴν βλέπουσιν. ἡ πομπὴ διὰ τῆς Ἱερᾶς Πύλης πρὸς τὴν Ἐλευσῖνα βαδίζει. ὁ Ξενοφῶν καὶ ὁ Κλεινίας μετὰ τῶν ἄλλων βαδίζουσιν.",
         "gloss": [
           {
             "greek": "ἐν ταῖς Ἀθήναις",
@@ -235,10 +234,10 @@
             "greek": "μετὰ τῶν ἄλλων",
             "english": "with the others; μετά takes the genitive here"
           }
-        ]
+        ],
+        "greek": "ἐν ταῖς Ἀθήναις οἱ ἄνθρωποι τὴν πομπὴν βλέπουσιν. ἡ πομπὴ διὰ τῆς Ἱερᾶς Πύλης πρὸς τὴν Ἐλευσῖνα βαδίζει. ὁ Ξενοφῶν καὶ ὁ Κλεινίας μετὰ τῶν ἄλλων βαδίζουσιν."
       },
       {
-        "greek": "ἡ Μυρρίνη καὶ ἡ ἀδελφὴ αὐτῆς ἐν τῇ πομπῇ εἰσίν. ἡ Μυρρίνη ἄρτον καὶ ὕδωρ φέρει· ἡ ἀδελφὴ καλάθιον φέρει. ἡ Μυρρίνη τὴν ἀδελφὴν ἄγει.",
         "gloss": [
           {
             "greek": "ἡ Μυρρίνη",
@@ -256,10 +255,10 @@
             "greek": "ἄγει",
             "english": "leads or guides"
           }
-        ]
+        ],
+        "greek": "ἡ Μυρρίνη καὶ ἡ ἀδελφὴ αὐτῆς ἐν τῇ πομπῇ εἰσίν. ἡ Μυρρίνη ἄρτον καὶ ὕδωρ φέρει· ἡ ἀδελφὴ καλάθιον φέρει. ἡ Μυρρίνη τὴν ἀδελφὴν ἄγει."
       },
       {
-        "greek": "ὁ Ξενοφῶν λέγει· «ὦ Μυρρίνη, διὰ τί πρὸς τὴν Ἐλευσῖνα βαδίζεις;» ἡ δὲ Μυρρίνη λέγει· «ἡ μήτηρ μου ἐν τῇ χώρᾳ ἐστίν. ἡ γῆ σῖτον φέρει. ἐγὼ τῇ θεᾷ δῶρα φέρω.»",
         "gloss": [
           {
             "greek": "ὦ Μυρρίνη",
@@ -285,10 +284,10 @@
             "greek": "δῶρα",
             "english": "gifts; neuter plural"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν λέγει· «ὦ Μυρρίνη, διὰ τί πρὸς τὴν Ἐλευσῖνα βαδίζεις;» ἡ δὲ Μυρρίνη λέγει· «ἡ μήτηρ μου ἐν τῇ χώρᾳ ἐστίν. ἡ γῆ σῖτον φέρει. ἐγὼ τῇ θεᾷ δῶρα φέρω.»"
       },
       {
-        "greek": "ὁ Κλεινίας λέγει· «ἐγὼ τὴν πύλην βλέπω· σὺ τὴν πομπὴν βλέπεις, ὦ Ξενοφῶν;» ὁ Ξενοφῶν λέγει· «ναί· ἡ πομπὴ βαδίζει. ἡμεῖς μετὰ τῆς πομπῆς βαδίζομεν. ὑμεῖς, ὦ φίλαι, βαδίζετε;»",
         "gloss": [
           {
             "greek": "ἐγὼ … βλέπω",
@@ -310,10 +309,10 @@
             "greek": "ὦ φίλαι",
             "english": "female friends!; plural form of direct address"
           }
-        ]
+        ],
+        "greek": "ὁ Κλεινίας λέγει· «ἐγὼ τὴν πύλην βλέπω· σὺ τὴν πομπὴν βλέπεις, ὦ Ξενοφῶν;» ὁ Ξενοφῶν λέγει· «ναί· ἡ πομπὴ βαδίζει. ἡμεῖς μετὰ τῆς πομπῆς βαδίζομεν. ὑμεῖς, ὦ φίλαι, βαδίζετε;»"
       },
       {
-        "greek": "ἡ Μυρρίνη λέγει· «ναί· αἱ φίλαι βαδίζουσιν. ἡ ἀδελφή μου τὴν καλὴν πομπὴν βλέπει· ἐγὼ δὲ τὴν μακρὰν ὁδὸν βλέπω. ἡμεῖς ὕδωρ φέρομεν.»",
         "gloss": [
           {
             "greek": "αἱ φίλαι",
@@ -331,10 +330,10 @@
             "greek": "φέρομεν",
             "english": "we carry"
           }
-        ]
+        ],
+        "greek": "ἡ Μυρρίνη λέγει· «ναί· αἱ φίλαι βαδίζουσιν. ἡ ἀδελφή μου τὴν καλὴν πομπὴν βλέπει· ἐγὼ δὲ τὴν μακρὰν ὁδὸν βλέπω. ἡμεῖς ὕδωρ φέρομεν.»"
       },
       {
-        "greek": "ἐπὶ τῇ Ἱερᾷ Ὁδῷ οἱ ἄνθρωποι πρὸς τὴν Ἐλευσῖνα βαδίζουσιν. ἡ Μυρρίνη τῇ ἀδελφῇ λέγει· «ἡ Δήμητρα τὴν Κόρην ζητεῖ. ἡμεῖς πρὸς τὸ ἱερὸν βαδίζομεν.»",
         "gloss": [
           {
             "greek": "ἐπὶ τῇ Ἱερᾷ Ὁδῷ",
@@ -345,7 +344,7 @@
             "english": "to her sister; dative singular"
           },
           {
-            "greek": "ἡ Δήμητρα",
+            "greek": "ἡ Δημήτηρ",
             "english": "Demeter; name forms supplied"
           },
           {
@@ -356,10 +355,10 @@
             "greek": "τὸ ἱερόν",
             "english": "sanctuary"
           }
-        ]
+        ],
+        "greek": "ἐπὶ τῇ Ἱερᾷ Ὁδῷ οἱ ἄνθρωποι πρὸς τὴν Ἐλευσῖνα βαδίζουσιν. ἡ Μυρρίνη τῇ ἀδελφῇ λέγει· «ἡ Δημήτηρ τὴν Κόρην ζητεῖ. ἡμεῖς πρὸς τὸ ἱερὸν βαδίζομεν.»"
       },
       {
-        "greek": "πρὸ τῶν πυλῶν τοῦ ἱεροῦ ἡ πομπὴ μένει. ἡ Μυρρίνη τὴν ἀδελφὴν βλέπει· ὁ Ξενοφῶν καὶ ὁ Κλεινίας τὴν Μυρρίνην ἀκούουσιν. ἡ ὁδὸς μακρά ἐστιν, ἀλλὰ ἡ πομπὴ καλή.",
         "gloss": [
           {
             "greek": "πρὸ τῶν πυλῶν",
@@ -374,14 +373,15 @@
             "english": "stays or pauses"
           },
           {
-            "greek": "τὴν Μυρρίνην",
-            "english": "Myrrhine as direct object"
+            "greek": "τῆς Μυρρίνης",
+            "english": "Myrrhine; genitive of the person listened to"
           },
           {
             "greek": "ἡ ὁδός",
             "english": "the road; feminine noun of the second declension, formally studied in Lesson 8"
           }
-        ]
+        ],
+        "greek": "πρὸ τῶν πυλῶν τοῦ ἱεροῦ ἡ πομπὴ μένει. ἡ Μυρρίνη τὴν ἀδελφὴν βλέπει· ὁ Ξενοφῶν καὶ ὁ Κλεινίας τῆς Μυρρίνης ἀκούουσιν. ἡ ὁδὸς μακρά ἐστιν, ἀλλὰ ἡ πομπὴ καλή."
       }
     ],
     "translation": "In Athens people watch the procession. The procession walks through the Sacred Gate toward Eleusis. Xenophon and Clinias walk with the others.\n\nMyrrhine and her sister are in the procession. Myrrhine carries bread and water; her sister carries a small basket. Myrrhine guides her sister.\n\nXenophon says, “Myrrhine, why do you walk toward Eleusis?” Myrrhine says, “My mother is in the countryside. The earth bears grain. I bring gifts to the goddess.”\n\nClinias says, “I see the gate; do you see the procession, Xenophon?” Xenophon says, “Yes; the procession is moving. We walk with the procession. Are you walking, friends?”\n\nMyrrhine says, “Yes; the women friends are walking. My sister watches the beautiful procession, but I watch the long road. We carry water.”\n\nOn the Sacred Way the people walk toward Eleusis. Myrrhine says to her sister, “Demeter looks for Kore. We walk toward the sanctuary.”\n\nBefore the gates of the sanctuary the procession pauses. Myrrhine looks at her sister; Xenophon and Clinias listen to Myrrhine. The road is long, but the procession is beautiful.",
@@ -3568,7 +3568,7 @@
           "type": "multiple-choice",
           "topic": "alpha-feminines",
           "category": "Grammar",
-          "prompt": "Which vowels commonly precede long retained α in this pattern?",
+          "prompt": "Which letters commonly precede long retained α in this pattern?",
           "choices": [
             {
               "text": "η, ω, ου",

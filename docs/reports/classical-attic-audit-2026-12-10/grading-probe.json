@@ -1,0 +1,22 @@
+{
+  "method": "Local pure-function call; no AI/network/database request",
+  "question": {
+    "id": "audit-only-reference-probe",
+    "direction": "english-greek",
+    "greek": "ἡ μήτηρ τὸν οἶκον φυλάσσει.",
+    "english": "The mother guards the house."
+  },
+  "evaluation": {
+    "meaningCorrect": false,
+    "feedback": "Reference conflict probe",
+    "correctedGreek": "ἡ μήτηρ τὸν οἶκον φυλάσσει."
+  },
+  "result": {
+    "questionId": "audit-only-reference-probe",
+    "passed": true,
+    "feedback": "Your translation is correct and passes.",
+    "breathingErrors": [],
+    "accentCorrections": [],
+    "spellingCorrections": []
+  }
+}

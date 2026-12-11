@@ -1,9 +1,10 @@
+import {writeAuthoringOutput} from './write-authoring-output.mjs';
 // Assemble the authored Module IV lessons without changing earlier lesson content.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 
 const read = path => fs.readFileSync(path, 'utf8');
-const write = (path, value) => fs.writeFileSync(path, value);
+const write = (path, value) => writeAuthoringOutput(path, value);
 execFileSync(process.execPath, ['scripts/build-module-4-content.mjs'], { stdio: 'inherit' });
 const lessons = Array.from({length:12}, (_, i) => JSON.parse(read(`content/lessons/lesson-${i+37}.json`)));
 let fallback = read('lesson-data.js');

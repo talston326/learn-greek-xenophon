@@ -115,13 +115,13 @@
       displayLemma: "τίθημι",
       meaning: "I place",
       dictionaryMeaning: "to put, place",
-      notes: "τίθημι is a μι-verb. Its aorist ἔθηκα and perfect middle/passive κέκειμαι are especially useful for parsing forms that do not resemble regular ω-verbs.",
+      notes: "τίθημι is a μι-verb: ἔθηκα is its aorist and τέθειμαι its perfect middle/passive. In ordinary prose κεῖμαι commonly expresses the resulting state, “I have been placed”; κεῖμαι is morphologically present, not a reduplicated perfect.",
       principalParts: {
         present: { form: "τίθημι", translation: "I place" },
         future: { form: "θήσω", translation: "I will place" },
         aorist: { form: "ἔθηκα", translation: "I put" },
         perfect: { form: "τέθηκα", translation: "I have placed" },
-        perfectMiddlePassive: { form: "κέκειμαι", translation: "I have been placed" },
+        perfectMiddlePassive: { form: "τέθειμαι", translation: "I have been placed" },
         aoristPassive: { form: "ἐτέθην", translation: "I was placed" }
       },
       irregular: true
@@ -166,14 +166,14 @@
       displayLemma: "βλέπω",
       meaning: "I see",
       dictionaryMeaning: "to see, look",
-      notes: "βλέπω is mostly regular in this set, though the future middle-looking form βλέψομαι should be learned as the future principal part.",
+      notes: "For Classical prose learn βλέπω, βλέψομαι and ἔβλεψα. The later perfect/passive forms βέβλεφα, βέβλεμμαι and ἐβλέφθην are outside this core drill (LSJ, βλέπω). An empty cell does not mean the verb lacks every later attestation.",
       principalParts: {
         present: { form: "βλέπω", translation: "I see" },
         future: { form: "βλέψομαι", translation: "I will see" },
         aorist: { form: "ἔβλεψα", translation: "I saw" },
-        perfect: { form: "βέβλεφα", translation: "I have seen" },
-        perfectMiddlePassive: { form: "βέβλεμμαι", translation: "I have been seen" },
-        aoristPassive: { form: "ἐβλέφθην", translation: "I was seen" }
+        perfect: { form: "", translation: "" },
+        perfectMiddlePassive: { form: "", translation: "" },
+        aoristPassive: { form: "", translation: "" }
       }
     },
     {
@@ -198,14 +198,14 @@
       displayLemma: "γίγνομαι",
       meaning: "I become",
       dictionaryMeaning: "to become, come into being",
-      notes: "γίγνομαι is deponent in the present and has several high-frequency narrative forms. The perfect middle/passive is γεγένημαι, corrected here from the old page's misspelling.",
+      notes: "γίγνομαι is deponent in the present and has several high-frequency narrative forms. The perfect middle/passive is γεγένημαι. The aorist ἐγενήθην is dialectal or late comic Attic (Smyth, verb appendix), so it is not an ordinary Xenophontic prose drill form.",
       principalParts: {
         present: { form: "γίγνομαι", translation: "I become" },
         future: { form: "γενήσομαι", translation: "I will become" },
         aorist: { form: "ἐγενόμην", translation: "I became" },
         perfect: { form: "γέγονα", translation: "I have become" },
         perfectMiddlePassive: { form: "γεγένημαι", translation: "I have become / have been made" },
-        aoristPassive: { form: "ἐγενήθην", translation: "I became / was made" }
+        aoristPassive: { form: "", translation: "" }
       },
       irregular: true
     }

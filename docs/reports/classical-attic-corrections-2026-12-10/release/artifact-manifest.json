@@ -1,0 +1,577 @@
+[
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/additional-findings.json",
+    "sha256": "e29773f923bd739f8ada554d6424e201a28f34a0a770ae37a827c94ce0eae10e",
+    "bytes": 9497
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/apology-annotation-changes.json",
+    "sha256": "de2cbb9f84e6ba99e4c457d707ab6f1b045fd35360847a4bb6da036fd89b524e",
+    "bytes": 160540
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/apology-annotation-final-diff.json",
+    "sha256": "5d0dc983605cb5f9e988b322c754c0e983acf3a0e77eea01f5525f70030136d5",
+    "bytes": 244830
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/apology-link-changes.json",
+    "sha256": "859d4486efdfeb14d8b1b569188d4ba0da4f79c18603fd99ab247a6c7d5fb7bc",
+    "bytes": 869448
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/applied-text-changes.json",
+    "sha256": "1f81911a17c43ed6844fe1148de6cb94aee5eea5a6bc68af7468b1d09cf68e62",
+    "bytes": 30118
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/audio-coverage.json",
+    "sha256": "bf875c85f9af2d34f508579ad4be1d8180ec5a68deed6116cc756fa321783aa8",
+    "bytes": 20286
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/baseline-manifest.json",
+    "sha256": "ba9b50e9318b0b2451c925974e989d66612494d56587277196b2d8e0c4e70338",
+    "bytes": 52454
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/correction-log.csv",
+    "sha256": "95e990da263fbe68ae8fc03ce33dddd4989c29a05ab2138bc96a10259121e369",
+    "bytes": 11561
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/correction-log.json",
+    "sha256": "34f7d37dfe1e21e381ae94244eead555c3c6f59878ec50fc601755e96abd4ee9",
+    "bytes": 63653
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/coverage-before.csv",
+    "sha256": "26181ef79ad112b3b6e2eb0164eb5ae9fa38faeb03ad889c0f68f69e3c198343",
+    "bytes": 52690
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/coverage-checklist.md",
+    "sha256": "4fbb9861e395c83d7242a632e3bb40e86d2fa43cc7ddad919646309540a24733",
+    "bytes": 2492
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/coverage.csv",
+    "sha256": "c686263f1ef2700efd54bf603315d2d7ea53b710217ee36f80b6083878020eb1",
+    "bytes": 33691
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/database-current-check.json",
+    "sha256": "7315ef7e843bdb082a2db53573fdfe9bbc3b8d0bfcaa8c81f0c842ad5e97e62c",
+    "bytes": 7930
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/document-archive-coverage.json",
+    "sha256": "fdf4da71a0af4de16ef7b56bfd29594a88c77169e73074119b046b996094205c",
+    "bytes": 2805
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/image-coverage.csv",
+    "sha256": "fb87e7a37be9cb4f1b4f1cfc534842bd122be7e699ce93846f937ac15b403c55",
+    "bytes": 57536
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/active-map-pdf.png",
+    "sha256": "4991d122a3d267745a078b16e367ae8634a1ed2082cfc1c44193608b7f1fbd15",
+    "bytes": 2026796
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-1.jpg",
+    "sha256": "711124ca06870ced3314518e98dc848e4b4328543773805a690731fafdcde252",
+    "bytes": 489195
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-2.jpg",
+    "sha256": "fe8e5518f79f145107c7b7845383b30c1e9d7e7acaa93e1bd5606d5f08f05347",
+    "bytes": 526226
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-3.jpg",
+    "sha256": "8223235ca6e91920a6615b4f44f5f2126b178474f09c5f8c02acd020153026d0",
+    "bytes": 587155
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-4.jpg",
+    "sha256": "c0265d0aef2b41d3231cdcd3be40f6e8819de032cc708def52d9eda76a628bc2",
+    "bytes": 774693
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-5.jpg",
+    "sha256": "5a85ba0a358262aaa7559c51e9d2fa41d935224dcfc0e017835d5314e7731b05",
+    "bytes": 744138
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-6.jpg",
+    "sha256": "17821b7b9bedab124f99406a9ea2256c2175ae9c9410b489e19490f695df8152",
+    "bytes": 715861
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-7.jpg",
+    "sha256": "320de07d7a43efc9683237ef1e12f2709849a7818de8a553545a73de6cc69a56",
+    "bytes": 480759
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/media-review/sheet-8.jpg",
+    "sha256": "9b7a8be66949a06f258e018382f6969d309660b0046cc4f6e046980e25bf210d",
+    "bytes": 80390
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/preserved-published-additions.json",
+    "sha256": "c730fbcc9bdde35335cf6e19f841f97aa5e8ac032e1f8a33bbc41e9d7ee7c2e7",
+    "bytes": 2694
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/quotation-checks.json",
+    "sha256": "6ee0f0c71c7a4384fd2001c7d4bc42d9ace4da556c6569e445ad4b62379f97ab",
+    "bytes": 1897
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/0051_reviewed_classical_attic_content.sql",
+    "sha256": "5273a98349f92d42ba89ef4e4e9761fbade45a02dbc84cc0d01bff9f10ce4c99",
+    "bytes": 10321165
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/README.md",
+    "sha256": "2f1999fc21461b8bf7c8f18e48782a469fd662895f281e959c95e68827e61479",
+    "bytes": 7079
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/apology-surface-baseline.json",
+    "sha256": "26a9b4fff4862d7be50217b73b280b18cdc5404c55e8e59f482868da0b23f223",
+    "bytes": 44107
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/assessment-contract.json",
+    "sha256": "f49fdd9d9bf5478d952a8687213a592c60a46a1280801b8a6e27c27ade0c037f",
+    "bytes": 484374
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/apology-desktop.png",
+    "sha256": "518e97b35299830da99055d0fc537ab76572da257a20f9938f55aac1ae7700dc",
+    "bytes": 989389
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-mobile.jpg",
+    "sha256": "60e6dd72660ddf424cf1a49aa0f9a5ec98bf3e0e55d9e7533c1f43d31e6c75e5",
+    "bytes": 337620
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-readings-1.jpg",
+    "sha256": "bdc94f224a4f14fced87d1704ca0f94137b10e5dc04bc1a846f62aadf3f02136",
+    "bytes": 520347
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-readings-2.jpg",
+    "sha256": "99780d21b07751efcd9c7f2e0d624a24be032b3857794e9af55aacddc91b7bbf",
+    "bytes": 518448
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-readings-3.jpg",
+    "sha256": "f113bfdf67a6e4b4e34e08ca2eb0015cd1847c1f104f8d1ee2b2db6d4449c460",
+    "bytes": 525295
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/contact-readings-4.jpg",
+    "sha256": "03c455ffebdcf8bcdbb093703fd4af2f9327e47b74c02afa300157842aba9fad",
+    "bytes": 506043
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/failure.png",
+    "sha256": "cb9c3b8047859412e8abcaed51ad9ecefb4bd820c8849af4992e593d500d1836",
+    "bytes": 6489
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/home-quotation-desktop.png",
+    "sha256": "aa7ae64c7aabbc336ed1f6ade12197f515c1177e77039bc369da818a5e5038ca",
+    "bytes": 533959
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-01-reading.png",
+    "sha256": "8a78105a6276ee1a91f7c66946269f42847eb9f5155bf36eeba62bee118ff7c5",
+    "bytes": 1094176
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-02-reading.png",
+    "sha256": "afdb950c4f2fb3ee5b04cb60c9c2e47c214557cb712d14918e6b59d6502b1eb2",
+    "bytes": 941576
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-03-reading.png",
+    "sha256": "e2cae9cfcf2955e9d6639ee41f76df7143eaccd31ce125b9b9f8145870449520",
+    "bytes": 800695
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-04-reading.png",
+    "sha256": "a7b27048071e02c429038532a86c5bbb6eddc4f058a62ae75cf27605c3b2fa9e",
+    "bytes": 1049656
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-05-reading.png",
+    "sha256": "3422966ab6770cfcc60a35bfda852df2a6190bda499962cd30572172a7325ce1",
+    "bytes": 904560
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-06-reading.png",
+    "sha256": "1060f4edf87248db8d03c934fc9202dec52af74f3fa1078ccd39fc98095b2d17",
+    "bytes": 842816
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-07-reading.png",
+    "sha256": "7432146279c5dcde519be667b9293ac3e78b8ec12d5d4fec7b62db4162b66e6a",
+    "bytes": 924790
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-08-reading.png",
+    "sha256": "d9cebad2856aeb51135f3949fe9290c013071df44b450ac08b31cc97fe2756a4",
+    "bytes": 901176
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-09-reading.png",
+    "sha256": "e7d6f6dbbdb8f81588ba6049bc844fabb6f82da02d04d9040af0ffc415d327a6",
+    "bytes": 835844
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-1-grammar-final.png",
+    "sha256": "7d46e259793e454b578a83bed1966c78a2011c1eeafcbb7fef6e4f6fdbd6f852",
+    "bytes": 495057
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-1-mobile.png",
+    "sha256": "cdc7024c365f78bfaf3f47f497f96a73d2f633b5d102a15e0f5d4083dc9da61c",
+    "bytes": 215953
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-10-reading.png",
+    "sha256": "aafa3b78dd6745f09850e5d2ad55effd9ccac934bc58a86286ad298b89171625",
+    "bytes": 940504
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-11-reading.png",
+    "sha256": "826698888fc7092e4bbb5ccff8e39a546ad550ebed8ebd2d08a83e29cfda3d73",
+    "bytes": 976976
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-12-reading.png",
+    "sha256": "b52489ada58f1f87e4882fb9dc902aaaed8547d8ac98485e035a572adb7ce7a8",
+    "bytes": 805008
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-13-reading.png",
+    "sha256": "fd92f6522338d7759b503bbb62771b292501197f4a3733ef842e0f48600d5b16",
+    "bytes": 903141
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-14-reading.png",
+    "sha256": "95a9623147ecf8f55197adff292f46d5be66673294829956bff2603ec4fa4e88",
+    "bytes": 839021
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-15-reading.png",
+    "sha256": "4e46107fcdaccafac18bc183429ceccf45de42ebb2d44bdf2035e85009bc8416",
+    "bytes": 933909
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-16-reading.png",
+    "sha256": "2486d91530159163d513fd9a166a82a9ba6ccea82d2fb496db4d435012891bc5",
+    "bytes": 887838
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-17-reading.png",
+    "sha256": "c9061b8ac5da950470bc21eb0be784c7ae96db230bb29351c324f85e276e34f8",
+    "bytes": 848550
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-18-reading.png",
+    "sha256": "03b36ed16a85a5a93969da7a3d28bf6dd7627bdc7dae039f4db9c50be75d150d",
+    "bytes": 886936
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-19-reading.png",
+    "sha256": "4f897208be8c9247ee44f748b3f8a9026872d2a1a2df02c206be06f5bdff6eca",
+    "bytes": 900086
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-20-reading.png",
+    "sha256": "4e5e9cdaa447a03bfcd5d0f13c2fe98977afab618aa528bceddeb7ecef79571f",
+    "bytes": 874430
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-21-reading.png",
+    "sha256": "f89da3d17f1a5a01fcbeed5c38fcdf665ea35e763d3d7b8fbebb3e69863f3196",
+    "bytes": 893364
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-22-reading.png",
+    "sha256": "3a1eff19dc09d63964f5f006b8c53a5d9f95563c3b1c73cda8b2ad41bddbb46b",
+    "bytes": 790311
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-23-reading.png",
+    "sha256": "29f792c98fa5a7023270c882e718dadf9f5d7cc91452eb881ba1ffe6af4e84b3",
+    "bytes": 758912
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-24-reading.png",
+    "sha256": "82cc6a3f1fe48b775950fc287c2b4f3e980f3869a3ede2750f7957e8dc67f2bc",
+    "bytes": 946543
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-25-reading.png",
+    "sha256": "c65507c511422ea87619fd17496b7c718716d2354f03c6c2eaa05f4b1de5052f",
+    "bytes": 913472
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-26-reading.png",
+    "sha256": "1e1d76862537011777e26a86c58ba1396e2a34ee0f185abb22f80d5adb84e629",
+    "bytes": 922219
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-27-reading.png",
+    "sha256": "6d7c0948f5970dcea53c27398ccfca6844859768b1a938285fd9a01d52eaae75",
+    "bytes": 940711
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-28-mobile.png",
+    "sha256": "af07df2732e924bd3169199aa4cd1b96b1cb9bb30e3801bbffa326c9f6d0523e",
+    "bytes": 233418
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-28-reading.png",
+    "sha256": "acccd9286372afdb6ac9e679cee8b906ebfd15e0d60553a595134abf3fc8c071",
+    "bytes": 995591
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-29-reading.png",
+    "sha256": "54cfae06131ed743ec5cda435d18c6cca55dd602b538a1199680877177086043",
+    "bytes": 966047
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-30-reading.png",
+    "sha256": "6e04451025214dc8ae120d0f5328b2ed1ed8290fb2e7e15a40c4ef0b19dc0af0",
+    "bytes": 866921
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-31-reading.png",
+    "sha256": "c86d43a1fcbbfcd044f1673e18af9cbc2a9b273273122a7cc873a22d226368cf",
+    "bytes": 863317
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-32-reading.png",
+    "sha256": "cd3041eab9c1985bccbcc6a45efb9bf868370377b1322f7b60b6f1f2dda791da",
+    "bytes": 878786
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-33-reading.png",
+    "sha256": "11faec5bc514b74283811129e7283b58b13852c88acf9eeb655ae078974d1b13",
+    "bytes": 967012
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-34-mobile.png",
+    "sha256": "5e4203ef08cdc59e8004f5e265edf187b1b48deef37dc239e9a7196f9539db6b",
+    "bytes": 219924
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-34-reading.png",
+    "sha256": "931f6d6812a3d5560fe9f80ea68d7491bca1006ee9e3f1e289366ab1cca8f6c9",
+    "bytes": 875413
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-35-reading.png",
+    "sha256": "ad7e6f9abf228eb38c9babc00df3322b10152d5a788f884b459bf650acfcbfac",
+    "bytes": 912772
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-36-reading.png",
+    "sha256": "5342920ae95237a0c3c5a4e285cd59c199326dae8fdca8cf181c55b19125914e",
+    "bytes": 935515
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-37-reading.png",
+    "sha256": "8aa4812e896307c19fed0f47aa5c68b76d5f5eaa4bec63499a0555ec82f1a3c0",
+    "bytes": 926736
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-38-reading.png",
+    "sha256": "5b01bb17c82831f65f9efc0aa1a6321f3d9d8aad124462be1c55182f01e06337",
+    "bytes": 835435
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-39-reading.png",
+    "sha256": "cf1cedde8c23406b837da67a997d221cbc6b3db365a653c6959b301b62bd51c8",
+    "bytes": 871260
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-40-mobile.png",
+    "sha256": "6b410ab9277cd9dd20bef65ebbe36ee5c2d430eeba3141c8a07e6cb4562b45b6",
+    "bytes": 221560
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-40-reading.png",
+    "sha256": "0dad44246fe30c3ab0c79a5e32d2c23ac17e76c64e56f377b3600e259871a5b0",
+    "bytes": 877972
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-41-reading.png",
+    "sha256": "fd3a8d7239a06582e2088a9ba4c94dcd7177f0c5b936439f662992e361857c37",
+    "bytes": 796483
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-42-reading.png",
+    "sha256": "a91bdc2db1681ddb719cd27d88ba25c3515ff602aa1d73d78c114ff3ee1245d6",
+    "bytes": 825029
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-43-mobile.png",
+    "sha256": "481943bddc481a5cc9d60924d76b0d500ecce499734d1405da3251c9e17d2933",
+    "bytes": 205718
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-43-reading.png",
+    "sha256": "17df70c9bc62998acdc44d383d4a18197e0e5657783e561b7a556f9f478bd3e3",
+    "bytes": 796236
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-44-reading.png",
+    "sha256": "48461e71e87bd4281fb97ba210577ceabc4663f5902ee8af397e2d950411c157",
+    "bytes": 914890
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-45-reading.png",
+    "sha256": "1111b6cd7319a786cb986dafea9e099e15809b4a0748dea3ab0e42bf2d0b3e72",
+    "bytes": 893497
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-46-reading.png",
+    "sha256": "588234c201f3d406e7bee8e3b4ab5a6f992bb57e5525a9605d42bf37e5bd5cab",
+    "bytes": 841758
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-47-mobile.png",
+    "sha256": "db1d5939827fce6b83da339fa56f856bf34e9076b8bf4b3f3de079f52ba1b71b",
+    "bytes": 216607
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-47-reading.png",
+    "sha256": "ad75a702272f5f4f6ecf9511cd8ce555119cac4137c12cc8a861ec34ee4e9d86",
+    "bytes": 814599
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-48-mobile.png",
+    "sha256": "02839e3e9d958b3e485bbcc1147f08f9f9258c8b06c695ca0e33c66bff049c58",
+    "bytes": 224005
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-48-reading.png",
+    "sha256": "796a72e9723749aff56b33bb276625103d50ae7326884ed29425fa8872d7e373",
+    "bytes": 876236
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/lesson-7-mobile.png",
+    "sha256": "77ad632886eaa1336bab67b675f6a69a23ba0aa5604ff515e06e609e55563362",
+    "bytes": 223573
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/results.json",
+    "sha256": "36b04954c206468800eae580be9adc8e4ce200922e0578458aacda4e34393907",
+    "bytes": 13760
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/changed-files.json",
+    "sha256": "e165d0f259878ff4c3bf136469d3f17ee50ef17e705e3bafa9419dccb0cc79d3",
+    "bytes": 34896
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/corrections.patch",
+    "sha256": "ac496d85e1057ee2dcf0efa21c9157069c2859d91ccd355554b4a49e558422eb",
+    "bytes": 3748200
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/database-row-plan.json",
+    "sha256": "b6a344971ef1fd4ff94f4e623cf1a7edef0f3452bb8389d9a3ff80993a5cabc3",
+    "bytes": 18113358
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/generator-history-guard.json",
+    "sha256": "2048c339da885f7e28f9f27400521e470aceab5e708c3cc1d4457ac536b7ac30",
+    "bytes": 1159
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/linguistic-regressions.json",
+    "sha256": "42460a9d1089c441ababcbbf96b68ebe5cf00c015a4efe8ce1d4622d30c7e3e6",
+    "bytes": 563
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/module1-generator-check.json",
+    "sha256": "8fa2f5511faa166451d99312cd2fbf1a2f28173c943897da180132daa82ab93a",
+    "bytes": 1458
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/module2-generator-check.json",
+    "sha256": "5ce774097de2b6baeb61d3c3d6e29b38d574e154b2605875f00c8757ee52dd48",
+    "bytes": 183
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/modules3-4-generator-check.json",
+    "sha256": "e663cd778d66c5499329e31cd43bd7bdd1aab197f5417062918c2436b7c10775",
+    "bytes": 384
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/patch-validation.json",
+    "sha256": "b0b08eb637f25d483c0fcdb48d97fb543db691621f1ed51355f5d3bb7b6d1590",
+    "bytes": 180
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/perfect-label-baseline.json",
+    "sha256": "6fdef595d8cd31200ceb6b613acddf11d08fda4f9f2071ce593beb91d1aaa96a",
+    "bytes": 2675
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/preview-content.json",
+    "sha256": "3000f1c2bbfedd3245153e0f99c5c549ba14efdbfa2ba2ad046119a4fe6b1d7c",
+    "bytes": 7474930
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/private-assessment-contract.json",
+    "sha256": "b0a45f46c52fa21258fee5414334d7371b66479a35c55717addc794cb0972e4d",
+    "bytes": 337
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/regression-results.json",
+    "sha256": "3888346963049eb6599e9f6f3029adfe6dde68f18100916137632af822be2b7c",
+    "bytes": 619
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/source-update.zip",
+    "sha256": "5030c20223a9300016cb1b8dfa5a5bd31b5d6870477d0e029badf0f496e9d2ad",
+    "bytes": 18469997
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/release/test-suite-results.json",
+    "sha256": "98f235d543e3f8fbae85988313974df8f51c54d1800232b3f2a05eaeb48904c8",
+    "bytes": 14908
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/report.md",
+    "sha256": "97884a664c6146d63cf8f3a07f6dbd9cc23a3b5f09435931392727f249c3ea0d",
+    "bytes": 14006
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/review-corpus.json",
+    "sha256": "f11d04b048d0090ee8db930bee06560a4313da5785c0908d67b43a351035d1ba",
+    "bytes": 13563178
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/source-review-log.json",
+    "sha256": "54f7628aaaa715f3ecc1ef3b7cee7219319c21cac7022878ebf4d83a630544d8",
+    "bytes": 17377
+  },
+  {
+    "path": "docs/reports/classical-attic-corrections-2026-12-10/uncertainties-and-evidence.md",
+    "sha256": "12e57f39ba2f7d8a596f0c0a15dffce9366778f6587da3b6df4d139c0abc9a6b",
+    "bytes": 5702
+  }
+]

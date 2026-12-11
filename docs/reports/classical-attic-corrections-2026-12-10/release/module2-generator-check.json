@@ -1,0 +1,6 @@
+{
+  "questions": 1628,
+  "cards": 359,
+  "differences": [],
+  "method": "Ran all three Module II source builders in an isolated /tmp rehearsal; historical workspace SQL untouched."
+}

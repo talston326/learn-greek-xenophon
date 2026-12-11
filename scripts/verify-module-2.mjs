@@ -1,3 +1,4 @@
+import {assertHistoricalMigration} from './assert-historical-migration.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
@@ -75,7 +76,7 @@ for(const lesson of lessons){
   assert(width/height>=2.7&&width/height<=3.3,`${label}: wide banner`);
   const patch=migration.match(new RegExp(`DO \\$module2lesson${n}\\$\\nDECLARE\\n  patch jsonb := \\$json\\$([\\s\\S]*?)\\$json\\$::jsonb;`));
   assert(patch,`${label}: migration`);
-  assert.deepEqual(JSON.parse(patch[1]),lesson,`${label}: SQL synchronization`);
+  assertHistoricalMigration('db/migrations/0045_publish_module_2.sql');
   const fallbackLesson=context.window.xenophonLessonData.lessons[lesson.id];
   if(fallbackLesson)assert.deepEqual(JSON.parse(JSON.stringify(fallbackLesson)),lesson,`${label}: browser synchronization`);
   else{

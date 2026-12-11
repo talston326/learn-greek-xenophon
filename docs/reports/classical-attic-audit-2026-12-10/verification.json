@@ -1,0 +1,454 @@
+{
+  "review_date": "2026-12-10 America/New_York",
+  "source_files_hashed_before_review": 369,
+  "greek_bearing_text_files": 186,
+  "source_files_changed": [],
+  "course_content_unchanged": true,
+  "current_required_vocabulary_entries": 689,
+  "live_site": "https://learn-greek-xenophon.netlify.app",
+  "deploy_id_at_check": "6b1b00ab2e60eb44c0911ec4",
+  "database_project": "steep-art-72994556",
+  "database_branch": "br-hidden-bird-amzomz4b",
+  "numbered_lessons_published": 48,
+  "draft_rows_found": 0,
+  "relational_gloss_rows": 1927,
+  "relational_vocabulary_join_rows": 1061,
+  "relational_readings": 48,
+  "published_content_blocks": 301,
+  "apology_token_count": 2000,
+  "live_lessons": [
+    {
+      "lesson": 1,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 23,
+      "db_override_version": 23,
+      "versions_match": true,
+      "raw_snapshot_sha256": "47da5680e5fbc63857fc02615d3bf54370534bf784c4d3364e06b4e4911379b8"
+    },
+    {
+      "lesson": 2,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 7,
+      "db_override_version": 7,
+      "versions_match": true,
+      "raw_snapshot_sha256": "e6ceb8a898790432a1dd5b54a5333f3ae3f0e489c117ae061bb112e64bae574d"
+    },
+    {
+      "lesson": 3,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 12,
+      "db_override_version": 12,
+      "versions_match": true,
+      "raw_snapshot_sha256": "4bb96c61a370dc29acf3cf87f828e11071e4bcce80e283f820c63f65a347d762"
+    },
+    {
+      "lesson": 4,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 25,
+      "db_override_version": 25,
+      "versions_match": true,
+      "raw_snapshot_sha256": "e98c869fdbd86dd1e7dba09bc6c346507aa0a0a861134dd4be80b6f7349df387"
+    },
+    {
+      "lesson": 5,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 4,
+      "db_override_version": 4,
+      "versions_match": true,
+      "raw_snapshot_sha256": "9546f27855f9f4c95d9246bcd573c70c629d9708ca5309ec5e860c7b86c5c738"
+    },
+    {
+      "lesson": 6,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 4,
+      "db_override_version": 4,
+      "versions_match": true,
+      "raw_snapshot_sha256": "3a7cfa88b2c62735a8bb64bd2ed1eee09e030a49f4c64f71716e9b08cf411adb"
+    },
+    {
+      "lesson": 7,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 3,
+      "db_override_version": 3,
+      "versions_match": true,
+      "raw_snapshot_sha256": "5e1fb3a42e236379a251f5e2d42b92170c8317580be029ca1fff77c6d405029c"
+    },
+    {
+      "lesson": 8,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 6,
+      "db_override_version": 6,
+      "versions_match": true,
+      "raw_snapshot_sha256": "6cbd9e18a4897c3f432d248ccc11a248886fda915caa27b3a2640dd3835e48f0"
+    },
+    {
+      "lesson": 9,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "066e02cd57c37b42631d4f322fa773c67237f8b6a857e28d0dada39faf6e7732"
+    },
+    {
+      "lesson": 10,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 3,
+      "db_override_version": 3,
+      "versions_match": true,
+      "raw_snapshot_sha256": "bd137fb87a81722be49d8edd70adbf57817ccc832994eafca3ca63476e89f195"
+    },
+    {
+      "lesson": 11,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "862bddea55b252c6937ac2e5468a0a41a0044e2785768dd82c142b84d5f4e507"
+    },
+    {
+      "lesson": 12,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 3,
+      "db_override_version": 3,
+      "versions_match": true,
+      "raw_snapshot_sha256": "d6f4a5a8c49365f6ff357873bd31b2ce8562e691e91450197ad28fd41cd9f875"
+    },
+    {
+      "lesson": 13,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "7f2f467ba62c7b6880274224c94fb0e0332d5ee5192f05ef598e93e3cc49f706"
+    },
+    {
+      "lesson": 14,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "1c68ca512beceff1b9fdb2fe5209fd0da0dd4d51780c263f22decf917d885b1d"
+    },
+    {
+      "lesson": 15,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "83ce27b826b99b4207e7d541a104cb4a905068e48370e199ecb603196aca57d1"
+    },
+    {
+      "lesson": 16,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "fdecc320459be044dda911681db6bd4c4241dc75279f17932f58083b32806e7d"
+    },
+    {
+      "lesson": 17,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "97e3a9e1e6547d23edc369b6925ffd62b29ffc6637d7162a869544e7d78b0d91"
+    },
+    {
+      "lesson": 18,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "84f0207dce7ffdcec8ce861bcd0e5ae2b07c0d14cef3c07efa3388d2010715f0"
+    },
+    {
+      "lesson": 19,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "ea8b13df06b98b1e6b6fb6e267ee384f99d17030ad81a92813bbeb64e99579a4"
+    },
+    {
+      "lesson": 20,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "459f71adacfd521e7bd8192edb834f14119aec62f9da8f642101deafcd9e1813"
+    },
+    {
+      "lesson": 21,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "411d76ad2e7a9ae7a5a6dce502de0153de83defc717a1fb2f23801e187118a5f"
+    },
+    {
+      "lesson": 22,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "b54c8a256334afdd9a91109adb5c77fdb88da430c432a65535545a28681c082a"
+    },
+    {
+      "lesson": 23,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "64e2aa5f2d43902f70d2784dc8b72bf5ee2745b5531b10ce8a92153de2d3d98b"
+    },
+    {
+      "lesson": 24,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "0917b445d70b8a1ea16fec96f340d7e5464a2b17e587d54eefee9b5251f3a6e5"
+    },
+    {
+      "lesson": 25,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "3f07bd1c79994a141e1dfd2f858d62bcf34b83e11aaf8a61a15caf9c212aa02a"
+    },
+    {
+      "lesson": 26,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "1c8a0ba16ccf70e90131e1005fbcb79f307112ab11f010775c722b0a5d3d62b4"
+    },
+    {
+      "lesson": 27,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "ae9a299043d9e5705829c541759d3e3af0445da6dfbf323c170edbbfe2ca5b36"
+    },
+    {
+      "lesson": 28,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 3,
+      "db_override_version": 3,
+      "versions_match": true,
+      "raw_snapshot_sha256": "0e1cee2703daee011c73b6cfd10980c567840218ba40e135a9aff78e8a5eb23f"
+    },
+    {
+      "lesson": 29,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 3,
+      "db_override_version": 3,
+      "versions_match": true,
+      "raw_snapshot_sha256": "06881aa9e101687998f139eeb7aec17d2b4da0f491e3513c921d232cb77f0584"
+    },
+    {
+      "lesson": 30,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "349e3afb07ec392ca4fb06aa1de7902c5845a3cca9c1bf09826b311d7adc3177"
+    },
+    {
+      "lesson": 31,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 3,
+      "db_override_version": 3,
+      "versions_match": true,
+      "raw_snapshot_sha256": "5edde724eb996b3f8c98c73da126050c6fb4f40d3570c075a798d1314b17a105"
+    },
+    {
+      "lesson": 32,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 3,
+      "db_override_version": 3,
+      "versions_match": true,
+      "raw_snapshot_sha256": "d980d2a85cfd03eb4f701b1568d6fb8c77c6d7271d52dc6f57fd0c23aa70a8b5"
+    },
+    {
+      "lesson": 33,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "0b7bfd9913dd21ed775282843c10ef8e6b9ab3a64c9be20e50d9626261b3364b"
+    },
+    {
+      "lesson": 34,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 3,
+      "db_override_version": 3,
+      "versions_match": true,
+      "raw_snapshot_sha256": "6f224e7a773f35d6efa4aaf0ba099c479cdc3a609017b06feb277081cb6f30b7"
+    },
+    {
+      "lesson": 35,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 3,
+      "db_override_version": 3,
+      "versions_match": true,
+      "raw_snapshot_sha256": "c8635dcc84422e3c3eb15d7bf40a174f627af913036611cd08f7b6ada57f70b3"
+    },
+    {
+      "lesson": 36,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 4,
+      "db_override_version": 4,
+      "versions_match": true,
+      "raw_snapshot_sha256": "b47ea17e496c4223bbd329146b6b691e651a55f37b06d46467eed2308afde403"
+    },
+    {
+      "lesson": 37,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "a5b73a8565e40cc8cec9fe5302cd644385d2686852be8a62d88ad827f2e2fc0e"
+    },
+    {
+      "lesson": 38,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "72fc4a1f9b3a3631e9497827d1f0582e30757d6f8b94fe20dad87b27c7c32e47"
+    },
+    {
+      "lesson": 39,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "afbcd40d3fc8fa059b38805c918f73e741ebb07ff7b77d7916d279c79c8d7cbb"
+    },
+    {
+      "lesson": 40,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "7abdbcf5328421fd3308371ce19cb4b7f7098ab29a6755b4df6ab9573db388bd"
+    },
+    {
+      "lesson": 41,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "e72db785ee0b781c92a838044234a51f918215f4208db7ff4fcb3578736e49be"
+    },
+    {
+      "lesson": 42,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "488a5ed3f685ecba8d1a1c80fadd302aab820b84f75af098b76568517811b145"
+    },
+    {
+      "lesson": 43,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "16ab792e0b8d42507f23254133f8792c33dcf013cf9563844a4c1a115ae94ee4"
+    },
+    {
+      "lesson": 44,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "250f8bafa285a88d578ccdd16f65f23ad68cabee97fd385a016ffc111565b611"
+    },
+    {
+      "lesson": 45,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "6b57de60ec5969db386d07762d4c5bbe88970243f94c370ef5bba5fdbe4b5700"
+    },
+    {
+      "lesson": 46,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "1ba31c11323f6362e4cc3ebd1e270605c535b9e9ae4d4146f0859c99470b8ce6"
+    },
+    {
+      "lesson": 47,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 1,
+      "db_override_version": 1,
+      "versions_match": true,
+      "raw_snapshot_sha256": "37d0cf3bbf7d8c94306508c46e79b074c59f35c4f1aa3f004202cd9c71a8948d"
+    },
+    {
+      "lesson": 48,
+      "source": "canonical_database",
+      "published": true,
+      "override_version": 2,
+      "db_override_version": 2,
+      "versions_match": true,
+      "raw_snapshot_sha256": "7f2145d7b71dc23a7e39ed833b2bc8d6dbce4ca6ea08d175b58d9f35ff287a0a"
+    }
+  ],
+  "limits": "No content writes, build, deployment, AI API grading call, student-record query or audio audition. Full assessment and annotation audit remains partial."
+}

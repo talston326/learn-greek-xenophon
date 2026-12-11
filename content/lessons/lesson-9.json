@@ -235,7 +235,6 @@
     ],
     "paragraphs": [
       {
-        "greek": "μετὰ τὸ δεῖπνον ὁ Σωκράτης καὶ οἱ φίλοι ἐν οἰκίᾳ φίλου εἰσίν. ὁ Πλάτων, ὁ Ἀντισθένης, καὶ ὁ Κριτόβουλος ἐπὶ κλινῶν κεῖνται. ὁ Ξενοφῶν παρὰ τῷ Σωκράτει κεῖται καὶ ἀκούει.",
         "gloss": [
           {
             "greek": "μετὰ τὸ δεῖπνον",
@@ -261,10 +260,10 @@
             "greek": "παρὰ τῷ Σωκράτει",
             "english": "beside Socrates; supplied phrase"
           }
-        ]
+        ],
+        "greek": "μετὰ τὸ δεῖπνον ὁ Σωκράτης καὶ οἱ φίλοι ἐν οἰκίᾳ φίλου εἰσίν. ὁ Πλάτων, ὁ Ἀντισθένης, καὶ ὁ Κριτόβουλος ἐπὶ κλινῶν κεῖνται. ὁ Ξενοφῶν παρὰ τῷ Σωκράτει κεῖται καὶ ἀκούει."
       },
       {
-        "greek": "ὁ Σωκράτης ἐρωτᾷ· «ὦ Κριτόβουλε, τίς ἐστι φίλος ἀγαθός;» ὁ Κριτόβουλος λέγει· «ὁ φίλος τὸν φίλον τιμᾷ καὶ ἐν κακοῖς οὐκ ἀπολείπει. ἐγὼ τοῦτον φίλον ἀγαθὸν νομίζω.»",
         "gloss": [
           {
             "greek": "ἐρωτᾷ",
@@ -294,10 +293,10 @@
             "greek": "νομίζω",
             "english": "I consider; supplied verb"
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης ἐρωτᾷ· «ὦ Κριτόβουλε, τίς ἐστι φίλος ἀγαθός;» ὁ Κριτόβουλος λέγει· «ὁ φίλος τὸν φίλον τιμᾷ καὶ ἐν κακοῖς οὐκ ἀπολείπει. ἐγὼ τοῦτον φίλον ἀγαθὸν νομίζω.»"
       },
       {
-        "greek": "ὁ Πλάτων λέγει· «σὺ τὴν πίστιν τιμᾷς, ὦ Κριτόβουλε. ἀλλ᾽ ὁ φίλος καὶ ἀγαθὸς ἔστω. ἄνθρωπος κακὸς τὸν φίλον βλάπτει.» ὁ Κριτόβουλος ἐρωτᾷ· «οὐκ ἔστιν ἡ πίστις ἀγαθή;»",
         "gloss": [
           {
             "greek": "τὴν πίστιν",
@@ -319,10 +318,10 @@
             "greek": "βλάπτει",
             "english": "harms; supplied verb"
           }
-        ]
+        ],
+        "greek": "ὁ Πλάτων λέγει· «σὺ τὴν πίστιν τιμᾷς, ὦ Κριτόβουλε. ἀλλ᾽ ὁ φίλος καὶ ἀγαθὸς ἔστω. ἄνθρωπος κακὸς τὸν φίλον βλάπτει.» ὁ Κριτόβουλος ἐρωτᾷ· «οὐκ ἔστιν ἡ πίστις ἀγαθή;»"
       },
       {
-        "greek": "ὁ Ἀντισθένης λέγει· «καὶ ἡ χρεία μεγάλη ἐστίν. ὁ φίλος ὠφελεῖ τὸν φίλον· ἔργον ἀγαθὸν ποιεῖ.» ὁ Πλάτων λέγει· «ναί· ἀλλ᾽ ἄνευ ἀρετῆς τὸ ἔργον οὐκ ἀρκεῖ.»",
         "gloss": [
           {
             "greek": "ἡ χρεία",
@@ -340,10 +339,10 @@
             "greek": "οὐκ ἀρκεῖ",
             "english": "is not enough; supplied verb"
           }
-        ]
+        ],
+        "greek": "ὁ Ἀντισθένης λέγει· «καὶ ἡ χρεία μεγάλη ἐστίν. ὁ φίλος ὠφελεῖ τὸν φίλον· ἔργον ἀγαθὸν ποιεῖ.» ὁ Πλάτων λέγει· «ναί· ἀλλ᾽ ἄνευ ἀρετῆς τὸ ἔργον οὐκ ἀρκεῖ.»"
       },
       {
-        "greek": "ὁ Ξενοφῶν ἐρωτᾷ· «ὦ Ἀντίσθενες, ὁ πλούσιος φίλος ὠφελεῖ, ἀλλ᾽ οὐ τιμᾷ. φίλος ἀγαθός ἐστιν;» ὁ Ἀντισθένης λέγει· «οὐ πάντως. τὸ χρήσιμον μόνον οὐκ ἀρκεῖ.»",
         "gloss": [
           {
             "greek": "ὦ Ἀντίσθενες",
@@ -361,10 +360,10 @@
             "greek": "τὸ χρήσιμον μόνον",
             "english": "usefulness alone; adjective used as a noun"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν ἐρωτᾷ· «ὦ Ἀντίσθενες, ὁ πλούσιος φίλος ὠφελεῖ, ἀλλ᾽ οὐ τιμᾷ. φίλος ἀγαθός ἐστιν;» ὁ Ἀντισθένης λέγει· «οὐ πάντως. τὸ χρήσιμον μόνον οὐκ ἀρκεῖ.»"
       },
       {
-        "greek": "ὁ Κριτόβουλος λέγει· «ἐγὼ τοὺς φίλους ἀγαπῶ. σὺ τοὺς φίλους ἀγαπᾷς, ὦ Πλάτων;» ὁ Πλάτων λέγει· «ναί· καὶ τὰ καλά ἔργα τιμῶ.» ὁ Ἀντισθένης γελᾷ· «πολλὰ ἐρωτᾶτε, ὦ φίλοι.»",
         "gloss": [
           {
             "greek": "ἀγαπῶ",
@@ -386,10 +385,10 @@
             "greek": "ἐρωτᾶτε",
             "english": "you all ask; from ἐρωτάω"
           }
-        ]
+        ],
+        "greek": "ὁ Κριτόβουλος λέγει· «ἐγὼ τοὺς φίλους ἀγαπῶ. σὺ τοὺς φίλους ἀγαπᾷς, ὦ Πλάτων;» ὁ Πλάτων λέγει· «ναί· καὶ τὰ καλά ἔργα τιμῶ.» ὁ Ἀντισθένης γελᾷ· «πολλὰ ἐρωτᾶτε, ὦ φίλοι.»"
       },
       {
-        "greek": "ὁ Σωκράτης λέγει· «οἱ φίλοι οὐ μόνον ὠφελοῦσιν, ἀλλὰ καὶ ἀλλήλους τιμῶσιν. ἡμεῖς φίλους ἀγαθοὺς ζητοῦμεν· πρῶτον δὲ αὐτοὶ ἀγαθοὶ φίλοι ἐσμέν;» οἱ ἄλλοι σιγῶσιν.",
         "gloss": [
           {
             "greek": "οὐ μόνον",
@@ -423,10 +422,10 @@
             "greek": "σιγῶσιν",
             "english": "they fall silent; supplied verb"
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης λέγει· «οἱ φίλοι οὐ μόνον ὠφελοῦσιν, ἀλλὰ καὶ ἀλλήλους τιμῶσιν. ἡμεῖς φίλους ἀγαθοὺς ζητοῦμεν· πρῶτον δὲ αὐτοὶ ἀγαθοὶ φίλοι ἐσμέν;» οἱ ἄλλοι σιγῶσιν."
       },
       {
-        "greek": "ὁ Ξενοφῶν τὸν Σωκράτην βλέπει καὶ λέγει· «σὺ ἡμᾶς ἐρωτᾷς, ἡμεῖς δὲ νῦν ἑαυτοὺς ἐρωτῶμεν.» ὁ Σωκράτης γελᾷ. ὁ Κριτόβουλος λέγει· «ἀπ᾽ ἀρχῆς ἄρχομαι· φίλος ἀγαθὸς εἶναι βούλομαι.»",
         "gloss": [
           {
             "greek": "ἡμᾶς",
@@ -452,7 +451,8 @@
             "greek": "εἶναι βούλομαι",
             "english": "I want to be; supplied phrase"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν τὸν Σωκράτην βλέπει καὶ λέγει· «σὺ ἡμᾶς ἐρωτᾷς, ἡμεῖς δὲ νῦν ἑαυτοὺς ἐρωτῶμεν.» ὁ Σωκράτης γελᾷ. ὁ Κριτόβουλος λέγει· «ἀπ᾽ ἀρχῆς ἄρχομαι· φίλος ἀγαθὸς εἶναι βούλομαι.»"
       }
     ],
     "translation": "After dinner Socrates and his friends are in a friend’s house. Plato, Antisthenes, and Critobulus recline on couches. Xenophon reclines beside Socrates and listens.\n\nSocrates asks, “Critobulus, who is a good friend?” Critobulus says, “A friend honors a friend and does not abandon him in trouble. I consider this person a good friend.”\n\nPlato says, “You honor loyalty, Critobulus. But let the friend also be good. A bad person harms his friend.” Critobulus asks, “Is loyalty not good?”\n\nAntisthenes says, “Practical need matters greatly too. A friend helps a friend; he does a good deed.” Plato says, “Yes, but without good character the deed is not enough.”\n\nXenophon asks, “Antisthenes, a wealthy friend helps but does not honor his friend. Is he a good friend?” Antisthenes says, “Not necessarily. Usefulness alone is not enough.”\n\nCritobulus says, “I care for my friends. Do you care for your friends, Plato?” Plato says, “Yes, and I honor good deeds.” Antisthenes laughs: “You ask many questions, friends.”\n\nSocrates says, “Friends do not only help; they also honor one another. We seek good friends; but are we ourselves good friends first?” The others fall silent.\n\nXenophon looks at Socrates and says, “You question us, and now we question ourselves.” Socrates laughs. Critobulus says, “I begin at the beginning: I want to be a good friend.”",
@@ -632,7 +632,7 @@
         "title": "3. Verb Accent and the Contracted Vowel",
         "practiceTopic": "contract-accent",
         "body": [
-          "In most finite Greek verbs, the accent retreats as far toward the beginning as the ending permits. The familiar λύομεν has its accent on the first syllable; λύουσι has it on the next-to-last syllable.",
+          "In most finite Greek verbs, the accent retreats as far toward the beginning as the ending permits. The familiar λύομεν and λύουσι both have an acute on the antepenult. The final ι in -ουσι(ν) is short; the long ου in the penult does not prevent recessive accent on the antepenult.",
           "Contracted verbs have an added rule: when an accented vowel contracts with the next vowel, the resulting long vowel often takes a circumflex. Thus τιμάω appears as τιμῶ and τιμᾷς in the actual written forms.",
           "For this lesson, recognize the contrast between an uncontracted dictionary form such as τιμάω and a contracted form such as τιμῶ. Do not move the accent mechanically after contraction."
         ],
@@ -3392,7 +3392,7 @@
           "type": "multiple-choice",
           "topic": "contract-accent",
           "category": "Grammar",
-          "prompt": "Which written form means “I ask”?",
+          "prompt": "Which contracted form means “I ask”?",
           "choices": [
             {
               "text": "ἐρωτᾶτε",

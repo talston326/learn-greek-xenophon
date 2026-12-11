@@ -1,0 +1,4 @@
+{
+  "overrides": "SELECT l.slug,o.version,md5(o.content::text) AS content_md5 FROM public.lesson_content_overrides o JOIN public.lessons l ON l.id=o.lesson_id ORDER BY l.slug",
+  "blocks": "SELECT l.slug,b.id,b.sort_order,b.content->>'kind' AS kind,b.content->>'source' AS source,md5(b.content::text) AS hash,b.title,b.body_markdown FROM public.lesson_content_blocks b JOIN public.lesson_segments s ON s.id=b.segment_id JOIN public.lessons l ON l.id=s.lesson_id ORDER BY l.slug,b.id"
+}

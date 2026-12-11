@@ -1,0 +1,772 @@
+{
+  "base": "http://127.0.0.1:8768",
+  "fixtures": true,
+  "lessons": [
+    {
+      "lesson": 1,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 2,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 3,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 4,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 5,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 6,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 7,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 8,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 9,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 10,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 11,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 12,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 13,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 14,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 15,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 16,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 17,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 18,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 19,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 20,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 21,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 22,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 23,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 24,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 25,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 26,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 27,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 28,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 29,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 30,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 31,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 32,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 33,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 34,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 35,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 36,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 37,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 38,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 39,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 40,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 41,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 42,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 43,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 44,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 45,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 46,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 47,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    },
+    {
+      "lesson": 48,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "activities": [
+        "vocab-flashcards",
+        "grammar-flashcards",
+        "vocab-practice",
+        "topic-practice",
+        "grammar-exercises",
+        "lesson-quiz"
+      ]
+    }
+  ],
+  "errors": [],
+  "externalWrites": 0,
+  "apologyInspectorChecks": 2000,
+  "status": "passed",
+  "delivery": "Exact dist bytes fulfilled locally; proposed public API fixtures; no production requests",
+  "visualInspection": "All 48 reading-page viewport screenshots, eight mobile screenshots, Apology and restored quotation inspected."
+}

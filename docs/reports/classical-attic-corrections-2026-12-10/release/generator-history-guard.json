@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "scripts": [
+    {
+      "script": "build-lesson-1-exercises",
+      "exitCode": 0
+    },
+    {
+      "script": "build-lesson-1-translations",
+      "exitCode": 0
+    },
+    {
+      "script": "build-lesson-5-practice",
+      "exitCode": 0
+    },
+    {
+      "script": "build-lesson-6",
+      "exitCode": 0
+    },
+    {
+      "script": "build-lesson-7",
+      "exitCode": 0
+    },
+    {
+      "script": "build-lesson-8",
+      "exitCode": 0
+    },
+    {
+      "script": "build-lesson-9",
+      "exitCode": 0
+    },
+    {
+      "script": "build-lesson-10",
+      "exitCode": 0
+    },
+    {
+      "script": "build-lesson-11",
+      "exitCode": 0
+    },
+    {
+      "script": "build-lesson-12",
+      "exitCode": 0
+    },
+    {
+      "script": "build-module-1-review",
+      "exitCode": 0
+    },
+    {
+      "script": "build-module-2",
+      "exitCode": 0
+    },
+    {
+      "script": "build-module-3",
+      "exitCode": 0
+    },
+    {
+      "script": "build-module-4",
+      "exitCode": 0
+    }
+  ],
+  "historicalSqlFilesPreserved": 50,
+  "assessmentContentEquality": "Lessons 1, 5\u201348 unchanged after full isolated regeneration"
+}

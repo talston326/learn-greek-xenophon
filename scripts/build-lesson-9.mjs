@@ -1,3 +1,4 @@
+import {writeAuthoringOutput} from './write-authoring-output.mjs';
 // Lesson 9 source data and deterministic publication assets.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -47,7 +48,7 @@ const sections=[
     'Keep the target to present active forms of alpha-contract verbs. Other verbs in the reading, such as ὠφελεῖ and σιγῶσιν, are glossed for comprehension rather than assigned as new production patterns.'
   ],table:{title:'Contracted forms in the reading',headers:['Dictionary form','Reading form','Person'],greekColumns:[0,1],rows:[['ἐρωτάω','ἐρωτᾷ','he asks'],['ἐρωτάω','ἐρωτᾶτε','you all ask'],['ἀγαπάω','ἀγαπῶ','I care for'],['ἀγαπάω','ἀγαπᾷς','you care for'],['γελάω','γελᾷ','he laughs']]},checks:[{prompt:'Who is the subject of ἀγαπᾷς?',answer:'One person addressed as “you.”'}],examples:[{greek:'ἐγὼ ἐρωτῶ· σὺ ἐρωτᾷς;',english:'I ask; do you ask?'}]},
   {id:'contract-accent',title:'3. Verb Accent and the Contracted Vowel',practiceTopic:'contract-accent',body:[
-    'In most finite Greek verbs, the accent retreats as far toward the beginning as the ending permits. The familiar λύομεν has its accent on the first syllable; λύουσι has it on the next-to-last syllable.',
+    'In most finite Greek verbs, the accent retreats as far toward the beginning as the ending permits. The familiar λύομεν and λύουσι both have an acute on the antepenult. The final ι in -ουσι(ν) is short; the long ου in the penult does not prevent recessive accent on the antepenult.',
     'Contracted verbs have an added rule: when an accented vowel contracts with the next vowel, the resulting long vowel often takes a circumflex. Thus τιμάω appears as τιμῶ and τιμᾷς in the actual written forms.',
     'For this lesson, recognize the contrast between an uncontracted dictionary form such as τιμάω and a contracted form such as τιμῶ. Do not move the accent mechanically after contraction.'
   ],table:{title:'From citation form to written verb',headers:['Citation form','Written present form','Meaning'],greekColumns:[0,1],rows:[['τιμάω','τιμῶ','I honor'],['τιμάω','τιμᾷς','you honor'],['ἐρωτάω','ἐρωτᾷ','he or she asks'],['ἀγαπάω','ἀγαπῶμεν','we care for']]},checks:[{prompt:'Why does τιμῶ carry a circumflex?',answer:'The accented alpha and following vowel have contracted into a long vowel.'}],examples:[{greek:'ὁ φίλος τὸν φίλον τιμᾷ.',english:'A friend honors a friend.'}]},
@@ -171,7 +172,7 @@ add('contract-accent','What changes when τιμάω becomes τιμῶ?','adjacen
 add('contract-accent','Why does τιμῶ have a circumflex?','its accented vowels contracted into one long vowel','the verb is past tense','the subject is plural','it follows a question mark','Contraction creates an accented long vowel.');
 add('contract-accent','Which form has a circumflex on the contracted vowel?','τιμᾷς','βλέπεις','λέγεις','φέρεις','τιμᾷς has a circumflex on ᾷ.');
 add('contract-accent','Which is a citation form rather than a written contracted present form?','γελάω','γελῶ','γελᾷ','γελῶμεν','γελάω is the dictionary citation form.');
-add('contract-accent','Which written form means “I ask”?','ἐρωτῶ','ἐρωτάω','ἐρωτᾷ','ἐρωτᾶτε','ἐρωτῶ is first-person singular.');
+add('contract-accent','Which contracted form means “I ask”?','ἐρωτῶ','ἐρωτάω','ἐρωτᾷ','ἐρωτᾶτε','ἐρωτῶ is first-person singular.');
 add('contract-accent','Which written form means “they honor”?','τιμῶσιν','τιμᾶτε','τιμῶμεν','τιμᾷ','τιμῶσιν is third-person plural.');
 add('contract-accent','Where does contraction operate in τιμάω → τιμῶ?','within one verb','between two different words','only in the article','only in a noun ending','The stem vowel and ending vowel combine inside the verb.');
 add('contract-accent','Which pair correctly matches dictionary and reading form?','ἀγαπάω → ἀγαπῶ','ἀγαπάω → ἀγαπεῖ','ἐρωτάω → ἐρωτεῖ','τιμάω → τιμοῦ','ἀγαπῶ is a present form of ἀγαπάω.');
@@ -246,7 +247,7 @@ lesson.activities={
   'lesson-quiz':{title:'Lesson 9 Final Quiz — What Makes a Good Friend?',description:'Reading, vocabulary, grammar, and the Greek symposium',threshold:80,required:true,requireAllAnswers:true,revision:'lesson-9-final-quiz-v1',pointsPossible:30,instructions:'Answer all 30 questions. Score at least 80% to complete Lesson 9 and continue to Lesson 10.',questions:quiz}
 };
 
-fs.writeFileSync(at('content/lessons/lesson-9.json'),JSON.stringify(lesson,null,2)+'\n');
+writeAuthoringOutput(at('content/lessons/lesson-9.json'),JSON.stringify(lesson,null,2)+'\n');
 let fallback=fs.readFileSync(at('lesson-data.js'),'utf8');
 const manifest='{ number: 9, title: "What Makes a Good Friend?", module: "σοφία — Wisdom and Socrates", moduleTheme: "Wisdom and Socrates", bannerImage: "assets/lesson-9-symposium-banner.png", bannerAlt: "Socrates and four companions recline in an Athenian symposium room", grammarFocus: "Alpha-contract verbs, accent, and elision", greekPhrase: "Τίς ἐστι φίλος ἀγαθός;", sourceAnchor: "Xenophon, Memorabilia 2.6; Symposium 1.3–4", cultureLead: "Friendship and conversation after dinner in the Greek symposium." }';
 const manifestPattern=/\{ number: 9, title: "[^"]+",[^\n]+\},/;
@@ -255,7 +256,7 @@ fallback=fallback.replace(manifestPattern,manifest+',');
 const generated=`  // BEGIN GENERATED LESSON 9\n  LESSONS["lesson-9"] = ${JSON.stringify(lesson,null,2)};\n  // END GENERATED LESSON 9`;
 if(fallback.includes('  // BEGIN GENERATED LESSON 9')) fallback=fallback.replace(/  \/\/ BEGIN GENERATED LESSON 9[\s\S]*?  \/\/ END GENERATED LESSON 9/g,generated);
 else fallback=fallback.replace('  // END GENERATED LESSON 8',`  // END GENERATED LESSON 8\n${generated}`);
-fs.writeFileSync(at('lesson-data.js'),fallback);
+writeAuthoringOutput(at('lesson-data.js'),fallback);
 
 // Reuse the reviewed initial-publish SQL structure while inserting only Lesson 9 data.
 const template=fs.readFileSync(at('db/migrations/0027_publish_lesson_8.sql'),'utf8');
@@ -268,6 +269,6 @@ let sql=template.replace(/patch jsonb := \$json\$[\s\S]*?\$json\$::jsonb;/,'patc
   .replace('-- Publish the complete Lesson 8 household reading and learning activities.','-- Publish the complete Lesson 9 friendship reading and learning activities.');
 if(!sql.includes("slug='lesson-9'")||!sql.includes("slug='lesson-8'")) throw new Error('Lesson 9 migration transformation failed');
 const migrationPath=at('db/migrations/0029_publish_lesson_9.sql');
-if(!fs.existsSync(migrationPath)||process.argv.includes('--rewrite-migration')) fs.writeFileSync(migrationPath,sql);
+if(!fs.existsSync(migrationPath)||process.argv.includes('--rewrite-migration')) writeAuthoringOutput(migrationPath,sql);
 
 console.log(`Built Lesson 9: ${paragraphs.length} reading paragraphs, ${requiredVocab.length} required words, ${topicQuestions.length} topic questions, ${grammarExercises.length} grammar exercises, and ${quiz.length} final questions.`);

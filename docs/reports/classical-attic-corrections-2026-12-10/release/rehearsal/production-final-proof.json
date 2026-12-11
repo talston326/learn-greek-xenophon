@@ -1,0 +1,53 @@
+{
+  "branchId": "br-hidden-bird-amzomz4b",
+  "mode": "READ ONLY transaction",
+  "results": [
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "category": "all_overrides",
+          "count": 48,
+          "fingerprint": "59d5390f8674a2a7d6fdfe820dacb322"
+        },
+        {
+          "category": "all_blocks",
+          "count": 301,
+          "fingerprint": "708098d9e53271774207f6c2fc6d6888"
+        },
+        {
+          "category": "all_readings",
+          "count": 48,
+          "fingerprint": "1435d8972fd7a41cfc2a344bab334816"
+        },
+        {
+          "category": "all_glosses",
+          "count": 1927,
+          "fingerprint": "7b6edc63bc5f4a555f10fa6dad3f02de"
+        },
+        {
+          "category": "all_vocabulary",
+          "count": 1061,
+          "fingerprint": "afd06bb88b8a09592003040c15ef5e66"
+        }
+      ],
+      "totalRowCount": 5,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "checked_at": "2026-12-10T23:29:18.062Z",
+          "production_cache_column_count": 0,
+          "production_correction_archive_count": 0
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    }
+  ]
+}

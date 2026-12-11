@@ -1,0 +1,968 @@
+[
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 5127,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 5127,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 5149,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 5155,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 5364,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 5366,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 5367,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 5368,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 5838,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 6001,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 6001,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 6013,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 6085,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 6086,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 6128,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "lesson-data.js",
+    "line": 6128,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A02",
+    "path": "lesson-data.js",
+    "line": 29363,
+    "before": "ἡ Δήμητρα",
+    "after": "ἡ Δημήτηρ"
+  },
+  {
+    "finding": "A02",
+    "path": "lesson-data.js",
+    "line": 29374,
+    "before": "ἡ Δήμητρα",
+    "after": "ἡ Δημήτηρ"
+  },
+  {
+    "finding": "A08",
+    "path": "lesson-data.js",
+    "line": 51723,
+    "before": "Δελφοί, Δελφῶν, αἱ",
+    "after": "Δελφοί, Δελφῶν, οἱ"
+  },
+  {
+    "finding": "A08",
+    "path": "lesson-data.js",
+    "line": 51721,
+    "before": "αἱ Δελφοί",
+    "after": "οἱ Δελφοί"
+  },
+  {
+    "finding": "A08",
+    "path": "lesson-data.js",
+    "line": 51725,
+    "before": "αἱ Δελφοί",
+    "after": "οἱ Δελφοί"
+  },
+  {
+    "finding": "A08",
+    "path": "lesson-data.js",
+    "line": 52610,
+    "before": "αἱ Δελφοί",
+    "after": "οἱ Δελφοί"
+  },
+  {
+    "finding": "A12",
+    "path": "lesson-data.js",
+    "line": 5149,
+    "before": "τοῖς δούλοις κελεύει",
+    "after": "τοὺς δούλους κελεύει"
+  },
+  {
+    "finding": "A13",
+    "path": "lesson-data.js",
+    "line": 6022,
+    "before": "τὸν πατέρα ἀκούει",
+    "after": "τοῦ πατρὸς ἀκούει"
+  },
+  {
+    "finding": "A13",
+    "path": "lesson-data.js",
+    "line": 22569,
+    "before": "τὸν Σωκράτη ἀκούουσιν",
+    "after": "τοῦ Σωκράτους ἀκούουσιν"
+  },
+  {
+    "finding": "A13",
+    "path": "lesson-data.js",
+    "line": 29388,
+    "before": "τὴν Μυρρίνην ἀκούουσιν",
+    "after": "τῆς Μυρρίνης ἀκούουσιν"
+  },
+  {
+    "finding": "A13",
+    "path": "lesson-data.js",
+    "line": 69012,
+    "before": "τὸν ῥήτορα ἀκούουσιν",
+    "after": "τοῦ ῥήτορος ἀκούουσιν"
+  },
+  {
+    "finding": "A13",
+    "path": "lesson-data.js",
+    "line": 46560,
+    "before": "σὺ με ἀκούεις",
+    "after": "σὺ ἐμοῦ ἀκούεις"
+  },
+  {
+    "finding": "A13",
+    "path": "lesson-data.js",
+    "line": 48518,
+    "before": "σὺ με ἀκούεις",
+    "after": "σὺ ἐμοῦ ἀκούεις"
+  },
+  {
+    "finding": "A13",
+    "path": "lesson-data.js",
+    "line": 50124,
+    "before": "σὺ με ἀκούεις",
+    "after": "σὺ ἐμοῦ ἀκούεις"
+  },
+  {
+    "finding": "A14",
+    "path": "lesson-data.js",
+    "line": 207366,
+    "before": "ἡ γὰρ ὀρθὴ γραμματικὴ δεῖ",
+    "after": "τὴν γὰρ ὀρθὴν γραμματικὴν δεῖ"
+  },
+  {
+    "finding": "A15",
+    "path": "lesson-data.js",
+    "line": 222331,
+    "before": "πλείω ἀπόδειξιν δεῖται",
+    "after": "πλείονος ἀποδείξεως δεῖται"
+  },
+  {
+    "finding": "A16",
+    "path": "lesson-data.js",
+    "line": 198258,
+    "before": "τίς τῶν προτάσεων ὠφελεῖται",
+    "after": "τίνα αἱ προτάσεις ὠφελοῦσιν"
+  },
+  {
+    "finding": "A17",
+    "path": "lesson-data.js",
+    "line": 45946,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "lesson-data.js",
+    "line": 45948,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "lesson-data.js",
+    "line": 45950,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "lesson-data.js",
+    "line": 46173,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "lesson-data.js",
+    "line": 46222,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "lesson-data.js",
+    "line": 46353,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "lesson-data.js",
+    "line": 46909,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A18",
+    "path": "lesson-data.js",
+    "line": 40724,
+    "before": "The familiar λύομεν has its accent on the first syllable; λύουσι has it on the next-to-last syllable.",
+    "after": "The familiar λύομεν and λύουσι both have an acute on the antepenult. The final ι in -ουσι(ν) is short; the long ου in the penult does not prevent recessive accent on the antepenult."
+  },
+  {
+    "finding": "A19",
+    "path": "lesson-data.js",
+    "line": 217468,
+    "before": "πεπείσμαι",
+    "after": "πέπεισμαι"
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 179823,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 184344,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 188857,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 193363,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 198328,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 202864,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 207407,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 211950,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 217377,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 222372,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 227370,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "lesson-data.js",
+    "line": 232034,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A21",
+    "path": "forms-data.js",
+    "line": 132,
+    "before": "τό δῶρον",
+    "after": "τὸ δῶρον"
+  },
+  {
+    "finding": "A21",
+    "path": "forms-data.js",
+    "line": 138,
+    "before": "τό δῶρον",
+    "after": "τὸ δῶρον"
+  },
+  {
+    "finding": "A21",
+    "path": "forms-data.js",
+    "line": 138,
+    "before": "τό δῶρον",
+    "after": "τὸ δῶρον"
+  },
+  {
+    "finding": "A21",
+    "path": "forms-data.js",
+    "line": 153,
+    "before": "τό σῶμα",
+    "after": "τὸ σῶμα"
+  },
+  {
+    "finding": "A21",
+    "path": "forms-data.js",
+    "line": 160,
+    "before": "τό σῶμα",
+    "after": "τὸ σῶμα"
+  },
+  {
+    "finding": "A21",
+    "path": "forms-data.js",
+    "line": 160,
+    "before": "τό σῶμα",
+    "after": "τὸ σῶμα"
+  },
+  {
+    "finding": "A23",
+    "path": "script.js",
+    "line": 1843,
+    "before": "Which diphthong appears in παιδεία?",
+    "after": "Which diphthong begins παιδεία?"
+  },
+  {
+    "finding": "A23",
+    "path": "script.js",
+    "line": 1843,
+    "before": "παιδεία contains αι.",
+    "after": "παιδεία begins with the diphthong αι; it also contains ει later in the word."
+  },
+  {
+    "finding": "A07",
+    "path": "principal-parts-data.js",
+    "line": 118,
+    "before": "κέκειμαι",
+    "after": "τέθειμαι"
+  },
+  {
+    "finding": "A07",
+    "path": "principal-parts-data.js",
+    "line": 124,
+    "before": "κέκειμαι",
+    "after": "τέθειμαι"
+  },
+  {
+    "finding": "A18",
+    "path": "scripts/build-lesson-9.mjs",
+    "line": 50,
+    "before": "The familiar λύομεν has its accent on the first syllable; λύουσι has it on the next-to-last syllable.",
+    "after": "The familiar λύομεν and λύουσι both have an acute on the antepenult. The final ι in -ουσι(ν) is short; the long ου in the penult does not prevent recessive accent on the antepenult."
+  },
+  {
+    "finding": "A13",
+    "path": "scripts/build-lesson-10.mjs",
+    "line": 44,
+    "before": "σὺ με ἀκούεις",
+    "after": "σὺ ἐμοῦ ἀκούεις"
+  },
+  {
+    "finding": "A13",
+    "path": "scripts/build-lesson-10.mjs",
+    "line": 160,
+    "before": "σὺ με ἀκούεις",
+    "after": "σὺ ἐμοῦ ἀκούεις"
+  },
+  {
+    "finding": "A17",
+    "path": "scripts/build-lesson-10.mjs",
+    "line": 16,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "scripts/build-lesson-10.mjs",
+    "line": 19,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "scripts/build-lesson-10.mjs",
+    "line": 28,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "scripts/build-lesson-10.mjs",
+    "line": 74,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "scripts/build-lesson-10.mjs",
+    "line": 74,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A08",
+    "path": "scripts/build-lesson-11.mjs",
+    "line": 77,
+    "before": "Δελφοί, Δελφῶν, αἱ",
+    "after": "Δελφοί, Δελφῶν, οἱ"
+  },
+  {
+    "finding": "A08",
+    "path": "scripts/build-lesson-11.mjs",
+    "line": 77,
+    "before": "αἱ Δελφοί",
+    "after": "οἱ Δελφοί"
+  },
+  {
+    "finding": "A13",
+    "path": "scripts/build-module2-13-16.mjs",
+    "line": 414,
+    "before": "τὸν ῥήτορα ἀκούουσιν",
+    "after": "τοῦ ῥήτορος ἀκούουσιν"
+  },
+  {
+    "finding": "A01",
+    "path": "scripts/verify-lesson-3.mjs",
+    "line": 11,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "scripts/verify-lesson-3.mjs",
+    "line": 101,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A13",
+    "path": "scripts/verify-lesson-3.mjs",
+    "line": 15,
+    "before": "τὸν πατέρα ἀκούει",
+    "after": "τοῦ πατρὸς ἀκούει"
+  },
+  {
+    "finding": "A24",
+    "path": "scripts/build-module-4-content.mjs",
+    "line": 30,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A01",
+    "path": "scripts/verify-lesson-2.mjs",
+    "line": 13,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "scripts/verify-lesson-2.mjs",
+    "line": 15,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "scripts/verify-lesson-2.mjs",
+    "line": 61,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A12",
+    "path": "scripts/verify-lesson-2.mjs",
+    "line": 13,
+    "before": "τοῖς δούλοις κελεύει",
+    "after": "τοὺς δούλους κελεύει"
+  },
+  {
+    "finding": "A02",
+    "path": "scripts/build-lesson-7.mjs",
+    "line": 47,
+    "before": "ἡ Δήμητρα",
+    "after": "ἡ Δημήτηρ"
+  },
+  {
+    "finding": "A02",
+    "path": "scripts/build-lesson-7.mjs",
+    "line": 49,
+    "before": "ἡ Δήμητρα",
+    "after": "ἡ Δημήτηρ"
+  },
+  {
+    "finding": "A13",
+    "path": "scripts/build-lesson-7.mjs",
+    "line": 52,
+    "before": "τὴν Μυρρίνην ἀκούουσιν",
+    "after": "τῆς Μυρρίνης ἀκούουσιν"
+  },
+  {
+    "finding": "A14",
+    "path": "scripts/module4/readings.mjs",
+    "line": 164,
+    "before": "ἡ γὰρ ὀρθὴ γραμματικὴ δεῖ",
+    "after": "τὴν γὰρ ὀρθὴν γραμματικὴν δεῖ"
+  },
+  {
+    "finding": "A15",
+    "path": "scripts/module4/readings.mjs",
+    "line": 244,
+    "before": "πλείω ἀπόδειξιν δεῖται",
+    "after": "πλείονος ἀποδείξεως δεῖται"
+  },
+  {
+    "finding": "A16",
+    "path": "scripts/module4/readings.mjs",
+    "line": 111,
+    "before": "τίς τῶν προτάσεων ὠφελεῖται",
+    "after": "τίνα αἱ προτάσεις ὠφελοῦσιν"
+  },
+  {
+    "finding": "A19",
+    "path": "scripts/module4/grammar.mjs",
+    "line": 295,
+    "before": "πεπείσμαι",
+    "after": "πέπεισμαι"
+  },
+  {
+    "finding": "A01",
+    "path": "content/grammar-translations.json",
+    "line": 151,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "content/grammar-translations.json",
+    "line": 159,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A01",
+    "path": "content/grammar-translations.json",
+    "line": 990,
+    "before": "φυλάσσ",
+    "after": "φυλάττ"
+  },
+  {
+    "finding": "A05",
+    "path": "content/grammar-translations.json",
+    "line": 5674,
+    "before": "οἱ φίλοι ἀπεκρίθησαν.",
+    "after": "οἱ φίλοι ἀπεκρίναντο."
+  },
+  {
+    "finding": "A12",
+    "path": "content/grammar-translations.json",
+    "line": 162,
+    "before": "τοῖς δούλοις κελεύει",
+    "after": "τοὺς δούλους κελεύει"
+  },
+  {
+    "finding": "A12",
+    "path": "content/grammar-translations.json",
+    "line": 170,
+    "before": "τοῖς δούλοις κελεύει",
+    "after": "τοὺς δούλους κελεύει"
+  },
+  {
+    "finding": "A13",
+    "path": "content/grammar-translations.json",
+    "line": 2268,
+    "before": "τὸν ῥήτορα ἀκούουσιν",
+    "after": "τοῦ ῥήτορος ἀκούουσιν"
+  },
+  {
+    "finding": "A13",
+    "path": "content/grammar-translations.json",
+    "line": 2276,
+    "before": "τὸν ῥήτορα ἀκούουσιν",
+    "after": "τοῦ ῥήτορος ἀκούουσιν"
+  },
+  {
+    "finding": "A13",
+    "path": "content/grammar-translations.json",
+    "line": 1456,
+    "before": "σὺ με ἀκούεις",
+    "after": "σὺ ἐμοῦ ἀκούεις"
+  },
+  {
+    "finding": "A13",
+    "path": "content/grammar-translations.json",
+    "line": 1544,
+    "before": "ὑμεῖς ἡμᾶς ἀκούετε",
+    "after": "ὑμεῖς ἡμῶν ἀκούετε"
+  },
+  {
+    "finding": "A13",
+    "path": "content/grammar-translations.json",
+    "line": 1552,
+    "before": "ὑμεῖς ἡμᾶς ἀκούετε",
+    "after": "ὑμεῖς ἡμῶν ἀκούετε"
+  },
+  {
+    "finding": "A20",
+    "path": "content/grammar-translations.json",
+    "line": 3683,
+    "before": "ἴδε τὸν στρατηγόν.",
+    "after": "ἰδὲ τὸν στρατηγόν."
+  },
+  {
+    "finding": "A13",
+    "path": "content/lessons/lesson-6.json",
+    "line": 341,
+    "before": "τὸν Σωκράτη ἀκούουσιν",
+    "after": "τοῦ Σωκράτους ἀκούουσιν"
+  },
+  {
+    "finding": "A19",
+    "path": "content/lessons/lesson-45.json",
+    "line": 517,
+    "before": "πεπείσμαι",
+    "after": "πέπεισμαι"
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-45.json",
+    "line": 426,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-44.json",
+    "line": 405,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A02",
+    "path": "content/lessons/lesson-7.json",
+    "line": 337,
+    "before": "ἡ Δήμητρα",
+    "after": "ἡ Δημήτηρ"
+  },
+  {
+    "finding": "A02",
+    "path": "content/lessons/lesson-7.json",
+    "line": 348,
+    "before": "ἡ Δήμητρα",
+    "after": "ἡ Δημήτηρ"
+  },
+  {
+    "finding": "A13",
+    "path": "content/lessons/lesson-7.json",
+    "line": 362,
+    "before": "τὴν Μυρρίνην ἀκούουσιν",
+    "after": "τῆς Μυρρίνης ἀκούουσιν"
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-48.json",
+    "line": 455,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-38.json",
+    "line": 376,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A14",
+    "path": "content/lessons/lesson-43.json",
+    "line": 364,
+    "before": "ἡ γὰρ ὀρθὴ γραμματικὴ δεῖ",
+    "after": "τὴν γὰρ ὀρθὴν γραμματικὴν δεῖ"
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-43.json",
+    "line": 405,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A13",
+    "path": "content/lessons/lesson-14.json",
+    "line": 651,
+    "before": "τὸν ῥήτορα ἀκούουσιν",
+    "after": "τοῦ ῥήτορος ἀκούουσιν"
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-42.json",
+    "line": 401,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-39.json",
+    "line": 376,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A16",
+    "path": "content/lessons/lesson-41.json",
+    "line": 335,
+    "before": "τίς τῶν προτάσεων ὠφελεῖται",
+    "after": "τίνα αἱ προτάσεις ὠφελοῦσιν"
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-41.json",
+    "line": 405,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-37.json",
+    "line": 372,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-40.json",
+    "line": 376,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A13",
+    "path": "content/lessons/lesson-10.json",
+    "line": 694,
+    "before": "σὺ με ἀκούεις",
+    "after": "σὺ ἐμοῦ ἀκούεις"
+  },
+  {
+    "finding": "A13",
+    "path": "content/lessons/lesson-10.json",
+    "line": 2652,
+    "before": "σὺ με ἀκούεις",
+    "after": "σὺ ἐμοῦ ἀκούεις"
+  },
+  {
+    "finding": "A13",
+    "path": "content/lessons/lesson-10.json",
+    "line": 4258,
+    "before": "σὺ με ἀκούεις",
+    "after": "σὺ ἐμοῦ ἀκούεις"
+  },
+  {
+    "finding": "A17",
+    "path": "content/lessons/lesson-10.json",
+    "line": 80,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "content/lessons/lesson-10.json",
+    "line": 82,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "content/lessons/lesson-10.json",
+    "line": 84,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "content/lessons/lesson-10.json",
+    "line": 307,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "content/lessons/lesson-10.json",
+    "line": 356,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "content/lessons/lesson-10.json",
+    "line": 487,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A17",
+    "path": "content/lessons/lesson-10.json",
+    "line": 1043,
+    "before": "Προξένος",
+    "after": "Πρόξενος"
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-47.json",
+    "line": 430,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A15",
+    "path": "content/lessons/lesson-46.json",
+    "line": 389,
+    "before": "πλείω ἀπόδειξιν δεῖται",
+    "after": "πλείονος ἀποδείξεως δεῖται"
+  },
+  {
+    "finding": "A24",
+    "path": "content/lessons/lesson-46.json",
+    "line": 430,
+    "before": "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence.",
+    "after": "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
+  },
+  {
+    "finding": "A08",
+    "path": "content/lessons/lesson-11.json",
+    "line": 98,
+    "before": "Δελφοί, Δελφῶν, αἱ",
+    "after": "Δελφοί, Δελφῶν, οἱ"
+  },
+  {
+    "finding": "A08",
+    "path": "content/lessons/lesson-11.json",
+    "line": 96,
+    "before": "αἱ Δελφοί",
+    "after": "οἱ Δελφοί"
+  },
+  {
+    "finding": "A08",
+    "path": "content/lessons/lesson-11.json",
+    "line": 100,
+    "before": "αἱ Δελφοί",
+    "after": "οἱ Δελφοί"
+  },
+  {
+    "finding": "A08",
+    "path": "content/lessons/lesson-11.json",
+    "line": 985,
+    "before": "αἱ Δελφοί",
+    "after": "οἱ Δελφοί"
+  },
+  {
+    "finding": "A18",
+    "path": "content/lessons/lesson-9.json",
+    "line": 635,
+    "before": "The familiar λύομεν has its accent on the first syllable; λύουσι has it on the next-to-last syllable.",
+    "after": "The familiar λύομεν and λύουσι both have an acute on the antepenult. The final ι in -ουσι(ν) is short; the long ου in the penult does not prevent recessive accent on the antepenult."
+  }
+]

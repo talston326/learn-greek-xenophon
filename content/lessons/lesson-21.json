@@ -356,11 +356,11 @@
         ]
       },
       {
-        "greek": "Οἱ Ἕλληνες βουλὴν ἔλαβον περὶ τῆς σωτηρίας. τὸν μὲν ἀγῶνα τὸν παρ᾽ ἑαυτοῖς ἐνίκησαν, τὸν δὲ Κῦρον ἀπώλεσαν. νῦν δεῖ αὐτοὺς ὁδὸν πρὸς τὴν Ἑλλάδα ζητεῖν.",
+        "greek": "Οἱ Ἕλληνες ἐβουλεύοντο περὶ τῆς σωτηρίας. τὸν μὲν ἀγῶνα τὸν παρ᾽ ἑαυτοῖς ἐνίκησαν, τὸν δὲ Κῦρον ἀπώλεσαν. νῦν δεῖ αὐτοὺς ὁδὸν πρὸς τὴν Ἑλλάδα ζητεῖν.",
         "gloss": [
           {
-            "greek": "βουλὴν ἔλαβον",
-            "english": "took counsel; second aorist of λαμβάνω"
+            "greek": "ἐβουλεύοντο",
+            "english": "were deliberating; imperfect middle of βουλεύομαι, supported background action"
           },
           {
             "greek": "τὸν μὲν ἀγῶνα τὸν παρ᾽ ἑαυτοῖς",
@@ -385,7 +385,7 @@
         ]
       }
     ],
-    "translation": "The Greeks advanced toward their opponents. The opponents fled; the Greeks pursued them, but told one another to keep their formation.\n\nThe Greeks defeated the opponents in front of them; Cyrus, however, sought his brother. The Greeks’ victory did not decide the whole battle.\n\nCyrus saw the king and rushed toward him. A few friends went with him. There Cyrus fell and died.\n\nThe Greeks did not see Cyrus dying. They considered the victory in their own sector great. They had not yet learned what had happened to Cyrus.\n\nOn the next day messengers came to the Greeks. They said Cyrus was dead. On hearing the report, the soldiers learned of the disaster.\n\nThe Greeks took counsel about survival. They won the struggle in their own sector, but lost Cyrus. Now they must seek a route toward Greece.",
+    "translation": "The Greeks advanced toward their opponents. The opponents fled; the Greeks pursued them, but told one another to keep their formation.\n\nThe Greeks defeated the opponents in front of them; Cyrus, however, sought his brother. The Greeks’ victory did not decide the whole battle.\n\nCyrus saw the king and rushed toward him. A few friends went with him. There Cyrus fell and died.\n\nThe Greeks did not see Cyrus dying. They considered the victory in their own sector great. They had not yet learned what had happened to Cyrus.\n\nOn the next day messengers came to the Greeks. They said Cyrus was dead. On hearing the report, the soldiers learned of the disaster.\n\nThe Greeks were deliberating about survival. They won the struggle in their own sector, but lost Cyrus. Now they must seek a route toward Greece.",
     "sourceCitation": "Xenophon, Anabasis 1.8.17–29; 2.1.1–4. https://cais-soas.com/CAIS/History/hakhamaneshian/xenophon/anabasis/xeno_anbs_book_1.htm https://cais-soas.com/CAIS/History/hakhamaneshian/xenophon/anabasis/xeno_anbs_book_2.htm",
     "notesMarkdown": "The simplified Greek is newly composed for this course. It preserves the source distinctions explained above while reducing sentence complexity. The English translation aligns paragraph for paragraph. Supplementary grammar examples and commands illustrate forms and are not additional historical claims."
   },
@@ -398,7 +398,7 @@
         "body": [
           "νίκη means victory, while συμφορά means disaster. In this lesson both words describe the same battlefield at different scales. The possessive phrase ἡ τῶν Ἑλλήνων νίκη identifies whose local success is meant; it does not assert Cyrus’s accession.",
           "ἄγγελος is a messenger and ἀγγελία a report. Follow the message from arrival to learning: ἦλθον, then ἔμαθον. These whole-event forms move the narrative through a change in knowledge.",
-          "σωτηρία, survival or deliverance, becomes the army’s new concern. βουλὴν λαμβάνειν means to take counsel: the reading uses the aorist βουλὴν ἔλαβον. Distinguish a verb’s lexical meaning from the event’s effect on the story."
+          "σωτηρία, survival or deliverance, becomes the army’s new concern. ἐβουλεύοντο means they were deliberating: this imperfect middle of βουλεύομαι supplies background action. Contrast it with the whole-event second aorists ἦλθον and ἔμαθον; the grammar example uses ἔλαβον literally with τὰ δῶρα."
         ],
         "display": [
           {
@@ -414,8 +414,8 @@
             "english": "messenger / report"
           },
           {
-            "greek": "βουλὴν ἔλαβον",
-            "english": "they took counsel"
+            "greek": "ἐβουλεύοντο",
+            "english": "they were deliberating"
           },
           {
             "greek": "σωτηρία",
@@ -481,8 +481,8 @@
         },
         "examples": [
           {
-            "greek": "οἱ στρατιῶται τὴν βουλὴν ἔλαβον.",
-            "english": "The soldiers took counsel."
+            "greek": "οἱ στρατιῶται τὰ δῶρα ἔλαβον.",
+            "english": "The soldiers took the gifts."
           }
         ],
         "checks": [
@@ -2278,28 +2278,28 @@
           "type": "multiple-choice",
           "topic": "word-study",
           "category": "Grammar",
-          "prompt": "What does βουλὴν ἔλαβον mean?",
-          "explanation": "The noun and verb form an idiom about deliberation.",
+          "prompt": "What does ἐβουλεύοντο mean?",
+          "explanation": "The imperfect middle describes deliberation in progress, not a second-aorist event.",
           "choices": [
             {
               "text": "they fled the battle",
               "correct": false,
-              "feedback": "Review: The noun and verb form an idiom about deliberation."
+              "feedback": "Review: The imperfect middle describes deliberation in progress, not a second-aorist event."
             },
             {
-              "text": "they took counsel",
+              "text": "they were deliberating",
               "correct": true,
-              "feedback": "Correct: The noun and verb form an idiom about deliberation."
+              "feedback": "Correct: The imperfect middle describes deliberation in progress, not a second-aorist event."
             },
             {
               "text": "they saw the king",
               "correct": false,
-              "feedback": "Review: The noun and verb form an idiom about deliberation."
+              "feedback": "Review: The imperfect middle describes deliberation in progress, not a second-aorist event."
             },
             {
               "text": "they died",
               "correct": false,
-              "feedback": "Review: The noun and verb form an idiom about deliberation."
+              "feedback": "Review: The imperfect middle describes deliberation in progress, not a second-aorist event."
             }
           ]
         },

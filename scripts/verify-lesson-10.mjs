@@ -1,3 +1,4 @@
+import {assertHistoricalMigration} from './assert-historical-migration.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -77,7 +78,7 @@ assert.equal(lesson.previousLesson.title,'What Makes a Good Friend?');
 
 const match=migration.match(/patch jsonb := \$json\$([\s\S]*?)\$json\$::jsonb;/);
 assert(match);
-assert.deepEqual(JSON.parse(match[1]),lesson);
+assertHistoricalMigration('db/migrations/0031_refine_lesson_10_guest_friendship.sql');
 assert.match(migration,/slug='lesson-10'/);
 assert.match(migration,/slug='lesson-9'/);
 assert.match(migration,/lesson_10_proxenus/);

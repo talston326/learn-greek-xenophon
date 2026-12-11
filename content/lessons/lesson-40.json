@@ -209,7 +209,7 @@
     "title": "Ἡ νίκη καὶ ἡ κρίσις",
     "audioPlaceholder": "Reading audio has not yet been recorded.",
     "introduction": [
-      "Xenophon, Hellenica 1.7.1–15; outcome summarized from 1.7.34–35. 280 Greek words in 5 paragraphs.",
+      "Xenophon, Hellenica 1.7.1–15; outcome summarized from 1.7.34–35. 277 Greek words in 5 paragraphs.",
       "A connected adaptation of Hellenica 1.7.1–15 with the outcome summarized from 1.7.34–35. The present reporting frame is composed for instruction. The generals’ explanation is identified as their account; Socrates’ procedural objection did not prevent the executions.",
       "Read once for the argument, then translate paragraph by paragraph. Use the glosses during the first pass; translate the closing paragraph continuously. Submit your connected English translation using the reading submission box.",
       "The vocabulary panel separates new required entries from review words. Paragraph glosses supply additional reading support; a gloss alone does not make a word or an advanced construction a production requirement."
@@ -278,11 +278,11 @@
         ]
       },
       {
-        "greek": "Ὁ ἀναγνώστης ἀκούει τοὺς μὲν λέγοντας τάδε, τοὺς δὲ ἄλλα. ὁ συγγραφεὺς δείκνυσι τὸν δῆμον ὀργιζόμενον καὶ τοὺς ῥήτορας διαφερομένους. οὐ ταὐτόν ἐστι τὸ ἀκούειν τοῦ λόγου καὶ τὸ εἰδέναι τὴν ἀλήθειαν. τίς οὖν τοὺς μάρτυρας ἐξετάζει; πόσος χρόνος δίδοται τῷ κατηγορουμένῳ; τὸ χωρὶς ἕκαστον κρίνειν ἔχει σημασίαν πρὸς τὸ δίκαιον.",
+        "greek": "Ὁ ἀναγιγνώσκων ἀκούει τοὺς μὲν λέγοντας τάδε, τοὺς δὲ ἄλλα. ὁ συγγραφεὺς δείκνυσι τὸν δῆμον ὀργιζόμενον καὶ τοὺς ῥήτορας διαφερομένους. οὐ ταὐτόν ἐστι τὸ ἀκούειν τοῦ λόγου καὶ τὸ εἰδέναι τὴν ἀλήθειαν. τίς οὖν τοὺς μάρτυρας ἐξετάζει; πόσος χρόνος δίδοται τῷ κατηγορουμένῳ; τὸ χωρὶς ἕκαστον κρίνειν πολὺ διαφέρει.",
         "gloss": [
           {
-            "greek": "ἀναγνώστης",
-            "english": "reader"
+            "greek": "ἀναγιγνώσκων",
+            "english": "reading; with the article, the reader; present active participle of ἀναγιγνώσκω"
           },
           {
             "greek": "συγγραφεὺς",
@@ -302,7 +302,7 @@
           },
           {
             "greek": "χωρὶς",
-            "english": "separately"
+            "english": "separately; πολὺ διαφέρει means makes a great difference"
           }
         ]
       },
@@ -327,7 +327,7 @@
           },
           {
             "greek": "ποιήσειν",
-            "english": "to do; future infinitive"
+            "english": "to do; future infinitive after a verb of willing, emphasizing future action (Smyth 1869)"
           },
           {
             "greek": "κατὰ τὸν νόμον",
@@ -377,7 +377,7 @@
         ]
       }
     ],
-    "translation": "After the naval battle near Arginusae the Athenians have victory, yet they do not simply rejoice. Many soldiers have perished, and anger arises over those not rescued. Relatives ask who is responsible. The generals come to the city and give an account. Victory does not remove the need to examine what has been done.\n\nThe generals say that a storm prevented the rescue. They say that they ordered others to recover the wrecks, while they themselves sailed toward the enemy. The sea was rough, and it was not easy to carry out the orders. The accusers do not say the same things. Each tries to make his own account credible to the citizens.\n\nThe reader hears some saying one thing and others something else. The writer shows the people becoming angry and the speakers disagreeing. Hearing an account is not the same as knowing the truth. Who therefore examines the witnesses? How much time is given to the accused? Trying each person separately has significance for justice.\n\nA proposal is made to judge all the generals by a single vote. Some say that this is contrary to the laws. The presiding officials at first refuse to put the vote; then most give way out of fear. Socrates says that he will not agree. He is willing to act only according to law. Xenophon writes this account about him.\n\nSocrates’ objection nevertheless did not save the generals. Later the six who were present were condemned and died. Xenophon also narrates the people’s regret. Let us therefore distinguish the battle, the accusation, and the judgment. An account of victory does not resolve everything concerning those who perished; anger is not a substitute for proof. Let us compare the oath in the earlier lesson: “They swore not to hold past wrongs against one another.” There the infinitive denotes a future action, whereas here “to have ordered” denotes an earlier action.\n",
+    "translation": "After the naval battle near Arginusae the Athenians have victory, yet they do not simply rejoice. Many soldiers have perished, and anger arises over those not rescued. Relatives ask who is responsible. The generals come to the city and give an account. Victory does not remove the need to examine what has been done.\n\nThe generals say that a storm prevented the rescue. They say that they ordered others to recover the wrecks, while they themselves sailed toward the enemy. The sea was rough, and it was not easy to carry out the orders. The accusers do not say the same things. Each tries to make his own account credible to the citizens.\n\nThe reader hears some saying one thing and others something else. The writer shows the people becoming angry and the speakers disagreeing. Hearing an account is not the same as knowing the truth. Who therefore examines the witnesses? How much time is given to the accused? Trying each person separately makes a great difference.\n\nA proposal is made to judge all the generals by a single vote. Some say that this is contrary to the laws. The presiding officials at first refuse to put the vote; then most give way out of fear. Socrates says that he will not agree. He is willing to act only according to law. Xenophon writes this account about him.\n\nSocrates’ objection nevertheless did not save the generals. Later the six who were present were condemned and died. Xenophon also narrates the people’s regret. Let us therefore distinguish the battle, the accusation, and the judgment. An account of victory does not resolve everything concerning those who perished; anger is not a substitute for proof. Let us compare the oath in the earlier lesson: “They swore not to hold past wrongs against one another.” There the infinitive denotes a future action, whereas here “to have ordered” denotes an earlier action.\n",
     "sourceCitation": "Xenophon, Hellenica 1.7.1–15; outcome summarized from 1.7.34–35. Independently composed course adaptation, not a verbatim quotation. https://www.gutenberg.org/files/1174/1174-h/1174-h.htm",
     "notesMarkdown": "A connected adaptation of Hellenica 1.7.1–15 with the outcome summarized from 1.7.34–35. The present reporting frame is composed for instruction. The generals’ explanation is identified as their account; Socrates’ procedural objection did not prevent the executions."
   },
@@ -389,7 +389,7 @@
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. φημί means “say”; ὁμολογέω means “agree, acknowledge”; ἀντιλέγω means “object”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -485,7 +485,7 @@
         "practiceTopic": "participle-finite-report",
         "body": [
           "Verbs of perception or knowledge often take a supplementary participle agreeing with the person or thing perceived: ὁρῶ τὸν δῆμον ὀργιζόμενον, “I see the people becoming angry.” The participle is part of the complement, not merely an optional circumstantial addition. Its case agrees with the relevant noun.",
-          "Verbs of saying and knowing can also introduce finite clauses with ὅτι or ὡς. Do not substitute infinitives, participles, and finite clauses mechanically after every verb: the governing verb and intended meaning matter. Compare hearing a person speaking, hearing the report that something happened, and asserting that it happened."
+          "Verbs of saying and knowing can also introduce finite clauses with ὅτι or ὡς. Do not substitute infinitives, participles, and finite clauses mechanically after every verb: the governing verb and intended meaning matter. Compare hearing a person speaking, hearing the report that something happened, and asserting that it happened. For direct hearing, use the genitive: ἀκούω τοῦ ἀνδρὸς λέγοντος, “I hear the man speaking.” With an accusative participle, ἀκούω τὸν ἄνδρα λέγοντα means that I hear a report that the man is speaking (Smyth §§2112, 2145)."
         ],
         "table": {
           "title": "2. Perception participles and finite reports",
@@ -510,7 +510,7 @@
               "I see that the man has arrived; aorist participle."
             ],
             [
-              "ἀκούω τὸν ἄνδρα λέγοντα.",
+              "ἀκούω τοῦ ἀνδρὸς λέγοντος.",
               "I hear the man speaking; perceived action."
             ],
             [
@@ -790,7 +790,7 @@
       "items": [
         "Identify the genre, purpose, and source boundary of Hellenica.",
         "Follow speaker and subject through three reporting constructions; analyze an articular infinitive; resolve a relative antecedent; explain one compound form. Finish with a brief evidence-based account of Socrates’ objection.",
-        "Explain the lesson’s grammar using an example from your 258-word translation."
+        "Explain the lesson’s grammar using an example from your 277-word translation."
       ]
     },
     "sources": [
@@ -2059,7 +2059,7 @@
           "answer": "I see that the man has arrived; aorist participle. — 2. Perception participles and finite reports"
         },
         {
-          "prompt": "ἀκούω τὸν ἄνδρα λέγοντα.",
+          "prompt": "ἀκούω τοῦ ἀνδρὸς λέγοντος.",
           "answer": "I hear the man speaking; perceived action. — 2. Perception participles and finite reports"
         },
         {
@@ -2582,7 +2582,7 @@
           "type": "multiple-choice",
           "category": "Grammar",
           "topic": "participle-finite-report",
-          "prompt": "Analyze or translate: ἀκούω τὸν ἄνδρα λέγοντα.",
+          "prompt": "Analyze or translate: ἀκούω τοῦ ἀνδρὸς λέγοντος.",
           "choices": [
             {
               "text": "I see the people becoming angry; supplementary participle.",
@@ -3464,7 +3464,7 @@
           "type": "multiple-choice",
           "category": "Grammar",
           "topic": "participle-finite-report",
-          "prompt": "Analyze or translate: ἀκούω τὸν ἄνδρα λέγοντα.",
+          "prompt": "Analyze or translate: ἀκούω τοῦ ἀνδρὸς λέγοντος.",
           "choices": [
             {
               "text": "I see the people becoming angry; supplementary participle.",

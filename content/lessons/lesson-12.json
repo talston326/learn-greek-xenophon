@@ -198,7 +198,6 @@
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν πάλιν εἰς τὰς Ἀθήνας ἔρχεται. ὁ δὲ Σωκράτης περὶ τῆς μαντείας ἀκούει.",
         "gloss": [
           {
             "greek": "πάλιν",
@@ -224,10 +223,10 @@
             "greek": "ἀκούει",
             "english": "he hears"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν πάλιν εἰς τὰς Ἀθήνας ἔρχεται. ὁ δὲ Σωκράτης περὶ τῆς μαντείας ἀκούει."
       },
       {
-        "greek": "ἐπεὶ δὲ πάλιν ἦλθε, λέγει τὴν μαντείαν τῷ Σωκράτει.",
         "gloss": [
           {
             "greek": "ἐπεὶ",
@@ -249,10 +248,10 @@
             "greek": "τῷ Σωκράτει",
             "english": "to Socrates; dative recipient"
           }
-        ]
+        ],
+        "greek": "ἐπεὶ δὲ πάλιν ἦλθε, λέγει τὴν μαντείαν τῷ Σωκράτει."
       },
       {
-        "greek": "ὁ δ᾽ ἀκούσας ᾐτιᾶτο αὐτὸν ὅτι οὐ τοῦτο πρῶτον ἠρώτα· πότερον λῷον εἴη αὐτῷ πορεύεσθαι ἢ μένειν;",
         "gloss": [
           {
             "greek": "ὁ δ᾽",
@@ -294,10 +293,10 @@
             "greek": "πορεύεσθαι ἢ μένειν",
             "english": "to travel or to stay; infinitives"
           }
-        ]
+        ],
+        "greek": "ὁ δ᾽ ἀκούσας ᾐτιᾶτο αὐτὸν ὅτι οὐ τοῦτο πρῶτον ἠρώτα· πότερον λῷον εἴη αὐτῷ πορεύεσθαι ἢ μένειν;"
       },
       {
-        "greek": "ἀλλ᾽ αὐτὸς κρίνας ἰτέον εἶναι τοῦτ᾽ ἐπυνθάνετο· ὅπως ἂν κάλλιστα πορευθείη.",
         "gloss": [
           {
             "greek": "ἀλλ᾽",
@@ -327,10 +326,10 @@
             "greek": "πορευθείη",
             "english": "he might travel; aorist optative"
           }
-        ]
+        ],
+        "greek": "ἀλλ᾽ αὐτὸς κρίνας ἰτέον εἶναι τοῦτ᾽ ἐπυνθάνετο· ὅπως ἂν κάλλιστα πορευθείη."
       },
       {
-        "greek": "ἐπεὶ μέντοι οὕτως ἤρου, ταῦτ᾽, ἔφη, χρὴ ποιεῖν ὅσα ὁ θεὸς ἐκέλευσεν.",
         "gloss": [
           {
             "greek": "ἐπεὶ μέντοι",
@@ -360,10 +359,10 @@
             "greek": "ὁ θεὸς ἐκέλευσεν",
             "english": "the god instructed; aorist"
           }
-        ]
+        ],
+        "greek": "ἐπεὶ μέντοι οὕτως ἤρου, ταῦτ᾽, ἔφη, χρὴ ποιεῖν ὅσα ὁ θεὸς ἐκέλευσεν."
       },
       {
-        "greek": "ὁ μὲν δὴ Ξενοφῶν οὕτω θυσάμενος οἷς ἀνεῖλεν ὁ θεὸς ἐξέπλει,",
         "gloss": [
           {
             "greek": "ὁ μὲν δὴ Ξενοφῶν",
@@ -385,10 +384,10 @@
             "greek": "ἐξέπλει",
             "english": "he sailed away; imperfect"
           }
-        ]
+        ],
+        "greek": "ὁ μὲν δὴ Ξενοφῶν οὕτω θυσάμενος οἷς ἀνεῖλεν ὁ θεὸς ἐξέπλει,"
       },
       {
-        "greek": "καὶ καταλαμβάνει ἐν Σάρδεσι Πρόξενον καὶ Κῦρον μέλλοντας ἤδη ὁρμᾶν τὴν ἄνω ὁδόν, καὶ συνεστάθη Κύρῳ.",
         "gloss": [
           {
             "greek": "καταλαμβάνει",
@@ -414,10 +413,10 @@
             "greek": "συνεστάθη Κύρῳ",
             "english": "he was introduced to Cyrus; dative of person"
           }
-        ]
+        ],
+        "greek": "καὶ καταλαμβάνει ἐν Σάρδεσι Πρόξενον καὶ Κῦρον μέλλοντας ἤδη ὁρμᾶν τὴν ἄνω ὁδόν, καὶ συνεστάθη Κύρῳ."
       },
       {
-        "greek": "Ὁ Ξενοφῶν οὖν σὺν τῷ Προξένῳ πρὸς Κῦρον πορεύεται. ἡ ἄνω ὁδὸς ἤδη ἄρχεται.",
         "gloss": [
           {
             "greek": "Ὁ Ξενοφῶν οὖν",
@@ -443,7 +442,8 @@
             "greek": "ἤδη ἄρχεται",
             "english": "is now beginning; middle form"
           }
-        ]
+        ],
+        "greek": "Ὁ Ξενοφῶν οὖν σὺν τῷ Προξένῳ πρὸς Κῦρον πορεύεται. ἡ ἄνω ὁδὸς ἤδη ἄρχεται."
       }
     ],
     "translation": "Xenophon comes back to Athens. Socrates hears about the oracle.\n\nWhen he had returned, he reports the oracle’s response to Socrates.\n\nAfter hearing him, Socrates reproached him because he had not first asked this: was it better for him to go or to stay?\n\nInstead, having decided himself that he must go, he asked this: how he might travel as well as possible.\n\nNevertheless, since you asked in this way, he said, you must do what the god instructed.\n\nXenophon, then, sacrificed as the god had directed and sailed away.\n\nHe finds Proxenus and Cyrus at Sardis already about to set out on the journey inland, and he is introduced to Cyrus.\n\nSo Xenophon travels with Proxenus toward Cyrus. The journey inland is now beginning.",
@@ -5048,7 +5048,7 @@
           "explanation": "πορεύομαι means travel, go.",
           "choices": [
             {
-              "text": "come, go",
+              "text": "receive, accept",
               "correct": false,
               "feedback": "Correct answer: travel, go. πορεύομαι means travel, go."
             },

@@ -1,0 +1,55 @@
+{
+  "branchId": "br-crimson-voice-ammhjr7z",
+  "parentBranchId": "br-hidden-bird-amzomz4b",
+  "endpointId": "ep-square-bar-amnqccvy",
+  "database": "neondb",
+  "startedAt": "2026-12-10T23:11:13.973Z",
+  "productionWrites": 0,
+  "migrations": [
+    {
+      "name": "0050",
+      "status": "applied",
+      "sha256": "42516b233197628262ccf5a9c7afcbc2a01757e0e43fe6aa79546415ff28b5dd",
+      "durationMs": 74
+    },
+    {
+      "name": "0051",
+      "status": "applied",
+      "sha256": "5273a98349f92d42ba89ef4e4e9761fbade45a02dbc84cc0d01bff9f10ce4c99",
+      "durationMs": 6033
+    }
+  ],
+  "status": "passed",
+  "serverVersion": "17.12 (8929cf4)",
+  "contentRowsVerified": 96,
+  "archivedVersionsVerified": 26,
+  "schema": {
+    "data_type": "text",
+    "is_nullable": "NO",
+    "column_default": "'legacy'::text",
+    "comment": "SHA-256 of current private question bank and grading instructions; legacy checks remain historical records."
+  },
+  "unchangedTableProjections": 42,
+  "preservedLearnerTables": [
+    "exercise_attempts",
+    "flashcard_reviews",
+    "lesson_progress",
+    "student_lesson_test_grades",
+    "student_progress",
+    "translation_checks",
+    "user_reading_translations",
+    "user_achievements"
+  ],
+  "idempotence": "passed",
+  "atomicConflictRefusal": {
+    "status": "passed",
+    "sqlState": "P0001",
+    "message": "Content drift: vocabulary_items/95987a33-864b-4e06-bc53-9af9a2bd8ade. Review current data before release."
+  },
+  "readingTranslationIntegration": {
+    "exitCode": 0,
+    "status": "passed"
+  },
+  "integrationCleanup": "passed",
+  "finishedAt": "2026-12-10T23:12:06.311Z"
+}

@@ -1,0 +1,620 @@
+[
+  {
+    "path": "AGENTS.md",
+    "beforeSha256": null,
+    "afterSha256": "9f1f3ec1e79d7f0dbc5a3f06a624864526bd693b716d6b55703c4aeb99806a8e",
+    "change": "new"
+  },
+  {
+    "path": "apology-reader-data.js",
+    "beforeSha256": "3b85bf652906c4770ad94ce40c24d0969fc092c3b27d8d5fade8a4b48bf78c74",
+    "afterSha256": "7bfe614ea58aa210c31ba0d82d6c0c8f4d00ba433691d88608806bdcadac1e9e",
+    "change": "modified"
+  },
+  {
+    "path": "apology-reader.html",
+    "beforeSha256": "bed69cacc707e173b7b68624ba0f27263bc180db916583064249a45c044e795a",
+    "afterSha256": "215fc3177d02dacf9e62a1a1c8228345270fb4b2f78563a60c3255c71ced5409",
+    "change": "modified"
+  },
+  {
+    "path": "apology-reader.js",
+    "beforeSha256": "fbc9b95039b6908313e05171e1b02462c556c62095913c8ccb3e04a697d46ad4",
+    "afterSha256": "18801b5d87eaedd2ddd919ba63830a7685620489a20fa4855ae759f0e96401ef",
+    "change": "modified"
+  },
+  {
+    "path": "apology-reading-order-data.js",
+    "beforeSha256": "62b1249b2b136d3f309ffe985e622f072d83356916e9ad00794d8652e17a12a7",
+    "afterSha256": "9e7468e5ab4f47ef7c2330360cdc2182baf8c75c2948d32512a586a87ea53f61",
+    "change": "modified"
+  },
+  {
+    "path": "content/apology/reader-sections.json",
+    "beforeSha256": null,
+    "afterSha256": "86640c9407cc97e6116ee5e03aabb230315809acd355c647008bc579362efe9f",
+    "change": "new"
+  },
+  {
+    "path": "content/grammar-translations.json",
+    "beforeSha256": "1c2c6494dd1d1e1fdb741f52d13742b95f1b70530b1dad98dbd60c75ab2f3e3d",
+    "afterSha256": "c90ed0d0778d069b5aedf24b550ddd49bd943573cae5a092dd30fd23864e1014",
+    "change": "modified"
+  },
+  {
+    "path": "content/lesson-1-reading.json",
+    "beforeSha256": null,
+    "afterSha256": "cadef1fef9319c76381bbdc5ef8d959ff8d146e13abd2a09b1c2e8d7fbdb2eb6",
+    "change": "new"
+  },
+  {
+    "path": "content/lessons/lesson-10.json",
+    "beforeSha256": "0bc444158939e98a9301f0735bf5449ff90532e09d51980232df795e5ec212ac",
+    "afterSha256": "622c99fdd26e77b4b3d70861c4ad7dd320417a83ecd9b59c6caaff937bd8fc72",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-11.json",
+    "beforeSha256": "1c1d8a8b07635513a85bb7bec947be3a6ca68962929ec4074f447bae15dcfe39",
+    "afterSha256": "31ccd484e7b0d8b2c1302606c2a8d7ea25b6a48f74c81cbb01c8628b7f7fb046",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-12.json",
+    "beforeSha256": "61bbcc232cf11d8f9a5353acd1bea861a91a7b04a613ba81e93f338b3084cc18",
+    "afterSha256": "453de0d44ee936199394277addf3c805ce94e0b2ce82e4879fb63c8a981b7d2a",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-13.json",
+    "beforeSha256": "c45f8a67abafb6e43138f1931abda5188adf37a571dc2c4ddbe2680674d8526d",
+    "afterSha256": "dfa0b758cc8c777d3203666e6339ed5a804cae4e5520d9e000a9dd8e8a4ec610",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-14.json",
+    "beforeSha256": "59e3c541c937899823eb577abbda442efd43dd87df1022ea567ede18fe10a8d4",
+    "afterSha256": "600e2aa37aaab309b066447c558c320f4193b915b82e318c0350d286989116b3",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-15.json",
+    "beforeSha256": "bd8ea658c648a33c2e47bb4db29b6128bd9c44c18e8ca331ba7dccdd9ba5accd",
+    "afterSha256": "9710dd1e5f914ae61bcb8e44e717600126a707425039379cf518a65eb137b555",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-16.json",
+    "beforeSha256": "3bad388619c654121231feda9832dfc2d0293a88cf2ef04e121c68b8b9179a48",
+    "afterSha256": "82b913058b586c43d0e65cbb7d125acfc26bfe266f2f14e5f2350f2bd510d664",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-17.json",
+    "beforeSha256": "cec36bb246cedeff53c0f9aabb313a12dd380e7ad1a552ab11fd3305e1b089a1",
+    "afterSha256": "f3db56037c69a6acd4c609a7850511539848ac7a770505ae0fbe61dd6991bb7e",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-18.json",
+    "beforeSha256": "a2515119fa993403554874749df139d9cc8fb131460f5426a8c7eceb812c95e9",
+    "afterSha256": "55e84de98798a6185cf9d40bda8161f49d3dd422003346f90a21c771990d5125",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-19.json",
+    "beforeSha256": "2cfb3e6dedc385774cbefe34794b7a02c684ca85e6659541cff8a595a97a6e47",
+    "afterSha256": "6bedb4a91e6352ce872483db393444fe785860cc3ba6924852a5a4d0cffe9747",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-20.json",
+    "beforeSha256": "bdf6485489d7cb955f47a9ff5159035bbed21db4705f40cdac92e19cf1e44987",
+    "afterSha256": "c7468e27d13fddf186662009710a8b7301841d96fb95e72da629bb782a008efa",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-21.json",
+    "beforeSha256": "23a8435d288097e99f05249b89c4d5de4f8a067f4dcc2dd2245c46130dd1a22c",
+    "afterSha256": "f0daeb5dd7d5a06a69c7220ad43ed1921aeae07d645b7975e98a0e02aeefa2ed",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-22.json",
+    "beforeSha256": "67a65922a2050ce11cd1364199fba88bd11e9026ec344f5574deafe5b36fbaa7",
+    "afterSha256": "7bf9660ef4046706c99b1371bbfe0d404bd0fcd6e530a34232cb5aa27695946d",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-23.json",
+    "beforeSha256": "aacdde1d07747566c3a5f557161afe62e7623736ac5c61ddf8716e82cad2a367",
+    "afterSha256": "d42eb732d03ac7b0269fcb1f58ba5573359e6d75f9c05468d3a247c21083eca4",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-24.json",
+    "beforeSha256": "11cf6d19bfdc9056e4a19767a43140c8e7a0d3ffc1728a90f07108d270de5d0a",
+    "afterSha256": "ba3de5ba47732f1004cfd927f9155b8d8ae69529bb34d752d7b7036ef4063841",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-28.json",
+    "beforeSha256": "3ede4439d2100ee44f359077f331cbe71f89368f4e856650a63489bbf41be8dd",
+    "afterSha256": "9e91fca8fd1893e8ba9efad1598abcad24b678247309e73807046a56408cc52d",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-34.json",
+    "beforeSha256": "7f870f5c1a523907362075944e327e5090078f54a17442682813632d7af9ac28",
+    "afterSha256": "6c5c9c3d5c7f24af68337d2b91b608e2cb75bba70ae021f978c3665a58a8d5be",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-37.json",
+    "beforeSha256": "a282d27a00f3a433f310a29957458fc9ee151e156709a249b688879b60cee90f",
+    "afterSha256": "7960b13fc1c16acdf869523afde9c85772866a225ac1ae65ac2b4fe40c8d82ed",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-38.json",
+    "beforeSha256": "a71e491efc9af6c83a578a1707cc98fed91659f7581ea8a01bcb8fa1aa95e94d",
+    "afterSha256": "24c4c3351a46e6d19689fa22ba8f6ad82b2aea0a45597b5499b5c15900ed97a5",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-39.json",
+    "beforeSha256": "d9b58a2c03d1860390b0f3969eafdf0aaddb09bbe9c05607f8858608052bc114",
+    "afterSha256": "ca70efb7e24788ff5e6eca05c4a7009a6526c4a822897a3fc2629df75b6762b5",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-40.json",
+    "beforeSha256": "ec3d2c052918845481bc19758737bb0b1b26565dda086c30ee716cf23bdf3ad1",
+    "afterSha256": "8d6ccb4f8e7253ed1f28f50881a9d09913e626ae20a0cb71d40c70b8ebee89ef",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-41.json",
+    "beforeSha256": "d10135f40a82aeab1f6f13accec93229485910aaf8f9f4491195aeedbcd7b506",
+    "afterSha256": "39701486587407bdf34f879b275b6d2388eddd52d9bc12bf03baa087933a0479",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-42.json",
+    "beforeSha256": "e932546c19338df8ec4aafaf1378ac7fb2ae60608e09ac2ea25b6d3a9982613d",
+    "afterSha256": "bc4d2f94d45d9d87839ca57795941e2514f792fe867aad376a44690102367e1f",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-43.json",
+    "beforeSha256": "d3030341be947dd15b60133ba99a3ed392788f707aff19d6138b03b4945c89fc",
+    "afterSha256": "09840e088d04fd444db61301fcf74957039714d76b474e3ec7f18adb68c6910b",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-44.json",
+    "beforeSha256": "3400eca2a87ee62236dba311f97c8adeb0d6acba2b259ace8ff581954f5d6164",
+    "afterSha256": "8143a3757b4272f15bc1cbf0f98e010ef75ae056a000145910c59d4f0201e3fa",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-45.json",
+    "beforeSha256": "fe7950e6a97ef600eb52d8bc92d95c092972e54fb8448ccd5277867f999002aa",
+    "afterSha256": "edc230fdf1ecbaedf44fbff1b39b6b9f4d7b9c141ca34e0854a086462e5e8901",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-46.json",
+    "beforeSha256": "c3f18f58a3a53bc4572b30756a59cc73b678b5f0ddc836322946f0d026c6af39",
+    "afterSha256": "261b8508793c32e3cfe53fc4d7d347527e17a96ab5c499ebf666406b202695c3",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-47.json",
+    "beforeSha256": "f3f2b32557987ea98f36179c1fdfcb7bb01ac1a4b04ae05cee9a6cebd14cfeeb",
+    "afterSha256": "481bac1558f77fc6f48f06563316a3df5741b6cf371fc315cf4c8d43b6bea9ba",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-48.json",
+    "beforeSha256": "5d74d7a25c7499de14fe693da39a1f0b11254b00415a63100cdf9eb9c99b584c",
+    "afterSha256": "353cf16fc7e4e08fff4dab043c119fe513e0f4856abf302a4259624da896bd5a",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-5.json",
+    "beforeSha256": "0947d5f64424a3285812e5716ac3505508bcd431771d19b6082c4a739f457b87",
+    "afterSha256": "a9000e15e202e2371488a2b3cb762ee5354d7e0d27f64546aa2b3511ecaa6c5f",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-6.json",
+    "beforeSha256": "64573bd515a8b71507cc8a49a68f143c0a54118f9d5508cf37b49b63b5bb1a0d",
+    "afterSha256": "69807619cee79d38855c3cc42187a5e77130acc6b18027e4e9ecb6203baa1da2",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-7.json",
+    "beforeSha256": "d149bc511ea7a79c21d4770483bdd179aa6295ef72a46d4ace1c4b0ea7eaafca",
+    "afterSha256": "73e559b8e2589b2f8a5156f3095875a4736b7e528e1028579e2da557a6125c6a",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-8.json",
+    "beforeSha256": "bbfd8c5e87479b6fb9de84bf63ee97acdd2a767c19bc28136242806b567437a3",
+    "afterSha256": "60b97601bddb6239a3545cdd87c1f537ec37a50cc6f65c51c31d09128c7d95b1",
+    "change": "modified"
+  },
+  {
+    "path": "content/lessons/lesson-9.json",
+    "beforeSha256": "3f8acabcb9c9a246b168a803894fdc700b2a6968aa1cbf4ba45aef0e4225aac3",
+    "afterSha256": "d55e16fcc9539b1f149f0a7f871abb645d2d191d6acfad5295d59dd1a5232c44",
+    "change": "modified"
+  },
+  {
+    "path": "content/module-1-review.json",
+    "beforeSha256": "794c6621de9d8071f49c36eee94f84c433dad8324fbcf66ea6cb21629f97cc9e",
+    "afterSha256": "6e5dce7c1cef4f0c8faf3c1ada9e1eac55b01bc351162bea557323f720e1952e",
+    "change": "modified"
+  },
+  {
+    "path": "content/vocabulary/reading-form-overrides.json",
+    "beforeSha256": "d9cd7c06632acbfc5451dac6ee6b5effbd2538cf3a394d31b1c1d9b4586f6935",
+    "afterSha256": "11dc2aff1ed95bedcbc966ca3e034c7e814eb9aa41b69d3f5d416c0a373cdde9",
+    "change": "modified"
+  },
+  {
+    "path": "content/vocabulary/reconciled.json",
+    "beforeSha256": "1649193c639b18cd2beb2fbcc5a3071063d2962feb823d57fba0a3033394241e",
+    "afterSha256": "8d2963cdd70f9495fc8bef89640215795c54090a9c4553236bad4888af1ecb04",
+    "change": "modified"
+  },
+  {
+    "path": "content/vocabulary/reconciled.mjs",
+    "beforeSha256": "ef1accd02d650bffedaa3e7666e75015b6e95e95c8fb57546a4f3d09442ea9b6",
+    "afterSha256": "1a7162a3446e3f527d4650d82c82d9bc14bcf416c91ec409db0722dc721cb4ab",
+    "change": "modified"
+  },
+  {
+    "path": "course-introduction.html",
+    "beforeSha256": "a313a1dd6459ae188d4fd559144ef682d531e57ae48370c8446ef86f0fe66e25",
+    "afterSha256": "b130fc5d309ba7a9f3a12a297ba29a9308d8bbb5b43b83f83a89ed48693bb78c",
+    "change": "modified"
+  },
+  {
+    "path": "db/migrations/0050_translation_content_cache_version.sql",
+    "beforeSha256": null,
+    "afterSha256": "42516b233197628262ccf5a9c7afcbc2a01757e0e43fe6aa79546415ff28b5dd",
+    "change": "new"
+  },
+  {
+    "path": "docs/classical-attic-authoring-standard.md",
+    "beforeSha256": null,
+    "afterSha256": "4f3753a326634e32ae122abcb09423d49a571941ea3c1890fb78a1de3ed89ad0",
+    "change": "new"
+  },
+  {
+    "path": "forms-data.js",
+    "beforeSha256": "4dd814757ba87c69b5cbad013aaffb345db9fc71818f4ea76b5ecd7aa5dbccf7",
+    "afterSha256": "1d15bd739214d4813aed4ea41a91423b389942363b5f9ecf66f1ec8bc8a6d8b6",
+    "change": "modified"
+  },
+  {
+    "path": "index.html",
+    "beforeSha256": "3a1ed5da406c0f22973e74e3136a10fb2e01eb9b25588b4f8d3b742a41f43d52",
+    "afterSha256": "19ff79ab7839f291bcac1e28a6c6a49413b2ffcb4d38477082043dd8d403a226",
+    "change": "modified"
+  },
+  {
+    "path": "lesson-data.js",
+    "beforeSha256": "acab43fc7cc4fcfc4787b661ae7a24cad4f6ff6b538f7c25848891f366b021d1",
+    "afterSha256": "fca5f189c1b249fec0a49ba9fc28d7f89a21ab9be8ee5e9152540fa33252e261",
+    "change": "modified"
+  },
+  {
+    "path": "netlify/functions/_shared/translation-content-version.mts",
+    "beforeSha256": null,
+    "afterSha256": "5ed90c88d1993d6b3a65ef1a916c3b51d3896c861152ac73ee07e5efa41669ca",
+    "change": "new"
+  },
+  {
+    "path": "netlify/functions/_shared/translation-rubric.mts",
+    "beforeSha256": "2647c9ae78cd08111cfb24d2feaa1a61f3e3a2a9146fa6a64b482cb370f0d3df",
+    "afterSha256": "809df74c4bbd8fba0767bd27fb1d5f6565e5b858431ef217513fc79e2d2c5641",
+    "change": "modified"
+  },
+  {
+    "path": "netlify/functions/translation-check.mts",
+    "beforeSha256": "4282e22af35893ce106c83dcedb6a2a3557b5a7160c03b49a2c1667d9cf935e7",
+    "afterSha256": "0fccc1a5384ac80ecbfacc06a3365c77101ca03d31417ee636686c6cec578eab",
+    "change": "modified"
+  },
+  {
+    "path": "package.json",
+    "beforeSha256": "147a061986e266ea9f2690bf100d4dd599f6f07ae3b294f470db6198e09333c2",
+    "afterSha256": "b221893f182667a02e724838ffff3694c805bd713d1e09b968aabeff69baeb5c",
+    "change": "modified"
+  },
+  {
+    "path": "principal-parts-data.js",
+    "beforeSha256": "1adfadc7acc0aaf327b1ad5f941128e415383a758fbed227c3fbbf349c39e12a",
+    "afterSha256": "324d5ac83bfa53aab3c24842be61f6e402388804bcce6f4b3544b91fb87be2a4",
+    "change": "modified"
+  },
+  {
+    "path": "script.js",
+    "beforeSha256": "90cdc5acc835a1fc59eac71789c9fb78a88d163503db76eee23db92acf0e2748",
+    "afterSha256": "36227b72a07f1449b78f34483150a210de2ab5c4059af50ad769fb66be0a5fc6",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/assemble-lesson-fallback.mjs",
+    "beforeSha256": null,
+    "afterSha256": "0dd1ec794623bbd48e9f87837feda6f05687e2e99629967ad445dc0a27242535",
+    "change": "new"
+  },
+  {
+    "path": "scripts/assert-historical-migration.mjs",
+    "beforeSha256": null,
+    "afterSha256": "f019380b12fca9af1212cea0677b3b225cb086e9a8f260c6488ae0ca4cbb8964",
+    "change": "new"
+  },
+  {
+    "path": "scripts/build-apology-reader-data.mjs",
+    "beforeSha256": null,
+    "afterSha256": "dfe267851fefccc75b1895a9bf31941dae91fd629c5b74e752a95f5b22ff45a2",
+    "change": "new"
+  },
+  {
+    "path": "scripts/build-lesson-1-exercises.mjs",
+    "beforeSha256": "af07666e13cc56f3e6f0bad0a7999825166135f85b9a2e82b58a564d3eb8ba22",
+    "afterSha256": "85335fa24fe250006830abe96d4217161457c5f865e50f7534b02892a738e209",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-lesson-1-translations.mjs",
+    "beforeSha256": "62f9ac910a56cffe34f2c1756c5dfec670bcc4c9037285ba21b061141132288e",
+    "afterSha256": "1aec4c2d0898db5c360fceb08e77fb3f47ccc6c4ce0660f42a3e35adfb19d845",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-lesson-10.mjs",
+    "beforeSha256": "d7ef6a219c36e05112c278e1c0a1ab0895da3afe0ffda3c250d7f98d78b0deea",
+    "afterSha256": "e0c57ca18d4feaf29dfdc8657d10c8b7901f7eff1fb44c35f8b2a2098d255fea",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-lesson-11.mjs",
+    "beforeSha256": "b9843323d25abd289ce290bb7b2ebbac97be3196dd840e8912eef855390d7770",
+    "afterSha256": "b2c907f4c35cc5e96a84772fee3334729d0823d57084d7e0591e2a9b367d1476",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-lesson-12.mjs",
+    "beforeSha256": "c359401bf2392a1c79c6e044d6fc0eed4fc4a12239602c9a0c5fad10bb5c1c6c",
+    "afterSha256": "f9891f5139b473bbd0c2201cb7a2c0f8fd9b65ec8876eb73d7a451fbf50f9537",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-lesson-5-practice.mjs",
+    "beforeSha256": "62e9c53ea967496664ec1cbe4d964c3aa70027c46df961822e55cd457a70a255",
+    "afterSha256": "36786f9a97b191e7ed568090524bda2a18fdd3d8eb254b5ca56e4f5ad1760d1f",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-lesson-6.mjs",
+    "beforeSha256": "4979b9ff1d0cbf66dfa68e793cc0ea167fd70c2cc10126baab37550fd9d49d2e",
+    "afterSha256": "fab8a198af92751d03c86a17b8738ce121b59eb97bb2d0343ca0afe612926bed",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-lesson-7.mjs",
+    "beforeSha256": "41fdea2c9436668b60665a99c3e28e07b7b16674ca5403773092c27bfa4b2edd",
+    "afterSha256": "9fa2f184fb53d491db6d5df1b4347c48f7cd2e2766b67a71cc87010ebf20b58b",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-lesson-8.mjs",
+    "beforeSha256": "952d4fd455bae56f60dbc47e33a8abd909d04294e6b3574e6608c10b8d5221c6",
+    "afterSha256": "729b687331826a3d11b43eda5ac858918ea7cb2f2aeffa853121e28c0cab3561",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-lesson-9.mjs",
+    "beforeSha256": "f50c6b499e1c9af6c11945073f516f12ababa974ebdec070da5b09721b241d96",
+    "afterSha256": "299780a5e266e3c0935db5b77378480252ba58726e0ea772fae815d315b66498",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-module-1-review.mjs",
+    "beforeSha256": "6be27f92d813c90a8bc09908ba853ea05011230b1c3e04a2998666f6e32728a4",
+    "afterSha256": "194f5c2889b21271bc51b7e66b3691aafb4ad7d97ee6775664de64df5703af0f",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-module-2.mjs",
+    "beforeSha256": "1b8de1d240841c73bcf1e2a45d0fd00a3f762491c10cd1d5fe248a3226ea66e7",
+    "afterSha256": "df92371bc444f8db5fcc202eb5ef2d7bf63abd25047433edfbc501fe57968342",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-module-3.mjs",
+    "beforeSha256": "be6f7ad5ac63cd0f6d2a01e08e30592b87dac6f8db04b872de768283d22659a5",
+    "afterSha256": "de661b6cb7a94c93da0e4dccb823289f4110857e7cd8ba16df25a9990db134ba",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-module-4-content.mjs",
+    "beforeSha256": "8c870fe0c5657df5eff71bcd7b4ccb4e5d217f71d94e904c2aea4cf894d88787",
+    "afterSha256": "8dbe8538639356a9e6f4e13c0f2e1964bf33b76f003660b37170b3443505daec",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-module-4.mjs",
+    "beforeSha256": "f7747cc0fc4c1c51862b163f833a9afc5cb16e08a2c800039166620bf4dab703",
+    "afterSha256": "6954c569b303371d45721bcfd58ed7bbbc1cd30161f16875ba71e9d60b4fb687",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/build-module2-13-16.mjs",
+    "beforeSha256": "69b8874ad0676a3173961ecd2ed28fb5535e455226d7f9ec2b81009418e49430",
+    "afterSha256": "35d7722c19af9de9e72eb454d798f57e5dbc8cda63620b1f1f085ee2e1803c9c",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/classical-attic-review-corpus.mjs",
+    "beforeSha256": null,
+    "afterSha256": "c44daa338d9c63c78c538478670c6b3c0c8da42728725c3891d17bfe8b699c42",
+    "change": "new"
+  },
+  {
+    "path": "scripts/module3/readings.mjs",
+    "beforeSha256": "c0590f7a8a040ba5b7d4340c8554a5b1a758b6729f48dd98cc5b3f45de6b5a58",
+    "afterSha256": "f1a9317406820587e8d738687dc007ae3d604686e418cdce9b5286808865d43f",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/module4/grammar.mjs",
+    "beforeSha256": "ddbedcd9399b9b01ca8fa41d9df0fa070752202b6487fdb3eaff1ed734e02d75",
+    "afterSha256": "345a06dd77758f3b9854f78228da25a79771c8acd8c958e38d34f788e5d5c753",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/module4/readings.mjs",
+    "beforeSha256": "2261c83642a9a93c5024e9a3cb89ac5434e5b7336a612f32261b3a8831ad7e61",
+    "afterSha256": "814b7f56580f6a620d61ff6e05f89793f3a983aafef809e82adbc832faad75b9",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/reconcile-vocabulary.mjs",
+    "beforeSha256": "720efa6092a7a3ef1528aefc362d5ed417a95e05d02e4ae3d931b6f9bf3842f7",
+    "afterSha256": "8e2dd103a2b7c5f5e4af117b7c3cb92e8f9020840d08d45f9836dbaeb78846a7",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/render-classical-attic-sql.mjs",
+    "beforeSha256": null,
+    "afterSha256": "b0b5f05c6f7070c773abff2b3dd272640288d66e5c67a65819b01b5ef3b544d0",
+    "change": "new"
+  },
+  {
+    "path": "scripts/verify-ai-restoration.mjs",
+    "beforeSha256": "9971f4d25864ae44a686defdba082deee0679272be3a0f76efdcbf6fc5969cb6",
+    "afterSha256": "5b76a974964c6fcd0a49a939727db248ab3f38a6a2f870a1c2c2dc19df8e3c92",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-classical-attic-browser.mjs",
+    "beforeSha256": null,
+    "afterSha256": "9f7f018f8ccf2ec79f779e0cb68505bec3540e8403c4c588dd3c6b372b6f7a8c",
+    "change": "new"
+  },
+  {
+    "path": "scripts/verify-classical-attic-linguistics.mjs",
+    "beforeSha256": null,
+    "afterSha256": "b3c309911ac9dfd049e6d3598ab1d977b8e2c776815958e8c7fd97f2338d591b",
+    "change": "new"
+  },
+  {
+    "path": "scripts/verify-classical-attic-release.mjs",
+    "beforeSha256": null,
+    "afterSha256": "22a7afac8405c0e2b67823f3363a146440c0a4f6c0987ab2b9cc5365d1a7583f",
+    "change": "new"
+  },
+  {
+    "path": "scripts/verify-lesson-10.mjs",
+    "beforeSha256": "4f6d8b79d663fa3dddf56e08aac5df203538370322ea9453f30438f866209ba8",
+    "afterSha256": "998fc5f8760563081de6070e0a670ff5ac405d2a61e0371b4c98a8ac161640fa",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-lesson-11.mjs",
+    "beforeSha256": "6be7d1d84bfec74c549565a3804a47f1259360fc7e7e0d11aad815fb51b1d297",
+    "afterSha256": "952dec882b65aa8ce81d05fe3a5d00c3babf87f6887a49b1eddf5847c633befe",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-lesson-12.mjs",
+    "beforeSha256": "264d1556c0d4d3216c9e0aecc6cd83085ca32a379b5582d881e66d607eb516d6",
+    "afterSha256": "a8f763955c65b5dcae45fc872b4d96dae8eb80c42718bfec371932b7c4825355",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-lesson-2-practice.mjs",
+    "beforeSha256": "f7631db55c0634a1b9b1671b0bb4018449409f47fd34190ed16924e4f07f6705",
+    "afterSha256": "d6414b13f3d79f4536529c3203691a46b5890d6c9854d6632345a1c1f4090b59",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-lesson-2.mjs",
+    "beforeSha256": "3c1e8c7dddba0c2e9304008f43a9415acec62712b7f8538dcda85341a633ae50",
+    "afterSha256": "355d630fffec53dcaa1c619ff082a2f8168ec5e85d62a6053aa5d5efbf51eac3",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-lesson-3.mjs",
+    "beforeSha256": "3bde104fce9d161459df454a357cf70e328668ccdecc01fa5b994ea2ec9de999",
+    "afterSha256": "f878f008faf42137a0f15dea6374caf60d6bd049c769c733c1c823579224d0b1",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-lesson-5.mjs",
+    "beforeSha256": "acdee5e5ef219f02eb6825a209f0592bbb747510aeaab83a12f51af9c46327bd",
+    "afterSha256": "c77155e17106a42858de5f5f5cd5f4319f6606782b37f00daa016f3b16aef14a",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-lesson-6.mjs",
+    "beforeSha256": "90a5cc296798f1cdb5adf6ba69d83c94ecf397a084b60faeab9a11c57f4cd357",
+    "afterSha256": "045ba03381d8f68804c7ccef2e6639de6e48b2eeda36f8f2c35fd4a494534c2d",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-lesson-7.mjs",
+    "beforeSha256": "0f4a5f8d030643cf980ef1f238ac8980da4092e05601d88caff81aafbe5f166f",
+    "afterSha256": "8a2c6deb1fe510d57d2e10c7192abe74e4e828cda0082cfcfb1d35ce2b3d4729",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-lesson-9.mjs",
+    "beforeSha256": "124e7fa4f13a74e8e61e145f298a5d7fbe2e2f9815252d5254053b2561807cdf",
+    "afterSha256": "6290186adc837c47109754623696771c0d23debf46778486deb59f3fb191bc78",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-module-2.mjs",
+    "beforeSha256": "3f704367fa854622574a9be6f02e7fa7a44e59322e4a9cb2d8583a1a8f38e4ad",
+    "afterSha256": "44ed028472242dea60e7e2d3993051e0016a3a9ba233d5f39f13277616439bb0",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/verify-required-translations.mjs",
+    "beforeSha256": "53a2f01000d993da325673f8df2453be9a07b96edf82764ab60c60255a3abf6b",
+    "afterSha256": "59763bd719229b640d1c0dbd585e2280521978fed4b7b4b9247c0b8d72532f9d",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/vocabulary-reconciliation-audit.json",
+    "beforeSha256": "0db980b6bb1d2eb8ca5086e32c392a23d383e29f45227e5b374bd2abda3d6e2c",
+    "afterSha256": "9fa69abf46c003e41b988ea85125277f3cbf17ba4f6eb967581dc62afa42af08",
+    "change": "modified"
+  },
+  {
+    "path": "scripts/write-authoring-output.mjs",
+    "beforeSha256": null,
+    "afterSha256": "d0fea3af480129e825f796d995420fe9e480198977b05a632ace831bbc638eb4",
+    "change": "new"
+  },
+  {
+    "path": "styles.css",
+    "beforeSha256": "8fce3a013feae0daeab3e3472e457c355270a9176b30ab250a44926a1bb43257",
+    "afterSha256": "ef3f4809fca06bef7aa610d18d5855cb59da2a426963f0fb04d5a87cdbef0d7f",
+    "change": "modified"
+  },
+  {
+    "path": "vocabulary-data.js",
+    "beforeSha256": "5a0e2ff9a449ee4326f1f911568c8544ac440f5dfbbac9ca9c419c5ef3a94d14",
+    "afterSha256": "b7e2c4e559ba0fd0aab4e289ffc2cee034fe77c4c56a62a830a49c4e2999d423",
+    "change": "modified"
+  }
+]

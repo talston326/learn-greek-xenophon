@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "archiveSha256": "42eb242acf6f68d1d6bacb6d11e2414111647c83ff657defe7d0e5ba1fe519d5",
+  "entries": 231,
+  "sourceFiles": 104,
+  "allEntryHashesMatch": true,
+  "crcCheck": "passed",
+  "bytes": 17267586,
+  "publicDeployment": false,
+  "containsPrivateAuthoringAndReviewData": true
+}

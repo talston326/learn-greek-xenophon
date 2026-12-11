@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "filesReconstructed": 108,
+  "method": "Applied release patch to isolated immutable preimages and verified every resulting SHA-256 against changed-files.json",
+  "migrationTargets": [
+    "lesson_content_overrides",
+    "lesson_content_blocks",
+    "readings",
+    "reading_glosses",
+    "vocabulary_items"
+  ],
+  "reviewedCodeAreas": [
+    "exact before/after drift guards and whitelist",
+    "prior-content archival and idempotence",
+    "cache schema ordering and content/rubric hashes",
+    "unchanged scoring, rough-breathing policy and private-bank IDs",
+    "source/generator/fallback synchronization and historical migration protection",
+    "public private-answer stripping"
+  ],
+  "blockingFindings": [],
+  "knownLimitations": "U02/U03/R04 and audio listening remain as documented; production deployment/canonical-checkout integration not performed.",
+  "blockingFindingsForOriginalPatch": [
+    "R01: original Documents baseline differs from canonical Git checkout"
+  ],
+  "remainingBlockingFindingsForCanonicalCandidate": [],
+  "disposition": "Use canonical-based.patch; preserves canonical additions and commands, passes application/reconstruction/focused checks. Original release preserved."
+}

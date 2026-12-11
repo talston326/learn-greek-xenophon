@@ -133,10 +133,10 @@
           "audioPlaceholder": true
         },
         {
-          "greek": "ἡ προσοχή",
-          "english": "attention",
-          "dictionaryForm": "προσοχή, προσοχῆς, ἡ",
-          "lemma": "προσοχή",
+          "greek": "προσέχω",
+          "english": "pay attention",
+          "dictionaryForm": "προσέχω",
+          "lemma": "προσέχω",
           "status": "required vocabulary",
           "audioPlaceholder": true
         },
@@ -362,7 +362,7 @@
         ]
       },
       {
-        "greek": "Τί δίδομεν τοῖς φίλοις; τί τίθεμεν ἐν μέσῳ; οὐ ποτὸν μόνον, ἀλλὰ καὶ λόγον καὶ προσοχήν. ὁ δὲ τοῦ σώματος κύριος καὶ τοῦ ἄλλου ἀκούει.",
+        "greek": "Τί δίδομεν τοῖς φίλοις; τί τίθεμεν ἐν μέσῳ; οὐ ποτὸν μόνον, ἀλλὰ καὶ λόγον. καὶ ἀλλήλοις τὸν νοῦν προσέχομεν. ὁ δὲ τοῦ σώματος κύριος καὶ τοῦ ἄλλου ἀκούει.",
         "gloss": [
           {
             "greek": "δίδομεν",
@@ -373,8 +373,8 @@
             "english": "we place"
           },
           {
-            "greek": "προσοχήν",
-            "english": "attention"
+            "greek": "προσέχομεν",
+            "english": "we pay attention"
           },
           {
             "greek": "τοῦ σώματος",
@@ -792,8 +792,8 @@
           "answer": "quantity, multitude — πλῆθος, πλήθους, τό"
         },
         {
-          "prompt": "ἡ προσοχή",
-          "answer": "attention — προσοχή, προσοχῆς, ἡ"
+          "prompt": "προσέχω",
+          "answer": "pay attention — προσέχω"
         },
         {
           "prompt": "δίδωμι",
@@ -1377,7 +1377,7 @@
               "feedback": "Correct. κραυγή, κραυγῆς, ἡ"
             },
             {
-              "text": "attention",
+              "text": "pay attention",
               "correct": false,
               "feedback": "Reconsider: shouting. κραυγή, κραυγῆς, ἡ"
             }
@@ -1401,7 +1401,7 @@
               "feedback": "Reconsider: ἡ κραυγή. κραυγή, κραυγῆς, ἡ"
             },
             {
-              "text": "ἡ προσοχή",
+              "text": "προσέχω",
               "correct": false,
               "feedback": "Reconsider: ἡ κραυγή. κραυγή, κραυγῆς, ἡ"
             },
@@ -1430,7 +1430,7 @@
               "feedback": "Reconsider: gathering, company. συνουσία, συνουσίας, ἡ"
             },
             {
-              "text": "attention",
+              "text": "pay attention",
               "correct": false,
               "feedback": "Reconsider: gathering, company. συνουσία, συνουσίας, ἡ"
             },
@@ -1459,7 +1459,7 @@
               "feedback": "Correct. συνουσία, συνουσίας, ἡ"
             },
             {
-              "text": "ἡ προσοχή",
+              "text": "προσέχω",
               "correct": false,
               "feedback": "Reconsider: ἡ συνουσία. συνουσία, συνουσίας, ἡ"
             },
@@ -1478,7 +1478,7 @@
           "prompt": "What does τὸ πλῆθος mean as a dictionary entry?",
           "choices": [
             {
-              "text": "attention",
+              "text": "pay attention",
               "correct": false,
               "feedback": "Reconsider: quantity, multitude. πλῆθος, πλήθους, τό"
             },
@@ -1507,7 +1507,7 @@
           "prompt": "Which entry means “quantity, multitude”?",
           "choices": [
             {
-              "text": "ἡ προσοχή",
+              "text": "προσέχω",
               "correct": false,
               "feedback": "Reconsider: τὸ πλῆθος. πλῆθος, πλήθους, τό"
             },
@@ -1533,27 +1533,27 @@
           "type": "multiple-choice",
           "category": "Vocabulary",
           "topic": "vocabulary",
-          "prompt": "What does ἡ προσοχή mean as a dictionary entry?",
+          "prompt": "What does προσέχω mean as a dictionary entry?",
           "choices": [
             {
-              "text": "attention",
+              "text": "pay attention",
               "correct": true,
-              "feedback": "Correct. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Correct. προσέχω"
             },
             {
               "text": "give",
               "correct": false,
-              "feedback": "Reconsider: attention. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: pay attention. προσέχω"
             },
             {
               "text": "put, place",
               "correct": false,
-              "feedback": "Reconsider: attention. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: pay attention. προσέχω"
             },
             {
               "text": "harm",
               "correct": false,
-              "feedback": "Reconsider: attention. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: pay attention. προσέχω"
             }
           ]
         },
@@ -1562,27 +1562,27 @@
           "type": "multiple-choice",
           "category": "Vocabulary",
           "topic": "vocabulary",
-          "prompt": "Which entry means “attention”?",
+          "prompt": "Which entry means “pay attention”?",
           "choices": [
             {
               "text": "δίδωμι",
               "correct": false,
-              "feedback": "Reconsider: ἡ προσοχή. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: προσέχω. προσέχω"
             },
             {
-              "text": "ἡ προσοχή",
+              "text": "προσέχω",
               "correct": true,
-              "feedback": "Correct. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Correct. προσέχω"
             },
             {
               "text": "τίθημι",
               "correct": false,
-              "feedback": "Reconsider: ἡ προσοχή. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: προσέχω. προσέχω"
             },
             {
               "text": "βλάπτω",
               "correct": false,
-              "feedback": "Reconsider: ἡ προσοχή. προσοχή, προσοχῆς, ἡ"
+              "feedback": "Reconsider: προσέχω. προσέχω"
             }
           ]
         },

@@ -16,6 +16,9 @@
     "αθηναι": {
       "form": "Ἀθήναις",
       "english": "Athens"
+    },
+    "ποιεω": {
+      "english": "you do, make"
     }
   },
   "2": {
@@ -102,6 +105,10 @@
     "πυλη": {
       "form": "πύλην",
       "english": "gate"
+    },
+    "θεα": {
+      "form": "θεᾷ",
+      "english": "to the goddess"
     }
   },
   "8": {
@@ -160,6 +167,9 @@
     "πυνθανομαι": {
       "form": "ἐπυνθάνετο",
       "english": "he was asking"
+    },
+    "κρινω": {
+      "english": "having decided, judged"
     }
   },
   "13": {
@@ -188,6 +198,9 @@
     "ανδρειοσ": {
       "form": "ἀνδρεῖοι",
       "english": "brave men"
+    },
+    "εμαυτου": {
+      "english": "myself"
     }
   },
   "14": {
@@ -238,6 +251,9 @@
     "στλεγγισ": {
       "form": "στλεγγίδες",
       "english": "strigils"
+    },
+    "παρασκευαζομαι": {
+      "english": "preparing themselves / their equipment"
     }
   },
   "16": {
@@ -323,7 +339,8 @@
     "πολεμιοσ": {
       "form": "πολεμίους",
       "english": "enemies"
-    }
+    },
+    "βουλη": null
   },
   "22": {
     "οραω": {
@@ -404,6 +421,12 @@
     "πενησ": {
       "form": "πενήτων",
       "english": "poor people"
+    },
+    "ησυχιοσ": {
+      "english": "more quietly"
+    },
+    "ευδαιμων": {
+      "english": "happiest, most fortunate"
     }
   },
   "28": {
@@ -457,6 +480,9 @@
     "κειμαι": {
       "form": "κεῖται",
       "english": "it lies"
+    },
+    "σκευοσ": {
+      "english": "equipment, pieces of equipment"
     }
   },
   "33": {
@@ -539,12 +565,18 @@
     "συμβουλη": {
       "form": "συμβουλὴν",
       "english": "advice"
+    },
+    "κοσμεω": {
+      "english": "they will adorn"
     }
   },
   "42": {
     "αντιλεγω": {
       "form": "ἀντειπόντος",
       "english": "having objected"
+    },
+    "σαφησ": {
+      "english": "clearer"
     }
   },
   "43": {
@@ -571,6 +603,10 @@
     "υπηρετησ": {
       "form": "ὑπηρέται",
       "english": "attendants"
+    },
+    "βουλη": {
+      "form": "βουλὴν",
+      "english": "the council"
     }
   },
   "44": {
@@ -581,7 +617,8 @@
     "ορκοσ": {
       "form": "ὅρκοις",
       "english": "oaths"
-    }
+    },
+    "κοινη": null
   },
   "46": {
     "πασχω": {

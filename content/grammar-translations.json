@@ -148,7 +148,7 @@
           "prompt": "Translate into English: ἡ μήτηρ τοῦ Ξενοφῶντος ἀγαθὴ γυνή ἐστιν."
         },
         {
-          "greek": "ἡ μήτηρ τὸν οἶκον φυλάσσει.",
+          "greek": "ἡ μήτηρ τὸν οἶκον φυλάττει.",
           "english": "His mother watches over the household.",
           "source": "reading.paragraphs[2].sentence[2]",
           "objective": "Second-declension nouns, adjective agreement, possessive genitives, εἰμί, simple prepositions",
@@ -156,10 +156,10 @@
           "type": "translation",
           "direction": "greek-english",
           "category": "Greek to English",
-          "prompt": "Translate into English: ἡ μήτηρ τὸν οἶκον φυλάσσει."
+          "prompt": "Translate into English: ἡ μήτηρ τὸν οἶκον φυλάττει."
         },
         {
-          "greek": "ἡ μήτηρ τοῖς δούλοις κελεύει.",
+          "greek": "ἡ μήτηρ τοὺς δούλους κελεύει.",
           "english": "His mother gives instructions to the servants.",
           "source": "reading.paragraphs[2].sentence[3]",
           "objective": "Second-declension nouns, adjective agreement, possessive genitives, εἰμί, simple prepositions",
@@ -167,7 +167,7 @@
           "type": "translation",
           "direction": "greek-english",
           "category": "Greek to English",
-          "prompt": "Translate into English: ἡ μήτηρ τοῖς δούλοις κελεύει."
+          "prompt": "Translate into English: ἡ μήτηρ τοὺς δούλους κελεύει."
         },
         {
           "greek": "αἱ δοῦλαι πέπλους ὑφαίνουσιν.",
@@ -987,7 +987,7 @@
           "prompt": "Translate into Ancient Greek: You remain in the countryside. Address several people."
         },
         {
-          "greek": "αἱ ἀδελφαὶ τὴν πύλην φυλάσσουσιν.",
+          "greek": "αἱ ἀδελφαὶ τὴν πύλην φυλάττουσιν.",
           "english": "The sisters guard the gate.",
           "source": "teaching-composition",
           "objective": "Current lesson grammar",
@@ -1453,7 +1453,7 @@
       "revision": "lesson-10-grammar-sentences-2026-12-06-rough-v2",
       "questions": [
         {
-          "greek": "ἐγώ σε καλέω· σὺ με ἀκούεις.",
+          "greek": "ἐγώ σε καλῶ· σὺ ἐμοῦ ἀκούεις.",
           "english": "I call you; you hear me.",
           "source": "grammar.sections[0].examples[0]",
           "objective": "1. Pronouns: Who Speaks, Who Is Addressed?",
@@ -1541,7 +1541,7 @@
           "prompt": "Translate into Ancient Greek: Your friend stays in my house."
         },
         {
-          "greek": "ὑμεῖς ἡμᾶς ἀκούετε.",
+          "greek": "ὑμεῖς ἡμῶν ἀκούετε.",
           "english": "You hear us.",
           "source": "teaching-composition",
           "objective": "Current lesson grammar",
@@ -1549,7 +1549,7 @@
           "type": "translation",
           "direction": "greek-english",
           "category": "Greek to English",
-          "prompt": "Translate into English: ὑμεῖς ἡμᾶς ἀκούετε."
+          "prompt": "Translate into English: ὑμεῖς ἡμῶν ἀκούετε."
         },
         {
           "greek": "ἐγὼ τὸν ἐμὸν φίλον τιμῶ.",
@@ -2265,7 +2265,7 @@
           "prompt": "Translate into Ancient Greek: Who brings food?"
         },
         {
-          "greek": "τὸν ῥήτορα ἀκούουσιν.",
+          "greek": "τοῦ ῥήτορος ἀκούουσιν.",
           "english": "They listen to the speaker.",
           "source": "grammar.sections[1].examples[0]",
           "objective": "2. Labial and Liquid Stems",
@@ -2273,7 +2273,7 @@
           "type": "translation",
           "direction": "greek-english",
           "category": "Greek to English",
-          "prompt": "Translate into English: τὸν ῥήτορα ἀκούουσιν."
+          "prompt": "Translate into English: τοῦ ῥήτορος ἀκούουσιν."
         },
         {
           "greek": "τίνι τροφὴν φέρεις;",
@@ -3444,15 +3444,15 @@
       "revision": "lesson-21-grammar-sentences-2026-12-06-rough-v2",
       "questions": [
         {
-          "greek": "οἱ στρατιῶται τὴν βουλὴν ἔλαβον.",
-          "english": "The soldiers took counsel.",
+          "greek": "οἱ στρατιῶται τὰ δῶρα ἔλαβον.",
+          "english": "The soldiers took the gifts.",
           "source": "grammar.sections[0].examples[0]",
           "objective": "1. Aorist indicative in past narrative",
           "id": "lesson-21-grammar-english-greek-1",
           "type": "translation",
           "direction": "english-greek",
           "category": "English to Greek",
-          "prompt": "Translate into Ancient Greek: The soldiers took counsel."
+          "prompt": "Translate into Ancient Greek: The soldiers took the gifts."
         },
         {
           "greek": "ὁ στρατιώτης ἐλάβετο τὰ ὅπλα.",
@@ -3680,7 +3680,7 @@
           "prompt": "Translate into Ancient Greek: The friends told the truth."
         },
         {
-          "greek": "ἴδε τὸν στρατηγόν.",
+          "greek": "ἰδὲ τὸν στρατηγόν.",
           "english": "Look at the general.",
           "source": "teaching-composition",
           "objective": "Current lesson grammar Address one person; use the aorist imperative.",
@@ -5671,7 +5671,7 @@
           "prompt": "Translate into Ancient Greek: The general appeared in the battle."
         },
         {
-          "greek": "οἱ φίλοι ἀπεκρίθησαν.",
+          "greek": "οἱ φίλοι ἀπεκρίναντο.",
           "english": "The friends answered.",
           "source": "teaching-composition",
           "objective": "Current lesson grammar Use the aorist.",

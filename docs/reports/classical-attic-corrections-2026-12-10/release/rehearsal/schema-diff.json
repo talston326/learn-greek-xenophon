@@ -1,0 +1,3 @@
+{
+  "diff": "--- a/neondb\n+++ b/neondb\n@@ -775,6 +775,7 @@\n     estimated_usd numeric(18,10),\n     pricing_snapshot jsonb,\n     error_code text,\n+    content_version text DEFAULT 'legacy'::text NOT NULL,\n     CONSTRAINT translation_checks_status_check CHECK ((status = ANY (ARRAY['pending'::text, 'complete'::text, 'failed'::text])))\n );\n \n@@ -789,6 +790,13 @@\n \n \n --\n+-- Name: COLUMN translation_checks.content_version; Type: COMMENT; Schema: public; Owner: neondb_owner\n+--\n+\n+COMMENT ON COLUMN public.translation_checks.content_version IS 'SHA-256 of current private question bank and grading instructions; legacy checks remain historical records.';\n+\n+\n+--\n -- Name: user_achievements; Type: TABLE; Schema: public; Owner: neondb_owner\n --\n \n"
+}

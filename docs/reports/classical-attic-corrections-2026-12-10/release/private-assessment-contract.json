@@ -1,0 +1,11 @@
+{
+  "content/grammar-translations.json": {
+    "revision": "grammar-sentences-2026-12-06-rough-v2",
+    "lessons": {}
+  },
+  "content/lesson-1-translations.json": {
+    "revision": "lesson-1-translations-v1",
+    "activities": {}
+  },
+  "scoringImplementationSha256": "28718f06700ee5608316f0f130d68f374f33a91c183b1da033b5f5415f22b056"
+}

@@ -28,6 +28,7 @@ CREATE TABLE modules(id uuid,course_id uuid,sort_order int);CREATE TABLE lessons
 CREATE TABLE activity_events(user_id uuid,course_id uuid,id uuid DEFAULT gen_random_uuid(),event_type text,title text,xp_delta int,metadata jsonb,occurred_at timestamptz);
 CREATE TABLE lesson_progress(user_id uuid,lesson_id uuid,status text,started_at timestamptz,completed_at timestamptz,xp_awarded int,UNIQUE(user_id,lesson_id));`);
 await db.exec(fs.readFileSync('db/migrations/0049_ai_translation_usage.sql','utf8'));
+await db.exec(fs.readFileSync('db/migrations/0050_translation_content_cache_version.sql','utf8'));
 await db.query('INSERT INTO modules VALUES($1,$2,1)',[module,course]);await db.query("INSERT INTO lessons VALUES($1,$2,'lesson-2','Lesson 2',2)",[lesson,module]);
 await db.query('INSERT INTO lesson_content_overrides VALUES($1,$2::jsonb)',[lesson,JSON.stringify({activities:source})]);
 const original={query:pg.Client.prototype.query,connect:pg.Client.prototype.connect,end:pg.Client.prototype.end,fetch:globalThis.fetch,netlify:globalThis.Netlify,env:process.env.DATABASE_URL};

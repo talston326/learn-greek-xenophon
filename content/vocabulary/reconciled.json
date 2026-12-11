@@ -85,7 +85,7 @@
         },
         {
           "greek": "ποιεῖς",
-          "english": "does, makes",
+          "english": "you do, make",
           "displayForm": "ποιεῖς",
           "lemma": "ποιέω",
           "dictionaryForm": "ποιέω",
@@ -501,20 +501,20 @@
           "dictionaryForm": "φιλέω"
         },
         {
-          "greek": "φυλάσσει",
+          "greek": "φυλάττει",
           "english": "he/she guards",
           "status": "required vocabulary",
           "principalParts": [
-            "φυλάσσω",
+            "φυλάττω",
             "φυλάξω",
             "ἐφύλαξα",
             "πεφύλαχα",
             "πεφύλαγμαι",
             "ἐφυλάχθην"
           ],
-          "displayForm": "φυλάσσει",
-          "lemma": "φυλάσσω",
-          "dictionaryForm": "φυλάσσω"
+          "displayForm": "φυλάττει",
+          "lemma": "φυλάττω",
+          "dictionaryForm": "φυλάττω"
         }
       ]
     },
@@ -586,11 +586,11 @@
           "lemma": "ὄνος"
         },
         {
-          "greek": "οἰκίᾳ",
+          "greek": "οἰκία",
           "english": "house",
           "status": "required vocabulary",
           "dictionaryForm": "οἰκία, οἰκίας, ἡ",
-          "displayForm": "οἰκίᾳ",
+          "displayForm": "οἰκία",
           "lemma": "οἰκία"
         },
         {
@@ -706,14 +706,6 @@
           "displayForm": "διδάσκει",
           "lemma": "διδάσκω",
           "dictionaryForm": "διδάσκω"
-        },
-        {
-          "greek": "ἐκεῖ",
-          "english": "there",
-          "status": "required vocabulary",
-          "displayForm": "ἐκεῖ",
-          "lemma": "ἐκεῖ",
-          "dictionaryForm": "ἐκεῖ"
         },
         {
           "greek": "ἐσθίει",
@@ -902,6 +894,19 @@
           "dictionaryForm": "οὗτος, αὕτη, τοῦτο",
           "displayForm": "οὗτος",
           "lemma": "οὗτος"
+        }
+      ]
+    },
+    {
+      "category": "Adverbs",
+      "items": [
+        {
+          "greek": "ἐκεῖ",
+          "english": "there",
+          "status": "required vocabulary",
+          "displayForm": "ἐκεῖ",
+          "lemma": "ἐκεῖ",
+          "dictionaryForm": "ἐκεῖ"
         }
       ]
     }
@@ -1224,13 +1229,13 @@
           "displayForm": "οἶνον"
         },
         {
-          "greek": "ἀγορᾷ",
+          "greek": "ἀγορὰν",
           "lemma": "ἀγορά",
           "english": "marketplace",
           "status": "required vocabulary",
           "audioPlaceholder": true,
           "dictionaryForm": "ἀγορά, ἀγορᾶς, ἡ",
-          "displayForm": "ἀγορᾷ"
+          "displayForm": "ἀγορὰν"
         },
         {
           "greek": "σοφίαν",
@@ -1499,7 +1504,7 @@
         },
         {
           "greek": "θεᾷ",
-          "english": "goddess",
+          "english": "to the goddess",
           "dictionaryForm": "θεά, θεᾶς, ἡ",
           "status": "required vocabulary",
           "lemma": "θεά",
@@ -1906,13 +1911,13 @@
           "displayForm": "Κῦρος"
         },
         {
-          "greek": "Προξένος",
+          "greek": "Πρόξενος",
           "english": "Proxenus",
-          "dictionaryForm": "Προξένος, Προξένου, ὁ",
+          "dictionaryForm": "Πρόξενος, Προξένου, ὁ",
           "status": "required vocabulary",
-          "lemma": "Προξένος",
+          "lemma": "Πρόξενος",
           "audioPlaceholder": true,
-          "displayForm": "Προξένος"
+          "displayForm": "Πρόξενος"
         },
         {
           "greek": "Θηβαίου",
@@ -2069,7 +2074,7 @@
         {
           "greek": "Δελφοὺς",
           "english": "Delphi",
-          "dictionaryForm": "Δελφοί, Δελφῶν, αἱ",
+          "dictionaryForm": "Δελφοί, Δελφῶν, οἱ",
           "status": "required vocabulary",
           "lemma": "Δελφοί",
           "audioPlaceholder": true,
@@ -2166,7 +2171,7 @@
         },
         {
           "greek": "κρίνας",
-          "english": "decide, judge",
+          "english": "having decided, judged",
           "dictionaryForm": "κρίνω",
           "status": "required vocabulary",
           "lemma": "κρίνω",
@@ -2286,15 +2291,6 @@
     {
       "category": "Verbs",
       "items": [
-        {
-          "greek": "φυλάττουσιν",
-          "english": "protect",
-          "dictionaryForm": "φυλάττω",
-          "status": "required vocabulary",
-          "lemma": "φυλάττω",
-          "audioPlaceholder": true,
-          "displayForm": "φυλάττουσιν"
-        },
         {
           "greek": "σῴζει",
           "english": "he saves",
@@ -2465,7 +2461,7 @@
         },
         {
           "greek": "ἐμαυτὸν",
-          "english": "of myself",
+          "english": "myself",
           "dictionaryForm": "ἐμαυτοῦ, ἐμαυτῆς",
           "status": "required vocabulary",
           "lemma": "ἐμαυτοῦ",
@@ -2656,7 +2652,7 @@
       "items": [
         {
           "greek": "παρασκευαζόμενοι",
-          "english": "prepare for oneself",
+          "english": "preparing themselves / their equipment",
           "dictionaryForm": "παρασκευάζομαι",
           "status": "required vocabulary",
           "lemma": "παρασκευάζομαι",
@@ -3197,22 +3193,22 @@
           "displayForm": "ὑποζύγια"
         },
         {
-          "greek": "ἐκκλησίᾳ",
-          "english": "assembly",
+          "greek": "ἐκκλησίαν",
+          "english": "holds an assembly",
           "dictionaryForm": "ἐκκλησία, ἐκκλησίας, ἡ",
           "status": "required vocabulary",
           "lemma": "ἐκκλησία",
           "audioPlaceholder": true,
-          "displayForm": "ἐκκλησίᾳ"
+          "displayForm": "ἐκκλησίαν"
         },
         {
-          "greek": "βίᾳ",
+          "greek": "βία",
           "english": "force, violence",
           "dictionaryForm": "βία, βίας, ἡ",
           "status": "required vocabulary",
           "lemma": "βία",
           "audioPlaceholder": true,
-          "displayForm": "βίᾳ"
+          "displayForm": "βία"
         },
         {
           "greek": "λίθους",
@@ -3363,13 +3359,13 @@
           "displayForm": "στεφάνους"
         },
         {
-          "greek": "νίκῃ",
+          "greek": "νίκη",
           "english": "victory",
           "dictionaryForm": "νίκη, νίκης, ἡ",
           "status": "required vocabulary",
           "lemma": "νίκη",
           "audioPlaceholder": true,
-          "displayForm": "νίκῃ"
+          "displayForm": "νίκη"
         },
         {
           "greek": "διάβασιν",
@@ -3701,15 +3697,6 @@
           "lemma": "ἀγγελία",
           "audioPlaceholder": true,
           "displayForm": "ἀγγελίαν"
-        },
-        {
-          "greek": "βουλὴν",
-          "english": "counsel",
-          "dictionaryForm": "βουλή, βουλῆς, ἡ",
-          "status": "required vocabulary",
-          "lemma": "βουλή",
-          "audioPlaceholder": true,
-          "displayForm": "βουλὴν"
         }
       ]
     }
@@ -4185,15 +4172,6 @@
           "status": "required vocabulary",
           "audioPlaceholder": true,
           "displayForm": "ἐπόνει"
-        },
-        {
-          "greek": "Ἔξω",
-          "english": "outside",
-          "dictionaryForm": "ἔξω",
-          "lemma": "ἔξω",
-          "status": "required vocabulary",
-          "audioPlaceholder": true,
-          "displayForm": "Ἔξω"
         }
       ]
     },
@@ -4297,6 +4275,15 @@
       "category": "Adverbs",
       "items": [
         {
+          "greek": "Ἔξω",
+          "english": "outside",
+          "dictionaryForm": "ἔξω",
+          "lemma": "ἔξω",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "displayForm": "Ἔξω"
+        },
+        {
           "greek": "πάντοτε",
           "english": "always",
           "dictionaryForm": "πάντοτε",
@@ -4328,7 +4315,7 @@
       "items": [
         {
           "greek": "ἡσυχώτερον",
-          "english": "quiet",
+          "english": "more quietly",
           "dictionaryForm": "ἡσύχιος, ἡσυχία, ἡσύχιον",
           "lemma": "ἡσύχιος",
           "status": "required vocabulary",
@@ -4337,7 +4324,7 @@
         },
         {
           "greek": "εὐδαιμονέστατός",
-          "english": "happy, flourishing",
+          "english": "happiest, most fortunate",
           "dictionaryForm": "εὐδαίμων, εὔδαιμον",
           "lemma": "εὐδαίμων",
           "status": "required vocabulary",
@@ -4981,7 +4968,7 @@
       "items": [
         {
           "greek": "σκεύη",
-          "english": "piece of equipment",
+          "english": "equipment, pieces of equipment",
           "dictionaryForm": "σκεῦος, σκεύους, τό",
           "lemma": "σκεῦος",
           "status": "required vocabulary",
@@ -5162,6 +5149,15 @@
       "category": "Verbs",
       "items": [
         {
+          "greek": "προσέχομεν",
+          "english": "we pay attention",
+          "dictionaryForm": "προσέχω",
+          "lemma": "προσέχω",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "displayForm": "προσέχομεν"
+        },
+        {
           "greek": "δίδωσιν",
           "english": "gives",
           "dictionaryForm": "δίδωμι",
@@ -5273,15 +5269,6 @@
           "status": "required vocabulary",
           "audioPlaceholder": true,
           "displayForm": "πλήθει"
-        },
-        {
-          "greek": "προσοχήν",
-          "english": "attention",
-          "dictionaryForm": "προσοχή, προσοχῆς, ἡ",
-          "lemma": "προσοχή",
-          "status": "required vocabulary",
-          "audioPlaceholder": true,
-          "displayForm": "προσοχήν"
         }
       ]
     },
@@ -6058,7 +6045,7 @@
         },
         {
           "greek": "κοσμήσουσιν",
-          "english": "they adorn",
+          "english": "they will adorn",
           "dictionaryForm": "κοσμέω",
           "lemma": "κοσμέω",
           "status": "required vocabulary",
@@ -6333,7 +6320,7 @@
         },
         {
           "greek": "σαφέστερον",
-          "english": "clear",
+          "english": "clearer",
           "dictionaryForm": "σαφής, σαφές",
           "lemma": "σαφής",
           "status": "required vocabulary",
@@ -6505,6 +6492,15 @@
           "status": "required vocabulary",
           "audioPlaceholder": true,
           "displayForm": "φυλακῆς"
+        },
+        {
+          "greek": "βουλὴν",
+          "english": "the council",
+          "dictionaryForm": "βουλή, βουλῆς, ἡ",
+          "lemma": "βουλή",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "displayForm": "βουλὴν"
         }
       ]
     },
@@ -6685,20 +6681,6 @@
           "status": "required vocabulary",
           "audioPlaceholder": true,
           "displayForm": "ὑπόπτους"
-        }
-      ]
-    },
-    {
-      "category": "Adverbs",
-      "items": [
-        {
-          "greek": "κοινὴ",
-          "english": "in common",
-          "dictionaryForm": "κοινῇ",
-          "lemma": "κοινῇ",
-          "status": "required vocabulary",
-          "audioPlaceholder": true,
-          "displayForm": "κοινὴ"
         }
       ]
     }
@@ -6959,7 +6941,7 @@
         },
         {
           "greek": "ἀτιμάζομεν",
-          "english": "dishonor",
+          "english": "we dishonor",
           "dictionaryForm": "ἀτιμάζω",
           "lemma": "ἀτιμάζω",
           "status": "required vocabulary",
@@ -7258,6 +7240,20 @@
           "status": "required vocabulary",
           "audioPlaceholder": true,
           "displayForm": "εὐπρεπεῖς"
+        }
+      ]
+    },
+    {
+      "category": "Adverbs",
+      "items": [
+        {
+          "greek": "κοινῇ",
+          "english": "together, in common",
+          "dictionaryForm": "κοινῇ",
+          "lemma": "κοινῇ",
+          "status": "required vocabulary",
+          "audioPlaceholder": true,
+          "displayForm": "κοινῇ"
         }
       ]
     }

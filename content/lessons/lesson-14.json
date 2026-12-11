@@ -235,7 +235,6 @@
     ],
     "paragraphs": [
       {
-        "greek": "Ἐν Ἀθήναις ὁ Νικομαχίδης ἀπὸ τῶν ἀρχαιρεσιῶν ἔρχεται. ὁ Σωκράτης αὐτὸν ὁρᾷ καὶ ἐρωτᾷ· «τίς στρατηγός ἐστιν; τί λέγουσιν οἱ πολῖται;»",
         "gloss": [
           {
             "greek": "Ἐν Ἀθήναις",
@@ -261,10 +260,10 @@
             "greek": "τί",
             "english": "what?; neuter interrogative"
           }
-        ]
+        ],
+        "greek": "Ἐν Ἀθήναις ὁ Νικομαχίδης ἀπὸ τῶν ἀρχαιρεσιῶν ἔρχεται. ὁ Σωκράτης αὐτὸν ὁρᾷ καὶ ἐρωτᾷ· «τίς στρατηγός ἐστιν; τί λέγουσιν οἱ πολῖται;»"
       },
       {
-        "greek": "Ὁ Νικομαχίδης λέγει· «ὁ Ἀντισθένης στρατηγός ἐστιν. ἐγὼ δὲ τῶν στρατιωτικῶν ἔργων ἐμπειρίαν ἔχω. πολλὰ τραύματα ἐν τῷ σώματι ἔχω.» καὶ τὰ τραύματα τῷ Σωκράτει δεικνύει.",
         "gloss": [
           {
             "greek": "Ἀντισθένης",
@@ -294,10 +293,10 @@
             "greek": "δεικνύει",
             "english": "shows; irregular present, recognition only"
           }
-        ]
+        ],
+        "greek": "Ὁ Νικομαχίδης λέγει· «ὁ Ἀντισθένης στρατηγός ἐστιν. ἐγὼ δὲ τῶν στρατιωτικῶν ἔργων ἐμπειρίαν ἔχω. πολλὰ τραύματα ἐν τῷ σώματι ἔχω.» καὶ τὰ τραύματα τῷ Σωκράτει δεικνύει."
       },
       {
-        "greek": "«Ὁ δὲ Ἀντισθένης», λέγει, «χρήματα συλλέγει. ἆρα ἔμπορός τις ἱκανός ἐστιν ἄρχειν στρατιωτῶν;» ὁ Σωκράτης ἀποκρίνεται· «ὁ στρατηγὸς καὶ τροφὴν καὶ χρήματα παρασκευάζει.»",
         "gloss": [
           {
             "greek": "χρήματα",
@@ -327,10 +326,10 @@
             "greek": "ἀποκρίνεται",
             "english": "replies; deponent"
           }
-        ]
+        ],
+        "greek": "«Ὁ δὲ Ἀντισθένης», λέγει, «χρήματα συλλέγει. ἆρα ἔμπορός τις ἱκανός ἐστιν ἄρχειν στρατιωτῶν;» ὁ Σωκράτης ἀποκρίνεται· «ὁ στρατηγὸς καὶ τροφὴν καὶ χρήματα παρασκευάζει.»"
       },
       {
-        "greek": "Ὁ Σωκράτης πάλιν ἐρωτᾷ· «τίς τοὺς χοροὺς καλῶς παρασκευάζει; ὁ Ἀντισθένης τοὺς ἐμπείρους ζητεῖ καὶ τοῖς ἐμπείροις τὰ ἔργα δίδωσιν.» ὁ Νικομαχίδης λέγει· «ἀλλὰ χορός τις οὐ στρατός ἐστιν.»",
         "gloss": [
           {
             "greek": "τοὺς χοροὺς",
@@ -356,10 +355,10 @@
             "greek": "στρατός",
             "english": "army"
           }
-        ]
+        ],
+        "greek": "Ὁ Σωκράτης πάλιν ἐρωτᾷ· «τίς τοὺς χοροὺς καλῶς παρασκευάζει; ὁ Ἀντισθένης τοὺς ἐμπείρους ζητεῖ καὶ τοῖς ἐμπείροις τὰ ἔργα δίδωσιν.» ὁ Νικομαχίδης λέγει· «ἀλλὰ χορός τις οὐ στρατός ἐστιν.»"
       },
       {
-        "greek": "«Τίνος ἔργον», ὁ Σωκράτης λέγει, «τοὺς ἱκανοὺς ἄνδρας ζητεῖν καὶ τὰ χρήσιμα παρασκευάζειν; ὁ σώφρων ἄρχων οὐ μόνος πάντα πράττει. τοὺς ἀγαθοὺς βοηθοὺς αἱρεῖται.»",
         "gloss": [
           {
             "greek": "Τίνος",
@@ -389,10 +388,10 @@
             "greek": "αἱρεῖται",
             "english": "chooses; contracted middle"
           }
-        ]
+        ],
+        "greek": "«Τίνος ἔργον», ὁ Σωκράτης λέγει, «τοὺς ἱκανοὺς ἄνδρας ζητεῖν καὶ τὰ χρήσιμα παρασκευάζειν; ὁ σώφρων ἄρχων οὐ μόνος πάντα πράττει. τοὺς ἀγαθοὺς βοηθοὺς αἱρεῖται.»"
       },
       {
-        "greek": "Ὁ Νικομαχίδης ἀκούει. ὁ δὲ Σωκράτης λέγει· «ὁ τοῦ οἴκου φύλαξ καὶ ὁ τοῦ στρατοῦ ἄρχων τῶν ἀνθρώπων ἐπιμελοῦνται. καὶ φίλους ζητοῦσι καὶ τὰ χρήματα φυλάττουσιν. οὐ μόνον πόνος, ἀλλὰ καὶ γνώμη χρήσιμός ἐστιν.»",
         "gloss": [
           {
             "greek": "ὁ τοῦ οἴκου φύλαξ",
@@ -422,10 +421,10 @@
             "greek": "χρήσιμός",
             "english": "useful; accent added before enclitic ἐστιν"
           }
-        ]
+        ],
+        "greek": "Ὁ Νικομαχίδης ἀκούει. ὁ δὲ Σωκράτης λέγει· «ὁ τοῦ οἴκου φύλαξ καὶ ὁ τοῦ στρατοῦ ἄρχων τῶν ἀνθρώπων ἐπιμελοῦνται. καὶ φίλους ζητοῦσι καὶ τὰ χρήματα φυλάττουσιν. οὐ μόνον πόνος, ἀλλὰ καὶ γνώμη χρήσιμός ἐστιν.»"
       },
       {
-        "greek": "Ἕτερος λόγος τοῦ Σωκράτους καὶ περὶ παρασκευῆς ἐστιν. ὁ στρατηγὸς τὴν τροφὴν καὶ τὰ ὅπλα παρασκευάζει, τοὺς στρατιώτας τάττει καὶ τὴν ὁδὸν σκοπεῖ. οὐκ ἀρκεῖ μόνον τὴν τάξιν γιγνώσκειν.",
         "gloss": [
           {
             "greek": "Ἕτερος λόγος",
@@ -451,10 +450,10 @@
             "greek": "τὴν τάξιν γιγνώσκειν",
             "english": "to know the formation; infinitive"
           }
-        ]
+        ],
+        "greek": "Ἕτερος λόγος τοῦ Σωκράτους καὶ περὶ παρασκευῆς ἐστιν. ὁ στρατηγὸς τὴν τροφὴν καὶ τὰ ὅπλα παρασκευάζει, τοὺς στρατιώτας τάττει καὶ τὴν ὁδὸν σκοπεῖ. οὐκ ἀρκεῖ μόνον τὴν τάξιν γιγνώσκειν."
       },
       {
-        "greek": "Νῦν πάλιν τὴν τοῦ Κύρου στρατιὰν σκοποῦμεν. ὁ ἡγεμὼν τοῖς στρατιώταις ὁδὸν δείκνυσιν· ὁ δὲ σώφρων στρατηγὸς τῶν στρατιωτῶν ἐπιμελεῖται. τίνος ἡ στρατιὰ χρῄζει; τίς ἱκανός ἐστιν ἄρχειν;",
         "gloss": [
           {
             "greek": "σκοποῦμεν",
@@ -480,7 +479,8 @@
             "greek": "ἄρχειν",
             "english": "to lead"
           }
-        ]
+        ],
+        "greek": "Νῦν πάλιν τὴν τοῦ Κύρου στρατιὰν σκοποῦμεν. ὁ ἡγεμὼν τοῖς στρατιώταις ὁδὸν δείκνυσιν· ὁ δὲ σώφρων στρατηγὸς τῶν στρατιωτῶν ἐπιμελεῖται. τίνος ἡ στρατιὰ χρῄζει; τίς ἱκανός ἐστιν ἄρχειν;"
       }
     ],
     "translation": "In Athens Nicomachides comes from the elections. Socrates sees him and asks: “Who is general? What do the citizens say?”\n\nNicomachides says: “Antisthenes is general. But I have experience of military work. I have many wounds on my body.” And he shows the wounds to Socrates.\n\n“Antisthenes,” he says, “collects money. Is some merchant capable of commanding soldiers?” Socrates replies: “A general also provides food and money.”\n\nSocrates asks again: “Who prepares the choruses well? Antisthenes seeks experienced people and assigns the tasks to them.” Nicomachides says: “But a chorus is not an army.”\n\n“Whose task,” Socrates says, “is it to seek capable men and provide what is useful? The prudent leader does not do everything alone. He chooses good helpers.”\n\nNicomachides listens. Socrates says: “The guardian of a household and the leader of an army care for people. They both seek friends and protect resources. Not only effort, but also judgment is useful.”\n\nAnother account of Socrates also concerns preparation. The general provides food and weapons, organizes the soldiers, and examines the route. It is not enough to know only the formation.\n\nNow we examine Cyrus’s army again. A guide shows the soldiers a route; a prudent general cares for the soldiers. What does the army need? Who is capable of leading?",
@@ -648,7 +648,7 @@
         },
         "examples": [
           {
-            "greek": "τὸν ῥήτορα ἀκούουσιν.",
+            "greek": "τοῦ ῥήτορος ἀκούουσιν.",
             "english": "They listen to the speaker."
           },
           {

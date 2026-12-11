@@ -1,3 +1,4 @@
+import {assertHistoricalMigration} from './assert-historical-migration.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -75,7 +76,7 @@ assert.equal(lesson.previousLesson.title,'A Household Finds a Way');
 
 const match=migration.match(/patch jsonb := \$json\$([\s\S]*?)\$json\$::jsonb;/);
 assert(match);
-assert.deepEqual(JSON.parse(match[1]),lesson);
+assertHistoricalMigration('db/migrations/0029_publish_lesson_9.sql');
 assert.match(migration,/slug='lesson-9'/);
 assert.match(migration,/slug='lesson-8'/);
 assert.match(migration,/lesson_9_friendship/);

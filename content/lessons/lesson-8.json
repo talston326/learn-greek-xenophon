@@ -235,212 +235,338 @@
     ],
     "paragraphs": [
       {
-        "greek": "ὕστερον ἐν ταῖς Ἀθήναις στάσις ἐστίν. οἱ πολέμιοι τὴν γῆν τοῦ Ἀριστάρχου ἔχουσιν. ἐν τῇ οἰκίᾳ αἱ ἀδελφαὶ καὶ αἱ ἄλλαι συγγενεῖς οἰκοῦσιν. πολλοὶ ἄνθρωποι, ὀλίγος δὲ σῖτος.",
         "gloss": [
           {
             "greek": "ὕστερον",
-            "english": "later; this marks a time jump after the Eleusis reading"
+            "lemma": "",
+            "english": "later; this marks a time jump after the Eleusis reading",
+            "displayForm": "ὕστερον",
+            "partOfSpeech": ""
           },
           {
             "greek": "στάσις",
-            "english": "civil strife; supplied third-declension noun"
+            "lemma": "",
+            "english": "civil strife; supplied third-declension noun",
+            "displayForm": "στάσις",
+            "partOfSpeech": ""
           },
           {
             "greek": "τοῦ Ἀριστάρχου",
-            "english": "of Aristarchus"
+            "lemma": "",
+            "english": "of Aristarchus",
+            "displayForm": "τοῦ Ἀριστάρχου",
+            "partOfSpeech": ""
           },
           {
             "greek": "αἱ ἄλλαι συγγενεῖς",
-            "english": "the other female relatives; supplied form"
+            "lemma": "",
+            "english": "the other female relatives; supplied form",
+            "displayForm": "αἱ ἄλλαι συγγενεῖς",
+            "partOfSpeech": ""
           },
           {
             "greek": "οἰκοῦσιν",
-            "english": "they live; contracted verb, supplied"
+            "lemma": "",
+            "english": "they live; contracted verb, supplied",
+            "displayForm": "οἰκοῦσιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὀλίγος δὲ σῖτος",
-            "english": "but little grain; δέ marks contrast"
+            "lemma": "",
+            "english": "but little grain; δέ marks contrast",
+            "displayForm": "ὀλίγος δὲ σῖτος",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὕστερον ἐν ταῖς Ἀθήναις στάσις ἐστίν. οἱ πολέμιοι τὴν γῆν τοῦ Ἀριστάρχου ἔχουσιν. ἐν τῇ οἰκίᾳ αἱ ἀδελφαὶ καὶ αἱ ἄλλαι συγγενεῖς οἰκοῦσιν. πολλοὶ ἄνθρωποι, ὀλίγος δὲ σῖτος."
       },
       {
-        "greek": "ὁ Σωκράτης τὸν Ἀρίσταρχον βλέπει. «διὰ τί σκυθρωπὸς εἶ, ὦ Ἀρίσταρχε;» ὁ δὲ λέγει· «πολλαὶ γυναῖκες ἐν τῇ οἰκίᾳ εἰσίν. οἱ πολέμιοι τὴν γῆν ἔχουσιν. πῶς ἄρτον παρέχω;»",
         "gloss": [
           {
             "greek": "σκυθρωπὸς εἶ",
-            "english": "you are gloomy"
+            "lemma": "",
+            "english": "you are gloomy",
+            "displayForm": "σκυθρωπὸς εἶ",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὦ Ἀρίσταρχε",
-            "english": "Aristarchus!; direct address"
+            "lemma": "",
+            "english": "Aristarchus!; direct address",
+            "displayForm": "ὦ Ἀρίσταρχε",
+            "partOfSpeech": ""
           },
           {
             "greek": "γυναῖκες",
-            "english": "women; supplied third-declension form"
+            "lemma": "",
+            "english": "women; supplied third-declension form",
+            "displayForm": "γυναῖκες",
+            "partOfSpeech": ""
           },
           {
             "greek": "οἱ πολέμιοι",
-            "english": "the enemies"
+            "lemma": "",
+            "english": "the enemies",
+            "displayForm": "οἱ πολέμιοι",
+            "partOfSpeech": ""
           },
           {
             "greek": "πῶς ἄρτον παρέχω;",
-            "english": "How do I provide bread?; παρέχω is supplied"
+            "lemma": "",
+            "english": "How do I provide bread?; παρέχω is supplied",
+            "displayForm": "πῶς ἄρτον παρέχω;",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης τὸν Ἀρίσταρχον βλέπει. «διὰ τί σκυθρωπὸς εἶ, ὦ Ἀρίσταρχε;» ὁ δὲ λέγει· «πολλαὶ γυναῖκες ἐν τῇ οἰκίᾳ εἰσίν. οἱ πολέμιοι τὴν γῆν ἔχουσιν. πῶς ἄρτον παρέχω;»"
       },
       {
-        "greek": "ὁ Σωκράτης λέγει· «αἱ γυναῖκες ἱμάτια καλὰ ποιοῦσιν;» ὁ Ἀρίσταρχος λέγει· «ναί· καλῶς ποιοῦσιν.» ὁ Σωκράτης λέγει· «ἔριον φέρε. τὸ ἔργον αὐταῖς χρήσιμόν ἐστιν.»",
         "gloss": [
           {
             "greek": "ἱμάτια",
-            "english": "clothes; neuter plural"
+            "lemma": "",
+            "english": "clothes; neuter plural",
+            "displayForm": "ἱμάτια",
+            "partOfSpeech": ""
           },
           {
             "greek": "καλῶς",
-            "english": "well; adverb describing how they work"
+            "lemma": "",
+            "english": "well; adverb describing how they work",
+            "displayForm": "καλῶς",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἔριον",
-            "english": "wool"
+            "lemma": "",
+            "english": "wool",
+            "displayForm": "ἔριον",
+            "partOfSpeech": ""
           },
           {
             "greek": "αὐταῖς",
-            "english": "to them; supplied pronoun"
+            "lemma": "",
+            "english": "to them; supplied pronoun",
+            "displayForm": "αὐταῖς",
+            "partOfSpeech": ""
           },
           {
             "greek": "χρήσιμόν ἐστιν",
-            "english": "it is useful"
+            "lemma": "",
+            "english": "it is useful",
+            "displayForm": "χρήσιμόν ἐστιν",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης λέγει· «αἱ γυναῖκες ἱμάτια καλὰ ποιοῦσιν;» ὁ Ἀρίσταρχος λέγει· «ναί· καλῶς ποιοῦσιν.» ὁ Σωκράτης λέγει· «ἔριον φέρε. τὸ ἔργον αὐταῖς χρήσιμόν ἐστιν.»"
       },
       {
-        "greek": "ὁ Ἀρίσταρχος ἔριον φέρει. ἐν τῇ οἰκίᾳ ἡ Μέλιττα, ἀδελφὴ τοῦ Ἀριστάρχου, τὸ ἔριον βλέπει. «τὸ ἔριον ἀγαθόν ἐστιν. τί λέγεις, ὦ Θάλεια;» ἡ Θάλεια, ἀδελφιδῆ τοῦ Ἀριστάρχου, λέγει· «ἐγὼ νήθω ταχέως.»",
         "gloss": [
           {
             "greek": "ἡ Μέλιττα",
-            "english": "Melitta; an invented name for an unnamed sister"
+            "lemma": "",
+            "english": "Melitta; an invented name for an unnamed sister",
+            "displayForm": "ἡ Μέλιττα",
+            "partOfSpeech": ""
           },
           {
             "greek": "τί λέγεις, ὦ Θάλεια;",
-            "english": "What do you say, Thaleia?"
+            "lemma": "",
+            "english": "What do you say, Thaleia?",
+            "displayForm": "τί λέγεις, ὦ Θάλεια;",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἡ Θάλεια",
-            "english": "Thaleia; an invented name for an unnamed niece"
+            "lemma": "",
+            "english": "Thaleia; an invented name for an unnamed niece",
+            "displayForm": "ἡ Θάλεια",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἀδελφιδῆ τοῦ Ἀριστάρχου",
-            "english": "Aristarchus’s niece; ἀδελφιδῆ is a supplied kinship word"
+            "lemma": "",
+            "english": "Aristarchus’s niece; ἀδελφιδῆ is a supplied kinship word",
+            "displayForm": "ἀδελφιδῆ τοῦ Ἀριστάρχου",
+            "partOfSpeech": ""
           },
           {
             "greek": "νήθω",
-            "english": "I spin wool"
+            "lemma": "",
+            "english": "I spin wool",
+            "displayForm": "νήθω",
+            "partOfSpeech": ""
           },
           {
             "greek": "ταχέως",
-            "english": "quickly; adverb, supplied as a whole word"
+            "lemma": "",
+            "english": "quickly; adverb, supplied as a whole word",
+            "displayForm": "ταχέως",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Ἀρίσταρχος ἔριον φέρει. ἐν τῇ οἰκίᾳ ἡ Μέλιττα, ἀδελφὴ τοῦ Ἀριστάρχου, τὸ ἔριον βλέπει. «τὸ ἔριον ἀγαθόν ἐστιν. τί λέγεις, ὦ Θάλεια;» ἡ Θάλεια, ἀδελφιδῆ τοῦ Ἀριστάρχου, λέγει· «ἐγὼ νήθω ταχέως.»"
       },
       {
-        "greek": "ἡ Μέλιττα λέγει· «σὺ μὲν ἔριον νήθεις, ἐγὼ δὲ ἱμάτιον ὑφαίνω. αἱ ἄλλαι τὰ ἱμάτια βλέπουσιν· τὰ καλὰ μένει, τὰ κακὰ πάλιν ὑφαίνομεν.» αἱ γυναῖκες τὴν γνώμην ἀκούουσιν καὶ τὸ ἔργον αὐταὶ διαιροῦσιν.",
         "gloss": [
           {
             "greek": "σὺ μὲν … ἐγὼ δὲ",
-            "english": "you on one hand … I on the other; paired contrast"
+            "lemma": "",
+            "english": "you on one hand … I on the other; paired contrast",
+            "displayForm": "σὺ μὲν … ἐγὼ δὲ",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὑφαίνω",
-            "english": "I weave"
+            "lemma": "",
+            "english": "I weave",
+            "displayForm": "ὑφαίνω",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὰ καλὰ … τὰ κακὰ",
-            "english": "the good pieces … the bad pieces; adjective used as a noun"
+            "lemma": "",
+            "english": "the good pieces … the bad pieces; adjective used as a noun",
+            "displayForm": "τὰ καλὰ … τὰ κακὰ",
+            "partOfSpeech": ""
           },
           {
             "greek": "πάλιν",
-            "english": "again"
+            "lemma": "",
+            "english": "again",
+            "displayForm": "πάλιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὴν γνώμην",
-            "english": "the proposal or judgment"
+            "lemma": "",
+            "english": "the proposal or judgment",
+            "displayForm": "τὴν γνώμην",
+            "partOfSpeech": ""
           },
           {
             "greek": "αὐταὶ διαιροῦσιν",
-            "english": "they themselves divide; both forms supplied"
+            "lemma": "",
+            "english": "they themselves divide; both forms supplied",
+            "displayForm": "αὐταὶ διαιροῦσιν",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ἡ Μέλιττα λέγει· «σὺ μὲν ἔριον νήθεις, ἐγὼ δὲ ἱμάτιον ὑφαίνω. αἱ ἄλλαι τὰ ἱμάτια βλέπουσιν· τὰ καλὰ μένει, τὰ κακὰ πάλιν ὑφαίνομεν.» αἱ γυναῖκες τὴν γνώμην ἀκούουσιν καὶ τὸ ἔργον αὐταὶ διαιροῦσιν."
       },
       {
-        "greek": "ἡ Θάλεια ταχέως νήθει· ἡ Μέλιττα καλῶς ὑφαίνει. αἱ ἄλλαι γυναῖκες τὰ μικρὰ καὶ τὰ μεγάλα ἱμάτια βλέπουσιν. «τὸ μικρὸν ἱμάτιον καλόν,» λέγει μία, «τὸ δὲ μέγα ἱμάτιον οὔπω καλόν.»",
         "gloss": [
           {
             "greek": "νήθει",
-            "english": "she spins"
+            "lemma": "",
+            "english": "she spins",
+            "displayForm": "νήθει",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὑφαίνει",
-            "english": "she weaves"
+            "lemma": "",
+            "english": "she weaves",
+            "displayForm": "ὑφαίνει",
+            "partOfSpeech": ""
           },
           {
             "greek": "τὰ μικρὰ καὶ τὰ μεγάλα ἱμάτια",
-            "english": "the small and large garments; note irregular μεγάλα"
+            "lemma": "",
+            "english": "the small and large garments; note irregular μεγάλα",
+            "displayForm": "τὰ μικρὰ καὶ τὰ μεγάλα ἱμάτια",
+            "partOfSpeech": ""
           },
           {
             "greek": "μία",
-            "english": "one woman; supplied form"
+            "lemma": "",
+            "english": "one woman; supplied form",
+            "displayForm": "μία",
+            "partOfSpeech": ""
           },
           {
             "greek": "οὔπω",
-            "english": "not yet"
+            "lemma": "",
+            "english": "not yet",
+            "displayForm": "οὔπω",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ἡ Θάλεια ταχέως νήθει· ἡ Μέλιττα καλῶς ὑφαίνει. αἱ ἄλλαι γυναῖκες τὰ μικρὰ καὶ τὰ μεγάλα ἱμάτια βλέπουσιν. «τὸ μικρὸν ἱμάτιον καλόν,» λέγει μία, «τὸ δὲ μέγα ἱμάτιον οὔπω καλόν.»"
       },
       {
-        "greek": "ὕστερον πολλὰ ἱμάτια ἐν τῇ οἰκίᾳ ἐστίν. ὁ οἶκος νῦν ἄρτον ἔχει. ἡ Μέλιττα λέγει· «τὸ ἔριον οὐκ ἄρτος ἐστίν, ἀλλὰ τὸ καλὸν ἔργον ἄρτον φέρει.» ἡ Θάλεια τὴν ἀδελφὴν τοῦ Ἀριστάρχου ἀκούει καὶ γελᾷ.",
         "gloss": [
           {
             "greek": "ὕστερον",
-            "english": "later"
+            "lemma": "",
+            "english": "later",
+            "displayForm": "ὕστερον",
+            "partOfSpeech": ""
           },
           {
             "greek": "πολλὰ ἱμάτια",
-            "english": "many garments; irregular πολύς in the neuter plural"
+            "lemma": "",
+            "english": "many garments; irregular πολύς in the neuter plural",
+            "displayForm": "πολλὰ ἱμάτια",
+            "partOfSpeech": ""
           },
           {
             "greek": "ὁ οἶκος",
-            "english": "the household"
+            "lemma": "",
+            "english": "the household",
+            "displayForm": "ὁ οἶκος",
+            "partOfSpeech": ""
           },
           {
             "greek": "νῦν",
-            "english": "now"
+            "lemma": "",
+            "english": "now",
+            "displayForm": "νῦν",
+            "partOfSpeech": ""
           },
           {
             "greek": "γελᾷ",
-            "english": "she laughs; contracted verb, supplied"
+            "lemma": "",
+            "english": "she laughs; contracted verb, supplied",
+            "displayForm": "γελᾷ",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὕστερον πολλὰ ἱμάτια ἐν τῇ οἰκίᾳ ἐστίν. ὁ οἶκος νῦν ἄρτον ἔχει. ἡ Μέλιττα λέγει· «τὸ ἔριον οὐκ ἄρτος ἐστίν, ἀλλὰ τὸ καλὸν ἔργον ἄρτον φέρει.» ἡ Θάλεια τὴν ἀδελφὴν τοῦ Ἀριστάρχου ἀκούει καὶ γελᾷ."
       },
       {
-        "greek": "ὁ Ἀρίσταρχος τὰς γυναῖκας βλέπει. «ὑμεῖς καλῶς ἐργάζεσθε,» λέγει. ἡ δὲ Θάλεια λέγει· «ἡμεῖς ἐργαζόμεθα· σὺ δὲ τί ποιεῖς;» αἱ γυναῖκες γελῶσιν. ὁ Ἀρίσταρχος πρὸς τὸν Σωκράτην βαδίζει καὶ περὶ τοῦ οἴκου λέγει.",
         "gloss": [
           {
             "greek": "ἐργάζεσθε",
-            "english": "you all work; middle-form verb supplied"
+            "lemma": "",
+            "english": "you all work; middle-form verb supplied",
+            "displayForm": "ἐργάζεσθε",
+            "partOfSpeech": ""
           },
           {
             "greek": "ἐργαζόμεθα",
-            "english": "we work; middle-form verb supplied"
+            "lemma": "",
+            "english": "we work; middle-form verb supplied",
+            "displayForm": "ἐργαζόμεθα",
+            "partOfSpeech": ""
           },
           {
             "greek": "γελῶσιν",
-            "english": "they laugh; contracted verb, supplied"
+            "lemma": "",
+            "english": "they laugh; contracted verb, supplied",
+            "displayForm": "γελῶσιν",
+            "partOfSpeech": ""
           },
           {
             "greek": "περὶ τοῦ οἴκου",
-            "english": "about the household; περί with the genitive here"
+            "lemma": "",
+            "english": "about the household; περί with the genitive here",
+            "displayForm": "περὶ τοῦ οἴκου",
+            "partOfSpeech": ""
           }
-        ]
+        ],
+        "greek": "ὁ Ἀρίσταρχος τὰς γυναῖκας βλέπει. «ὑμεῖς καλῶς ἐργάζεσθε,» λέγει. ἡ δὲ Θάλεια λέγει· «ἡμεῖς ἐργαζόμεθα· σὺ δὲ τί ποιεῖς;» αἱ γυναῖκες γελῶσιν. ὁ Ἀρίσταρχος πρὸς τὸν Σωκράτην βαδίζει καὶ περὶ τοῦ οἴκου λέγει."
       }
     ],
     "translation": "Later, there is civil strife in Athens. Enemies hold Aristarchus’s land. His sisters and other female relatives live in the house. There are many people, but little grain.\n\nSocrates sees Aristarchus. “Why are you gloomy, Aristarchus?” He replies, “Many women are in the house. Our enemies hold the land. How can I provide bread?”\n\nSocrates asks, “Do the women make good clothes?” Aristarchus says, “Yes, they make them well.” Socrates says, “Bring wool. The work is useful to them.”\n\nAristarchus brings wool. At home Melitta, his sister, looks at it. “The wool is good. What do you say, Thaleia?” Thaleia, his niece, says, “I spin quickly.”\n\nMelitta says, “You spin wool; I weave a garment. The others inspect the clothes: the good pieces stay; we weave the bad pieces again.” The women hear her proposal and divide the work themselves.\n\nThaleia spins quickly; Melitta weaves well. The other women inspect the small and large garments. “The small garment is good,” one says, “but the large garment is not yet good.”\n\nLater there are many garments in the house, and the household now has bread. Melitta says, “Wool is not bread, but good work brings bread.” Thaleia hears Aristarchus’s sister and laughs.\n\nAristarchus sees the women. “You work well,” he says. Thaleia replies, “We work; what do you do?” The women laugh. Aristarchus goes to Socrates and tells him about the household.",
@@ -4117,7 +4243,7 @@
           "type": "multiple-choice",
           "topic": "adverbs",
           "category": "Grammar",
-          "prompt": "Which asks how the woman works?",
+          "prompt": "Which tells how the woman works?",
           "choices": [
             {
               "text": "καλῶς",

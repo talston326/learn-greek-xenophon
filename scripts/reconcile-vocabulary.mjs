@@ -73,7 +73,7 @@ const partOfSpeechOverrides = {
   Conjunctions: ['ἀλλά', 'ὡς'],
   Particles: ['οὐ', 'πότερον', 'εἴθε'],
   Adjectives: ['χρήσιμος', 'ἄριστος', 'λῷον'],
-  Adverbs: ['εἶτα', 'ποῦ', 'πάλιν', 'οὐκέτι', 'πολλάκις', 'καλῶς',
+  Adverbs: ['ἐκεῖ', 'ἔξω', 'εἶτα', 'ποῦ', 'πάλιν', 'οὐκέτι', 'πολλάκις', 'καλῶς',
     'ὕστερον', 'νῦν', 'πρῶτον', 'μόνον', 'οἴκαδε', 'κάλλιστα', 'λάθρᾳ',
     'ἅμα', 'εὐθύς', 'ἄλλοθι', 'μακρόθεν', 'πάντοτε', 'πόθεν', 'πῶς',
     'δεῦρο', 'ὀρθῶς', 'αὔριον', 'πανταχοῦ', 'ὄπισθεν', 'χωρίς', 'ἧττον',
@@ -97,6 +97,9 @@ const partOfSpeech = (lemma, dictionaryForm) => {
 
 const manual = JSON.parse(fs.readFileSync('content/vocabulary/reading-form-overrides.json', 'utf8'));
 const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ς/g, 'σ').replace(/[^\u0370-\u03ff]/g, '');
+// Preserve iota subscript as a letter when matching an actual reading form.
+// Accent-insensitive lookup must not identify κοινή with κοινῇ.
+const formIdentity = value => normalize(String(value || '').normalize('NFD').replace(/\u0345/g, 'ι'));
 const lexicalKey = value => {
   const raw = String(value || '').trim().normalize('NFC').toLowerCase()
     .replace(/^(ὁ|ἡ|τὸ|τό|οἱ|αἱ|τὰ|τά)\s+/, '').split(',')[0].trim();
@@ -183,12 +186,13 @@ for (let number = 1; number <= 48; number++) {
     }
     const surface = firstPart(item.greek);
     const roots = stems(lemma, dictionaryForm);
-    const exact = tokens.filter(token => normalize(token) === normalize(surface) || normalize(token) === normalize(lemma));
-    const candidates = exact.length ? exact : tokens.filter(token => roots.some(root => normalize(token).startsWith(root)));
+    const exact = tokens.filter(token => formIdentity(token) === formIdentity(surface) || formIdentity(token) === formIdentity(lemma));
+    const indeclinable = ['Adverbs', 'Prepositions', 'Conjunctions', 'Particles'].includes(partOfSpeechByLemma.get(resolvedLemma));
+    const candidates = exact.length ? exact : indeclinable ? [] : tokens.filter(token => roots.some(root => normalize(token).startsWith(root)));
     const glossCandidates = candidates.filter(token => glosses.some(gloss => words(gloss.greek).some(g => normalize(g) === normalize(token))));
     const proposedForm = override?.form || glossCandidates[0] || candidates[0] || '';
     const form = tokens.find(token => token.normalize('NFC') === proposedForm.normalize('NFC'))
-      || tokens.find(token => normalize(token) === normalize(proposedForm)) || '';
+      || tokens.find(token => formIdentity(token) === formIdentity(proposedForm)) || '';
     if (!form) {
       audit.push({ lesson: number, lemma, old: item.greek, issue: 'unmatched', candidates: [...new Set(candidates)].slice(0, 5) });
       continue;

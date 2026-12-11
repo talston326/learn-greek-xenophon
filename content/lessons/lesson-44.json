@@ -402,7 +402,7 @@
         "practiceTopic": "word-study",
         "body": [
           "Read these related expressions in the lesson’s argument. ὅρκος means “oath”; ἐμμένω means “abide by”; μνησικακέω means “hold past wrongs against someone”.",
-          "Explain which expression fits an action, a person, or an evaluation. A shared root connects meanings but does not make the words interchangeable in a sentence."
+          "Compare these related ideas. Explain how each word functions in the argument; do not assume that the words share a root."
         ],
         "display": [
           {
@@ -1017,7 +1017,7 @@
               "feedback": "Review: truce, agreement"
             },
             {
-              "text": "agreement",
+              "text": "punishment",
               "correct": false,
               "feedback": "Review: truce, agreement"
             }
@@ -1045,7 +1045,7 @@
               "feedback": "Review: αἱ σπονδαί"
             },
             {
-              "text": "ἡ συμφωνία",
+              "text": "ἡ τιμωρία",
               "correct": false,
               "feedback": "Review: αἱ σπονδαί"
             }
@@ -1170,12 +1170,12 @@
           "prompt": "What does ἡ συμφωνία mean?",
           "choices": [
             {
-              "text": "truce, agreement",
+              "text": "oath",
               "correct": false,
               "feedback": "Review: agreement"
             },
             {
-              "text": "oath",
+              "text": "constitution",
               "correct": false,
               "feedback": "Review: agreement"
             },
@@ -1185,7 +1185,7 @@
               "feedback": "Correct. συμφωνία, συμφωνίας, ἡ"
             },
             {
-              "text": "constitution",
+              "text": "punishment",
               "correct": false,
               "feedback": "Review: agreement"
             }
@@ -1198,17 +1198,17 @@
           "prompt": "Which entry means “agreement”?",
           "choices": [
             {
-              "text": "αἱ σπονδαί",
-              "correct": false,
-              "feedback": "Review: ἡ συμφωνία"
-            },
-            {
               "text": "ὁ ὅρκος",
               "correct": false,
               "feedback": "Review: ἡ συμφωνία"
             },
             {
               "text": "ἡ πολιτεία",
+              "correct": false,
+              "feedback": "Review: ἡ συμφωνία"
+            },
+            {
+              "text": "ἡ τιμωρία",
               "correct": false,
               "feedback": "Review: ἡ συμφωνία"
             },
@@ -4724,7 +4724,7 @@
               "feedback": "Correct. σπονδαί, σπονδῶν, αἱ"
             },
             {
-              "text": "agreement",
+              "text": "punishment",
               "correct": false,
               "feedback": "Review: truce, agreement"
             }
@@ -4793,7 +4793,7 @@
           "prompt": "What does ἡ συμφωνία mean?",
           "choices": [
             {
-              "text": "truce, agreement",
+              "text": "oath",
               "correct": false,
               "feedback": "Review: agreement"
             },
@@ -4803,12 +4803,12 @@
               "feedback": "Correct. συμφωνία, συμφωνίας, ἡ"
             },
             {
-              "text": "oath",
+              "text": "constitution",
               "correct": false,
               "feedback": "Review: agreement"
             },
             {
-              "text": "constitution",
+              "text": "punishment",
               "correct": false,
               "feedback": "Review: agreement"
             }

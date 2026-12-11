@@ -1,0 +1,641 @@
+{
+  "status": "passed",
+  "branchId": "br-crimson-voice-ammhjr7z",
+  "lessons": 48,
+  "privateFieldsAbsent": true,
+  "guardedCorrectionFieldsChecked": 143,
+  "fixtureDifferenceCount": 50,
+  "results": [
+    {
+      "lesson": "lesson-1",
+      "overrideVersion": 24,
+      "publicTranslationQuestions": 60,
+      "guardedCorrectionFieldsChecked": 1,
+      "fixtureDifferences": [
+        {
+          "path": "scope",
+          "expected": "\"Nominative singular, accusative singular, present active indicative\"",
+          "actual": "\"Nominative singular, accusative singular, present active indicative, definite article, basic noun/adjective agreement\""
+        },
+        {
+          "path": "title",
+          "expected": "\"Xenophon at home\"",
+          "actual": "\"Xenophon at Home\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-2",
+      "overrideVersion": 8,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 8,
+      "fixtureDifferences": [
+        {
+          "path": "scope",
+          "expected": "\"Second-declension nouns, adjective agreement, possessive genitives, εἰμί, and simple prepositions\"",
+          "actual": "\"Second-declension nouns, adjective agreement, possessive genitives, εἰμί, simple prepositions\""
+        },
+        {
+          "path": "module",
+          "expected": "\"σοφία — Wisdom and Socrates\"",
+          "actual": "\"Module I · σοφία (Wisdom and Socrates)\""
+        },
+        {
+          "path": "activities/translation-practice/threshold",
+          "expected": "[absent]",
+          "actual": "80"
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-3",
+      "overrideVersion": 13,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 8,
+      "fixtureDifferences": [
+        {
+          "path": "scope",
+          "expected": "\"Third-person present verbs, accusative direct objects, infinitives, introductory middle/passive forms, and demonstratives\"",
+          "actual": "\"Third-person present verbs, accusative direct objects, infinitives, introductory middle/passive forms, demonstratives\""
+        },
+        {
+          "path": "module",
+          "expected": "\"σοφία — Wisdom and Socrates\"",
+          "actual": "\"Module I · σοφία (Wisdom and Socrates)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-4",
+      "overrideVersion": 25,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": []
+    },
+    {
+      "lesson": "lesson-5",
+      "overrideVersion": 5,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 10,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"Module 1: Growing Up in Classical Athens\"",
+          "actual": "\"Module I · σοφία (Wisdom and Socrates)\""
+        },
+        {
+          "path": "activities/grammar-exercises/threshold",
+          "expected": "[absent]",
+          "actual": "80"
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-6",
+      "overrideVersion": 5,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 1,
+      "fixtureDifferences": []
+    },
+    {
+      "lesson": "lesson-7",
+      "overrideVersion": 4,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 6,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σοφία — Wisdom and Socrates\"",
+          "actual": "\"Module I · σοφία (Wisdom and Socrates)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-8",
+      "overrideVersion": 7,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 1,
+      "fixtureDifferences": []
+    },
+    {
+      "lesson": "lesson-9",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 2,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σοφία — Wisdom and Socrates\"",
+          "actual": "\"Module I · σοφία (Wisdom and Socrates)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-10",
+      "overrideVersion": 4,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 12,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σοφία — Wisdom and Socrates\"",
+          "actual": "\"Module I · σοφία (Wisdom and Socrates)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-11",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 22,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σοφία — Wisdom and Socrates\"",
+          "actual": "\"Module I · σοφία (Wisdom and Socrates)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-12",
+      "overrideVersion": 4,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 1,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σοφία — Wisdom and Socrates\"",
+          "actual": "\"Module I · σοφία (Wisdom and Socrates)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-13",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-14",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 1,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-15",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-16",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-17",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-18",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-19",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-20",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-21",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-22",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-23",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-24",
+      "overrideVersion": 1,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"ἀνδρεία — Courage and Leadership\"",
+          "actual": "\"Module II · ἀνδρεία (Courage and Leadership)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-25",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-26",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-27",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-28",
+      "overrideVersion": 4,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 2,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-29",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-30",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-31",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-32",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-33",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-34",
+      "overrideVersion": 4,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 23,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-35",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-36",
+      "overrideVersion": 4,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 0,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"σωφροσύνη — Self-Control and Discipline\"",
+          "actual": "\"Module III · σωφροσύνη (Self-Control and Discipline)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-37",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 2,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-38",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 2,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-39",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 1,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-40",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 8,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-41",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 5,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-42",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 2,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-43",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 3,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-44",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 13,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-45",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 2,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-46",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 3,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-47",
+      "overrideVersion": 2,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 3,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    },
+    {
+      "lesson": "lesson-48",
+      "overrideVersion": 3,
+      "publicTranslationQuestions": 16,
+      "guardedCorrectionFieldsChecked": 1,
+      "fixtureDifferences": [
+        {
+          "path": "module",
+          "expected": "\"δικαιοσύνη — Justice and the City\"",
+          "actual": "\"Module IV · δικαιοσύνη (Justice and the City)\""
+        }
+      ]
+    }
+  ]
+}

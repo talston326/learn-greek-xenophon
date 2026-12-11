@@ -77,11 +77,11 @@
           "audioPlaceholder": true
         },
         {
-          "greek": "ὁ Προξένος",
+          "greek": "ὁ Πρόξενος",
           "english": "Proxenus",
-          "dictionaryForm": "Προξένος, Προξένου, ὁ",
+          "dictionaryForm": "Πρόξενος, Προξένου, ὁ",
           "status": "reading vocabulary",
-          "lemma": "Προξένος",
+          "lemma": "Πρόξενος",
           "audioPlaceholder": true
         },
         {
@@ -251,7 +251,6 @@
     ],
     "paragraphs": [
       {
-        "greek": "Ὅτε ὁ Ξενοφῶν ἐν Ἀθήναις μένει, γράμμα παρὰ Προξένου τοῦ Θηβαίου, παλαιοῦ ξένου, αὐτῷ ἥκει. ἐπεὶ δὲ τὸ γράμμα ἀναγιγνώσκει, μανθάνει ὅτι ὁ ξένος αὐτὸν πρὸς Κῦρον καλεῖ.",
         "gloss": [
           {
             "greek": "Ὅτε",
@@ -301,10 +300,10 @@
             "greek": "καλεῖ",
             "english": "invites"
           }
-        ]
+        ],
+        "greek": "Ὅτε ὁ Ξενοφῶν ἐν Ἀθήναις μένει, γράμμα παρὰ Προξένου τοῦ Θηβαίου, παλαιοῦ ξένου, αὐτῷ ἥκει. ἐπεὶ δὲ τὸ γράμμα ἀναγιγνώσκει, μανθάνει ὅτι ὁ ξένος αὐτὸν πρὸς Κῦρον καλεῖ."
       },
       {
-        "greek": "ὁ Προξένος γράφει· «ὦ Ξενοφῶν, ἐλθὲ πρὸς ἐμέ· σὺ μὲν ἐμοὶ ξένος εἶ, ἐγὼ δὲ σὲ τῷ Κύρῳ, ᾧ φίλος εἰμί, φίλον ποιήσω. ἐμοὶ γὰρ οὗτος τῆς πατρίδος τιμιώτερός ἐστιν.»",
         "gloss": [
           {
             "greek": "ἐλθὲ",
@@ -350,10 +349,10 @@
             "greek": "τιμιώτερός ἐστιν",
             "english": "is more valuable"
           }
-        ]
+        ],
+        "greek": "ὁ Πρόξενος γράφει· «ὦ Ξενοφῶν, ἐλθὲ πρὸς ἐμέ· σὺ μὲν ἐμοὶ ξένος εἶ, ἐγὼ δὲ σὲ τῷ Κύρῳ, ᾧ φίλος εἰμί, φίλον ποιήσω. ἐμοὶ γὰρ οὗτος τῆς πατρίδος τιμιώτερός ἐστιν.»"
       },
       {
-        "greek": "ὁ Ξενοφῶν χαίρει μὲν ὅτι ὁ παλαιὸς φίλος αὐτὸν καλεῖ, θαυμάζει δὲ ὅτι ὁ Προξένος τὸν Κῦρον τῆς πατρίδος προτιμᾷ. «ὁ ἐμὸς φίλος με καλεῖ», φησίν, «ἀλλ᾽ ἡ ἐμὴ πόλις Ἀθῆναί ἐστιν· πῶς ἅμα τῷ φίλῳ καὶ τῇ πόλει πιστὸς ἔσομαι;»",
         "gloss": [
           {
             "greek": "χαίρει μὲν ὅτι",
@@ -403,10 +402,10 @@
             "greek": "πιστὸς ἔσομαι",
             "english": "will I be loyal?; future form"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν χαίρει μὲν ὅτι ὁ παλαιὸς φίλος αὐτὸν καλεῖ, θαυμάζει δὲ ὅτι ὁ Πρόξενος τὸν Κῦρον τῆς πατρίδος προτιμᾷ. «ὁ ἐμὸς φίλος με καλεῖ», φησίν, «ἀλλ᾽ ἡ ἐμὴ πόλις Ἀθῆναί ἐστιν· πῶς ἅμα τῷ φίλῳ καὶ τῇ πόλει πιστὸς ἔσομαι;»"
       },
       {
-        "greek": "ὁ Ξενοφῶν οὔπω τῷ Προξένῳ ἀποκρίνεται, ἀλλὰ τὸ γράμμα πρὸς τὸν Σωκράτην φέρει. «ὁ παλαιὸς φίλος μου», λέγει, «με πρὸς Κῦρον καλεῖ· σὺ δὲ τί περὶ ταύτης τῆς ὁδοῦ νομίζεις;»",
         "gloss": [
           {
             "greek": "οὔπω",
@@ -440,10 +439,10 @@
             "greek": "νομίζεις",
             "english": "do you think?"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν οὔπω τῷ Προξένῳ ἀποκρίνεται, ἀλλὰ τὸ γράμμα πρὸς τὸν Σωκράτην φέρει. «ὁ παλαιὸς φίλος μου», λέγει, «με πρὸς Κῦρον καλεῖ· σὺ δὲ τί περὶ ταύτης τῆς ὁδοῦ νομίζεις;»"
       },
       {
-        "greek": "ὁ Σωκράτης, ἐπεὶ τὸ γράμμα ἀναγιγνώσκει, οὐ περὶ τοῦ Προξένου πρῶτον ἐρωτᾷ, ἀλλὰ περὶ τοῦ Κύρου· «οὐ νομίζουσιν οἱ Ἀθηναῖοι ὅτι ὁ Κῦρος τοῖς Λακεδαιμονίοις ἐν τῷ πολέμῳ ἐβοήθησεν;» «ναί», ἀποκρίνεται ὁ Ξενοφῶν, «καὶ τούτου οὐκ ἐπιλανθάνονται.»",
         "gloss": [
           {
             "greek": "ἐπεὶ",
@@ -481,10 +480,10 @@
             "greek": "τούτου οὐκ ἐπιλανθάνονται",
             "english": "they do not forget this; genitive with middle verb"
           }
-        ]
+        ],
+        "greek": "ὁ Σωκράτης, ἐπεὶ τὸ γράμμα ἀναγιγνώσκει, οὐ περὶ τοῦ Προξένου πρῶτον ἐρωτᾷ, ἀλλὰ περὶ τοῦ Κύρου· «οὐ νομίζουσιν οἱ Ἀθηναῖοι ὅτι ὁ Κῦρος τοῖς Λακεδαιμονίοις ἐν τῷ πολέμῳ ἐβοήθησεν;» «ναί», ἀποκρίνεται ὁ Ξενοφῶν, «καὶ τούτου οὐκ ἐπιλανθάνονται.»"
       },
       {
-        "greek": "«φοβοῦμαι οὖν», φησὶν ὁ Σωκράτης, «μὴ οἱ συμπολῖταί σου σε αἰτιάσωνται, ἐὰν Κύρῳ φίλος γένῃ. ὁ μὲν Προξένος φίλος σός ἐστιν· τῆς δὲ σῆς πατρίδος μὴ ἐπιλανθάνου.»",
         "gloss": [
           {
             "greek": "φοβοῦμαι",
@@ -518,10 +517,10 @@
             "greek": "μὴ ἐπιλανθάνου",
             "english": "do not forget; middle command"
           }
-        ]
+        ],
+        "greek": "«φοβοῦμαι οὖν», φησὶν ὁ Σωκράτης, «μὴ οἱ συμπολῖταί σου σε αἰτιάσωνται, ἐὰν Κύρῳ φίλος γένῃ. ὁ μὲν Πρόξενος φίλος σός ἐστιν· τῆς δὲ σῆς πατρίδος μὴ ἐπιλανθάνου.»"
       },
       {
-        "greek": "ὁ Ξενοφῶν ἐρωτᾷ· «τί οὖν ποιῶ;» ὁ δὲ Σωκράτης ἀποκρίνεται· «οὐ μικρὸν τὸ βούλευμά σου ἐστίν. πρὶν οὖν τῷ Προξένῳ ἀποκρίνεσθαι, πρὸς Δελφοὺς πορεύου καὶ τὸν Ἀπόλλωνα περὶ ταύτης τῆς ὁδοῦ ἐρώτα.»",
         "gloss": [
           {
             "greek": "τί οὖν ποιῶ",
@@ -559,10 +558,10 @@
             "greek": "ἐρώτα",
             "english": "ask, consult; command"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν ἐρωτᾷ· «τί οὖν ποιῶ;» ὁ δὲ Σωκράτης ἀποκρίνεται· «οὐ μικρὸν τὸ βούλευμά σου ἐστίν. πρὶν οὖν τῷ Προξένῳ ἀποκρίνεσθαι, πρὸς Δελφοὺς πορεύου καὶ τὸν Ἀπόλλωνα περὶ ταύτης τῆς ὁδοῦ ἐρώτα.»"
       },
       {
-        "greek": "ὁ Ξενοφῶν τὸ γράμμα αὖθις ἀναγιγνώσκει καὶ τὰ τοῦ Σωκράτους ἐν νῷ ἔχει. «τὸ μὲν γράμμα παρὰ τοῦ φίλου μου ἐστίν», φησίν, «τὸ δὲ βούλευμα ἐμόν· πρῶτον τὸν θεὸν ἐρωτήσω.»",
         "gloss": [
           {
             "greek": "αὖθις",
@@ -596,7 +595,8 @@
             "greek": "ἐρωτήσω",
             "english": "I shall ask; future form"
           }
-        ]
+        ],
+        "greek": "ὁ Ξενοφῶν τὸ γράμμα αὖθις ἀναγιγνώσκει καὶ τὰ τοῦ Σωκράτους ἐν νῷ ἔχει. «τὸ μὲν γράμμα παρὰ τοῦ φίλου μου ἐστίν», φησίν, «τὸ δὲ βούλευμα ἐμόν· πρῶτον τὸν θεὸν ἐρωτήσω.»"
       }
     ],
     "translation": "While Xenophon is staying in Athens, a letter comes to him from Proxenus of Thebes, a longstanding guest friend. As he reads it, he learns that his guest friend is inviting him to join Cyrus.\n\nProxenus writes: “Xenophon, come to me. You are my guest friend, and I will make you a friend of Cyrus, whose friend I am. To me, Cyrus is more valuable than my homeland.”\n\nXenophon is pleased that his old friend is inviting him, but astonished that Proxenus puts Cyrus before his homeland. “My friend is calling me,” he says, “but my city is Athens. How can I be loyal to both my friend and my city?”\n\nXenophon does not yet reply to Proxenus. Instead, he takes the letter to Socrates. “My old friend is inviting me to Cyrus,” he says. “What do you think of this journey?”\n\nAfter reading the letter, Socrates asks first about Cyrus, rather than Proxenus: “Don’t the Athenians believe that Cyrus helped the Spartans during the war?” “Yes,” Xenophon replies, “and they have not forgotten it.”\n\n“I fear, then,” Socrates says, “that your fellow citizens may accuse you if you become Cyrus’s friend. Proxenus is your friend, but do not forget your homeland.”\n\n“What, then, should I do?” Xenophon asks. Socrates replies, “Your decision is no small matter. Before answering Proxenus, go to Delphi and consult Apollo about this journey.”\n\nXenophon reads the letter again and keeps Socrates’s words in mind. “The letter is from my friend,” he says, “but the decision is mine. First I shall consult the god.”",
@@ -691,7 +691,7 @@
         ],
         "examples": [
           {
-            "greek": "ἐγώ σε καλέω· σὺ με ἀκούεις.",
+            "greek": "ἐγώ σε καλῶ· σὺ ἐμοῦ ἀκούεις.",
             "english": "I call you; you hear me."
           }
         ]
@@ -1040,7 +1040,7 @@
           "answer": "Cyrus the Younger"
         },
         {
-          "prompt": "ὁ Προξένος",
+          "prompt": "ὁ Πρόξενος",
           "answer": "Proxenus"
         },
         {
@@ -1709,7 +1709,7 @@
           "type": "multiple-choice",
           "topic": "vocabulary",
           "category": "Vocabulary",
-          "prompt": "What does ἐγώ / με / μου mean?",
+          "prompt": "Give the meanings of all three forms in order: ἐγώ / με / μου.",
           "choices": [
             {
               "text": "my",
@@ -1767,7 +1767,7 @@
           "type": "multiple-choice",
           "topic": "vocabulary",
           "category": "Vocabulary",
-          "prompt": "What does σύ / σε / σου mean?",
+          "prompt": "Give the meanings of all three forms in order: σύ / σε / σου.",
           "choices": [
             {
               "text": "you / you / your",
@@ -2562,7 +2562,7 @@
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of σε in ἐγώ σε καλέω?",
+          "prompt": "What is the job of σε in ἐγώ σε καλῶ?",
           "choices": [
             {
               "text": "adjective",
@@ -2620,7 +2620,7 @@
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of ἐγώ in ἐγώ σε καλέω?",
+          "prompt": "What is the job of ἐγώ in ἐγώ σε καλῶ?",
           "choices": [
             {
               "text": "direct object",
@@ -2649,7 +2649,7 @@
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of σύ in σὺ με ἀκούεις?",
+          "prompt": "What is the job of σύ in σὺ ἐμοῦ ἀκούεις?",
           "choices": [
             {
               "text": "subject",
@@ -4226,7 +4226,7 @@
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of σε in ἐγώ σε καλέω?",
+          "prompt": "What is the job of σε in ἐγώ σε καλῶ?",
           "choices": [
             {
               "text": "possessor",
@@ -4255,7 +4255,7 @@
           "type": "multiple-choice",
           "topic": "personal-pronouns",
           "category": "Grammar",
-          "prompt": "What is the job of σύ in σὺ με ἀκούεις?",
+          "prompt": "What is the job of σύ in σὺ ἐμοῦ ἀκούεις?",
           "choices": [
             {
               "text": "direct object",

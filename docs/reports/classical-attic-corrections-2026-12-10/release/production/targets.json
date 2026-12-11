@@ -1,0 +1,14 @@
+{
+  "projectId": "steep-art-72994556",
+  "productionBranch": "br-hidden-bird-amzomz4b",
+  "productionHost": "ep-crimson-cloud-am8xg5xt.c-5.us-east-1.aws.neon.tech",
+  "rehearsalBranch": "br-jolly-base-amr3pw6r",
+  "rehearsalName": "attic-approved-release-2026-12-10",
+  "rehearsalHost": "ep-red-fire-amb0p8ot.c-5.us-east-1.aws.neon.tech",
+  "sourceBase": "fd9d320993bee2d9b559099db6211d6da690529a",
+  "userAuthorization": "Go ahead and commit and push and apply your changes to Production/",
+  "environmentFilesModified": false,
+  "releaseStrategy": "Push the approved main commit through the existing Netlify Git deployment; apply additive schema and guarded content before the code becomes live",
+  "netlifySiteId": "be94eba7-c4f0-4c37-bd3e-e8e1701dea09",
+  "productionURL": "https://learn-greek-xenophon.netlify.app"
+}

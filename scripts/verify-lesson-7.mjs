@@ -1,3 +1,4 @@
+import {assertHistoricalMigration} from './assert-historical-migration.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -76,7 +77,7 @@ const positions=Object.groupBy(a['lesson-quiz'].questions,q=>q.choices.findIndex
 assert(Object.values(positions).every(v=>v.length>=6));
 const match=migration.match(/patch jsonb := \$json\$([\s\S]*?)\$json\$::jsonb;/);
 assert(match);
-assert.deepEqual(JSON.parse(match[1]),lesson);
+assertHistoricalMigration('db/migrations/0026_refine_lesson_7_eleusis.sql');
 assert(migration.includes("old_version IS DISTINCT FROM 2"));
 assert(migration.includes("jsonb_set(o.content,'{nextLesson,title}'"));
 assert(fallback.includes(`LESSONS["lesson-7"] = ${JSON.stringify(lesson,null,2)};`));

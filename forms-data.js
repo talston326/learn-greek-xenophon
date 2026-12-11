@@ -129,13 +129,13 @@
       introduction: "Second-declension nouns often end in -ος or -ον. Neuter nominative, accusative, and vocative forms are identical, and the neuter plural ends in -α.",
       headwords: [
         { form: "ὁ λόγος", gloss: "word, speech" },
-        { form: "τό δῶρον", gloss: "gift" },
+        { form: "τὸ δῶρον", gloss: "gift" },
         { form: "ἡ ὁδός", gloss: "road, way" }
       ],
       notes: ["Some second-declension nouns in -ος are feminine, such as ἡ ὁδός; their noun endings follow the -ος pattern while their article is feminine."],
       sections: [
         { heading: "Masculine nouns in -ος", lemma: "ὁ λόγος", gloss: "word, speech", tables: [nounTable("ὁ λόγος, second declension masculine in -ος", ["λόγος", "λόγου", "λόγῳ", "λόγον", "λόγε"], ["λόγοι", "λόγων", "λόγοις", "λόγους", "λόγοι"])] },
-        { heading: "Neuter nouns in -ον", lemma: "τό δῶρον", gloss: "gift", tables: [nounTable("τό δῶρον, second declension neuter in -ον", ["δῶρον", "δώρου", "δώρῳ", "δῶρον", "δῶρον"], ["δῶρα", "δώρων", "δώροις", "δῶρα", "δῶρα"])] }
+        { heading: "Neuter nouns in -ον", lemma: "τὸ δῶρον", gloss: "gift", tables: [nounTable("τὸ δῶρον, second declension neuter in -ον", ["δῶρον", "δώρου", "δώρῳ", "δῶρον", "δῶρον"], ["δῶρα", "δώρων", "δώροις", "δῶρα", "δῶρα"])] }
       ]
     },
     {
@@ -150,14 +150,14 @@
       introduction: "Third-declension endings attach to different stems, so one ending chart cannot cover every noun transparently.",
       headwords: [
         { form: "ὁ φύλαξ, φύλακος", gloss: "guard" },
-        { form: "τό σῶμα, σώματος", gloss: "body" },
+        { form: "τὸ σῶμα, σώματος", gloss: "body" },
         { form: "ἡ πόλις, πόλεως", gloss: "city" },
         { form: "ὁ βασιλεύς, βασιλέως", gloss: "king" }
       ],
       notes: ["Memorize the nominative and genitive singular together; the genitive usually reveals the stem used by the rest of the paradigm."],
       sections: [
         { heading: "Consonant-stem masculine", lemma: "ὁ φύλαξ, φύλακος", gloss: "guard", tables: [nounTable("ὁ φύλαξ, φύλακος, third declension consonant-stem masculine", ["φύλαξ", "φύλακος", "φύλακι", "φύλακα", "φύλαξ"], ["φύλακες", "φυλάκων", "φύλαξι(ν)", "φύλακας", "φύλακες"])] },
-        { heading: "Neuter consonant-stem", lemma: "τό σῶμα, σώματος", gloss: "body", tables: [nounTable("τό σῶμα, σώματος, third declension neuter consonant-stem", ["σῶμα", "σώματος", "σώματι", "σῶμα", "σῶμα"], ["σώματα", "σωμάτων", "σώμασι(ν)", "σώματα", "σώματα"])] },
+        { heading: "Neuter consonant-stem", lemma: "τὸ σῶμα, σώματος", gloss: "body", tables: [nounTable("τὸ σῶμα, σώματος, third declension neuter consonant-stem", ["σῶμα", "σώματος", "σώματι", "σῶμα", "σῶμα"], ["σώματα", "σωμάτων", "σώμασι(ν)", "σώματα", "σώματα"])] },
         { heading: "I-stem feminine", lemma: "ἡ πόλις, πόλεως", gloss: "city", tables: [nounTable("ἡ πόλις, πόλεως, third declension i-stem feminine", ["πόλις", "πόλεως", "πόλει", "πόλιν", "πόλι"], ["πόλεις", "πόλεων", "πόλεσι(ν)", "πόλεις", "πόλεις"])] },
         { heading: "Diphthong-stem masculine", lemma: "ὁ βασιλεύς, βασιλέως", gloss: "king", tables: [nounTable("ὁ βασιλεύς, βασιλέως, third declension diphthong-stem masculine", ["βασιλεύς", "βασιλέως", "βασιλεῖ", "βασιλέα", "βασιλεῦ"], ["βασιλεῖς", "βασιλέων", "βασιλεῦσι(ν)", "βασιλέας", "βασιλεῖς"])] }
       ]

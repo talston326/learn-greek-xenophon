@@ -1,9 +1,10 @@
+import {writeAuthoringOutput} from './write-authoring-output.mjs';
 // Assemble the authored Module II lessons without changing earlier lesson content.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 
 const read = path => fs.readFileSync(path, 'utf8');
-const write = (path, value) => fs.writeFileSync(path, value);
+const write = (path, value) => writeAuthoringOutput(path, value);
 for (const range of ['13-16', '17-20', '21-24']) {
   execFileSync(process.execPath, [`scripts/build-module2-${range}.mjs`], { stdio: 'inherit' });
 }

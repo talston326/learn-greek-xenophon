@@ -1,0 +1,1518 @@
+[
+  {
+    "path": "forms-first-declension-nouns.html",
+    "sha256": "dd03269d6b17927f5eb2ed3287e192a5c9490f4add89b91834bd81a435541a9c"
+  },
+  {
+    "path": "forms-second-declension-nouns.html",
+    "sha256": "0b1f177ffc713d5da2863d24eb12a1661103f09330b1a656c410d8d26b220c4e"
+  },
+  {
+    "path": "module-2-andreia.html",
+    "sha256": "d3b8a94e34c9ff8caf948b054f042cc10efda7f661df93923c007bb8a81e010b"
+  },
+  {
+    "path": "profile.html",
+    "sha256": "3fbcecfdb6e6f1deb602b963d0ae6cc8bbfb8bc242d4a58274e485e169ebfc48"
+  },
+  {
+    "path": "profile.js",
+    "sha256": "71a35b115943c0391d4d7c6b10956986da1b63c327057848ed7501a9f3288718"
+  },
+  {
+    "path": "reading-translations.html",
+    "sha256": "62543a60484805a49c3cce38fe2da410b29a83a478e4db69b9b6b1109de7eeb8"
+  },
+  {
+    "path": "activity.html",
+    "sha256": "34a31c970edc57386dae04b0ebcdb8bb76d2546c4004718c2271c698a59bcfd9"
+  },
+  {
+    "path": "lessons-mobile.css",
+    "sha256": "b2445e4eeb2b518f4925dc797c2791709e39da533d6398134edf4fc3c25024e6"
+  },
+  {
+    "path": "greek-english-vocabulary.html",
+    "sha256": "aaad213840d5f80e7c49208c496dc1b189ee2d0c48c070c335266c0998744602"
+  },
+  {
+    "path": "lesson.html",
+    "sha256": "0d8917390b30596d790f0331910970725b196ea6f89d4c6a9b5a0a08c6e20e5c"
+  },
+  {
+    "path": "site-settings.js",
+    "sha256": "f90bb3b992b6a72bb89b32158af3e21dfa6124b5805b1431ea469a12a364a109"
+  },
+  {
+    "path": "lesson-4-first-declension.html",
+    "sha256": "183b1834a8302f67064bec8b922ff3f9db4360c16d1adcda9cc913e114c3ff41"
+  },
+  {
+    "path": "english-greek-vocabulary.html",
+    "sha256": "9572a649dbe0e482f4b95a2f4edd1cae0217b3429fea45e056a641e3e18b0048"
+  },
+  {
+    "path": "index.html",
+    "sha256": "3a1ed5da406c0f22973e74e3136a10fb2e01eb9b25588b4f8d3b742a41f43d52"
+  },
+  {
+    "path": "feedback.html",
+    "sha256": "af28fc69d901ddfa9f0839d499b5e6453d68474584babb6fcfd976dfb899058e"
+  },
+  {
+    "path": "course-introduction.html",
+    "sha256": "a313a1dd6459ae188d4fd559144ef682d531e57ae48370c8446ef86f0fe66e25"
+  },
+  {
+    "path": "netlify.toml",
+    "sha256": "5162514efbc487f20ada232b52e9dd4e8f2b9d1b2b951919f2817e8332b54248"
+  },
+  {
+    "path": "module-1-sophia.html",
+    "sha256": "071712dc30456cb285591f7ca43ad4b2d423a04b74b1979cbbf96ef2b23697bb"
+  },
+  {
+    "path": "forms-participles.html",
+    "sha256": "8c83cd8d0ceac92d8c64add13bef144a020be3450a74d5d4cd907d29560bd9aa"
+  },
+  {
+    "path": "styles.css",
+    "sha256": "8fce3a013feae0daeab3e3472e457c355270a9176b30ab250a44926a1bb43257"
+  },
+  {
+    "path": "maps.html",
+    "sha256": "2d2552bbcf9265bf14d4bf412e9c02112ff350ead619dbe291ad39bcf0675973"
+  },
+  {
+    "path": "lesson.js",
+    "sha256": "74179a65bae908b5988238be0dcc046968b17e479a557943ba596027d68a7b92"
+  },
+  {
+    "path": "test-db.js",
+    "sha256": "7f534004387c3c1f13c35c4ac4296ac1626c0bcb09bd9f7a84da6309acd35e2f"
+  },
+  {
+    "path": "module-2.css",
+    "sha256": "7f5c67791e7e367ba04c2c3426b6a805e3a764344c71ab659fe91d294710da3c"
+  },
+  {
+    "path": "lesson-data.js",
+    "sha256": "54c16e3aab923c53d4af9afe3521ab1ce0124dfe0c7df5954495ba83afd7576c"
+  },
+  {
+    "path": "activity.js",
+    "sha256": "275006f12be911654b11629119f2c3f565dcae29dd9eb93e41db66e9c67a5ca2"
+  },
+  {
+    "path": "feedback-thanks.html",
+    "sha256": "0d71865bd1cd22607b9ec862b83e4c852e9f4f41a25f2fe068e3dc30aef35137"
+  },
+  {
+    "path": "review-feedback.html",
+    "sha256": "d843238b50782f436fed1edef77c9d15be7c652038839322f1980ca3da2b9d85"
+  },
+  {
+    "path": "maps.js",
+    "sha256": "648645d87ac7de19c7ac6c2125ec6bb5c91f3b70b093f653a4c4dacbec4918ad"
+  },
+  {
+    "path": "achievement-catalog.js",
+    "sha256": "0624c04ae148dc1f3bda953d105825468d6c1163d84cb323587e9e503764c3a5"
+  },
+  {
+    "path": "auth.js",
+    "sha256": "cee56b1c0fdc0d7362ea4e4a0fe850d1b40f3a2feddae1af8ec89325372e3e9d"
+  },
+  {
+    "path": "forms-eimi.html",
+    "sha256": "c8133fdd272617cd8189d7c750daa1e015cc3acd7338c7ac1dde39942a2113c5"
+  },
+  {
+    "path": "module-1-review.html",
+    "sha256": "2cfc069e5db7276a3b8a475b71da30b3364cbb19ae8e5a8d4b2afce9f839c900"
+  },
+  {
+    "path": "principal-parts-practice.html",
+    "sha256": "52f2e907704da4516d9c81533c277f2d8999d0c2a9b828d01671fedd65f3758b"
+  },
+  {
+    "path": "forms.html",
+    "sha256": "09ac6dac0dc3ed9bfdef26b7210f0c261078191f968516061b16bc0547b4780f"
+  },
+  {
+    "path": "forms-data.js",
+    "sha256": "4dd814757ba87c69b5cbad013aaffb345db9fc71818f4ea76b5ecd7aa5dbccf7"
+  },
+  {
+    "path": "course-content.js",
+    "sha256": "a84ff2336a3003b82cae1de9fb3c4460cb321b789c356b7a41068e3305f4b347"
+  },
+  {
+    "path": "flashcards-index.js",
+    "sha256": "5029327baaeb17b9b7e1a418d0cc6241c75d669f338edf063f2b94a0a9217a30"
+  },
+  {
+    "path": "apology-reader-data.js",
+    "sha256": "3b85bf652906c4770ad94ce40c24d0969fc092c3b27d8d5fade8a4b48bf78c74"
+  },
+  {
+    "path": "review-feedback.js",
+    "sha256": "a44d4690c037e747db0edb1090b5b38077feaaa1b69d1ad7c39d30613df6dda5"
+  },
+  {
+    "path": "lesson-progress.js",
+    "sha256": "30df3ca747fa79b8d0cb88f7236303a6dcf3cf88ef5eb4a2721fe23145aeb7d6"
+  },
+  {
+    "path": "site-settings.html",
+    "sha256": "b105b280ac52698f082a50daecc9e168004cb65f211a60609ac433800544b517"
+  },
+  {
+    "path": "site-policy.js",
+    "sha256": "bfd92230b0eee4371edbf487cfdec218f5d68313d3a468444098e79cae72d2e9"
+  },
+  {
+    "path": "lesson-introduction.html",
+    "sha256": "d812e3f183333be38646e74ce04d4c93ce2861259ba221102ac3833df9350a03"
+  },
+  {
+    "path": "principal-parts-verb.html",
+    "sha256": "ca6b5ef359ce722fc9d62a1d28261c2c94998ab8e3334f0a97bbe133b0c144ab"
+  },
+  {
+    "path": "vocabulary-data.js",
+    "sha256": "5a0e2ff9a449ee4326f1f911568c8544ac440f5dfbbac9ca9c419c5ef3a94d14"
+  },
+  {
+    "path": "module-3-sophrosyne.html",
+    "sha256": "92195fa227f3859ce7dd7effde5f245d58b053e75329f5fca9bb2242b5e1471e"
+  },
+  {
+    "path": "forms-pronouns.html",
+    "sha256": "15616a15ff6147ae4d349f761b46b93602e4c29811e72ee4d6021379c8fa12aa"
+  },
+  {
+    "path": "notebook.html",
+    "sha256": "438d7927acb110ef026f5679ebdea45e9a95f0ed06cd4997f6dc23a69943ae2d"
+  },
+  {
+    "path": "resources.html",
+    "sha256": "646110d40b287e56545e0c879bfc864c06a77ccb024b10e8a8f225f12f629809"
+  },
+  {
+    "path": "module-4-dikaiosyne.html",
+    "sha256": "f14e5b8e7a411e9e30b8c0ab2b124280ed3208979bc9e0f703c2a2dc238b2609"
+  },
+  {
+    "path": "reading-translations.js",
+    "sha256": "8bf2b8f7379f3571d0248a6606a7b35bba416250af500ffa7ca3aa4cba3255f8"
+  },
+  {
+    "path": "apology-reader.css",
+    "sha256": "e60387fbaad00e1b2b56e1546e93636a534030f8a3ad4d13427d49b4f046ec6e"
+  },
+  {
+    "path": "module-2-layout.js",
+    "sha256": "532a9b6f06cfe583a73ba39d93ac6f398c39335ef453673ce4384ffef280ba31"
+  },
+  {
+    "path": "notebook.js",
+    "sha256": "63699f8d8341ee435ab2dbb92b4953e31c5b67a3e09f1bea37c80ca3de509411"
+  },
+  {
+    "path": "profile-data.js",
+    "sha256": "2cfea49170b51b869cac8cb0225e154c6a75e763c1fba41f8797318ccc971950"
+  },
+  {
+    "path": "script.js",
+    "sha256": "90cdc5acc835a1fc59eac71789c9fb78a88d163503db76eee23db92acf0e2748"
+  },
+  {
+    "path": "dictionary.js",
+    "sha256": "017619bba363e4197c99d158f3681ad6e5caa9cc5e5602cf684539bb80e71594"
+  },
+  {
+    "path": "forms-definite-article.html",
+    "sha256": "2253ae6bfc3c654c9dcc738a8ce683f3b5e18052cc3eefadd7e429c58e031a39"
+  },
+  {
+    "path": "ai-usage.js",
+    "sha256": "35b78171395f10c030a812d62bf6675e768d7da707707f92034cee59d32609d1"
+  },
+  {
+    "path": "apology-reader.html",
+    "sha256": "bed69cacc707e173b7b68624ba0f27263bc180db916583064249a45c044e795a"
+  },
+  {
+    "path": "apology-reader.js",
+    "sha256": "fbc9b95039b6908313e05171e1b02462c556c62095913c8ccb3e04a697d46ad4"
+  },
+  {
+    "path": "course-content.html",
+    "sha256": "d2847a476bf6a69894cfa8a7bbe5d3d3dd6577a5bcc1691961fae5a799d7cbd1"
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "b22743c9ca7fc2e13efb1b5b22b7636f4eba8f73a1678dce71010c5bb2e12b06"
+  },
+  {
+    "path": "package.json",
+    "sha256": "5f019aed1c311a2e01ac8d83d8689d6b2e3712044f2291450d40ad2b45a83bd4"
+  },
+  {
+    "path": "forms-adjectives.html",
+    "sha256": "ba9e1928356b5d4d310135dab9985260c5ec5617b6ef72ea04e260917a86b5f7"
+  },
+  {
+    "path": "flashcards.html",
+    "sha256": "715654a70247c0a3a187739f0eb25b34e4ec7093cba5727bb62135d6805986cf"
+  },
+  {
+    "path": "translation-practice.js",
+    "sha256": "94e2017909ba95b6328f14fce4084d3280fe525b3ba9467c426f536fe37b72f1"
+  },
+  {
+    "path": "principal-parts-progress.js",
+    "sha256": "0c487a210aacdcf3d7cf8ee4c3b17f0cf603b64165f8e5ba109b523142345a96"
+  },
+  {
+    "path": "reading-translation.js",
+    "sha256": "df091e38bb4f9e8e65d18c197ba7585451396fdee5d9e7b10f15e65b5f1996a4"
+  },
+  {
+    "path": "principal-parts.html",
+    "sha256": "0d8cb51240689bcf8fdffa4ce5885d3775742821f52d80e54de8eed1a391cf67"
+  },
+  {
+    "path": "admin-workspace.js",
+    "sha256": "037f0f18398ba056e240ec2c763aeb97296c2c5323cd4746ad955f1898a4e3a1"
+  },
+  {
+    "path": "principal-parts.js",
+    "sha256": "cd95529fb9d56c14c7e27d4e979802868030665d3e57ec5ec951071331895c5b"
+  },
+  {
+    "path": "principal-parts-data.js",
+    "sha256": "1adfadc7acc0aaf327b1ad5f941128e415383a758fbed227c3fbbf349c39e12a"
+  },
+  {
+    "path": "apology-reading-order-data.js",
+    "sha256": "62b1249b2b136d3f309ffe985e622f072d83356916e9ad00794d8652e17a12a7"
+  },
+  {
+    "path": "forms.js",
+    "sha256": "19703455a3a8fb0de3aec71ae1898ad6533a8b9c57d9e8034a77e38ef0c374f6"
+  },
+  {
+    "path": "greek-keyboard.js",
+    "sha256": "f5fd4971443556d81c2a72983a1ea119d8b273be40cb27dfaaec538955edfc0b"
+  },
+  {
+    "path": "grades.html",
+    "sha256": "57820592d07bf156faa9a9bcdf38bd26abb426c34b57a358419741844afaf80c"
+  },
+  {
+    "path": "forms-omega-verbs.html",
+    "sha256": "2b1597a5fea743bb3ff121b12ad63a1c9d8b3969f33843fedb5c1ad97d495272"
+  },
+  {
+    "path": "forms-third-declension-nouns.html",
+    "sha256": "4493fbe7282739953d7dea830df988dc16c49a0bcdf1fd1d1e1f38fe5106ff51"
+  },
+  {
+    "path": "grammar-exercises.js",
+    "sha256": "307208e2eca57702a50fddb3abef9093639c4139d7f9ef0f79e3b76d079d63a4"
+  },
+  {
+    "path": "ai-usage.html",
+    "sha256": "33ca8dab7a98e64da72ffcc330ebc7694ee51153559cd46fe2697d2365437acc"
+  },
+  {
+    "path": "translation-exercises.js",
+    "sha256": "dfab9655494ba32f612e9011940cffbee2aa3f73b7a4bb36e5196cb43dc9a20b"
+  },
+  {
+    "path": "lessons.html",
+    "sha256": "c1ef6d4e61692e0f1bc5d8ed5d90604df7cdcba3180fb437a30843661c80d5d9"
+  },
+  {
+    "path": "maps/ten-thousand-events.js",
+    "sha256": "e36b2237f8112e26fadfb1cb8cd34920b48193afcb9b6c5178333a4f3c3c19bb"
+  },
+  {
+    "path": "maps/ten-thousand.html",
+    "sha256": "d303c8717673810ac894f55a3e8b4b788ea496c0b7343e93593ba4e4bd96f830"
+  },
+  {
+    "path": "content/lesson-1-exercises.json",
+    "sha256": "7fade13cb72cb24de6e0757df1b3c4f81440a14f3c2149abdadf256bb1a8289c"
+  },
+  {
+    "path": "content/lesson-1-translations.json",
+    "sha256": "ee0896350d594c4a1b1da0979c0d67894dfc2717e206d1124d29491d8d8ea92c"
+  },
+  {
+    "path": "content/module-1-review.json",
+    "sha256": "794c6621de9d8071f49c36eee94f84c433dad8324fbcf66ea6cb21629f97cc9e"
+  },
+  {
+    "path": "content/grammar-translations.json",
+    "sha256": "1c2c6494dd1d1e1fdb741f52d13742b95f1b70530b1dad98dbd60c75ab2f3e3d"
+  },
+  {
+    "path": "docs/dashboard-visual-reference.md",
+    "sha256": "4588b80512232dbf38c97999a9915eed04f57d60dbe06ba7f1de16396cb0c8fe"
+  },
+  {
+    "path": "docs/project-spec.md",
+    "sha256": "30c230566ed9c475168d5ae24cadc3c9837a7b5f45fa619bafebc517cb91b04e"
+  },
+  {
+    "path": "docs/apology-reader-prototype.md",
+    "sha256": "873c9a273d1aab237cfeca3b0e6f5ac7633394325e074f639ac8f9026104a509"
+  },
+  {
+    "path": "docs/ideas.md",
+    "sha256": "e989a81eb959acd6025b2a56d294986a7acfd28d54401901fb0b7fa9ca1c5cae"
+  },
+  {
+    "path": "docs/ai-translation-restoration.md",
+    "sha256": "8cf5d1d8666069888e75f1e43c5f3eb2620af11224b89116c7d9f56068895968"
+  },
+  {
+    "path": "docs/schema.md",
+    "sha256": "699a963b87f0da234f432b9ab16f7e0a1349a0bd89405288cffbd487cb7fc6c4"
+  },
+  {
+    "path": "docs/administrator-workspace.md",
+    "sha256": "7ad447f61c9f96e8979aef72773b7c94e9f241694be246764edd0f5c9f151fe1"
+  },
+  {
+    "path": "docs/lesson-1-exercises.md",
+    "sha256": "8da62c2b88a6ece8c0333103e8d692cefcd4da7018c819b52afd04547f1afd8d"
+  },
+  {
+    "path": "docs/lesson-1-translation-checking.md",
+    "sha256": "9e1bc02e3df4a6ab9a3410b118da9efe8b91f16f3d9c4d96cd7b26cd6b640de6"
+  },
+  {
+    "path": "docs/decisions.md",
+    "sha256": "80a4cf760a0fa2bff988c75b611448073519d9f9b9cbbde4410f8846097c7a7a"
+  },
+  {
+    "path": "scripts/verify-lesson-4-language.mjs",
+    "sha256": "188557036d51e8e25c313df42d985ee5862dca41444b5b9d5284532492610521"
+  },
+  {
+    "path": "scripts/build-lesson-1-exercises.mjs",
+    "sha256": "af07666e13cc56f3e6f0bad0a7999825166135f85b9a2e82b58a564d3eb8ba22"
+  },
+  {
+    "path": "scripts/verify-admin-workspace.mjs",
+    "sha256": "f77a770f04e71901fb821eb7dfbdd93d5e2d1af9dcd4c26092848039e104c424"
+  },
+  {
+    "path": "scripts/verify-reading-translation.mjs",
+    "sha256": "250a357ebd77f681d9a41099ace44bf5bafa6c3ad0d12a654bbe3e1c87899a4d"
+  },
+  {
+    "path": "scripts/build-module-4.mjs",
+    "sha256": "f7747cc0fc4c1c51862b163f833a9afc5cb16e08a2c800039166620bf4dab703"
+  },
+  {
+    "path": "scripts/build-lesson-8.mjs",
+    "sha256": "952d4fd455bae56f60dbc47e33a8abd909d04294e6b3574e6608c10b8d5221c6"
+  },
+  {
+    "path": "scripts/verify-lesson-10.mjs",
+    "sha256": "4f6d8b79d663fa3dddf56e08aac5df203538370322ea9453f30438f866209ba8"
+  },
+  {
+    "path": "scripts/verify-lesson-11.mjs",
+    "sha256": "6be7d1d84bfec74c549565a3804a47f1259360fc7e7e0d11aad815fb51b1d297"
+  },
+  {
+    "path": "scripts/verify-site-policy.mjs",
+    "sha256": "3baa11e305602c8ff1c0d881f7470624287dd178397fe0d492b801a03d4f9377"
+  },
+  {
+    "path": "scripts/build-lesson-12.mjs",
+    "sha256": "c359401bf2392a1c79c6e044d6fc0eed4fc4a12239602c9a0c5fad10bb5c1c6c"
+  },
+  {
+    "path": "scripts/build-lesson-9.mjs",
+    "sha256": "f50c6b499e1c9af6c11945073f516f12ababa974ebdec070da5b09721b241d96"
+  },
+  {
+    "path": "scripts/verify-translation-checks.mjs",
+    "sha256": "46bbb911933e560413f56eecdf425c809337cd2159bc3e811f3a64992297c3d7"
+  },
+  {
+    "path": "scripts/build-lesson-10.mjs",
+    "sha256": "d7ef6a219c36e05112c278e1c0a1ab0895da3afe0ffda3c250d7f98d78b0deea"
+  },
+  {
+    "path": "scripts/build-module-3.mjs",
+    "sha256": "be6f7ad5ac63cd0f6d2a01e08e30592b87dac6f8db04b872de768283d22659a5"
+  },
+  {
+    "path": "scripts/verify-lesson-12.mjs",
+    "sha256": "264d1556c0d4d3216c9e0aecc6cd83085ca32a379b5582d881e66d607eb516d6"
+  },
+  {
+    "path": "scripts/build-module-2.mjs",
+    "sha256": "1b8de1d240841c73bcf1e2a45d0fd00a3f762491c10cd1d5fe248a3226ea66e7"
+  },
+  {
+    "path": "scripts/build-module-1-review.mjs",
+    "sha256": "6be27f92d813c90a8bc09908ba853ea05011230b1c3e04a2998666f6e32728a4"
+  },
+  {
+    "path": "scripts/build-lesson-11.mjs",
+    "sha256": "b9843323d25abd289ce290bb7b2ebbac97be3196dd840e8912eef855390d7770"
+  },
+  {
+    "path": "scripts/verify-vocabulary.mjs",
+    "sha256": "fcd9659356d1cdec9aaac27fe91cfde0592cfb5dae305bf0c2201fe719b8e132"
+  },
+  {
+    "path": "scripts/build-module-3-content.mjs",
+    "sha256": "28a2179e75e9f11c674ebbcfb6503f02a9b1a95a41ab253115cfbfcad92ffa8f"
+  },
+  {
+    "path": "scripts/build-module2-13-16.mjs",
+    "sha256": "69b8874ad0676a3173961ecd2ed28fb5535e455226d7f9ec2b81009418e49430"
+  },
+  {
+    "path": "scripts/verify-dictionary-citations.mjs",
+    "sha256": "a6dd5202abf957d16af96b01f1951ca39f22a4d825b7f98d5682f0b2faa0f930"
+  },
+  {
+    "path": "scripts/verify-reading-translation-browser.mjs",
+    "sha256": "1f5bbf7eaad41bdf74b0a7b231af70541801bf9310025078b0a0b409e459ea86"
+  },
+  {
+    "path": "scripts/verify-module-3-browser.mjs",
+    "sha256": "716bbd8262bf33e78b86c9c5bf560ee310ced7aa33fd5ead71b75369b781ed28"
+  },
+  {
+    "path": "scripts/verify-required-translations.mjs",
+    "sha256": "53a2f01000d993da325673f8df2453be9a07b96edf82764ab60c60255a3abf6b"
+  },
+  {
+    "path": "scripts/verify-module-4.mjs",
+    "sha256": "e39a3c45e05b649aa206491a2e50481714bb07b3b79f669e84edeb1577c8d8e0"
+  },
+  {
+    "path": "scripts/verify-apology-reading-order.mjs",
+    "sha256": "d4a0ca46daf8a4245b61d9b2a0e8fe452761997f9b06ef70200f4a5e40a56897"
+  },
+  {
+    "path": "scripts/verify-module-1-exam.mjs",
+    "sha256": "b6e58c0ead4adb5761dc06120a6a064d3163fad04ebc64d8a2ed1d44f751ddf8"
+  },
+  {
+    "path": "scripts/verify-lesson-9.mjs",
+    "sha256": "124e7fa4f13a74e8e61e145f298a5d7fbe2e2f9815252d5254053b2561807cdf"
+  },
+  {
+    "path": "scripts/verify-atlas-browser.mjs",
+    "sha256": "668983c43d0f60a7375a9b7a759016578f49244eb61653ae0856582c7f9b138b"
+  },
+  {
+    "path": "scripts/verify-lesson-8.mjs",
+    "sha256": "e79993cc1514e4e747c37dfd0899265f242e8dd9f8bbed2621107b8d1cca7238"
+  },
+  {
+    "path": "scripts/verify-module-2.mjs",
+    "sha256": "3f704367fa854622574a9be6f02e7fa7a44e59322e4a9cb2d8583a1a8f38e4ad"
+  },
+  {
+    "path": "scripts/release-reading-translations.mjs",
+    "sha256": "d53076bd7cf8120b28e2da6926eeae024af47b78ba213a79820d102a5ec4b797"
+  },
+  {
+    "path": "scripts/verify-module-3.mjs",
+    "sha256": "5c03aeeec685b93c9d92b117ac0ce17b13bfb89e4a2645a0ff8c809bf12d8b54"
+  },
+  {
+    "path": "scripts/verify-lesson-6.mjs",
+    "sha256": "90a5cc296798f1cdb5adf6ba69d83c94ecf397a084b60faeab9a11c57f4cd357"
+  },
+  {
+    "path": "scripts/verify-lesson-2-practice.mjs",
+    "sha256": "f7631db55c0634a1b9b1671b0bb4018449409f47fd34190ed16924e4f07f6705"
+  },
+  {
+    "path": "scripts/verify-lesson-7.mjs",
+    "sha256": "0f4a5f8d030643cf980ef1f238ac8980da4092e05601d88caff81aafbe5f166f"
+  },
+  {
+    "path": "scripts/verify-notebook.mjs",
+    "sha256": "a992eb74963e0063f0e312ee3e4b52941b8fc15bab0a6f68934d9bfcf2c0d85f"
+  },
+  {
+    "path": "scripts/verify-lesson-5.mjs",
+    "sha256": "acdee5e5ef219f02eb6825a209f0592bbb747510aeaab83a12f51af9c46327bd"
+  },
+  {
+    "path": "scripts/verify-lesson-4.mjs",
+    "sha256": "5bb9c41c4ea196fa39a0abcede43af3d964793568bad812c9d0a408133c5fb2e"
+  },
+  {
+    "path": "scripts/verify-forms.mjs",
+    "sha256": "01f943bb5e9167ce0d619a91612ef54d6cf227dc5f0e90e081a5bdd9a5c69bda"
+  },
+  {
+    "path": "scripts/verify-module-4-live.mjs",
+    "sha256": "fdf7777c9c4b110965e6ff542b317f0d3c48d6929f5d745810d4725d9d41befd"
+  },
+  {
+    "path": "scripts/verify-lesson-3.mjs",
+    "sha256": "3bde104fce9d161459df454a357cf70e328668ccdecc01fa5b994ea2ec9de999"
+  },
+  {
+    "path": "scripts/verify-lesson-4-culture.mjs",
+    "sha256": "25773d60072c5910ca133b1deaffea784cbab572c34e27b00904c11d19f81dd2"
+  },
+  {
+    "path": "scripts/build-module-4-content.mjs",
+    "sha256": "8c870fe0c5657df5eff71bcd7b4ccb4e5d217f71d94e904c2aea4cf894d88787"
+  },
+  {
+    "path": "scripts/verify-lesson-2.mjs",
+    "sha256": "3c1e8c7dddba0c2e9304008f43a9415acec62712b7f8538dcda85341a633ae50"
+  },
+  {
+    "path": "scripts/build-lesson-5-practice.mjs",
+    "sha256": "62e9c53ea967496664ec1cbe4d964c3aa70027c46df961822e55cd457a70a255"
+  },
+  {
+    "path": "scripts/build-lesson-7.mjs",
+    "sha256": "41fdea2c9436668b60665a99c3e28e07b7b16674ca5403773092c27bfa4b2edd"
+  },
+  {
+    "path": "scripts/build-module2-21-24.mjs",
+    "sha256": "8b27cec1a068f29214961c643dc2c393eefd36362e114ad01f383d50556ca17d"
+  },
+  {
+    "path": "scripts/verify-ai-restoration.mjs",
+    "sha256": "9971f4d25864ae44a686defdba082deee0679272be3a0f76efdcbf6fc5969cb6"
+  },
+  {
+    "path": "scripts/build-lesson-1-translations.mjs",
+    "sha256": "62f9ac910a56cffe34f2c1756c5dfec670bcc4c9037285ba21b061141132288e"
+  },
+  {
+    "path": "scripts/build-site.mjs",
+    "sha256": "9be65537f5692b650fe156de653799ddbf3e9ac09bc788b6018df97305c88c10"
+  },
+  {
+    "path": "scripts/reconcile-vocabulary.mjs",
+    "sha256": "720efa6092a7a3ef1528aefc362d5ed417a95e05d02e4ae3d931b6f9bf3842f7"
+  },
+  {
+    "path": "scripts/verify-module-3-live.mjs",
+    "sha256": "3dd1082933acb6a07d3b672233649206adbb088702eed3aa1cba317278b4d1de"
+  },
+  {
+    "path": "scripts/verify-module-2-live.mjs",
+    "sha256": "5b293f60e2e48b58649258f1b9a64f823c05c9a4f1e3ba9d26b9f31bbddaace0"
+  },
+  {
+    "path": "scripts/build-lesson-6.mjs",
+    "sha256": "4979b9ff1d0cbf66dfa68e793cc0ea167fd70c2cc10126baab37550fd9d49d2e"
+  },
+  {
+    "path": "scripts/verify-atlas.mjs",
+    "sha256": "12c683b91ccd8ef68650c41401b50d933438a4c3c54cbe632567f2845cb22bcb"
+  },
+  {
+    "path": "scripts/verify-award-assets.mjs",
+    "sha256": "8fbf398bb91e2c7570d85e64a6b3d02b3aa4c99bd5f9e136c2c4cc1b7f1f8c44"
+  },
+  {
+    "path": "scripts/vocabulary-reconciliation-audit.json",
+    "sha256": "88951252dd13dd0a75d75aa5872c07e9e01cd2615bc1062f4373e089f0747881"
+  },
+  {
+    "path": "scripts/verify-module-2-browser.mjs",
+    "sha256": "65e9344ecb9abb5a05e3cbb00bf10b9b3d7e9105c7a58fb957133e5ed2837397"
+  },
+  {
+    "path": "scripts/verify-feedback.mjs",
+    "sha256": "2b5d9f6326901df1bace86e39ba121cef04ba4c14bd84bbb94cbf11569a00c88"
+  },
+  {
+    "path": "scripts/build-module2-17-20.mjs",
+    "sha256": "a6f23a86fff9453714d65708e77843267520a94ab8f3dde1018854291e9e6a49"
+  },
+  {
+    "path": "scripts/release-module-2.mjs",
+    "sha256": "11e6a176fb1d02c542d79af6c5751a13710fc06f6f7653f961fe79bde33343c7"
+  },
+  {
+    "path": "scripts/verify-lesson-1-exercises.mjs",
+    "sha256": "980eb1af42b6a21f7677ca82363c9e8ade84ea764068c7e024a5f54258c985ae"
+  },
+  {
+    "path": "scripts/verify-reading-gloss-style.mjs",
+    "sha256": "50efeaeeda5e014c83127ba1912c5500d82c29cc2ac31d2064afee5c25d7891f"
+  },
+  {
+    "path": "db/verify_schema.sql",
+    "sha256": "0e9f70e815904c6d99a145ece15ffe3c1d126480b91f617edc1020ba5ff8cb74"
+  },
+  {
+    "path": "db/run-sql.mjs",
+    "sha256": "68aeb73d57d6a1094acf122aaa3160f6eeeaaf9cd14e2b907d8d097acccfe0e0"
+  },
+  {
+    "path": "db/README.md",
+    "sha256": "fd6adf2eb7425146573440772e3a92b496f5e8bc5cdbd852f1003d11f7dca158"
+  },
+  {
+    "path": "db/verify_seed.sql",
+    "sha256": "0e50270ab5e88875297364981eb14bcf9654bde7783b6092047fe5bee99c20c4"
+  },
+  {
+    "path": "prototype.backup.2026-04-26T18-20-41-219Z/package-lock.json",
+    "sha256": "18e2dae814607b1318fcf0a55dfc5d74e3998dcbe30892abb4c94c542ce3795c"
+  },
+  {
+    "path": "prototype.backup.2026-04-26T18-20-41-219Z/package.json",
+    "sha256": "6348c7c339022102b0ed1ef308908c959210ffde95901e50127d728ba193c997"
+  },
+  {
+    "path": "assets/generic-profile.svg",
+    "sha256": "11d118e49a14aeb25ba18908ec8a885cb9e14b187996a02d87eb2e84efc322d4"
+  },
+  {
+    "path": "assets/lesson-5-agora-plan.svg",
+    "sha256": "2659d3d38ed3e38bc5d17cf745456bff2fe359500b03d6660755dd94c6eff37d"
+  },
+  {
+    "path": "maps/source-data/README.md",
+    "sha256": "c0943dc2ab69ec1e81c251e0ba2558e2ade89d7d1069a5b18ec4b586674c95df"
+  },
+  {
+    "path": "maps/source-data/cities.csv",
+    "sha256": "8a7f6acccacb8854f1580ad807399e851575316508b76b73dd78cd73c3579d2f"
+  },
+  {
+    "path": "maps/atlas/place-data.mjs",
+    "sha256": "0a9885e40eba0517b6599512e60668c437aff403be1ebc54ebe247a8d491299a"
+  },
+  {
+    "path": "maps/atlas/index.html",
+    "sha256": "6c87c40cb8128407881c839738319d03fc99b86f5862e0f0ebb1b436cc46c2ff"
+  },
+  {
+    "path": "maps/atlas/README.md",
+    "sha256": "40561623f2a2151a798c189d790f2b1e0b396f3a9782cd8113082467c71d4894"
+  },
+  {
+    "path": "maps/atlas/atlas.js",
+    "sha256": "07c5cf8be8e911b2e6f2bedc6c94dfa5f2590b9816d65afef591e3e58b26032a"
+  },
+  {
+    "path": "maps/atlas/course.css",
+    "sha256": "63a615335ba60ad1cd425d74d7c497f0b9bcc33773268126c9ac557716013c13"
+  },
+  {
+    "path": "maps/atlas/atlas.css",
+    "sha256": "bf5867345f970bf11680c0c418783a9918de196f5059dd777d9b45154af6c3b1"
+  },
+  {
+    "path": "maps/source-data/land/ne_10m_land.README.html",
+    "sha256": "f22176c0b44403fd7b7381a404562007a595c477ca72d23d9b7ed3949e948b12"
+  },
+  {
+    "path": "maps/source-data/land/ne_10m_land.VERSION.txt",
+    "sha256": "548358969090d629b41888f5fe664ac31b7203dfd849f7c1ef820ac055b62191"
+  },
+  {
+    "path": "maps/source-data/coastline/ne_10m_coastline.README.html",
+    "sha256": "0cfb26be07cf31250743ba848194796a9f0ca567feb6999b681280afa2c99086"
+  },
+  {
+    "path": "maps/source-data/coastline/ne_10m_coastline.VERSION.txt",
+    "sha256": "68ccb2a7210ff8601fb6e8f50cfea6c25a403bb8f2bd7cecbc2063afc7ed1f95"
+  },
+  {
+    "path": "maps/source-data/relief/SR_HR.VERSION.txt",
+    "sha256": "f22abd6773ab232869321ad4b1e47ac0c908febf4f3a2bd10c8066140f741261"
+  },
+  {
+    "path": "maps/source-data/relief/SR_HR.tif.aux.xml",
+    "sha256": "ba9bd4765e4b4206b3096e082de9d4992fdcaae224b5168baaccbcdc6b2acde3"
+  },
+  {
+    "path": "maps/source-data/relief/SR_HR.README.html",
+    "sha256": "fa7ad92b147705256646e81a78b76f748d6ddcc1c7208cc97195e9d897731578"
+  },
+  {
+    "path": "maps/atlas/terrain/GSHHG-README.TXT",
+    "sha256": "8c83b0d9e861c3cf9390ccfcc28d57dd484b192e1767524e094c988ee9f84ac7"
+  },
+  {
+    "path": "maps/atlas/terrain/sources.json",
+    "sha256": "b3f4621a8d9fa4790329aeeb4d5b2c40939a6158206034aa31b43fd97b8838f6"
+  },
+  {
+    "path": "maps/atlas/terrain/GSHHG-LICENSE.TXT",
+    "sha256": "847869b65cbb0726e5d748ffff3ea3cce61a632b1518b76fed382933b335d105"
+  },
+  {
+    "path": "maps/atlas/terrain/land.geojson",
+    "sha256": "7ed5ae9cfaf13fafe4b0f6740e37b280545705680703f1f0e77f199c7b0b9e00"
+  },
+  {
+    "path": "maps/atlas/data/pleiades-verification.json",
+    "sha256": "2d82c9fce4f376d6ef894a102bd5da73e7ef114f2af260bdc3c310bbbade2fb4"
+  },
+  {
+    "path": "maps/atlas/data/places.csv",
+    "sha256": "c73719ff4f33f2ebcfc562916b88c3a15a15a800cb009bd453757af73ca8ade7"
+  },
+  {
+    "path": "maps/atlas/data/geography.csv",
+    "sha256": "344bcc373aea3435b7f863fdf92dafb02286e98303c27ca38d0b6f7094cbbf73"
+  },
+  {
+    "path": "maps/atlas/data/classical-regions.geojson",
+    "sha256": "cac566133e6d5183328702b98f2b2fbf71684d0897356b2302780cccd853b0ee"
+  },
+  {
+    "path": "maps/atlas/vendor/leaflet.js",
+    "sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a"
+  },
+  {
+    "path": "maps/atlas/vendor/leaflet.css",
+    "sha256": "337bfca5cabd03b39815b2700febe2b3b7edf55921c59cd49f88ecb328212303"
+  },
+  {
+    "path": "maps/atlas/vendor/leaflet-LICENSE.txt",
+    "sha256": "bbc959aaef7488b38942e7f05cfd1244351f8bce54261951ea17dd7cf60f894b"
+  },
+  {
+    "path": "content/lessons/lesson-24.json",
+    "sha256": "11cf6d19bfdc9056e4a19767a43140c8e7a0d3ffc1728a90f07108d270de5d0a"
+  },
+  {
+    "path": "content/lessons/lesson-32.json",
+    "sha256": "73897e9dc12a561d31bfc5e3cb93725cb2cd9c6d52e5e283efce6bc90b819e85"
+  },
+  {
+    "path": "content/lessons/lesson-28.json",
+    "sha256": "3ad34e76fabede37f6b71bf1b771029ac656ea896695dac63ad2bc8829e50564"
+  },
+  {
+    "path": "content/lessons/lesson-6.json",
+    "sha256": "64573bd515a8b71507cc8a49a68f143c0a54118f9d5508cf37b49b63b5bb1a0d"
+  },
+  {
+    "path": "content/lessons/lesson-45.json",
+    "sha256": "aa1b10c031d14bdd9d804a264f1b98386167f1d186dee4c12821b330499eb3b7"
+  },
+  {
+    "path": "content/lessons/lesson-12.json",
+    "sha256": "61bbcc232cf11d8f9a5353acd1bea861a91a7b04a613ba81e93f338b3084cc18"
+  },
+  {
+    "path": "content/lessons/lesson-13.json",
+    "sha256": "c45f8a67abafb6e43138f1931abda5188adf37a571dc2c4ddbe2680674d8526d"
+  },
+  {
+    "path": "content/lessons/lesson-44.json",
+    "sha256": "3400eca2a87ee62236dba311f97c8adeb0d6acba2b259ace8ff581954f5d6164"
+  },
+  {
+    "path": "content/lessons/lesson-7.json",
+    "sha256": "d149bc511ea7a79c21d4770483bdd179aa6295ef72a46d4ace1c4b0ea7eaafca"
+  },
+  {
+    "path": "content/lessons/lesson-29.json",
+    "sha256": "696cb6a1139ea9295b4dc831583c7660fe9cc23bce1f69d5e48cbfb6a8626b68"
+  },
+  {
+    "path": "content/lessons/lesson-48.json",
+    "sha256": "5d74d7a25c7499de14fe693da39a1f0b11254b00415a63100cdf9eb9c99b584c"
+  },
+  {
+    "path": "content/lessons/lesson-33.json",
+    "sha256": "4b4286ea8a1e6846736cf529df788b0db1f7f17ef3ea497e267295fb16b0f743"
+  },
+  {
+    "path": "content/lessons/lesson-25.json",
+    "sha256": "e492a6fc86a9b54a5b6e7e206143900338ce2c77bc0e16ed772fd74015cdb059"
+  },
+  {
+    "path": "content/lessons/lesson-38.json",
+    "sha256": "3e6a0938786c7c6c3a2527bdc8dd52d1a120befac1fe1186fc694d02e2f8aa48"
+  },
+  {
+    "path": "content/lessons/lesson-43.json",
+    "sha256": "9c185546dcb00c0a0e34553d0b98918812e39c4ef799b817916972d887b53fb5"
+  },
+  {
+    "path": "content/lessons/lesson-14.json",
+    "sha256": "59e3c541c937899823eb577abbda442efd43dd87df1022ea567ede18fe10a8d4"
+  },
+  {
+    "path": "content/lessons/lesson-22.json",
+    "sha256": "67a65922a2050ce11cd1364199fba88bd11e9026ec344f5574deafe5b36fbaa7"
+  },
+  {
+    "path": "content/lessons/lesson-34.json",
+    "sha256": "dc03ca0e8648f021108b37cbf8be659ea1717b3691bbfedc97a3e44080446bfe"
+  },
+  {
+    "path": "content/lessons/lesson-18.json",
+    "sha256": "a2515119fa993403554874749df139d9cc8fb131460f5426a8c7eceb812c95e9"
+  },
+  {
+    "path": "content/lessons/lesson-19.json",
+    "sha256": "2cfb3e6dedc385774cbefe34794b7a02c684ca85e6659541cff8a595a97a6e47"
+  },
+  {
+    "path": "content/lessons/lesson-35.json",
+    "sha256": "3121ee5cc14b41e44bf1df73356d1aa3176c4c9d9505f66edd2e42e3df1a77ce"
+  },
+  {
+    "path": "content/lessons/lesson-23.json",
+    "sha256": "aacdde1d07747566c3a5f557161afe62e7623736ac5c61ddf8716e82cad2a367"
+  },
+  {
+    "path": "content/lessons/lesson-15.json",
+    "sha256": "bd8ea658c648a33c2e47bb4db29b6128bd9c44c18e8ca331ba7dccdd9ba5accd"
+  },
+  {
+    "path": "content/lessons/lesson-42.json",
+    "sha256": "92d4198fa935ee4b91b3ca1fc23ff70b981cdb0e3df510d1de457cbf44555630"
+  },
+  {
+    "path": "content/lessons/lesson-39.json",
+    "sha256": "0abf6bd99b2aec24c30d9a8c59dff8ef3554215c2c139092e9c71b4cffd59ccc"
+  },
+  {
+    "path": "content/lessons/lesson-16.json",
+    "sha256": "3bad388619c654121231feda9832dfc2d0293a88cf2ef04e121c68b8b9179a48"
+  },
+  {
+    "path": "content/lessons/lesson-41.json",
+    "sha256": "9bc7e3462f5a7e99a827765ed4527b1ee99d2ee13e15ba441c241253ae557a74"
+  },
+  {
+    "path": "content/lessons/lesson-4-culture-quiz.json",
+    "sha256": "9c275f20bef7b0d45aaad30e6cca9c49061d85304ac71a53c80c8ef8a2e3f002"
+  },
+  {
+    "path": "content/lessons/lesson-36.json",
+    "sha256": "603df5005280806ce5dece8cbf075093c61aaa91ffad4c660178faf26bd2d386"
+  },
+  {
+    "path": "content/lessons/lesson-20.json",
+    "sha256": "bdf6485489d7cb955f47a9ff5159035bbed21db4705f40cdac92e19cf1e44987"
+  },
+  {
+    "path": "content/lessons/lesson-21.json",
+    "sha256": "23a8435d288097e99f05249b89c4d5de4f8a067f4dcc2dd2245c46130dd1a22c"
+  },
+  {
+    "path": "content/lessons/lesson-37.json",
+    "sha256": "69b460d7ed5099f42652c3f2c373e160a2e0f8f74c1dff919548c883521de0a4"
+  },
+  {
+    "path": "content/lessons/lesson-4-language-study.json",
+    "sha256": "8fd9aca6a42a9bd67aca9fd83b8e8668f28789be88cf2d7c6b722f5aec2d70ce"
+  },
+  {
+    "path": "content/lessons/lesson-40.json",
+    "sha256": "334a721a1d8dab1991190c53ebb2821bc1b1bd16f8c3f7af3e03c6f1e6c938ba"
+  },
+  {
+    "path": "content/lessons/lesson-17.json",
+    "sha256": "cec36bb246cedeff53c0f9aabb313a12dd380e7ad1a552ab11fd3305e1b089a1"
+  },
+  {
+    "path": "content/lessons/lesson-30.json",
+    "sha256": "d01414026615ef67d136b41761146fa2095d06eb83100a7e81cf1c650dfbd07d"
+  },
+  {
+    "path": "content/lessons/lesson-8.json",
+    "sha256": "bbfd8c5e87479b6fb9de84bf63ee97acdd2a767c19bc28136242806b567437a3"
+  },
+  {
+    "path": "content/lessons/lesson-26.json",
+    "sha256": "c2a686adb7ef2532deca84e392edfb7c724d0cf60cae401a5b8e2e66a263853d"
+  },
+  {
+    "path": "content/lessons/lesson-10.json",
+    "sha256": "0bc444158939e98a9301f0735bf5449ff90532e09d51980232df795e5ec212ac"
+  },
+  {
+    "path": "content/lessons/lesson-47.json",
+    "sha256": "f3f2b32557987ea98f36179c1fdfcb7bb01ac1a4b04ae05cee9a6cebd14cfeeb"
+  },
+  {
+    "path": "content/lessons/lesson-5.json",
+    "sha256": "0947d5f64424a3285812e5716ac3505508bcd431771d19b6082c4a739f457b87"
+  },
+  {
+    "path": "content/lessons/lesson-46.json",
+    "sha256": "c3f18f58a3a53bc4572b30756a59cc73b678b5f0ddc836322946f0d026c6af39"
+  },
+  {
+    "path": "content/lessons/lesson-11.json",
+    "sha256": "1c1d8a8b07635513a85bb7bec947be3a6ca68962929ec4074f447bae15dcfe39"
+  },
+  {
+    "path": "content/lessons/lesson-27.json",
+    "sha256": "dd4cf680e1d67150884b5c06eb52e604c944b7f0a047227fcc1685bc2fd277b5"
+  },
+  {
+    "path": "content/lessons/lesson-9.json",
+    "sha256": "3f8acabcb9c9a246b168a803894fdc700b2a6968aa1cbf4ba45aef0e4225aac3"
+  },
+  {
+    "path": "content/lessons/lesson-31.json",
+    "sha256": "93a08c11fdfc3b7969a56ec58372951f9c1a362123be28a5572cbf7bfdb1ee60"
+  },
+  {
+    "path": "content/vocabulary/reconciled.mjs",
+    "sha256": "ef1accd02d650bffedaa3e7666e75015b6e95e95c8fb57546a4f3d09442ea9b6"
+  },
+  {
+    "path": "content/vocabulary/reading-form-overrides.json",
+    "sha256": "d9cd7c06632acbfc5451dac6ee6b5effbd2538cf3a394d31b1c1d9b4586f6935"
+  },
+  {
+    "path": "content/vocabulary/reconciled.json",
+    "sha256": "1649193c639b18cd2beb2fbcc5a3071063d2962feb823d57fba0a3033394241e"
+  },
+  {
+    "path": "docs/releases/reading-translations-2026-10-11-deploy.json",
+    "sha256": "2812e0d074e41e09c165f9a4400abf4192e866e607a17648df0d2f9fd5cc208b"
+  },
+  {
+    "path": "docs/releases/lesson-1-exercises-2026-10-05.json",
+    "sha256": "67b063a987b9eab8f83305d9ac0e1afdca4aea33ebff4445eb210802bb630d1a"
+  },
+  {
+    "path": "docs/releases/module-2-authoring-13-16.md",
+    "sha256": "d011d4f0175804a9ecc191db419177ab376e6a909c5371227803997c88b67856"
+  },
+  {
+    "path": "docs/releases/lesson2-translation-exercises-list-2026-12-10.json",
+    "sha256": "8b1f4a28ce42cf6b46a8f9b0134d66ab070984660c5989ba1b59f55ed42dba20"
+  },
+  {
+    "path": "docs/releases/reading-translations-2026-10-11-qa.json",
+    "sha256": "6f26f148c67aca45c89659dab342cc57da2d90e789e889a217cb9ca663bf6e0b"
+  },
+  {
+    "path": "docs/releases/module-2-2026-10-11.md",
+    "sha256": "5e073abacc7ad94779a39205f20f4ec78b5f0ccdd4d298216232ab52b5c04772"
+  },
+  {
+    "path": "docs/releases/module-2-structural-qa.json",
+    "sha256": "3966c48c98950f89fbc88d9aabcda8d41267b74fe52335dee95bfaa5a8a3ea0e"
+  },
+  {
+    "path": "docs/releases/administrator-workspace-2026-10-05.json",
+    "sha256": "474e414e18344691ff1ca3144f263d221a21e297a27b13dd1baff245bc8b13ba"
+  },
+  {
+    "path": "docs/releases/ai-translation-2026-12-06.json",
+    "sha256": "a979e342c9043aa30098747ba1781f329b3d8c2227b39042576dcf7256ee9296"
+  },
+  {
+    "path": "docs/releases/course-flow-feedback-2026-10-05.json",
+    "sha256": "2eca6982ab77187fcadd5367fad94fe2d5b1f987208ba82a83361fb9c5443db7"
+  },
+  {
+    "path": "docs/releases/module-2-authoring-21-24.md",
+    "sha256": "5bd1a426399f35821c9d34441bfe1c1f4ba7b88318c5a87097c60aab7364322a"
+  },
+  {
+    "path": "docs/releases/module-2-banner-prompts.json",
+    "sha256": "6f6b7805aa2a8f11fc25dfef122bde8d9f2012f2daef7a4be9facdd987c4a55a"
+  },
+  {
+    "path": "docs/releases/module-2-2026-10-11.json",
+    "sha256": "b842f31b501d8374faf3eefb07cb00b73b96e2d31c605ccfa2a26dc0dab0cb51"
+  },
+  {
+    "path": "docs/releases/lesson2-translation-exercises-production-2026-12-10.json",
+    "sha256": "aa4f4c080181271ad2c28f8951c654acfc04a2d0ac9af44fb19f7ca969ecf06c"
+  },
+  {
+    "path": "docs/releases/module-2-live-qa.json",
+    "sha256": "7902efb492c966e0dfa5dfbed4cd76169d00d8b88b7ee48f5896a2331196d330"
+  },
+  {
+    "path": "docs/releases/lesson2-translation-practice-pilot-2026-12-08.json",
+    "sha256": "8b2a8e7efbc63513a8892212a7d025983c9607ad5c6f04320b716f136e7befa9"
+  },
+  {
+    "path": "docs/releases/module-2-browser-qa.json",
+    "sha256": "121551e96f35c1feeb04996a73cf7af2c24bdff74c26c86bb3aacd1cea61f80d"
+  },
+  {
+    "path": "docs/releases/reading-translations-2026-10-11.md",
+    "sha256": "4d452ce3ab1a91a9bab48ad5f24a38d5cbb7093b7cbdbb75301fbe1059f0895c"
+  },
+  {
+    "path": "docs/releases/module-2-authoring-17-20.md",
+    "sha256": "8f22fa182f11f53ca918dca21673707dcaea595f9beeca25845ebe49c5973e86"
+  },
+  {
+    "path": "docs/curriculum/grammar-progression-48-lessons.md",
+    "sha256": "90ef7223d1f9916f23a34cb547205fbade55a25b01430dae273cb2db2d9d2125"
+  },
+  {
+    "path": "docs/curriculum/lesson-5-first-meeting.md",
+    "sha256": "780814c764df016c6fef0299a12877e1232b2e92f5f082cbabdba0a8708ab57c"
+  },
+  {
+    "path": "docs/curriculum/lesson-5-verification.md",
+    "sha256": "a27c7e2b7f452fdef7161910458b23c34e7185af66eed4f0d0427b970546b66a"
+  },
+  {
+    "path": "docs/curriculum/lesson-4-culture-quiz.md",
+    "sha256": "4434571b668807cc5a8d8c8a90cf883183ff1a4b9647c515aac57733ffd8349d"
+  },
+  {
+    "path": "docs/curriculum/curriculum-narrative.md",
+    "sha256": "7cb38c304c37344c66fd2abd143043d312f4764f838680a430927c94c5250d6a"
+  },
+  {
+    "path": "docs/curriculum/lesson-4-language-study-alignment.md",
+    "sha256": "24299242a4a8d0a446f2e932d7492e519b68cb7b2392d520266b3a4c834b2d39"
+  },
+  {
+    "path": "docs/review/lesson-1-grammar-practice-replacement-banks.txt",
+    "sha256": "375b33281df34a3be97467f76d38686392230c8fd837891944cb289aabc2f9fe"
+  },
+  {
+    "path": "docs/review/lesson-1-grammar-practice-export.js",
+    "sha256": "c60a4980b50f49f339c0306f56f8d4a6d5f0af4965cf74b42a054f243b3a3a7b"
+  },
+  {
+    "path": "docs/review/lesson-4-language-study-preview.html",
+    "sha256": "a3f418079a2bb89fbf17da459635209e1caf92a758669b8b8f2f66212d682eb3"
+  },
+  {
+    "path": "docs/review/lesson-4-cavalry-image-prompt.md",
+    "sha256": "6fc074d3523e057d72c37fed3789d64d66f87090351f18891e39335e7072463c"
+  },
+  {
+    "path": "netlify/functions/dictionary.mts",
+    "sha256": "799f4160a38350643680919c02a4abf92f793933248d5401b1885a145ab7553b"
+  },
+  {
+    "path": "netlify/functions/login.mts",
+    "sha256": "9d6a381c38da1da1c3aadb9ce512511d25d765c5f8d80e841bcae0b2ba70fedc"
+  },
+  {
+    "path": "netlify/functions/notebook-notes.mts",
+    "sha256": "b9c26bb00ef43f7c63dca0ca04dff772f693fefb8bcafed7fc331e5ad9414af1"
+  },
+  {
+    "path": "netlify/functions/ai-usage.mts",
+    "sha256": "63f30cac96fe8382d123d875e0ab0cf8f08c77b958fe968fb9f2499356b53204"
+  },
+  {
+    "path": "netlify/functions/account-password.mts",
+    "sha256": "8161d7d3911cf0566009f21dcdda98e7db105aa18f4c822418a9113b76280b34"
+  },
+  {
+    "path": "netlify/functions/translation-check.mts",
+    "sha256": "4282e22af35893ce106c83dcedb6a2a3557b5a7160c03b49a2c1667d9cf935e7"
+  },
+  {
+    "path": "netlify/functions/profile-photo.mts",
+    "sha256": "c1d3f34860ac150fa1e9565b659f6f5d046f21ab0cbea61a55a5a7796731f1c7"
+  },
+  {
+    "path": "netlify/functions/professor-dashboard.mts",
+    "sha256": "a8efe083e6a2f2476dc942a9a2dc6264a4d97acb3ea118809febf21b3d32c441"
+  },
+  {
+    "path": "netlify/functions/staff-reading-translations.mts",
+    "sha256": "cd18b0cbceb1d4d88f7c9ecc49c78f4daa0e81a394abf242177e154f527f91c1"
+  },
+  {
+    "path": "netlify/functions/register.mts",
+    "sha256": "293af47603c5a66e590ae821eb9f10ee6017f145d269eca80b1548c2e81f92cf"
+  },
+  {
+    "path": "netlify/functions/reading-translations.mts",
+    "sha256": "244f3ad6eb0bbc1854fcd453a64c2fb8eb08ad347d118c27d899d0d4e7b332bf"
+  },
+  {
+    "path": "netlify/functions/courses.mts",
+    "sha256": "71f960bb99c05a77aae0cb6e08b704ef289604a1db58af3343dba24b63243d7a"
+  },
+  {
+    "path": "netlify/functions/lesson-metadata.mts",
+    "sha256": "8f8e7d4d2f8363b6672851cc77e1ff008116a6c0f8a34282e4b3b0b3d0b77ad2"
+  },
+  {
+    "path": "netlify/functions/profile.mts",
+    "sha256": "b06f1aa9d609b6cadce5608098ab8666d0c0aa524636c59b445cb8958411354f"
+  },
+  {
+    "path": "netlify/functions/site-settings.mts",
+    "sha256": "3d863469f47e20542f89a21ced70a67dc7f25f893e87cf44a90db2de86876bae"
+  },
+  {
+    "path": "netlify/functions/lesson-content.mts",
+    "sha256": "593338d19e0d40f581b15d6de929ba91fc89d4df858ca0b9e0eb29c069e6cd9d"
+  },
+  {
+    "path": "netlify/functions/translation-practice-progress.mts",
+    "sha256": "36d8d13b949df6dabc9b5093c6d3f35b1b8851d06b1d834e3febd3d09e4e1fb0"
+  },
+  {
+    "path": "netlify/functions/course-feedback.mts",
+    "sha256": "57b87ebbb7b8c34c0b40abc7ec7214e85ec86136dbb9a72b93f5c5a5f306d6b9"
+  },
+  {
+    "path": "netlify/functions/admin-lesson-content.mts",
+    "sha256": "e8c70d5c4a2488dd89cf1be42718525b39a089aa9b5836aeecfe3fa11eec8199"
+  },
+  {
+    "path": "netlify/functions/lesson-progress.mts",
+    "sha256": "15b135159f333c16e1ae24e95373ea6d52786aa4b6755b68ac41d129ec2b8c59"
+  },
+  {
+    "path": "netlify/functions/admin-course-content.mts",
+    "sha256": "92bf81c2bc3e4cb2fbf9389ef987c1554ff290b38232511a8247be5b27234bff"
+  },
+  {
+    "path": "netlify/functions/_shared/translation-rubric.mts",
+    "sha256": "2647c9ae78cd08111cfb24d2feaa1a61f3e3a2a9146fa6a64b482cb370f0d3df"
+  },
+  {
+    "path": "netlify/functions/_shared/translation-list-state.mts",
+    "sha256": "f7042c693fe2d277c749002093df6f7281865b18db7c6e7b0223fbfb68cc638f"
+  },
+  {
+    "path": "netlify/functions/_shared/ai-usage.mts",
+    "sha256": "610df82fab2148397df8cc3ae1d9199a0b78bfb1797bcef0cda80241faf7d264"
+  },
+  {
+    "path": "netlify/functions/_shared/translation-pilot.mts",
+    "sha256": "a528ca269d97a0805be2ab0746506556749e544d264eb942b06c7c820ef362ba"
+  },
+  {
+    "path": "netlify/functions/_shared/course-auth.mts",
+    "sha256": "164315263fd984aefdcfbb0735a82fbef279648bd126422107bd59369f5ace7a"
+  },
+  {
+    "path": "netlify/functions/_shared/lesson-translations.mts",
+    "sha256": "ff05da16d558f1aac2065679e1d231172aa372fa1c634e5aaa29eeff3cddf429"
+  },
+  {
+    "path": "netlify/functions/_shared/dictionary-core.mjs",
+    "sha256": "bf1a9be8e4a4fc36efde2178ec080ccaa1a8f20d8d528577f3374b75d3fa700b"
+  },
+  {
+    "path": "netlify/functions/_shared/answer-key.mts",
+    "sha256": "7eeec4c197a170acc372dfa2a1b746d99f2242d0ee0d0e6057fcb9479fbc5a34"
+  },
+  {
+    "path": "netlify/functions/_shared/assessment-scoring.mts",
+    "sha256": "82a30471741d841dc0f561570eff681147a3e148328d512b3e7e2f762f72a660"
+  },
+  {
+    "path": "netlify/functions/_shared/admin-access.mts",
+    "sha256": "532e7f30f8ca3ddd5c64d30a5f126b062003197f20629116a73be8737717efe3"
+  },
+  {
+    "path": "netlify/functions/_shared/lesson-1-ai.mts",
+    "sha256": "d9b1ca57a6fec017f980b198239a435e43a95a28fdd7d4b5ecde3dfde7de9cf7"
+  },
+  {
+    "path": "netlify/functions/_shared/site-policy.mts",
+    "sha256": "3f792c37a448d796f1ea4e0b5354e7373a3c059ca06779278ec43a346ab91914"
+  },
+  {
+    "path": "netlify/functions/_shared/translation-list-rubric.mts",
+    "sha256": "50291463903fdcdc7a79809b38e46ff70999037455abb5c7406592360315f280"
+  },
+  {
+    "path": "netlify/functions/_shared/feedback-text.mts",
+    "sha256": "b4a478b92e02ee03d41ee686e32dae938d1f1ad35daebeb7f6442573d2d49237"
+  },
+  {
+    "path": "scripts/module4/plan.json",
+    "sha256": "3483f5e1af90e7f70ade4cb9f7e2e3e476d93393136eee569238e84ca51d7296"
+  },
+  {
+    "path": "scripts/module4/culture.mjs",
+    "sha256": "216b0bf31309efd68ad51d4b61aa7c542349ff31dcc901d54a1545d671d52669"
+  },
+  {
+    "path": "scripts/module4/database-release.mjs",
+    "sha256": "0c4e6b7d54a7bb90949ae771918aeabfe99d700240a96066a553fd98fb0fe600"
+  },
+  {
+    "path": "scripts/module4/readings.mjs",
+    "sha256": "0cf3ed344816905fd448e1a4a579b45ff736a773f596b2f3e970a0ac28ab671c"
+  },
+  {
+    "path": "scripts/module4/grammar.mjs",
+    "sha256": "ddbedcd9399b9b01ca8fa41d9df0fa070752202b6487fdb3eaff1ed734e02d75"
+  },
+  {
+    "path": "scripts/module4/questions.mjs",
+    "sha256": "2b84d6d26ba20a765682d421991b0d266a6318af0a42fd20378ee93e0f22af69"
+  },
+  {
+    "path": "scripts/module3/image-prompts.json",
+    "sha256": "9af7841bf83473a1bd038caac0575acd941bf44f57655756469497bd17af7bab"
+  },
+  {
+    "path": "scripts/module3/reading-questions.mjs",
+    "sha256": "0ec809972f0ff8754a1d109053479c70fbd20962f4d0483d7794e6bf61f0aa1a"
+  },
+  {
+    "path": "scripts/module3/culture.mjs",
+    "sha256": "916f3a1c07d22a3f81b0bfef611fc2825a80f84d78e06a43a5943141977046d3"
+  },
+  {
+    "path": "scripts/module3/work-overviews.mjs",
+    "sha256": "0ac307beaa2e636352875555993bc4e09ff8651d1d84536aea5fe113bd4979c8"
+  },
+  {
+    "path": "scripts/module3/culture-image-prompts.json",
+    "sha256": "d92a35747793822fc9d927a8039486e88b53b3b720ea41a661cd327ea2eebf04"
+  },
+  {
+    "path": "scripts/module3/database-release.mjs",
+    "sha256": "63d24643971e97dde5ad094cb9a4e3cc1d39ac851cd19518c0b7f55757a6707a"
+  },
+  {
+    "path": "scripts/module3/readings.mjs",
+    "sha256": "c9590c343a2cd8a974b2e06d86ee2e772fecd912db8d07e5af0e055b0c592674"
+  },
+  {
+    "path": "scripts/module3/grammar.mjs",
+    "sha256": "66c5e6f440a92664457209eba428646c6a1e464f4c7ba5d23ec61769921d222d"
+  },
+  {
+    "path": "db/migrations/0005_lesson_content_drafts.sql",
+    "sha256": "378edfd9585466625ae0811390fdacbe3c377eb94e00a58de546231f75cd6bae"
+  },
+  {
+    "path": "db/migrations/0022_rename_course_for_fall_2027.sql",
+    "sha256": "59a11a9972c2eba7e43dfd5e5ffd44f45d7dd66acdef922875d313cbb4329d33"
+  },
+  {
+    "path": "db/migrations/0025_publish_lesson_7.sql",
+    "sha256": "eeb94ecfe33a49800a82bfcd36d474b408c35cfc5218c4b72802f9e4e4350d18"
+  },
+  {
+    "path": "db/migrations/0029_publish_lesson_9.sql",
+    "sha256": "3354f9c1567e75d1017be5c1efa3d17958e0fc7cd045b3be8cc5ec742b147dd8"
+  },
+  {
+    "path": "db/migrations/0047_publish_module_4.sql",
+    "sha256": "aab72a6f8c27f79034e83143a04fe0c8789b86345f34d92c2dfea7413956deb7"
+  },
+  {
+    "path": "db/migrations/0006_dictionary_glosses.sql",
+    "sha256": "933b612813062312d6f518749e7c4362ba2da5b9b21921169b923282a051948c"
+  },
+  {
+    "path": "db/migrations/0011_student_lesson_test_grades.sql",
+    "sha256": "8ac9c48e6952195849e43446f2d66a465b0faeee62bdc0ed0915a6e33497d69c"
+  },
+  {
+    "path": "db/migrations/0004_lesson_greek_title.sql",
+    "sha256": "559fff5e0a2eb3bde12dd3470000e90525ccbc0ea3046fb7a48682eb71357e88"
+  },
+  {
+    "path": "db/migrations/0017_user_notebook_notes.sql",
+    "sha256": "bdbd15a5ef075a83bdc27af1ce3434b50d1247fac1d06855f20845fc43ab70d4"
+  },
+  {
+    "path": "db/migrations/0048_lesson_13_march_map.sql",
+    "sha256": "5596cb0c4c871213de09da812730b58a9d3ab6126ed2d4ac9dc0ec77cc5af4aa"
+  },
+  {
+    "path": "db/migrations/0041_lesson_1_translation_checks.sql",
+    "sha256": "40b9ee1ff4af7c80166c4f0623efc44191c0953e540a197fc9ebc3a2eb1b44cf"
+  },
+  {
+    "path": "db/migrations/0040_all_lesson_reading_translations.sql",
+    "sha256": "ef6037e6f44be395d90c4be38107df8f16ffbe463713c38444c3cace38701225"
+  },
+  {
+    "path": "db/migrations/0003_lesson_content_overrides.sql",
+    "sha256": "e461e45e1e78d908f568ed7a6ace9457a0749d2b663b2d38332380a7636764d5"
+  },
+  {
+    "path": "db/migrations/0031_refine_lesson_10_guest_friendship.sql",
+    "sha256": "2cfb14be4775e033f36d952b9e3a79623bde142a359d42e030b456e0438d785d"
+  },
+  {
+    "path": "db/migrations/0035_lesson_2_household_banner.sql",
+    "sha256": "a3923566c0cb34046abf70ca35787ece2a96abaded93568c13db01bbfb11c158"
+  },
+  {
+    "path": "db/migrations/0008_backfill_adjective_and_verb_dictionary_citations.sql",
+    "sha256": "8dfe4ebf081d32eb9aabe1a69f42683f0fbfe84eda7f6607871731ca02ba772d"
+  },
+  {
+    "path": "db/migrations/0014_replace_lesson_3_education_reading.sql",
+    "sha256": "3073a525b1d0ff2d01cb50e0a29acec12ff8a3389ae9adf9bcfa7dce620dabd0"
+  },
+  {
+    "path": "db/migrations/0039_reading_translations.sql",
+    "sha256": "94aa3fa7e51b1a13b6263f9f57d146fe37cca4f52c3a24522f5425c11711830a"
+  },
+  {
+    "path": "db/migrations/0049_ai_translation_usage.sql",
+    "sha256": "d69abcdec23f7a87d9c510ced0f1c9884c8f4b43b284acf92691273532aa32fd"
+  },
+  {
+    "path": "db/migrations/0013_replace_lesson_2_household_reading.sql",
+    "sha256": "c215859d23e1f6145108cb9c2410c592eaef8922e7c5323b20ca3949a729374c"
+  },
+  {
+    "path": "db/migrations/0038_lesson_1_household_final_quiz.sql",
+    "sha256": "e6b9cb99f5bfc24d88a906cbbaa7c584a9480327aff907add9e487bfd1345421"
+  },
+  {
+    "path": "db/migrations/0027_publish_lesson_8.sql",
+    "sha256": "81d97e817ce028147c058654cca2157b4fe2d22af36ab66a81b711b2342683c2"
+  },
+  {
+    "path": "db/migrations/0018_lesson_4_language_study.sql",
+    "sha256": "dec4c99c73cec94e72fce05f1db16dcda14a4d5f7f4556929c85722d0ed226ba"
+  },
+  {
+    "path": "db/migrations/0030_publish_lesson_10.sql",
+    "sha256": "ad66fb5c1e5859612a0d3f1c569b1612f2173f82510a5450edb76a497997295a"
+  },
+  {
+    "path": "db/migrations/0007_backfill_noun_dictionary_citations.sql",
+    "sha256": "f0283162dd01b5e48807fb79b201864c6da24b9f2b4a2478526ac876406da5d7"
+  },
+  {
+    "path": "db/migrations/0024_publish_lesson_6.sql",
+    "sha256": "c871f9c124d1fb6d83a03add023803df347cfc4087a6ffbb01b127b168d36a6e"
+  },
+  {
+    "path": "db/migrations/0044_administrator_workspace.sql",
+    "sha256": "fe486f11251cc4471905cc128def04e16a732966193efb6dbea7cdd0a95c7616"
+  },
+  {
+    "path": "db/migrations/0015_replace_lesson_4_reading.sql",
+    "sha256": "78db85459f0dc225082530047eed6596aaeb9e0cee3c3810eb09bc71c4cc48f6"
+  },
+  {
+    "path": "db/migrations/0032_publish_lesson_11.sql",
+    "sha256": "cb11bb349b2e0f9b29f4ba630dc84ebc06e88cf523472bb1ff3b776a18de0ff4"
+  },
+  {
+    "path": "db/migrations/0021_lesson_5_practice_rounds_and_final_quiz.sql",
+    "sha256": "70608301f2091f894068c6e0e5c0d066c5806e464017f499c9ce07ad5eee4f7d"
+  },
+  {
+    "path": "db/migrations/0046_publish_module_3.sql",
+    "sha256": "813cb4636b4c3c7474d42c27c91352404868fd79f9d33287d1942916eb376769"
+  },
+  {
+    "path": "db/migrations/0001_xenophon_initial_schema.sql",
+    "sha256": "5eefd986af65251072313646257ddb25c9502be5f5118da0835c238ee785d67b"
+  },
+  {
+    "path": "db/migrations/0023_lesson_5_agora_culture.sql",
+    "sha256": "862961375e366ff49220169e771084b961a755a56aa1a8b58d13697190e7f6fb"
+  },
+  {
+    "path": "db/migrations/0045_publish_module_2.sql",
+    "sha256": "200f0dfa215bcad379758021ffcde056090e53c226bccc1efc6140c66fc503f5"
+  },
+  {
+    "path": "db/migrations/0043_lesson_1_complete_exercises.sql",
+    "sha256": "59ead65d10c0eb8181c2566cbb54ca2a803317109ec30df964f3b727553f5f8a"
+  },
+  {
+    "path": "db/migrations/0009_fix_wisdom_typo.sql",
+    "sha256": "c7a26fff02c02f48bf58e49e200192f0c92418eb607c6b5bb09ff6d14b122731"
+  },
+  {
+    "path": "db/migrations/0037_lesson_1_horse_household_culture.sql",
+    "sha256": "ccc93c58dc6ab1520a754b201e0e21767bf3f79e4e7851a2e10cc5835f6b9d03"
+  },
+  {
+    "path": "db/migrations/0019_lesson_4_culture_quiz.sql",
+    "sha256": "917f3b636ea545347e284f7da82d90952fe47f546c23a09885504f753b236a28"
+  },
+  {
+    "path": "db/migrations/0034_module_1_review_exam.sql",
+    "sha256": "58c2f277e9f095d456170501c2c23893781196bf2d1cfb9de399b8d24973bb8b"
+  },
+  {
+    "path": "db/migrations/0002_user_credentials.sql",
+    "sha256": "8f1b3462539293507f015eba3ca0c0b4b0af93a0fa43659f36d1190f18cf1a2e"
+  },
+  {
+    "path": "db/migrations/0020_lesson_5_first_meeting.sql",
+    "sha256": "dad37e05c002a7ef9ec586f00dab5cf6461d330c428ace64561a3b8d6d13a3ae"
+  },
+  {
+    "path": "db/migrations/0033_publish_lesson_12.sql",
+    "sha256": "61ed55320f489ad2454553ea5253ecbb7a0edef5a34baf87c89dc4265edaf339"
+  },
+  {
+    "path": "db/migrations/0010_achievement_catalog_fields.sql",
+    "sha256": "124ef6dcd347258ac7730dba32a651dd05be9a97e046d46f3435ff52ff516fb3"
+  },
+  {
+    "path": "db/migrations/0026_refine_lesson_7_eleusis.sql",
+    "sha256": "551292b06abdb628a6f4479b7b48c186f07ef4278e9b07ee7703ba80fb28c0ce"
+  },
+  {
+    "path": "db/migrations/0028_lesson_8_historical_context.sql",
+    "sha256": "7052aca368f8eb4f284437a1006ae583ac8fbe5a18d82ca504b0fe2d219bf537"
+  },
+  {
+    "path": "db/migrations/0016_optimize_achievement_image_paths.sql",
+    "sha256": "1a6c6c43d9607d5edea59808f4690cc0fd1387f1ab60b356c35eb32edf15de2a"
+  },
+  {
+    "path": "db/migrations/0012_align_lesson_1_home_reading_metadata.sql",
+    "sha256": "e1e5febbcc5cac1ac2b090f9a3a284bb9c13adf9e8c7aecd04a552cc4c0cc3d6"
+  },
+  {
+    "path": "db/migrations/0036_lesson_3_education_banner.sql",
+    "sha256": "c0908fc238179b2f9f487a1005babe2b30104629d4728aa36a4691a1c044bf15"
+  },
+  {
+    "path": "db/migrations/0042_course_feedback.sql",
+    "sha256": "c009a1307c92b9fef7fd4026195d106be587f4e569eb592fe169a5cc23599f24"
+  },
+  {
+    "path": "db/seeds/0001_minimal_development_seed.sql",
+    "sha256": "65462e8153ae232a7c5a45217ffc321653348c6912d5e6aad52dc3b6f04707e6"
+  },
+  {
+    "path": "db/backfills/0003_replace_lesson_1_vocabulary.sql",
+    "sha256": "199f466b82e4b2bb1282a91dbff6cacdb3a02a45a995452fcdd34605441efd5e"
+  },
+  {
+    "path": "db/backfills/0001_backfill_lesson_2_vocabulary_from_override.sql",
+    "sha256": "8893ce1dbd071afd8d3e83d0ad600d985ec1a247037d7ce68fe237b477726640"
+  },
+  {
+    "path": "db/backfills/0002_replace_lesson_3_vocabulary.sql",
+    "sha256": "4611ff043790c45ccf0e1d10b460c059a3b09740dbc365507a010e6cbf909846"
+  }
+]

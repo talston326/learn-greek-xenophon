@@ -1,9 +1,10 @@
+import {writeAuthoringOutput} from './write-authoring-output.mjs';
 // Build the cumulative review and exam from the already published lesson banks.
 import fs from 'node:fs';
 import vm from 'node:vm';
 
 const read = path => fs.readFileSync(path, 'utf8');
-const write = (path, value) => fs.writeFileSync(path, value);
+const write = (path, value) => writeAuthoringOutput(path, value);
 const dataPath = 'content/module-1-review.json';
 const selectedExam = {
   1: [1, 4, 12, 15], 2: [1, 4, 9, 10], 3: [2, 5, 9, 19], 4: [1, 9, 17, 20],

@@ -1,3 +1,4 @@
+import {writeAuthoringOutput} from './write-authoring-output.mjs';
 // Build Lesson 11's canonical JSON, browser fallback, and publication migration.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -5,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=name=>fs.readFileSync(path.join(root,name),'utf8');
-const write=(name,value)=>fs.writeFileSync(path.join(root,name),value);
+const write=(name,value)=>writeAuthoringOutput(path.join(root,name),value);
 const vocab=(category,items)=>({category,items:items.map(([greek,english,dictionaryForm,status='required vocabulary'])=>({
   greek,english,dictionaryForm,status,lemma:greek.replace(/^(?:ὁ|ἡ|τὸ)\s+/u,'').split(',')[0],audioPlaceholder:true
 }))});
@@ -74,7 +75,7 @@ const lesson={
   pages:[{page:1,slug:'lesson-11-page-1',title:'Reading',template:'reading',showTranslation:false},{page:2,slug:'lesson-11-page-2',title:'Language Study',template:'grammar'},{page:3,slug:'lesson-11-page-3',title:'Delphi and the Greek World',template:'culture'}],
   vocabulary:[
     vocab('Travel and place',[
-      ['πορεύομαι','travel, go','πορεύομαι'],['ἀφικνέομαι','arrive','ἀφικνέομαι'],['ἔρχομαι','come, go','ἔρχομαι'],['ἀπέρχομαι','go away, depart','ἀπέρχομαι'],['ἡ ὁδός','road, journey','ὁδός, ὁδοῦ, ἡ'],['τὸ ἱερόν','sanctuary','ἱερόν, ἱεροῦ, τό'],['ὁ ναός','temple','ναός, ναοῦ, ὁ'],['αἱ Δελφοί','Delphi','Δελφοί, Δελφῶν, αἱ','reading vocabulary'],['ὁ Παρνασσός','Mount Parnassus','Παρνασσός, Παρνασσοῦ, ὁ','reading vocabulary']]),
+      ['πορεύομαι','travel, go','πορεύομαι'],['ἀφικνέομαι','arrive','ἀφικνέομαι'],['ἔρχομαι','come, go','ἔρχομαι'],['ἀπέρχομαι','go away, depart','ἀπέρχομαι'],['ἡ ὁδός','road, journey','ὁδός, ὁδοῦ, ἡ'],['τὸ ἱερόν','sanctuary','ἱερόν, ἱεροῦ, τό'],['ὁ ναός','temple','ναός, ναοῦ, ὁ'],['οἱ Δελφοί','Delphi','Δελφοί, Δελφῶν, οἱ','reading vocabulary'],['ὁ Παρνασσός','Mount Parnassus','Παρνασσός, Παρνασσοῦ, ὁ','reading vocabulary']]),
     vocab('Choice and inquiry',[
       ['βούλομαι','want, wish','βούλομαι'],['σκέπτομαι','consider, reflect','σκέπτομαι'],['μαντεύομαι','consult an oracle','μαντεύομαι'],['ἐρωτάω','ask, question','ἐρωτάω'],['τὸ μαντεῖον','oracle','μαντεῖον, μαντείου, τό'],['ἡ ἀπόκρισις','response, answer','ἀπόκρισις, ἀποκρίσεως, ἡ'],['ὁ Ἀπόλλων','Apollo','Ἀπόλλων, Ἀπόλλωνος, ὁ','reading vocabulary']]),
     vocab('Prayer and return',[
@@ -241,7 +242,7 @@ for(const [i,[topic,index]] of [['middle-endings',11],['deponents',4],['going-ar
 }
 const required=lesson.vocabulary.flatMap(g=>g.items).filter(v=>v.status==='required vocabulary');
 const vocabPractice=required.flatMap((v,i)=>{
-  const others=required.filter(x=>x.english!==v.english);
+  const others=required.filter(x=>x.english!==v.english && !(/\bgo\b/.test(v.english) && /\bgo\b/.test(x.english)));
   const pick=steps=>steps.map(n=>others[(i+n)%others.length]);
   return [question(`lesson-11-vocab-${i+1}-meaning`,'Vocabulary','vocabulary',`What does ${v.greek} mean?`,v.english,pick([1,5,9]).map(x=>x.english),`${v.greek} means ${v.english}.`),
     question(`lesson-11-vocab-${i+1}-form`,'Vocabulary','vocabulary',`Which Greek entry means “${v.english}”?`,v.greek,pick([2,6,10]).map(x=>x.greek),`${v.greek} means ${v.english}.`)];
@@ -255,7 +256,7 @@ final('Reading','What does Xenophon see on reaching Delphi?','sacred buildings o
 final('Reading','Which gods does Xenophon ask about?','the gods to sacrifice and pray to for his journey','the gods who founded Athens','the gods worshiped by Croesus alone','the gods in Proxenus’s home','His question concerns sacrifice and prayer for the journey.');
 final('Reading','What does the passage preserve of Apollo’s answer?','that it named gods for sacrifice, but not their names or exact words','the complete words of the Pythia','a list of twelve gods','a refusal to answer','Anabasis 3.1.6 does not give the gods’ names or exact wording.');
 for(const v of [required[0],required[1],required[7],required[9],required[12],required[15]]){
-  const i=required.indexOf(v),others=required.filter(x=>x.english!==v.english);
+  const i=required.indexOf(v),others=required.filter(x=>x.english!==v.english && !(/\bgo\b/.test(v.english) && /\bgo\b/.test(x.english)));
   final('Vocabulary',`What does ${v.greek} mean?`,v.english,...[1,4,7].map(n=>others[(i+n)%others.length].english),`${v.greek} means ${v.english}.`);
 }
 for(const [topic,indices] of [['middle-endings',[0,2,10]],['deponents',[0,3,8]],['going-arriving',[0,4]],['wanting-infinitives',[0,7]],['asking-praying',[1,3]]]){

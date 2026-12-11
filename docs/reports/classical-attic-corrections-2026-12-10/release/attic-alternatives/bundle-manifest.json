@@ -1,0 +1,1163 @@
+{
+  "archive": "attic-alternatives-review.zip",
+  "archiveSha256": "42eb242acf6f68d1d6bacb6d11e2414111647c83ff657defe7d0e5ba1fe519d5",
+  "sourceBase": "fd9d320993bee2d9b559099db6211d6da690529a",
+  "sourceFiles": 104,
+  "entries": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "9f1f3ec1e79d7f0dbc5a3f06a624864526bd693b716d6b55703c4aeb99806a8e",
+      "bytes": 689
+    },
+    {
+      "path": "apology-reader-data.js",
+      "sha256": "7bfe614ea58aa210c31ba0d82d6c0c8f4d00ba433691d88608806bdcadac1e9e",
+      "bytes": 513750
+    },
+    {
+      "path": "apology-reader.html",
+      "sha256": "215fc3177d02dacf9e62a1a1c8228345270fb4b2f78563a60c3255c71ced5409",
+      "bytes": 7258
+    },
+    {
+      "path": "apology-reader.js",
+      "sha256": "18801b5d87eaedd2ddd919ba63830a7685620489a20fa4855ae759f0e96401ef",
+      "bytes": 22706
+    },
+    {
+      "path": "apology-reading-order-data.js",
+      "sha256": "9e7468e5ab4f47ef7c2330360cdc2182baf8c75c2948d32512a586a87ea53f61",
+      "bytes": 17586
+    },
+    {
+      "path": "content/apology/reader-sections.json",
+      "sha256": "86640c9407cc97e6116ee5e03aabb230315809acd355c647008bc579362efe9f",
+      "bytes": 819578
+    },
+    {
+      "path": "content/grammar-translations.json",
+      "sha256": "e3d65ce3a8d4ccd43afdd9d3d9b78674fe833a4177b0270f8b099a8e2bb7d194",
+      "bytes": 475495
+    },
+    {
+      "path": "content/lesson-1-reading.json",
+      "sha256": "cadef1fef9319c76381bbdc5ef8d959ff8d146e13abd2a09b1c2e8d7fbdb2eb6",
+      "bytes": 10491
+    },
+    {
+      "path": "content/lessons/lesson-10.json",
+      "sha256": "622c99fdd26e77b4b3d70861c4ad7dd320417a83ecd9b59c6caaff937bd8fc72",
+      "bytes": 203591
+    },
+    {
+      "path": "content/lessons/lesson-11.json",
+      "sha256": "31ccd484e7b0d8b2c1302606c2a8d7ea25b6a48f74c81cbb01c8628b7f7fb046",
+      "bytes": 200871
+    },
+    {
+      "path": "content/lessons/lesson-12.json",
+      "sha256": "453de0d44ee936199394277addf3c805ce94e0b2ce82e4879fb63c8a981b7d2a",
+      "bytes": 234119
+    },
+    {
+      "path": "content/lessons/lesson-13.json",
+      "sha256": "dfa0b758cc8c777d3203666e6339ed5a804cae4e5520d9e000a9dd8e8a4ec610",
+      "bytes": 171991
+    },
+    {
+      "path": "content/lessons/lesson-14.json",
+      "sha256": "600e2aa37aaab309b066447c558c320f4193b915b82e318c0350d286989116b3",
+      "bytes": 177672
+    },
+    {
+      "path": "content/lessons/lesson-15.json",
+      "sha256": "9710dd1e5f914ae61bcb8e44e717600126a707425039379cf518a65eb137b555",
+      "bytes": 190183
+    },
+    {
+      "path": "content/lessons/lesson-16.json",
+      "sha256": "82b913058b586c43d0e65cbb7d125acfc26bfe266f2f14e5f2350f2bd510d664",
+      "bytes": 186781
+    },
+    {
+      "path": "content/lessons/lesson-17.json",
+      "sha256": "f3db56037c69a6acd4c609a7850511539848ac7a770505ae0fbe61dd6991bb7e",
+      "bytes": 203937
+    },
+    {
+      "path": "content/lessons/lesson-18.json",
+      "sha256": "55e84de98798a6185cf9d40bda8161f49d3dd422003346f90a21c771990d5125",
+      "bytes": 207306
+    },
+    {
+      "path": "content/lessons/lesson-19.json",
+      "sha256": "6bedb4a91e6352ce872483db393444fe785860cc3ba6924852a5a4d0cffe9747",
+      "bytes": 205379
+    },
+    {
+      "path": "content/lessons/lesson-20.json",
+      "sha256": "c7468e27d13fddf186662009710a8b7301841d96fb95e72da629bb782a008efa",
+      "bytes": 208170
+    },
+    {
+      "path": "content/lessons/lesson-21.json",
+      "sha256": "2f9c82ddc2dddd7ed22799c6e4259cd243b2b40e98170605effa859b37da4393",
+      "bytes": 198157
+    },
+    {
+      "path": "content/lessons/lesson-22.json",
+      "sha256": "9ee1edc8d5ea575ab048ef6622637526ddb8039655a5708735e054d328b76988",
+      "bytes": 177748
+    },
+    {
+      "path": "content/lessons/lesson-23.json",
+      "sha256": "d42eb732d03ac7b0269fcb1f58ba5573359e6d75f9c05468d3a247c21083eca4",
+      "bytes": 184493
+    },
+    {
+      "path": "content/lessons/lesson-24.json",
+      "sha256": "ba3de5ba47732f1004cfd927f9155b8d8ae69529bb34d752d7b7036ef4063841",
+      "bytes": 278014
+    },
+    {
+      "path": "content/lessons/lesson-28.json",
+      "sha256": "9e91fca8fd1893e8ba9efad1598abcad24b678247309e73807046a56408cc52d",
+      "bytes": 249915
+    },
+    {
+      "path": "content/lessons/lesson-34.json",
+      "sha256": "6c5c9c3d5c7f24af68337d2b91b608e2cb75bba70ae021f978c3665a58a8d5be",
+      "bytes": 250089
+    },
+    {
+      "path": "content/lessons/lesson-37.json",
+      "sha256": "7960b13fc1c16acdf869523afde9c85772866a225ac1ae65ac2b4fe40c8d82ed",
+      "bytes": 179231
+    },
+    {
+      "path": "content/lessons/lesson-38.json",
+      "sha256": "24c4c3351a46e6d19689fa22ba8f6ad82b2aea0a45597b5499b5c15900ed97a5",
+      "bytes": 181171
+    },
+    {
+      "path": "content/lessons/lesson-39.json",
+      "sha256": "ca70efb7e24788ff5e6eca05c4a7009a6526c4a822897a3fc2629df75b6762b5",
+      "bytes": 178935
+    },
+    {
+      "path": "content/lessons/lesson-40.json",
+      "sha256": "e90aa1903f6cb8b4b89e2e25f1226e4db1129cbd9b653379cdf866d1eb4558ac",
+      "bytes": 205138
+    },
+    {
+      "path": "content/lessons/lesson-41.json",
+      "sha256": "c09e3254be1a0dceb20db27c8aa531381dc7c4c3e1c7c6e654837f38faf08e7e",
+      "bytes": 185508
+    },
+    {
+      "path": "content/lessons/lesson-42.json",
+      "sha256": "ab8cf69b4a3a38848e37c594f3a59707ffc62c07b40390a005586027505c7168",
+      "bytes": 182205
+    },
+    {
+      "path": "content/lessons/lesson-43.json",
+      "sha256": "09840e088d04fd444db61301fcf74957039714d76b474e3ec7f18adb68c6910b",
+      "bytes": 185809
+    },
+    {
+      "path": "content/lessons/lesson-44.json",
+      "sha256": "8143a3757b4272f15bc1cbf0f98e010ef75ae056a000145910c59d4f0201e3fa",
+      "bytes": 226724
+    },
+    {
+      "path": "content/lessons/lesson-45.json",
+      "sha256": "edc230fdf1ecbaedf44fbff1b39b6b9f4d7b9c141ca34e0854a086462e5e8901",
+      "bytes": 207794
+    },
+    {
+      "path": "content/lessons/lesson-46.json",
+      "sha256": "261b8508793c32e3cfe53fc4d7d347527e17a96ab5c499ebf666406b202695c3",
+      "bytes": 199859
+    },
+    {
+      "path": "content/lessons/lesson-47.json",
+      "sha256": "807ab33cb34fb0a17fe7db7ecfadbe8678442caaebf8d580ff51479aa274919c",
+      "bytes": 195368
+    },
+    {
+      "path": "content/lessons/lesson-48.json",
+      "sha256": "d2c53f7771b097bd20b505c623b20c4b49c99d8dd2f3c2d936b9d77696ce6d0f",
+      "bytes": 220927
+    },
+    {
+      "path": "content/lessons/lesson-5.json",
+      "sha256": "a9000e15e202e2371488a2b3cb762ee5354d7e0d27f64546aa2b3511ecaa6c5f",
+      "bytes": 444522
+    },
+    {
+      "path": "content/lessons/lesson-6.json",
+      "sha256": "69807619cee79d38855c3cc42187a5e77130acc6b18027e4e9ecb6203baa1da2",
+      "bytes": 263910
+    },
+    {
+      "path": "content/lessons/lesson-7.json",
+      "sha256": "73e559b8e2589b2f8a5156f3095875a4736b7e528e1028579e2da557a6125c6a",
+      "bytes": 185335
+    },
+    {
+      "path": "content/lessons/lesson-8.json",
+      "sha256": "60b97601bddb6239a3545cdd87c1f537ec37a50cc6f65c51c31d09128c7d95b1",
+      "bytes": 217232
+    },
+    {
+      "path": "content/lessons/lesson-9.json",
+      "sha256": "d55e16fcc9539b1f149f0a7f871abb645d2d191d6acfad5295d59dd1a5232c44",
+      "bytes": 199932
+    },
+    {
+      "path": "content/module-1-review.json",
+      "sha256": "6e5dce7c1cef4f0c8faf3c1ada9e1eac55b01bc351162bea557323f720e1952e",
+      "bytes": 85726
+    },
+    {
+      "path": "content/vocabulary/reading-form-overrides.json",
+      "sha256": "ccf5b1afa60c64a67f942ecb50abd60e1ae331ae0179f4528b6f5ea63fde1920",
+      "bytes": 13679
+    },
+    {
+      "path": "content/vocabulary/reconciled.json",
+      "sha256": "2eef40d5297f0fe76fbea107e496badb018bcb7e1ab30740611d642e14d7be74",
+      "bytes": 227906
+    },
+    {
+      "path": "content/vocabulary/reconciled.mjs",
+      "sha256": "6eb80e372cd787eb8b973614d6874317579fe6870b59aaaab68f8a2170741996",
+      "bytes": 150372
+    },
+    {
+      "path": "course-introduction.html",
+      "sha256": "b130fc5d309ba7a9f3a12a297ba29a9308d8bbb5b43b83f83a89ed48693bb78c",
+      "bytes": 11225
+    },
+    {
+      "path": "db/migrations/0050_translation_content_cache_version.sql",
+      "sha256": "42516b233197628262ccf5a9c7afcbc2a01757e0e43fe6aa79546415ff28b5dd",
+      "bytes": 474
+    },
+    {
+      "path": "docs/classical-attic-authoring-standard.md",
+      "sha256": "90ef673fac7d6973a32cc539f15c53b5e499fea8ca0114b91603d813ab974cae",
+      "bytes": 3961
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/additional-findings.json",
+      "sha256": "e29773f923bd739f8ada554d6424e201a28f34a0a770ae37a827c94ce0eae10e",
+      "bytes": 9497
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/apology-annotation-changes.json",
+      "sha256": "de2cbb9f84e6ba99e4c457d707ab6f1b045fd35360847a4bb6da036fd89b524e",
+      "bytes": 160540
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/apology-annotation-final-diff.json",
+      "sha256": "5d0dc983605cb5f9e988b322c754c0e983acf3a0e77eea01f5525f70030136d5",
+      "bytes": 244830
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/apology-link-changes.json",
+      "sha256": "859d4486efdfeb14d8b1b569188d4ba0da4f79c18603fd99ab247a6c7d5fb7bc",
+      "bytes": 869448
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/applied-text-changes.json",
+      "sha256": "1f81911a17c43ed6844fe1148de6cb94aee5eea5a6bc68af7468b1d09cf68e62",
+      "bytes": 30118
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/audio-coverage.json",
+      "sha256": "bf875c85f9af2d34f508579ad4be1d8180ec5a68deed6116cc756fa321783aa8",
+      "bytes": 20286
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/baseline-manifest.json",
+      "sha256": "ba9b50e9318b0b2451c925974e989d66612494d56587277196b2d8e0c4e70338",
+      "bytes": 52454
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/correction-log.csv",
+      "sha256": "823f74f0d42cbcc1f78a14464bc2f1f10564135fd35e0f32b67912be2ebd3238",
+      "bytes": 12086
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/correction-log.json",
+      "sha256": "acc0021f1f286773cdee9c39394b9562e669d72b22588cc83b83599d96004427",
+      "bytes": 66342
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/coverage-before.csv",
+      "sha256": "26181ef79ad112b3b6e2eb0164eb5ae9fa38faeb03ad889c0f68f69e3c198343",
+      "bytes": 52690
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/coverage-checklist.md",
+      "sha256": "65dd93a565bd20f74285ca7342ab718296763312076e8a0e52921f9e1a53b0d2",
+      "bytes": 3070
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/coverage.csv",
+      "sha256": "8ebc8ba3177d64ce20a1fae797e595ea2920b38d850f529988f72d8dd20502b2",
+      "bytes": 33601
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/database-current-check.json",
+      "sha256": "7315ef7e843bdb082a2db53573fdfe9bbc3b8d0bfcaa8c81f0c842ad5e97e62c",
+      "bytes": 7930
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/document-archive-coverage.json",
+      "sha256": "fdf4da71a0af4de16ef7b56bfd29594a88c77169e73074119b046b996094205c",
+      "bytes": 2805
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/image-coverage.csv",
+      "sha256": "fb87e7a37be9cb4f1b4f1cfc534842bd122be7e699ce93846f937ac15b403c55",
+      "bytes": 57536
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/preserved-published-additions.json",
+      "sha256": "c730fbcc9bdde35335cf6e19f841f97aa5e8ac032e1f8a33bbc41e9d7ee7c2e7",
+      "bytes": 2694
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/quotation-checks.json",
+      "sha256": "6ee0f0c71c7a4384fd2001c7d4bc42d9ace4da556c6569e445ad4b62379f97ab",
+      "bytes": 1897
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/0051_reviewed_classical_attic_content.sql",
+      "sha256": "5273a98349f92d42ba89ef4e4e9761fbade45a02dbc84cc0d01bff9f10ce4c99",
+      "bytes": 10321165
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/README.md",
+      "sha256": "2f1999fc21461b8bf7c8f18e48782a469fd662895f281e959c95e68827e61479",
+      "bytes": 7079
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/apology-surface-baseline.json",
+      "sha256": "26a9b4fff4862d7be50217b73b280b18cdc5404c55e8e59f482868da0b23f223",
+      "bytes": 44107
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/artifact-manifest.json",
+      "sha256": "8137d7fa0e3e37eb59113e73abe5681b78cf092d6f2fb5fa8abae8cf42ceeb9e",
+      "bytes": 24283
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/assessment-contract.json",
+      "sha256": "f49fdd9d9bf5478d952a8687213a592c60a46a1280801b8a6e27c27ade0c037f",
+      "bytes": 484374
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/0051_reviewed_classical_attic_content.sql",
+      "sha256": "f196c6d1073ab4d023a23f41f3996fa033dd3730ebf2e75b3c145f306db1dfcc",
+      "bytes": 11168266
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/additional-database-baselines.json",
+      "sha256": "f8470d11d58b8acc3641d3c89a5e7f5737eb45953721421be39ba723eaf08d9b",
+      "bytes": 3268913
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/contact-1.jpg",
+      "sha256": "49513c43bb33f0dcf02bd2a06660dc5e3abd589081f555cf71ffff459a228e4a",
+      "bytes": 248212
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/contact-2.jpg",
+      "sha256": "18f4a1a85476edc04040b1df0b188841516a44861ea72147c1d5fef39dd21d4a",
+      "bytes": 248755
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/contact-3.jpg",
+      "sha256": "6f2b418f34b569367ab97fbb9551ad5139322e7b876e8871b7ea58638d88f9c1",
+      "bytes": 251284
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/contact-4.jpg",
+      "sha256": "6b27c34077cd6992df005d872168a6802caf3c965b56b9b046dc48ca537d4108",
+      "bytes": 241362
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/contact-corrected-passages.jpg",
+      "sha256": "8cd517e6f0b3a32ecc0d3138a59477c163aa6c645b6f846ded9903e2f21e319a",
+      "bytes": 210512
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/contact-resources.jpg",
+      "sha256": "b70defcf23a9b8d0a96ebca23208c2f5b248ba46d5bf34effa18eb6385b6ccdf",
+      "bytes": 169858
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-21-paragraph-6.png",
+      "sha256": "be08bc871e9076a65a3d73fe002143c5c6c81b27104bdb067c7eeeedc648074d",
+      "bytes": 186144
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-22-paragraph-6.png",
+      "sha256": "7ebe52d16fcf929547f99e4201c3af901da1e58705a31e71ad54c1440f9c3903",
+      "bytes": 155317
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-40-paragraph-3.png",
+      "sha256": "09f0fd9376e8d7bb653b6282bafa64998756a18c6546af046d35c30caf692f42",
+      "bytes": 250886
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-41-paragraph-5.png",
+      "sha256": "0bfabff6ab6a2e54273cf3b1ce10c9ca8724f3ea24a2341ff824b49dd34ab244",
+      "bytes": 239612
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-42-paragraph-3.png",
+      "sha256": "a45ba4be62009139726a204c0edfc039ee810108e0b7f98f0e8aa54b228f0daa",
+      "bytes": 196523
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-42-paragraph-6.png",
+      "sha256": "c7c05746d57547346c6073d535e5e20aa12c3b8b4710e717a664616ff4709949",
+      "bytes": 354404
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-47-paragraph-1.png",
+      "sha256": "4fac82af5725542c79762a66ed284f34011a2840bd47fd2587a43d7e8c983baf",
+      "bytes": 227683
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-47-paragraph-3.png",
+      "sha256": "d812fd37f4be1317e88b09d6141d53ece7a1932edaec4ab7a2c3de16f55cb220",
+      "bytes": 220000
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-47-paragraph-5.png",
+      "sha256": "adbe916fa20b1c46f8c440e3d2071e67947ec12bc32568d7e1b4cb33dfe80c82",
+      "bytes": 211790
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-47-paragraph-7.png",
+      "sha256": "22b592d4e2436f759dd2eeb001f01df76546536d8663f230d025b6069b10872d",
+      "bytes": 232214
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-48-paragraph-1.png",
+      "sha256": "82a2d9fed2aa2a1438d2d3468454dfc74744a4ef8f2efb32d82063d5d84083c8",
+      "bytes": 214225
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-48-paragraph-4.png",
+      "sha256": "2cbd98ab8eb97747bc0f40da2b771dc9ecf414ff9070a99058df9009f281f6d5",
+      "bytes": 223390
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/corrected-passages-results.json",
+      "sha256": "0c311ce92cfb243ef12435e5dd8d0833e4b3ee658df07800862a5594ed3c299f",
+      "bytes": 355
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/browser/results.json",
+      "sha256": "58075b08432baaee162dbc5314fbeabaaff31bbe0d8b3011602e499649055efb",
+      "bytes": 13718
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/canonical-based.patch",
+      "sha256": "aed2fa95daa94745eff87e80bb8409e33261aecbab99ab7a814d8a9739629d76",
+      "bytes": 3708574
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/canonical-changed-files.json",
+      "sha256": "d7f0a999159a2c4efc8a703b1854685e67868180578dbb22bde72da4f22d8856",
+      "bytes": 25521
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/canonical-existing-authoring-command.json",
+      "sha256": "9dcb652f74172c4c22199a653689ffb127db523fc2122a3d714953ee3a4b9a04",
+      "bytes": 212
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/canonical-patch-validation.json",
+      "sha256": "4c60d3cd1ccf327b9f01b31b07e30062d8f2d6167eb437aa30d6be1e4d5f9dad",
+      "bytes": 316
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/canonical-semantic-proof.json",
+      "sha256": "c4651eef91b28c12cc77334a657de48a1e3e579b994e5bed50a083d2fbe6fed2",
+      "bytes": 1468
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/database-plan-summary.json",
+      "sha256": "0e45e5c3a27dd55b0ac86bf9057f07eddf9c565e3d22b2a113dc184845a027ab",
+      "bytes": 462
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/database-row-plan.json",
+      "sha256": "bc05064986ad849e2418a772c457f5f1487fb7408d0c9de2eb8db6986dbeb81c",
+      "bytes": 19538128
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/generator-check.json",
+      "sha256": "afebabadea0ffeb6697fb50f0b858b666222f2f194982edb9a361c3896239efd",
+      "bytes": 366
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/linguistic-regressions.json",
+      "sha256": "bd3d38f0bf2445c04d2d73ffbff152e3c133703e371b1e62eb0ebe3cc75df987",
+      "bytes": 830
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/prepare-plan.py",
+      "sha256": "cffcbb9d4bc88d70fc6c909f5bca6c99dedee23f3c166e57193a79067041979a",
+      "bytes": 6681
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/prepare-preview.mjs",
+      "sha256": "c3e97b4b57f5e7283af24d380b23b5ca79d0d5679b08844e5f87bac9370f90d6",
+      "bytes": 1672
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/preview-content.json",
+      "sha256": "499e5b899ac00364ae1057504b0591570559324fd060894f21f66662285f2c10",
+      "bytes": 7475964
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/preview-provenance.json",
+      "sha256": "f929938dc54038c65cc4a1a49ecc6a731b45f49f2b9b7806dbed2018ef6c9bc6",
+      "bytes": 405
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/previous-release-manifest.json",
+      "sha256": "ef42f50fe847afde1f8ebc3fa720509032d54d2e31740cdbc94c78b0b8ac38cb",
+      "bytes": 38846
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/previous-release-preservation.json",
+      "sha256": "d02611a5bc188f6e4260f8ed3ea35da33c47bbfb34d001ebfae6128a853d4a5b",
+      "bytes": 110
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/regression-results.json",
+      "sha256": "b25aeaf4d8e6a366081692ca3edac233b8659d7208f5cc7f4dee7bca20ce6e52",
+      "bytes": 620
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/review.md",
+      "sha256": "6c361df69e627d6f6a006f4703bd061e5c5575dfd9f4a9e6ec6ef5333ae03e2a",
+      "bytes": 11247
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/source-content-changes.json",
+      "sha256": "763a51d1f49acb65a8100ad1cc1f8a451275eddd5ef40465fbf9d7951f1b8cfe",
+      "bytes": 30862
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/source-file-list.json",
+      "sha256": "b97d6b6e3276f3121ff05ba5441b0b92b99b281455523e4db85bbb6489f454fb",
+      "bytes": 35126
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/test-suite-results.json",
+      "sha256": "082cedc09c347690e5820a22345e6e3d68fca6eecce05e614f5094f7ce72a27c",
+      "bytes": 870
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/attic-alternatives/verify-corrected-passages.mjs",
+      "sha256": "919d1e7930f81e62eaab355a1f962d521e4fc6a27aae2b8814eb0b20c0a154c3",
+      "bytes": 4767
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/browser/results.json",
+      "sha256": "36b04954c206468800eae580be9adc8e4ce200922e0578458aacda4e34393907",
+      "bytes": 13760
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/changed-files.json",
+      "sha256": "e165d0f259878ff4c3bf136469d3f17ee50ef17e705e3bafa9419dccb0cc79d3",
+      "bytes": 34896
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/database-row-plan.json",
+      "sha256": "b6a344971ef1fd4ff94f4e623cf1a7edef0f3452bb8389d9a3ff80993a5cabc3",
+      "bytes": 18113358
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/generator-history-guard.json",
+      "sha256": "2048c339da885f7e28f9f27400521e470aceab5e708c3cc1d4457ac536b7ac30",
+      "bytes": 1159
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/linguistic-regressions.json",
+      "sha256": "42460a9d1089c441ababcbbf96b68ebe5cf00c015a4efe8ce1d4622d30c7e3e6",
+      "bytes": 563
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/module1-generator-check.json",
+      "sha256": "8fa2f5511faa166451d99312cd2fbf1a2f28173c943897da180132daa82ab93a",
+      "bytes": 1458
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/module2-generator-check.json",
+      "sha256": "5ce774097de2b6baeb61d3c3d6e29b38d574e154b2605875f00c8757ee52dd48",
+      "bytes": 183
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/modules3-4-generator-check.json",
+      "sha256": "e663cd778d66c5499329e31cd43bd7bdd1aab197f5417062918c2436b7c10775",
+      "bytes": 384
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/patch-validation.json",
+      "sha256": "b0b08eb637f25d483c0fcdb48d97fb543db691621f1ed51355f5d3bb7b6d1590",
+      "bytes": 180
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/perfect-label-baseline.json",
+      "sha256": "6fdef595d8cd31200ceb6b613acddf11d08fda4f9f2071ce593beb91d1aaa96a",
+      "bytes": 2675
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/preview-content.json",
+      "sha256": "3000f1c2bbfedd3245153e0f99c5c549ba14efdbfa2ba2ad046119a4fe6b1d7c",
+      "bytes": 7474930
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/private-assessment-contract.json",
+      "sha256": "b0a45f46c52fa21258fee5414334d7371b66479a35c55717addc794cb0972e4d",
+      "bytes": 337
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/regression-results.json",
+      "sha256": "3888346963049eb6599e9f6f3029adfe6dde68f18100916137632af822be2b7c",
+      "bytes": 619
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/all-content-drift-queries.json",
+      "sha256": "4a6c2d421436acddded17e848a47743b50100c9ee9e309ad16238d8247df2c64",
+      "bytes": 486
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch-api-results.json",
+      "sha256": "aa89f3ab56498087562af25568bf45c97db3c0f56943251754b79fd05b7d08c2",
+      "bytes": 19656
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch-content-after.json",
+      "sha256": "6023771c6beb3c5543f8b6bac6ee1b8874f1f2c05247b9dc54a5bc084202aa4f",
+      "bytes": 31895
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch-content-before.json",
+      "sha256": "12a9b62fdcd7c3bf3723c5d81348c5f6783610340e50cc42876aa77bc931a4d5",
+      "bytes": 31991
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch-public-content.json",
+      "sha256": "4a809b1b4fb9cc50ecbf12648137f1754f783743585be519bf89f4a4864e407c",
+      "bytes": 7475484
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/branch.json",
+      "sha256": "386468a2bf76086a13b5b4cb479a4e84501f66353fa42a87593e4b6096e256d6",
+      "bytes": 791
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/browser/results.json",
+      "sha256": "58075b08432baaee162dbc5314fbeabaaff31bbe0d8b3011602e499649055efb",
+      "bytes": 13718
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-bundle-manifest.json",
+      "sha256": "9573fcd9228d845a84231ed2e04d536f39cb739dc407555b6945779f42a9cab1",
+      "bytes": 36641
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-changed-files.json",
+      "sha256": "a8c728b2a164864a240a64efc67af12c2da273bf908796f8e9fc1f1b282ddb80",
+      "bytes": 25265
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-checkout-readonly.json",
+      "sha256": "d80a54d3ebed55c8bfea98ccd5ff714068f8cf59b45568182a054bc76d229e1c",
+      "bytes": 2629
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-difference-inventory.json",
+      "sha256": "8e1f5f29f709f1e53eafee23f4910ef7f7bf471d70a5c83e33badca78bdb41dc",
+      "bytes": 24078
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-existing-authoring-command.json",
+      "sha256": "2c055a5550bc70e7da292b9ef4ac1dbf0614270117d6fde5a59d95f4aa6db088",
+      "bytes": 330
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-linguistic-regressions.json",
+      "sha256": "42460a9d1089c441ababcbbf96b68ebe5cf00c015a4efe8ce1d4622d30c7e3e6",
+      "bytes": 563
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-merge-analysis.json",
+      "sha256": "6a8927a648202ddd5fcb06b265f0e4cd2a39a839654ed206f3de661a5a865ad9",
+      "bytes": 1112
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-patch-validation.json",
+      "sha256": "30d555a0157572aacdcbc39f853cc69c8ba474f37f34fb5adcd0e59593318ce5",
+      "bytes": 316
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-regression-results.json",
+      "sha256": "3888346963049eb6599e9f6f3029adfe6dde68f18100916137632af822be2b7c",
+      "bytes": 619
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/canonical-semantic-proof.json",
+      "sha256": "34aaf595d13b9695bdcf0043e2295ccd8c3e97a756a31ea4d71e063f650f5b1d",
+      "bytes": 1391
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/check-branch-api.mjs",
+      "sha256": "4bd5dfaba0c12d9dc2e755bfbc126eee1a418772cdcb4ec351df3951bc26a750",
+      "bytes": 3735
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/check-live-drift.mjs",
+      "sha256": "718fe1f53a05c90aea64cd78cb846c075d7aa880e5c5fa01a91280b512925539",
+      "bytes": 2132
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/checklist.md",
+      "sha256": "5d07d6224f830aca4744a39dec4dd82b28cde27635ba1f0c59c07461ae965771",
+      "bytes": 1579
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/compute.json",
+      "sha256": "a0f07f9980d4258184cc7bf0a99f227e0d63b32346f2b605989765711bfb1e1e",
+      "bytes": 232
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/content-drift.sql",
+      "sha256": "22c2d2d53c041a32790cfd7cb922a59b491edcd6d3f9bc3fb69768f78460c961",
+      "bytes": 45275
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/database-fingerprints-after.json",
+      "sha256": "bf80128cd5acaef74ed04711e70dbb399f2b08a5d3ba5e6e34f89b8bc615d910",
+      "bytes": 4255
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/database-fingerprints-before.json",
+      "sha256": "2fa0c18274404d57423639867e846bca45dbb575b5510063626cf88d38bdaeb5",
+      "bytes": 4255
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/fixture-difference-disposition.json",
+      "sha256": "3c139af723d0ceccbc9d8fc17eba408a452fbc6da39324770529112d394f3654",
+      "bytes": 5591
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/migration-results.json",
+      "sha256": "cbf3a12f48ef9a223bbbfabdfc128c919e680438abc20433c64016dcd18c9252",
+      "bytes": 1625
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/patch-integrity.json",
+      "sha256": "d78cee17673106e14f1939fb13bc5c6a47b9871fc3827c6d2bd33c3700eb384f",
+      "bytes": 421
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/patch-review.json",
+      "sha256": "16d5fd3698b62ffbc8a1b1e0d326527bb4a2c3f9340fb864d592f54968f9c9b8",
+      "bytes": 1234
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-drift-before.json",
+      "sha256": "7ed909b3790ef650f5b8565b6e907c9d2ba4e904ede3304ce55ac2eced2e212e",
+      "bytes": 35941
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-final-proof.json",
+      "sha256": "ea4ee67cefb8f6b946b73530ac0b23fc614c9086a9673afa6297ff07e507e532",
+      "bytes": 1241
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-live-drift.json",
+      "sha256": "3ac1e4cb4dd97480920341314cf0562e9405cd91b0b4820205f85d1d9df1d5cd",
+      "bytes": 17278
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-unmodified-proof.json",
+      "sha256": "8ac937a9fa7f27e9f3196dd079af517edb5b3c925d2de99c4e4b49e591a00c94",
+      "bytes": 213
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/production-wide-content.json",
+      "sha256": "eed24a24a60818759f4272e88b74f43213ef0539c688c08de4c027df7523ed37",
+      "bytes": 723
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/reading-translation-integration.json",
+      "sha256": "d2ac7d50c9d4c85694399b0bf34c6cd4463991da5520763b7f08120ef441800d",
+      "bytes": 856
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/rehearsal-manifest.json",
+      "sha256": "ea063df6f97b8c1178999b10ded6f96ef3d8ce48ceaa6f950673cbb0a6cbaca0",
+      "bytes": 24176
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/rehearse-neon.mjs",
+      "sha256": "6f72fc5caa3598cc21f5fd2a321a82c12bcfdb825e46cbebdaa8c38ccebef0f8",
+      "bytes": 9917
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/review-report.md",
+      "sha256": "43081fec43414901fc5d26f75fe7defc6613cde67d5f633742675959732bc6ef",
+      "bytes": 11749
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/schema-diff.json",
+      "sha256": "c0413b1053c5b45bd707415623537fe21aee57b2f863ed025c715bc8642a022d",
+      "bytes": 774
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/stable-projections-after.json",
+      "sha256": "177db652f6003dd31addafa31a84ca4f62ec581ac77d9eb66b3c8f53d674bda6",
+      "bytes": 4255
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/stable-projections-before.json",
+      "sha256": "13254f7131da989b05a7bacbfbb36904620e5062b2e438a8320ba810d87b3d3d",
+      "bytes": 4255
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/verify-branch-browser.mjs",
+      "sha256": "2716c1a572a6652834ccf946d960f5d70edffb000805a2a276ed7b1fe89f6554",
+      "bytes": 8408
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/wide-content-baseline.json",
+      "sha256": "6e9dcda4c560e30938f72b5e5e5052b479d9cc21eefc01f0ca1eaddb0945764a",
+      "bytes": 488
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/wide-content-drift.sql",
+      "sha256": "cd01be03e5ad9673d4593a555e8d6c737da6f3ce50b18f12cfb77de75c901544",
+      "bytes": 3119
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/rehearsal/wide-drift-comparison.json",
+      "sha256": "2d257f85a2d242c21834cef253291a37d982833b9eef4d4cad8bb1e3466f6987",
+      "bytes": 65
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/release/test-suite-results.json",
+      "sha256": "98f235d543e3f8fbae85988313974df8f51c54d1800232b3f2a05eaeb48904c8",
+      "bytes": 14908
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/report.md",
+      "sha256": "e54448ee4545d6754238f57e63bbbe0570edb4de4575ce6562b39a1bf0fa537e",
+      "bytes": 14639
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/review-corpus.json",
+      "sha256": "f11d04b048d0090ee8db930bee06560a4313da5785c0908d67b43a351035d1ba",
+      "bytes": 13563178
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/source-review-log.json",
+      "sha256": "54f7628aaaa715f3ecc1ef3b7cee7219319c21cac7022878ebf4d83a630544d8",
+      "bytes": 17377
+    },
+    {
+      "path": "docs/reports/classical-attic-corrections-2026-12-10/uncertainties-and-evidence.md",
+      "sha256": "dfc3ed1b938d6705221e1f3b1b99018f2a3c881495db4570e45ee2cbd1c497cd",
+      "bytes": 7956
+    },
+    {
+      "path": "forms-data.js",
+      "sha256": "1d15bd739214d4813aed4ea41a91423b389942363b5f9ecf66f1ec8bc8a6d8b6",
+      "bytes": 26347
+    },
+    {
+      "path": "index.html",
+      "sha256": "19ff79ab7839f291bcac1e28a6c6a49413b2ffcb4d38477082043dd8d403a226",
+      "bytes": 18095
+    },
+    {
+      "path": "lesson-data.js",
+      "sha256": "05506dad29baf648db6c46f01c09b0687a74f1605bc9620c2dc06113ab0803aa",
+      "bytes": 10984139
+    },
+    {
+      "path": "netlify/functions/_shared/translation-content-version.mts",
+      "sha256": "5ed90c88d1993d6b3a65ef1a916c3b51d3896c861152ac73ee07e5efa41669ca",
+      "bytes": 392
+    },
+    {
+      "path": "netlify/functions/_shared/translation-rubric.mts",
+      "sha256": "809df74c4bbd8fba0767bd27fb1d5f6565e5b858431ef217513fc79e2d2c5641",
+      "bytes": 9530
+    },
+    {
+      "path": "netlify/functions/translation-check.mts",
+      "sha256": "0fccc1a5384ac80ecbfacc06a3365c77101ca03d31417ee636686c6cec578eab",
+      "bytes": 11680
+    },
+    {
+      "path": "package.json",
+      "sha256": "b221893f182667a02e724838ffff3694c805bd713d1e09b968aabeff69baeb5c",
+      "bytes": 7569
+    },
+    {
+      "path": "principal-parts-data.js",
+      "sha256": "324d5ac83bfa53aab3c24842be61f6e402388804bcce6f4b3544b91fb87be2a4",
+      "bytes": 11244
+    },
+    {
+      "path": "script.js",
+      "sha256": "36227b72a07f1449b78f34483150a210de2ab5c4059af50ad769fb66be0a5fc6",
+      "bytes": 203643
+    },
+    {
+      "path": "scripts/assemble-lesson-fallback.mjs",
+      "sha256": "0dd1ec794623bbd48e9f87837feda6f05687e2e99629967ad445dc0a27242535",
+      "bytes": 1655
+    },
+    {
+      "path": "scripts/assert-historical-migration.mjs",
+      "sha256": "f019380b12fca9af1212cea0677b3b225cb086e9a8f260c6488ae0ca4cbb8964",
+      "bytes": 851
+    },
+    {
+      "path": "scripts/build-apology-reader-data.mjs",
+      "sha256": "dfe267851fefccc75b1895a9bf31941dae91fd629c5b74e752a95f5b22ff45a2",
+      "bytes": 931
+    },
+    {
+      "path": "scripts/build-lesson-1-exercises.mjs",
+      "sha256": "85335fa24fe250006830abe96d4217161457c5f865e50f7534b02892a738e209",
+      "bytes": 16382
+    },
+    {
+      "path": "scripts/build-lesson-1-translations.mjs",
+      "sha256": "1aec4c2d0898db5c360fceb08e77fb3f47ccc6c4ce0660f42a3e35adfb19d845",
+      "bytes": 11015
+    },
+    {
+      "path": "scripts/build-lesson-10.mjs",
+      "sha256": "e0c57ca18d4feaf29dfdc8657d10c8b7901f7eff1fb44c35f8b2a2098d255fea",
+      "bytes": 52699
+    },
+    {
+      "path": "scripts/build-lesson-11.mjs",
+      "sha256": "b2c907f4c35cc5e96a84772fee3334729d0823d57084d7e0591e2a9b367d1476",
+      "bytes": 50109
+    },
+    {
+      "path": "scripts/build-lesson-12.mjs",
+      "sha256": "f9891f5139b473bbd0c2201cb7a2c0f8fd9b65ec8876eb73d7a451fbf50f9537",
+      "bytes": 34894
+    },
+    {
+      "path": "scripts/build-lesson-5-practice.mjs",
+      "sha256": "36786f9a97b191e7ed568090524bda2a18fdd3d8eb254b5ca56e4f5ad1760d1f",
+      "bytes": 19537
+    },
+    {
+      "path": "scripts/build-lesson-6.mjs",
+      "sha256": "fab8a198af92751d03c86a17b8738ce121b59eb97bb2d0343ca0afe612926bed",
+      "bytes": 42995
+    },
+    {
+      "path": "scripts/build-lesson-7.mjs",
+      "sha256": "9fa2f184fb53d491db6d5df1b4347c48f7cd2e2766b67a71cc87010ebf20b58b",
+      "bytes": 53829
+    },
+    {
+      "path": "scripts/build-lesson-8.mjs",
+      "sha256": "729b687331826a3d11b43eda5ac858918ea7cb2f2aeffa853121e28c0cab3561",
+      "bytes": 58611
+    },
+    {
+      "path": "scripts/build-lesson-9.mjs",
+      "sha256": "299780a5e266e3c0935db5b77378480252ba58726e0ea772fae815d315b66498",
+      "bytes": 47001
+    },
+    {
+      "path": "scripts/build-module-1-review.mjs",
+      "sha256": "194f5c2889b21271bc51b7e66b3691aafb4ad7d97ee6775664de64df5703af0f",
+      "bytes": 17837
+    },
+    {
+      "path": "scripts/build-module-2.mjs",
+      "sha256": "df92371bc444f8db5fcc202eb5ef2d7bf63abd25047433edfbc501fe57968342",
+      "bytes": 5097
+    },
+    {
+      "path": "scripts/build-module-3.mjs",
+      "sha256": "de661b6cb7a94c93da0e4dccb823289f4110857e7cd8ba16df25a9990db134ba",
+      "bytes": 5049
+    },
+    {
+      "path": "scripts/build-module-4-content.mjs",
+      "sha256": "8dbe8538639356a9e6f4e13c0f2e1964bf33b76f003660b37170b3443505daec",
+      "bytes": 20335
+    },
+    {
+      "path": "scripts/build-module-4.mjs",
+      "sha256": "6954c569b303371d45721bcfd58ed7bbbc1cd30161f16875ba71e9d60b4fb687",
+      "bytes": 5054
+    },
+    {
+      "path": "scripts/build-module2-13-16.mjs",
+      "sha256": "35d7722c19af9de9e72eb454d798f57e5dbc8cda63620b1f1f085ee2e1803c9c",
+      "bytes": 141883
+    },
+    {
+      "path": "scripts/build-module2-21-24.mjs",
+      "sha256": "5c50fdc2a59baaf23b667075cff83bcf9112704dbee11beefa5b5e304c1d1876",
+      "bytes": 121612
+    },
+    {
+      "path": "scripts/classical-attic-review-corpus.mjs",
+      "sha256": "c44daa338d9c63c78c538478670c6b3c0c8da42728725c3891d17bfe8b699c42",
+      "bytes": 2540
+    },
+    {
+      "path": "scripts/module3/readings.mjs",
+      "sha256": "f1a9317406820587e8d738687dc007ae3d604686e418cdce9b5286808865d43f",
+      "bytes": 69923
+    },
+    {
+      "path": "scripts/module4/grammar.mjs",
+      "sha256": "345a06dd77758f3b9854f78228da25a79771c8acd8c958e38d34f788e5d5c753",
+      "bytes": 86245
+    },
+    {
+      "path": "scripts/module4/readings.mjs",
+      "sha256": "5869e435c92b910baef9e5c3fc7344cced36b4bc8e98543ab0108047e37cf9e3",
+      "bytes": 107606
+    },
+    {
+      "path": "scripts/reconcile-vocabulary.mjs",
+      "sha256": "8e2dd103a2b7c5f5e4af117b7c3cb92e8f9020840d08d45f9836dbaeb78846a7",
+      "bytes": 15433
+    },
+    {
+      "path": "scripts/render-classical-attic-sql.mjs",
+      "sha256": "ff7361fa2ffc36df66a7af17e662543027b49ce0e05c2de2bb89f90cfca2c175",
+      "bytes": 3157
+    },
+    {
+      "path": "scripts/verify-ai-restoration.mjs",
+      "sha256": "5b76a974964c6fcd0a49a939727db248ab3f38a6a2f870a1c2c2dc19df8e3c92",
+      "bytes": 10604
+    },
+    {
+      "path": "scripts/verify-classical-attic-browser.mjs",
+      "sha256": "cf98e9cef18f2fb67da05ee862b673bc3b1079a3fb4e40c0fd4147b888108e06",
+      "bytes": 8344
+    },
+    {
+      "path": "scripts/verify-classical-attic-linguistics.mjs",
+      "sha256": "94328de2b94d10ba60dd081a8540333222e8d3b2e9bd4a6874f5381386f26cc1",
+      "bytes": 12227
+    },
+    {
+      "path": "scripts/verify-classical-attic-release.mjs",
+      "sha256": "454bbcd860b3a0fe905a60ebf6a13027610700a2c0cac999a3e5116b0406adc8",
+      "bytes": 7933
+    },
+    {
+      "path": "scripts/verify-lesson-10.mjs",
+      "sha256": "998fc5f8760563081de6070e0a670ff5ac405d2a61e0371b4c98a8ac161640fa",
+      "bytes": 6311
+    },
+    {
+      "path": "scripts/verify-lesson-11.mjs",
+      "sha256": "952dec882b65aa8ce81d05fe3a5d00c3babf87f6887a49b1eddf5847c633befe",
+      "bytes": 6961
+    },
+    {
+      "path": "scripts/verify-lesson-12.mjs",
+      "sha256": "a8f763955c65b5dcae45fc872b4d96dae8eb80c42718bfec371932b7c4825355",
+      "bytes": 6394
+    },
+    {
+      "path": "scripts/verify-lesson-2-practice.mjs",
+      "sha256": "d6414b13f3d79f4536529c3203691a46b5890d6c9854d6632345a1c1f4090b59",
+      "bytes": 15345
+    },
+    {
+      "path": "scripts/verify-lesson-2.mjs",
+      "sha256": "355d630fffec53dcaa1c619ff082a2f8168ec5e85d62a6053aa5d5efbf51eac3",
+      "bytes": 11330
+    },
+    {
+      "path": "scripts/verify-lesson-3.mjs",
+      "sha256": "f878f008faf42137a0f15dea6374caf60d6bd049c769c733c1c823579224d0b1",
+      "bytes": 15647
+    },
+    {
+      "path": "scripts/verify-lesson-5.mjs",
+      "sha256": "c77155e17106a42858de5f5f5cd5f4319f6606782b37f00daa016f3b16aef14a",
+      "bytes": 6487
+    },
+    {
+      "path": "scripts/verify-lesson-6.mjs",
+      "sha256": "045ba03381d8f68804c7ccef2e6639de6e48b2eeda36f8f2c35fd4a494534c2d",
+      "bytes": 5600
+    },
+    {
+      "path": "scripts/verify-lesson-7.mjs",
+      "sha256": "8a2c6deb1fe510d57d2e10c7192abe74e4e828cda0082cfcfb1d35ce2b3d4729",
+      "bytes": 5493
+    },
+    {
+      "path": "scripts/verify-lesson-9.mjs",
+      "sha256": "6290186adc837c47109754623696771c0d23debf46778486deb59f3fb191bc78",
+      "bytes": 6043
+    },
+    {
+      "path": "scripts/verify-module-2.mjs",
+      "sha256": "44ed028472242dea60e7e2d3993051e0016a3a9ba233d5f39f13277616439bb0",
+      "bytes": 6632
+    },
+    {
+      "path": "scripts/verify-required-translations.mjs",
+      "sha256": "59763bd719229b640d1c0dbd585e2280521978fed4b7b4b9247c0b8d72532f9d",
+      "bytes": 14553
+    },
+    {
+      "path": "scripts/vocabulary-reconciliation-audit.json",
+      "sha256": "b0d189a635df69065a86ff7aa687c114386319e04c09b7511d35f080a8b49412",
+      "bytes": 186185
+    },
+    {
+      "path": "scripts/write-authoring-output.mjs",
+      "sha256": "d0fea3af480129e825f796d995420fe9e480198977b05a632ace831bbc638eb4",
+      "bytes": 406
+    },
+    {
+      "path": "styles.css",
+      "sha256": "ef3f4809fca06bef7aa610d18d5855cb59da2a426963f0fb04d5a87cdbef0d7f",
+      "bytes": 196017
+    },
+    {
+      "path": "vocabulary-data.js",
+      "sha256": "94b718f587ffda61134c63500d3717d962f22d6d06931780bd7a5c5ce27154e6",
+      "bytes": 150657
+    }
+  ]
+}

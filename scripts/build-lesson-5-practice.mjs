@@ -1,3 +1,4 @@
+import {writeAuthoringOutput} from './write-authoring-output.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -92,7 +93,7 @@ verbs.forEach((verb, index) => {
     [`οὐ ${singularCommand}`, `μὴ ${third}`, `οὐ ${third}`], `Use μή with the singular command ${singularCommand}.`);
   add('commands', 'Commands', `${key}-not-several`, `Tell several people: “Do not ${english}!”`, `μὴ ${pluralCommand}`,
     [`οὐ ${pluralCommand}`, `μὴ ${plural}`, `οὐ ${plural}`], `Use μή with the plural command ${pluralCommand}.`);
-  add('commands', 'Commands', `${key}-statement`, `Which form of ${lemma} is a statement rather than a command?`, third,
+  add('commands', 'Commands', `${key}-statement`, `Which form of ${lemma} is a third-person singular present indicative?`, third,
     [singularCommand, pluralCommand, `μὴ ${singularCommand}`], `${third} means “he or she ${thirdEnglish}.”`);
 
   add('infinitives', 'Infinitives', `${key}-form`, `Choose the infinitive “to ${english}.”`, infinitive,
@@ -217,14 +218,14 @@ const allQuestions = Object.values(lesson.activities).flatMap(activity => activi
 if (new Set(allQuestions.map(question => question.id)).size !== allQuestions.length) throw new Error('Duplicate question IDs.');
 if (new Set(allQuestions.map(question => question.prompt)).size !== allQuestions.length) throw new Error('Duplicate question prompts.');
 
-fs.writeFileSync(payloadPath, `${JSON.stringify(lesson, null, 2)}\n`);
+writeAuthoringOutput(payloadPath, `${JSON.stringify(lesson, null, 2)}\n`);
 const fallback = fs.readFileSync(fallbackPath, 'utf8');
 const start = fallback.indexOf('  const LESSON_5 = ');
 const end = fallback.indexOf('\n\n  const LESSONS =', start);
 if (start < 0 || end < 0) throw new Error('Could not locate Lesson 5 static fallback.');
-fs.writeFileSync(fallbackPath, `${fallback.slice(0, start)}  const LESSON_5 = ${JSON.stringify(lesson, null, 2)};${fallback.slice(end)}`);
+writeAuthoringOutput(fallbackPath, `${fallback.slice(0, start)}  const LESSON_5 = ${JSON.stringify(lesson, null, 2)};${fallback.slice(end)}`);
 
 const patch = { contentRevision: lesson.contentRevision, activities: lesson.activities };
 const sql = `-- Publish optional 10-by-5 Lesson 5 practice and a required final quiz.\n-- Keep reading, vocabulary, grammar, staff drafts, and student progress intact.\nBEGIN;\nDO $lesson5practice$\nDECLARE\n  patch jsonb := $json$${JSON.stringify(patch, null, 2)}$json$::jsonb;\n  lesson_id_value uuid;\n  old_content jsonb;\n  old_version integer;\nBEGIN\n  SELECT id INTO STRICT lesson_id_value FROM public.lessons WHERE slug = 'lesson-5' FOR UPDATE;\n  SELECT content, version INTO STRICT old_content, old_version\n  FROM public.lesson_content_overrides WHERE lesson_id = lesson_id_value FOR UPDATE;\n  IF old_content->>'contentRevision' = patch->>'contentRevision' THEN\n    IF old_content->'activities' IS DISTINCT FROM patch->'activities' THEN\n      RAISE EXCEPTION 'Lesson 5 practice revision matches but activities differ; review before publishing';\n    END IF;\n    RETURN;\n  END IF;\n  IF old_content->>'contentRevision' IS DISTINCT FROM 'lesson-5-first-meeting-v1' OR old_version < 2 THEN\n    RAISE EXCEPTION 'Lesson 5 published content changed after practice authoring; review before publishing';\n  END IF;\n  INSERT INTO public.lesson_content_versions (lesson_id, content, version, note)\n  VALUES (lesson_id_value, old_content, old_version, 'Before five-round Lesson 5 practice and final quiz');\n  UPDATE public.lesson_content_overrides\n  SET content = old_content || patch, version = old_version + 1, updated_at = now()\n  WHERE lesson_id = lesson_id_value;\n  UPDATE public.lesson_content_blocks b\n  SET content = jsonb_build_object('source', 'lesson_publish', 'kind', 'activities', 'value', patch->'activities'),\n      updated_at = now()\n  FROM public.lesson_segments s\n  WHERE b.segment_id = s.id AND s.lesson_id = lesson_id_value\n    AND b.content->>'source' = 'lesson_publish' AND b.content->>'kind' = 'activities';\nEND\n$lesson5practice$;\nCOMMIT;\n`;
-fs.writeFileSync(migrationPath, sql);
+writeAuthoringOutput(migrationPath, sql);
 console.log(`Wrote ${questions.length} grammar and word-study practice questions, ${vocabularyQuestions.length} vocabulary practice questions, and ${lesson.activities['lesson-quiz'].questions.length} final quiz questions.`);
