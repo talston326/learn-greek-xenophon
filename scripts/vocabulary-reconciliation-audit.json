@@ -8127,27 +8127,27 @@
     "lesson": 45,
     "lemma": "δικαστήριον",
     "old": "τὸ δικαστήριον",
-    "form": "δικαστηρίῳ",
+    "form": "δικαστήριον",
     "english": "court",
-    "issue": "gloss",
-    "gloss": "court"
+    "issue": "exact",
+    "gloss": ""
   },
   {
     "lesson": 45,
     "lemma": "μεγαληγορία",
     "old": "ἡ μεγαληγορία",
-    "form": "μεγαληγορία",
+    "form": "μεγαληγορίαν",
     "english": "lofty speech",
-    "issue": "exact",
+    "issue": "gloss",
     "gloss": "lofty speech"
   },
   {
     "lesson": 45,
     "lemma": "ἀφροσύνη",
     "old": "ἡ ἀφροσύνη",
-    "form": "ἀφροσύνη",
+    "form": "ἀφροσύνην",
     "english": "foolishness",
-    "issue": "exact",
+    "issue": "gloss",
     "gloss": "foolishness"
   },
   {
@@ -8172,46 +8172,46 @@
     "lesson": 45,
     "lemma": "διάνοια",
     "old": "ἡ διάνοια",
-    "form": "διάνοιαν",
+    "form": "διάνοια",
     "english": "understanding",
-    "issue": "gloss",
+    "issue": "exact",
     "gloss": "understanding"
   },
   {
     "lesson": 45,
     "lemma": "κατάστασις",
     "old": "ἡ κατάστασις",
-    "form": "κατάστασιν",
-    "english": "state, condition",
-    "issue": "gloss",
-    "gloss": "state"
+    "form": "καταστάσει",
+    "english": "condition",
+    "issue": "manual",
+    "gloss": "condition"
   },
   {
     "lesson": 45,
     "lemma": "ἀκροατής",
     "old": "ὁ ἀκροατής",
-    "form": "ἀκροατὴν",
+    "form": "ἀκροατής",
     "english": "listener",
-    "issue": "gloss",
+    "issue": "exact",
     "gloss": "listener"
   },
   {
     "lesson": 45,
     "lemma": "ἑρμηνεύω",
     "old": "ἑρμηνεύω",
-    "form": "ἑρμηνεύει",
-    "english": "interprets",
+    "form": "ἑρμηνεύεις",
+    "english": "you interpret",
     "issue": "gloss",
-    "gloss": "interprets"
+    "gloss": "you interpret"
   },
   {
     "lesson": 45,
     "lemma": "ἀποφεύγω",
     "old": "ἀποφεύγω",
-    "form": "ἀποφεύγουσιν",
-    "english": "are acquitted",
-    "issue": "gloss",
-    "gloss": "are acquitted"
+    "form": "ἀποφυγόντας",
+    "english": "having been acquitted",
+    "issue": "manual",
+    "gloss": "acquitted"
   },
   {
     "lesson": 45,
@@ -8289,7 +8289,7 @@
     "lesson": 46,
     "lemma": "ἀκρίβεια",
     "old": "ἡ ἀκρίβεια",
-    "form": "ἀκρίβειαν",
+    "form": "ἀκριβείας",
     "english": "precision",
     "issue": "gloss",
     "gloss": "precision"
@@ -8299,63 +8299,63 @@
     "lemma": "οἶδα",
     "old": "οἶδα",
     "form": "οἶδα",
-    "english": "know",
-    "issue": "exact",
-    "gloss": "I know"
+    "english": "I know",
+    "issue": "manual",
+    "gloss": "I do not know"
   },
   {
     "lesson": 46,
     "lemma": "θορυβέω",
     "old": "θορυβέω",
     "form": "θορυβοῦσιν",
-    "english": "make an uproar",
+    "english": "raise an uproar",
     "issue": "gloss",
-    "gloss": "make an uproar"
+    "gloss": "raise an uproar"
   },
   {
     "lesson": 46,
     "lemma": "μέμφομαι",
     "old": "μέμφομαι",
-    "form": "μέμφεται",
-    "english": "criticizes",
-    "issue": "gloss",
-    "gloss": "criticizes; with dative"
+    "form": "ἐμέμφου",
+    "english": "you used to criticize",
+    "issue": "manual",
+    "gloss": "you used to criticize"
   },
   {
     "lesson": 46,
     "lemma": "πάσχω",
     "old": "πάσχω",
-    "form": "πεπόνθει",
-    "english": "he had suffered",
+    "form": "πεπόνθαμεν",
+    "english": "we have suffered",
     "issue": "manual",
-    "gloss": "had suffered; pluperfect"
+    "gloss": "we have suffered"
   },
   {
     "lesson": 46,
     "lemma": "συνάπτω",
     "old": "συνάπτω",
-    "form": "συνάπτει",
-    "english": "connects",
-    "issue": "gloss",
-    "gloss": "connects"
+    "form": "συνάπτω",
+    "english": "I connect",
+    "issue": "exact",
+    "gloss": "I connect"
   },
   {
     "lesson": 46,
     "lemma": "οἴομαι",
     "old": "οἴομαι",
-    "form": "οἰόμεθα",
-    "english": "suppose",
-    "issue": "stem",
-    "gloss": ""
+    "form": "ᾤμην",
+    "english": "I supposed",
+    "issue": "manual",
+    "gloss": "I supposed"
   },
   {
     "lesson": 46,
     "lemma": "διάφορος",
     "old": "διάφορος",
-    "form": "διαφόρους",
+    "form": "διάφορα",
     "english": "different",
-    "issue": "stem",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "different"
   },
   {
     "lesson": 46,
@@ -8364,7 +8364,7 @@
     "form": "ὁμοίως",
     "english": "similarly",
     "issue": "exact",
-    "gloss": ""
+    "gloss": "in the same way"
   },
   {
     "lesson": 46,
@@ -8440,10 +8440,10 @@
     "lesson": 47,
     "lemma": "κατηγορία",
     "old": "ἡ κατηγορία",
-    "form": "κατηγορίαι",
-    "english": "accusations",
+    "form": "κατηγορίας",
+    "english": "accusation",
     "issue": "manual",
-    "gloss": ""
+    "gloss": "accusation"
   },
   {
     "lesson": 47,
@@ -8458,7 +8458,7 @@
     "lesson": 47,
     "lemma": "μαντική",
     "old": "ἡ μαντική",
-    "form": "μαντικὴν",
+    "form": "μαντικῇ",
     "english": "divination",
     "issue": "gloss",
     "gloss": "divination"
@@ -8486,7 +8486,7 @@
     "lemma": "ὁμολογία",
     "old": "ἡ ὁμολογία",
     "form": "ὁμολογίαν",
-    "english": "agreement",
+    "english": "admission",
     "issue": "manual",
     "gloss": "admission"
   },
@@ -8494,10 +8494,10 @@
     "lesson": 47,
     "lemma": "ἐπιστήμη",
     "old": "ἡ ἐπιστήμη",
-    "form": "ἐπιστήμης",
+    "form": "ἐπιστήμῃ",
     "english": "expertise",
-    "issue": "stem",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "expertise"
   },
   {
     "lesson": 47,
@@ -8521,46 +8521,46 @@
     "lesson": 47,
     "lemma": "σημαίνω",
     "old": "σημαίνω",
-    "form": "σημαίνειν",
-    "english": "to give signs",
+    "form": "σημαίνουσιν",
+    "english": "give signs",
     "issue": "gloss",
-    "gloss": "to give signs"
+    "gloss": "give signs"
   },
   {
     "lesson": 47,
     "lemma": "ἀτιμάζω",
     "old": "ἀτιμάζω",
-    "form": "ἀτιμάζομεν",
-    "english": "we dishonor",
+    "form": "ἀτιμάζεις",
+    "english": "you dishonor",
     "issue": "gloss",
-    "gloss": "we dishonor"
+    "gloss": "you dishonor"
   },
   {
     "lesson": 47,
     "lemma": "συγχωρέω",
     "old": "συγχωρέω",
-    "form": "συγχωρῶμεν",
-    "english": "concede",
+    "form": "συγχωρῶ",
+    "english": "I concede",
     "issue": "gloss",
-    "gloss": "concede; subjunctive"
+    "gloss": "I concede"
   },
   {
     "lesson": 47,
     "lemma": "ἀναφέρω",
     "old": "ἀναφέρω",
-    "form": "ἀναφέρειν",
-    "english": "to report",
-    "issue": "stem",
-    "gloss": ""
+    "form": "ἀνάφερε",
+    "english": "report",
+    "issue": "gloss",
+    "gloss": "report"
   },
   {
     "lesson": 47,
     "lemma": "λυπέομαι",
     "old": "λυπέομαι",
-    "form": "λυποῦνται",
-    "english": "they grieve",
+    "form": "λυπῇ",
+    "english": "you grieve",
     "issue": "manual",
-    "gloss": "grieve"
+    "gloss": "you grieve"
   },
   {
     "lesson": 47,
@@ -8569,7 +8569,7 @@
     "form": "χρηστοῦ",
     "english": "good, upright",
     "issue": "gloss",
-    "gloss": "good"
+    "gloss": "from being upright"
   },
   {
     "lesson": 47,
@@ -8596,7 +8596,7 @@
     "form": "ἐνταῦθα",
     "english": "here",
     "issue": "exact",
-    "gloss": "here"
+    "gloss": "at this point"
   },
   {
     "lesson": 47,
@@ -8616,10 +8616,10 @@
     "lesson": 48,
     "lemma": "ψυχή",
     "old": "ἡ ψυχή",
-    "form": "ψυχὴ",
+    "form": "ψυχὴν",
     "english": "soul, character",
-    "issue": "exact",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "character"
   },
   {
     "lesson": 48,
@@ -8628,7 +8628,7 @@
     "form": "προαίρεσιν",
     "english": "choice",
     "issue": "gloss",
-    "gloss": "choice"
+    "gloss": "deliberate choice"
   },
   {
     "lesson": 48,
@@ -8643,10 +8643,10 @@
     "lesson": 48,
     "lemma": "γλῶττα",
     "old": "ἡ γλῶττα",
-    "form": "γλώττης",
+    "form": "γλώττῃ",
     "english": "language, tongue",
     "issue": "gloss",
-    "gloss": "language"
+    "gloss": "tongue"
   },
   {
     "lesson": 48,
@@ -8661,91 +8661,91 @@
     "lesson": 48,
     "lemma": "κατάληξις",
     "old": "ἡ κατάληξις",
-    "form": "καταλήξεις",
-    "english": "endings",
-    "issue": "gloss",
-    "gloss": "endings"
+    "form": "κατάληξις",
+    "english": "ending",
+    "issue": "exact",
+    "gloss": "ending"
   },
   {
     "lesson": 48,
     "lemma": "ἀναμιμνῄσκομαι",
     "old": "ἀναμιμνῄσκομαι",
-    "form": "ἀναμιμνῄσκεσθαι",
-    "english": "to recall",
-    "issue": "gloss",
-    "gloss": "to recall"
+    "form": "ἀνεμνήσθη",
+    "english": "he recalled",
+    "issue": "manual",
+    "gloss": "recalled"
   },
   {
     "lesson": 48,
     "lemma": "βεβαιόω",
     "old": "βεβαιόω",
     "form": "βεβαιοῖ",
-    "english": "confirms",
+    "english": "confirm",
     "issue": "gloss",
-    "gloss": "confirms"
+    "gloss": "confirm"
   },
   {
     "lesson": 48,
     "lemma": "συγχέω",
     "old": "συγχέω",
-    "form": "συνέχεεν",
-    "english": "he confused",
+    "form": "συγχέῃς",
+    "english": "you confuse",
     "issue": "manual",
-    "gloss": "confused"
+    "gloss": "confuse"
   },
   {
     "lesson": 48,
     "lemma": "προστίθημι",
     "old": "προστίθημι",
-    "form": "προστίθεμεν",
-    "english": "we attribute",
+    "form": "προσέθηκεν",
+    "english": "he added",
     "issue": "manual",
-    "gloss": "we add"
+    "gloss": "added"
   },
   {
     "lesson": 48,
     "lemma": "ἀλλάττω",
     "old": "ἀλλάττω",
-    "form": "ἀλλάττειν",
-    "english": "to change",
+    "form": "ἀλλάττει",
+    "english": "changes",
     "issue": "gloss",
-    "gloss": "to change"
+    "gloss": "changes"
   },
   {
     "lesson": 48,
     "lemma": "ἀριθμέω",
     "old": "ἀριθμέω",
-    "form": "ἀριθμεῖ",
-    "english": "counts",
+    "form": "ἀριθμῶμεν",
+    "english": "shall we count",
     "issue": "gloss",
-    "gloss": "counts"
+    "gloss": "shall we count"
   },
   {
     "lesson": 48,
     "lemma": "εὐσεβής",
     "old": "εὐσεβής",
-    "form": "εὐσεβὴς",
+    "form": "εὐσεβῆ",
     "english": "pious",
-    "issue": "exact",
+    "issue": "gloss",
     "gloss": "pious"
   },
   {
     "lesson": 48,
     "lemma": "ἀκριβής",
     "old": "ἀκριβής",
-    "form": "ἀκριβὴς",
+    "form": "ἀκριβές",
     "english": "precise",
-    "issue": "exact",
-    "gloss": ""
+    "issue": "gloss",
+    "gloss": "precise"
   },
   {
     "lesson": 48,
     "lemma": "εὐπρεπής",
     "old": "εὐπρεπής",
-    "form": "εὐπρεπεῖς",
+    "form": "εὐπρεπής",
     "english": "plausible, attractive",
-    "issue": "gloss",
-    "gloss": "plausible, attractive"
+    "issue": "exact",
+    "gloss": "plausible"
   },
   {
     "lesson": 48,
@@ -8782,6 +8782,6 @@
     "form": "κοινῇ",
     "english": "together, in common",
     "issue": "exact",
-    "gloss": ""
+    "gloss": "together"
   }
 ]

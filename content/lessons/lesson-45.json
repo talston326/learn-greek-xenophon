@@ -209,211 +209,255 @@
     "title": "Ὁ βίος ὡς ἀπολογία",
     "audioPlaceholder": "Reading audio has not yet been recorded.",
     "introduction": [
-      "Xenophon, Apology 1–9. 365 Greek words in 7 paragraphs.",
-      "Adapted from Xenophon’s Apology 1–9. Xenophon identifies Hermogenes as his informant. Perfect and pluperfect descriptions and the concluding discussion are course compositions. This lesson concerns preparation, not the entire trial.",
+      "Xenophon, Apology 1–9. 375 Greek words in 7 paragraphs.",
+      "Xenophon names Hermogenes as his informant in Apology 1–9. The mock examination is invented. Listen for the difference between persuading someone, being convinced now and having already been convinced before arriving.",
       "Read once for the argument, then translate paragraph by paragraph. Attempt a complete first translation with uncertainties marked, consult glosses, then revise the sustained passage. Submit your connected English translation using the reading submission box.",
       "The vocabulary panel separates new required entries from review words. Paragraph glosses supply additional reading support; a gloss alone does not make a word or an advanced construction a production requirement."
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν περὶ τῆς Σωκράτους ἀπολογίας γράφει. οὐκ ἐν τῷ δικαστηρίῳ παρῆν, ἀλλὰ τὸν Ἑρμογένην μάρτυρα τοῦ λόγου παρέχει. ζητεῖ δὲ διὰ τί ὁ Σωκράτης μεγαληγόρως εἶπεν. καὶ ἄλλοι περὶ αὐτοῦ ἔγραψαν· ὁ Ξενοφῶν δὲ οἴεται δεῖν τὴν γνώμην τοῦ ἀνδρὸς δηλοῦν, ἵνα μὴ ἡ μεγαληγορία ἀφροσύνη δοκῇ εἶναι. ἡ οὖν διήγησις ἔχει σκοπόν.",
+        "greek": "Πρῲ μὲν ἧκεν ὁ Ἑρμογένης, ἵνα μόνῳ τῷ Σωκράτει συγγένοιτο. ἤδη δὲ ὁ ἥλιος ὑψηλὸς ἦν, καὶ αὐτοῖς διώριστο ὅπως χρὴ τὸν υἱὸν ἑνός τινος τῶν φίλων παιδεύειν καὶ τίνι δεῖ τὸν πατέρα συμβουλεύεσθαι καὶ ὅσα δύναται τελεῖν. τέλος δὲ λαβόμενος τοῦ βραχίονος αὐτοῦ ὁ Ἑρμογένης εἶπεν· «εἷς ἔτι λοιπός ἐστιν, ὦ Σώκρατες, περὶ οὗ φροντίζω.»",
         "gloss": [
+          {
+            "greek": "Πρῲ",
+            "english": "early in the morning"
+          },
+          {
+            "greek": "συγγένοιτο",
+            "english": "might spend time with"
+          },
+          {
+            "greek": "διώριστο",
+            "english": "had been settled, pluperfect passive"
+          },
+          {
+            "greek": "τελεῖν",
+            "english": "to pay"
+          },
+          {
+            "greek": "λαβόμενος",
+            "english": "taking hold of"
+          },
+          {
+            "greek": "βραχίονος",
+            "english": "arm"
+          },
+          {
+            "greek": "φροντίζω",
+            "english": "I am concerned"
+          }
+        ]
+      },
+      {
+        "greek": "«ἄγε δὴ καὶ τοῦτον αὔριον δεῦρο.» «ἀλλ᾽ αὔριον ἴσως ἐν τῷ δικαστηρίῳ ἔσται. ποῦ γάρ σοί ἐστιν, ὦ Σώκρατες, ἡ ἀπολογία;» ὁ δὲ τὼ χεῖρε προύτεινεν. ὁ οὖν Ἑρμογένης πρὸς αὐτὰς ἀποβλέψας ἔφη· «τί οὖν; οὐδέν σοι γέγραπται;» «καὶ μήν,» ἔφη ὁ Σωκράτης, «ἐμοὶ ἡ ἀπολογία ἐπιμελέστερον παρεσκεύασται ἢ ἄλλος λόγος ὧν πώποτε ἀκήκοας.»",
+        "gloss": [
+          {
+            "greek": "δεῦρο",
+            "english": "here, hither"
+          },
           {
             "greek": "δικαστηρίῳ",
             "english": "court"
           },
           {
-            "greek": "μεγαληγόρως",
-            "english": "loftily, with high claims"
+            "greek": "τὼ χεῖρε",
+            "english": "both hands, dual"
           },
           {
-            "greek": "ἔγραψαν",
-            "english": "wrote; aorist active of γράφω"
+            "greek": "προύτεινεν",
+            "english": "held out"
           },
           {
-            "greek": "μεγαληγορία",
-            "english": "lofty speech"
+            "greek": "σοι γέγραπται",
+            "english": "has been written by you"
           },
-          {
-            "greek": "ἀφροσύνη",
-            "english": "foolishness"
-          },
-          {
-            "greek": "σκοπόν",
-            "english": "purpose"
-          }
-        ]
-      },
-      {
-        "greek": "Ὁ Ἑρμογένης ὁρῶν τὸν Σωκράτη περὶ ἄλλων διαλεγόμενον ἐθαύμαζεν. ἡ δίκη παρεσκευάζετο, οἱ δὲ κατήγοροι οὐκ ἡσύχαζον. τὰ μὲν ὀνόματα τῶν κατηγόρων ἐν τῇ πόλει ἠκούετο, ὁ δὲ φίλος περὶ τῆς σωτηρίας ἐφρόντιζεν. ἠρώτα οὖν εἰ δεῖ τὸν Σωκράτη καὶ τὴν ἀπολογίαν σκοπεῖν. οὐ γὰρ ἀρκέσειν ἐνόμιζεν τὸ δίκαιον, ἐὰν οἱ δικασταὶ μὴ πεισθῶσιν.",
-        "gloss": [
-          {
-            "greek": "παρεσκευάζετο",
-            "english": "was being prepared"
-          },
-          {
-            "greek": "κατήγοροι",
-            "english": "accusers"
-          },
-          {
-            "greek": "ἐφρόντιζεν",
-            "english": "was concerned"
-          },
-          {
-            "greek": "ἀπολογίαν",
-            "english": "defense"
-          },
-          {
-            "greek": "ἀρκέσειν",
-            "english": "to suffice; future infinitive"
-          },
-          {
-            "greek": "πεισθῶσιν",
-            "english": "are persuaded; aorist passive subjunctive"
-          }
-        ]
-      },
-      {
-        "greek": "Ὁ δὲ Σωκράτης ἀπεκρίνατο ὅτι ὁ βίος αὐτῷ πρὸς τὴν ἀπολογίαν παρεσκεύασται. οὐ γὰρ ἀδικῶν διέζη, ἀλλὰ τὰ δίκαια πράττων. τὰ δὲ ἔργα, ἃ οἱ φίλοι τεθέανται, οὐκ ὀλίγην μαρτυρίαν παρέχει. ἡ ἀπολογία οὐ λόγος ἐν μιᾷ ἡμέρᾳ κεκοσμημένος μόνον ἐστίν, ἀλλὰ καὶ βίος πολὺν χρόνον ἐξεταζόμενος. οὕτω τὴν προπαρασκευὴν ἑρμηνεύει.",
-        "gloss": [
           {
             "greek": "παρεσκεύασται",
-            "english": "has been prepared; perfect middle/passive"
+            "english": "has been prepared"
           },
           {
-            "greek": "διέζη",
-            "english": "lived through his life"
-          },
-          {
-            "greek": "τεθέανται",
-            "english": "have observed; perfect of θεάομαι"
-          },
-          {
-            "greek": "κεκοσμημένος",
-            "english": "adorned; perfect passive participle"
-          },
-          {
-            "greek": "προπαρασκευὴν",
-            "english": "preparation"
-          },
-          {
-            "greek": "ἑρμηνεύει",
-            "english": "interprets"
+            "greek": "ἀκήκοας",
+            "english": "you have heard"
           }
         ]
       },
       {
-        "greek": "Ὁ Ἑρμογένης οὐκ εὐθὺς πέπεισται. ἐν γὰρ τοῖς δικαστηρίοις οἱ μὲν ἄδικοι ἀποφεύγουσιν, οἱ δὲ δίκαιοι κατακρίνονται. δεῖ οὖν καὶ πρὸς τὴν τῶν ἀκουόντων γνώμην λέγειν. ὁ δὲ Σωκράτης περὶ τοῦ δαιμονίου διηγεῖται. ὅτε πρὸς τὴν ἀπολογίαν ἐτράπετο, ἐναντίον αὐτῷ ἐγένετο τὸ σημεῖον. ταύτην τὴν ἀπόκρισιν ὁ Ἑρμογένης μετέδωκε τῷ Ξενοφῶντι.",
+        "greek": "«καὶ ποῦ δή ἐστιν ὁ οὕτω καλῶς παρεσκευασμένος λόγος;» «ἐν τῇ τοῦ πιστοτάτου ὧν οἶδα μαρτυρίᾳ.» «ἄγε δή, ἀκούσωμεν αὐτοῦ.» «ἀνάστηθι τοίνυν, ὦ Ἑρμόγενες. πόσον χρόνον ἐμὲ γιγνώσκεις;» «πολλὰ ἔτη.» «ἤδη οὖν με εἶδες ἐν τοσούτῳ χρόνῳ τινὰ ἀδικοῦντα;» «οὐδέποτε.» «αὕτη τοίνυν μοι ἡ ἀπολογία. ταύτην παρασκευάζων ἅπαντα τὸν βίον διατετέλεκα.» ὁ μὲν οὖν Ἑρμογένης περιέμενεν, ὁ δὲ ἤδη ἐπεπαύετο.",
         "gloss": [
           {
-            "greek": "πέπεισται",
-            "english": "has been persuaded, is convinced"
+            "greek": "παρεσκευασμένος",
+            "english": "prepared, perfect passive participle"
           },
           {
-            "greek": "ἀποφεύγουσιν",
-            "english": "are acquitted"
+            "greek": "πιστοτάτου",
+            "english": "most trustworthy"
           },
           {
-            "greek": "δαιμονίου",
-            "english": "divine sign"
+            "greek": "μαρτυρίᾳ",
+            "english": "testimony"
           },
           {
-            "greek": "ἐτράπετο",
-            "english": "turned"
+            "greek": "ἀνάστηθι",
+            "english": "stand up"
+          },
+          {
+            "greek": "διατετέλεκα",
+            "english": "I have continued throughout"
+          },
+          {
+            "greek": "περιέμενεν",
+            "english": "kept waiting"
+          },
+          {
+            "greek": "ἐπεπαύετο",
+            "english": "had stopped speaking"
+          }
+        ]
+      },
+      {
+        "greek": "«ἐγὼ μὲν πέπεισμαι,» ἔφη ὁ Ἑρμογένης· «ἀλλὰ καὶ πρὶν ἐλθεῖν ἤδη ἐπεπείσμην. τί δὲ ὁ τότε πρῶτόν σε ὀψόμενος ἀκροατής; πολλάκις εἶδον τοὺς μὲν ἀδικοῦντας ἀποφυγόντας, ὅτι τοὺς δικαστὰς εἰς ἔλεον προήγαγον, τοὺς δὲ μηδὲν ἀδικοῦντας θανάτῳ ζημιωθέντας. ἃ οὖν ἐγὼ ἐν πολλοῖς ἔτεσιν ἔμαθον, ταῦτα ἀξιοῖς τὸν οὐ γιγνώσκοντά με πρὸ μεσημβρίας μαθεῖν;»",
+        "gloss": [
+          {
+            "greek": "πέπεισμαι",
+            "english": "I am convinced"
+          },
+          {
+            "greek": "ἐπεπείσμην",
+            "english": "I had been convinced"
+          },
+          {
+            "greek": "ὀψόμενος",
+            "english": "who will see"
+          },
+          {
+            "greek": "ἀκροατής",
+            "english": "listener"
+          },
+          {
+            "greek": "ἀποφυγόντας",
+            "english": "acquitted"
+          },
+          {
+            "greek": "ἔλεον",
+            "english": "pity"
+          },
+          {
+            "greek": "οὐ γιγνώσκοντά με",
+            "english": "one who does not know me"
+          },
+          {
+            "greek": "πρὸ μεσημβρίας",
+            "english": "before noon"
+          }
+        ]
+      },
+      {
+        "greek": "«εἰκότως μέντοι φροντίζεις. καὶ γὰρ ἐγὼ δὶς ἤδη ἠρξάμην σκοπεῖν ὅπως ἂν κοσμήσαιμι τὸν λόγον, ἵνα μὴ δοκῶ ἀπαράσκευος εἰς τὸ δικαστήριον ἥκειν· δὶς δέ μοι ἐναντιοῦτο τὸ δαιμόνιον σημεῖον.»",
+        "gloss": [
+          {
+            "greek": "εἰκότως",
+            "english": "with good reason"
+          },
+          {
+            "greek": "δὶς",
+            "english": "twice"
+          },
+          {
+            "greek": "κοσμήσαιμι",
+            "english": "I might adorn"
+          },
+          {
+            "greek": "ἀπαράσκευος",
+            "english": "unprepared"
+          },
+          {
+            "greek": "δὶς δέ",
+            "english": "and twice"
+          },
+          {
+            "greek": "ἐναντιοῦτο",
+            "english": "opposed"
           },
           {
             "greek": "σημεῖον",
             "english": "sign"
-          },
-          {
-            "greek": "μετέδωκε",
-            "english": "communicated; not a dated first-news claim"
           }
         ]
       },
       {
-        "greek": "Ὁ Σωκράτης καὶ τὸ γῆρας σκοπεῖ. φοβεῖται μὴ ὁ χρόνος τὴν μνήμην καὶ τὴν διάνοιαν βλάπτῃ. ὁ παρὼν βίος αὐτῷ ἱκανὸς δοκεῖ, καὶ τὸν θάνατον οὐ πάντων τῶν κακῶν μέγιστον νομίζει. οὐ τοῦτο διδάσκει ὁ Ξενοφῶν, ὅτι πᾶς ἄνθρωπος τὴν αὐτὴν κρίσιν ποιεῖται· τὴν τοῦ Σωκράτους γνώμην ἐξηγεῖται, καθ᾽ ἣν ἐκεῖνος τῇ δίκῃ προσέρχεται.",
+        "greek": "«πῶς οὖν ἑρμηνεύεις τὸ σημεῖον;» «ἴσως τῷ θεῷ δοκεῖ καιρὸς εἶναί μοι ἤδη ἀποθνῄσκειν.» ἀνεχώρησεν ὁ Ἑρμογένης. «σκόπει δή,» ἔφη ὁ Σωκράτης, «ἐν οἵᾳ νῦν εἰμι καταστάσει. ἔτι γὰρ οὕτω καλῶς ὁρῶ ὥστε γιγνώσκειν ὅτι οὐκ ἀρέσκει σοι ἃ λέγω. ἀκούω δέ σου καὶ μανθάνω παρὰ σοῦ καὶ αὔριον μεμνήσομαι ὧν τήμερον εἶπας. τί οὖν τούτων μοι καταλείψει τὸ γῆρας, ἐπειδὰν καὶ ἡ διάνοια ἀσθενεστέρα γένηται;»",
         "gloss": [
+          {
+            "greek": "ἑρμηνεύεις",
+            "english": "you interpret"
+          },
+          {
+            "greek": "καιρὸς",
+            "english": "right time"
+          },
+          {
+            "greek": "ἀνεχώρησεν",
+            "english": "stepped back"
+          },
+          {
+            "greek": "καταστάσει",
+            "english": "condition"
+          },
+          {
+            "greek": "μεμνήσομαι",
+            "english": "I shall remember"
+          },
           {
             "greek": "γῆρας",
             "english": "old age"
           },
           {
-            "greek": "διάνοιαν",
+            "greek": "διάνοια",
             "english": "understanding"
-          },
-          {
-            "greek": "ἱκανὸς",
-            "english": "sufficient"
-          },
-          {
-            "greek": "καθ᾽ ἣν",
-            "english": "in accordance with which"
-          },
-          {
-            "greek": "προσέρχεται",
-            "english": "approaches"
           }
         ]
       },
       {
-        "greek": "Ἐν τῇ ἡμετέρᾳ ἀσκήσει διακρίνομεν τὸ γενόμενον καὶ τὸ νῦν ὑπάρχον. ὁ λόγος ἐγράφη· νῦν γέγραπται. ὁ φίλος ἐπείσθη· νῦν πέπεισται. πρὶν τὸν ἄλλον ἐλθεῖν, ἤδη ἐπέπειστο. τὰ μὲν πρῶτα ῥήματα πράξεις ὡς ὅλας δηλοῖ, τὰ δὲ ἄλλα τὴν ἐκ τῶν πράξεων κατάστασιν. μὴ πάντα τῷ αὐτῷ τρόπῳ μεταφράζωμεν.",
+        "greek": "πάλιν ἐκαθέζετο ὁ Ἑρμογένης. «καὶ τοῖς δικασταῖς ταῦτα ἐρεῖς;» «ἐρῶ γε ὡς εὖ μοι δοκῶ βεβιωκέναι.» «ἀλλὰ τὴν μεγαληγορίαν ἴσως ἀφροσύνην νομιούσιν.» «σοὶ δὲ τὰ ἔργα ἱκανὰ τεκμήρια ἔσται τοῦ εὖ μοι παρεσκευάσθαι τὴν ἀπολογίαν;» «πάνυ γε.» «ἴθι τοίνυν ἅμα ἐμοί. ὅταν γὰρ λέγω οἷον βίον βεβίωκα, εἷς γοῦν παρέσται ὁ εἰδὼς εἰ ἀληθῆ λέγω.»",
         "gloss": [
           {
-            "greek": "ὑπάρχον",
-            "english": "what holds"
+            "greek": "ἐκαθέζετο",
+            "english": "sat down"
           },
           {
-            "greek": "γέγραπται",
-            "english": "stands written"
+            "greek": "βεβιωκέναι",
+            "english": "to have lived"
           },
           {
-            "greek": "ἐπείσθη",
-            "english": "was persuaded"
+            "greek": "μεγαληγορίαν",
+            "english": "lofty speech"
           },
           {
-            "greek": "ἐπέπειστο",
-            "english": "had been persuaded; pluperfect"
-          },
-          {
-            "greek": "κατάστασιν",
-            "english": "state"
-          },
-          {
-            "greek": "μεταφράζωμεν",
-            "english": "let us translate"
-          }
-        ]
-      },
-      {
-        "greek": "Τέλος ἐρωτῶμεν ποία ἀπολογία τῷ δικαστῇ πιστοτέρα φαίνεται. ὁ κεκοσμημένος λόγος δύναται ὠφελεῖν, ἀλλὰ δεῖ καὶ τὰ ἔργα ἐξετάζειν. ὁ δὲ ἐπαινούμενος βίος οὐκ ἀπαλλάττει τὸν ἀκροατὴν τοῦ κρίνειν. τὸν μὲν φίλον ἀκούομεν, τὸν δὲ συγγραφέα ἐξετάζομεν, καὶ τὸν λόγον πρὸς τὰ τεκμήρια συγκρίνομεν. οὕτως ἡ φιλία καὶ ἡ κρίσις ἅμα μένουσιν.",
-        "gloss": [
-          {
-            "greek": "ἀκροατὴν",
-            "english": "listener"
-          },
-          {
-            "greek": "ἀπαλλάττει",
-            "english": "releases"
+            "greek": "ἀφροσύνην",
+            "english": "foolishness"
           },
           {
             "greek": "τεκμήρια",
-            "english": "evidence"
+            "english": "pieces of evidence"
           },
           {
-            "greek": "συγκρίνομεν",
-            "english": "we compare"
+            "greek": "παρεσκευάσθαι",
+            "english": "to have been prepared, perfect passive infinitive"
           },
           {
-            "greek": "ἅμα",
-            "english": "together"
+            "greek": "ἅμα ἐμοί",
+            "english": "along with me"
+          },
+          {
+            "greek": "παρέσται",
+            "english": "will be present"
           }
         ]
       }
     ],
-    "translation": "Xenophon writes about Socrates’ defense. He was not present in the court, but offers Hermogenes as a witness to the account. He asks why Socrates spoke so loftily. Others too wrote about him; Xenophon thinks that the man’s intention must be made clear, so that the lofty speech may not appear foolishness. The narrative therefore has a purpose.\n\nHermogenes was surprised to see Socrates discussing other matters. The trial was being prepared, and the accusers were not idle. The accusers’ names were being heard in the city, while the friend worried about Socrates’ safety. He therefore asked whether Socrates ought also to consider his defense. He thought that justice would not suffice if the jurors were not persuaded.\n\nSocrates replied that his life had been prepared by him as a defense. For he had lived not by doing wrong but by acting justly. The deeds that his friends have observed provide substantial testimony. A defense is not merely a speech adorned in a single day, but also a life examined over a long time. In this way he interprets preparation.\n\nHermogenes is not immediately convinced. In the courts the unjust are sometimes acquitted and the just condemned. One must therefore speak with the listeners’ judgment in mind. Socrates, however, tells of the divine sign. When he turned to preparing his defense, the sign opposed him. Hermogenes communicated this response to Xenophon.\n\nSocrates also considers old age. He fears that time may damage memory and understanding. His present life seems sufficient to him, and he does not regard death as the greatest of all evils. Xenophon does not teach here that every person makes the same judgment; he explains Socrates’ view, in accordance with which Socrates approaches the trial.\n\nIn our exercise we distinguish what happened from what now holds. The speech was written; now it stands written. The friend was persuaded; now he is convinced. Before the other person arrived, he had already been persuaded. The first verbs present actions as wholes, while the others present the state arising from the actions. Let us not translate everything in the same way.\n\nFinally we ask what kind of defense appears more credible to a judge. An adorned speech can help, but the deeds must also be examined. A praised life does not release the listener from judging. We listen to the friend, examine the writer, and compare the account with the evidence. In this way friendship and judgment remain together.\n",
+    "translation": "Hermogenes had come early so that he might have Socrates to himself. By the time the sun was high, they had settled how a friend’s son was to be educated, whom his father ought to consult, and even how much he could afford to pay. At last Hermogenes put a hand on Socrates’ arm. “There is one man left whose affairs concern me.”\n\n“Bring him along tomorrow.” “He may be in court tomorrow. Socrates, where is your defense speech?” Socrates held out both hands. Hermogenes looked at them. “Nothing has been written?” he asked. “And yet,” said Socrates, “my defense has been prepared by me with greater care than any speech you have ever heard.”\n\n“And where is this carefully prepared speech to be found?” “In the evidence of the most trustworthy witness I know.” “Then let me hear him.” “Very well. Stand up, Hermogenes. How long have you known me?” “Many years.” “In all that time have you ever seen me wrong anyone?” “Never.” “There you have my defense. I have spent my whole life preparing it.” Hermogenes waited. Socrates had finished.\n\n“I am persuaded,” said Hermogenes. “But I had already been persuaded before I came here. What of a listener who has never seen you until the day of your trial? I have seen guilty men acquitted because they moved the judges to pity. I have seen innocent men condemned to death. Will you leave it to a stranger to discover in a morning what I have learned in all these years?”\n\n“You are right to be concerned. Twice I began to consider how to adorn my speech. I wanted to avoid appearing in court unprepared. Twice the divine sign opposed me.”\n\n“And how do you interpret the sign?” “Perhaps the god thinks this a good time for me to die.” Hermogenes drew back. “Look at the condition I am in,” Socrates went on. “I can still see you well enough to know that my answer displeases you. I can hear you, learn from you, and remember tomorrow what you said today. How much of that will old age leave me when my understanding too grows weaker?”\n\nHermogenes sat down again. “You will say all this to the judges?” “I shall tell them how well I think I have lived.” “They may take such lofty speech for foolishness.” “Will my deeds be sufficient evidence for you that I have prepared my defense well?” “Yes.” “Then come with me, Hermogenes. When I tell them how I have lived, there will be at least one man present who knows whether I speak the truth.”\n",
     "sourceCitation": "Xenophon, Apology 1–9. Independently composed course adaptation, not a verbatim quotation. https://www.gutenberg.org/files/1171/1171-h/1171-h.htm",
-    "notesMarkdown": "Adapted from Xenophon’s Apology 1–9. Xenophon identifies Hermogenes as his informant. Perfect and pluperfect descriptions and the concluding discussion are course compositions. This lesson concerns preparation, not the entire trial."
+    "notesMarkdown": "Xenophon names Hermogenes as his informant in Apology 1–9. The mock examination is invented. Listen for the difference between persuading someone, being convinced now and having already been convinced before arriving."
   },
   "wordStudy": {
     "label": "Word Study — Preparation and persuasion",

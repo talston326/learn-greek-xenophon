@@ -6690,22 +6690,22 @@
       "category": "Verbs",
       "items": [
         {
-          "greek": "ἑρμηνεύει",
-          "english": "interprets",
+          "greek": "ἑρμηνεύεις",
+          "english": "you interpret",
           "dictionaryForm": "ἑρμηνεύω",
           "lemma": "ἑρμηνεύω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἑρμηνεύει"
+          "displayForm": "ἑρμηνεύεις"
         },
         {
-          "greek": "ἀποφεύγουσιν",
-          "english": "are acquitted",
+          "greek": "ἀποφυγόντας",
+          "english": "having been acquitted",
           "dictionaryForm": "ἀποφεύγω",
           "lemma": "ἀποφεύγω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀποφεύγουσιν"
+          "displayForm": "ἀποφυγόντας"
         }
       ]
     },
@@ -6722,31 +6722,31 @@
           "displayForm": "ἀπολογία"
         },
         {
-          "greek": "δικαστηρίῳ",
+          "greek": "δικαστήριον",
           "english": "court",
           "dictionaryForm": "δικαστήριον, δικαστηρίου, τό",
           "lemma": "δικαστήριον",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "δικαστηρίῳ"
+          "displayForm": "δικαστήριον"
         },
         {
-          "greek": "μεγαληγορία",
+          "greek": "μεγαληγορίαν",
           "english": "lofty speech",
           "dictionaryForm": "μεγαληγορία, μεγαληγορίας, ἡ",
           "lemma": "μεγαληγορία",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "μεγαληγορία"
+          "displayForm": "μεγαληγορίαν"
         },
         {
-          "greek": "ἀφροσύνη",
+          "greek": "ἀφροσύνην",
           "english": "foolishness",
           "dictionaryForm": "ἀφροσύνη, ἀφροσύνης, ἡ",
           "lemma": "ἀφροσύνη",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀφροσύνη"
+          "displayForm": "ἀφροσύνην"
         },
         {
           "greek": "σημεῖον",
@@ -6767,31 +6767,31 @@
           "displayForm": "γῆρας"
         },
         {
-          "greek": "διάνοιαν",
+          "greek": "διάνοια",
           "english": "understanding",
           "dictionaryForm": "διάνοια, διανοίας, ἡ",
           "lemma": "διάνοια",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "διάνοιαν"
+          "displayForm": "διάνοια"
         },
         {
-          "greek": "κατάστασιν",
-          "english": "state, condition",
+          "greek": "καταστάσει",
+          "english": "condition",
           "dictionaryForm": "κατάστασις, καταστάσεως, ἡ",
           "lemma": "κατάστασις",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "κατάστασιν"
+          "displayForm": "καταστάσει"
         },
         {
-          "greek": "ἀκροατὴν",
+          "greek": "ἀκροατής",
           "english": "listener",
           "dictionaryForm": "ἀκροατής, ἀκροατοῦ, ὁ",
           "lemma": "ἀκροατής",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀκροατὴν"
+          "displayForm": "ἀκροατής"
         }
       ]
     }
@@ -6802,7 +6802,7 @@
       "items": [
         {
           "greek": "οἶδα",
-          "english": "know",
+          "english": "I know",
           "dictionaryForm": "οἶδα",
           "lemma": "οἶδα",
           "status": "required vocabulary",
@@ -6811,7 +6811,7 @@
         },
         {
           "greek": "θορυβοῦσιν",
-          "english": "make an uproar",
+          "english": "raise an uproar",
           "dictionaryForm": "θορυβέω",
           "lemma": "θορυβέω",
           "status": "required vocabulary",
@@ -6819,40 +6819,40 @@
           "displayForm": "θορυβοῦσιν"
         },
         {
-          "greek": "μέμφεται",
-          "english": "criticizes",
+          "greek": "ἐμέμφου",
+          "english": "you used to criticize",
           "dictionaryForm": "μέμφομαι",
           "lemma": "μέμφομαι",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "μέμφεται"
+          "displayForm": "ἐμέμφου"
         },
         {
-          "greek": "πεπόνθει",
-          "english": "he had suffered",
+          "greek": "πεπόνθαμεν",
+          "english": "we have suffered",
           "dictionaryForm": "πάσχω",
           "lemma": "πάσχω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "πεπόνθει"
+          "displayForm": "πεπόνθαμεν"
         },
         {
-          "greek": "συνάπτει",
-          "english": "connects",
+          "greek": "συνάπτω",
+          "english": "I connect",
           "dictionaryForm": "συνάπτω",
           "lemma": "συνάπτω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "συνάπτει"
+          "displayForm": "συνάπτω"
         },
         {
-          "greek": "οἰόμεθα",
-          "english": "suppose",
+          "greek": "ᾤμην",
+          "english": "I supposed",
           "dictionaryForm": "οἴομαι",
           "lemma": "οἴομαι",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "οἰόμεθα"
+          "displayForm": "ᾤμην"
         }
       ]
     },
@@ -6869,13 +6869,13 @@
           "displayForm": "γνῶσιν"
         },
         {
-          "greek": "ἀκρίβειαν",
+          "greek": "ἀκριβείας",
           "english": "precision",
           "dictionaryForm": "ἀκρίβεια, ἀκριβείας, ἡ",
           "lemma": "ἀκρίβεια",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀκρίβειαν"
+          "displayForm": "ἀκριβείας"
         }
       ]
     },
@@ -6883,13 +6883,13 @@
       "category": "Adjectives",
       "items": [
         {
-          "greek": "διαφόρους",
+          "greek": "διάφορα",
           "english": "different",
           "dictionaryForm": "διάφορος, διάφορον",
           "lemma": "διάφορος",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "διαφόρους"
+          "displayForm": "διάφορα"
         }
       ]
     },
@@ -6931,49 +6931,49 @@
           "displayForm": "εἰσφέρειν"
         },
         {
-          "greek": "σημαίνειν",
-          "english": "to give signs",
+          "greek": "σημαίνουσιν",
+          "english": "give signs",
           "dictionaryForm": "σημαίνω",
           "lemma": "σημαίνω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "σημαίνειν"
+          "displayForm": "σημαίνουσιν"
         },
         {
-          "greek": "ἀτιμάζομεν",
-          "english": "we dishonor",
+          "greek": "ἀτιμάζεις",
+          "english": "you dishonor",
           "dictionaryForm": "ἀτιμάζω",
           "lemma": "ἀτιμάζω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀτιμάζομεν"
+          "displayForm": "ἀτιμάζεις"
         },
         {
-          "greek": "συγχωρῶμεν",
-          "english": "concede",
+          "greek": "συγχωρῶ",
+          "english": "I concede",
           "dictionaryForm": "συγχωρέω",
           "lemma": "συγχωρέω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "συγχωρῶμεν"
+          "displayForm": "συγχωρῶ"
         },
         {
-          "greek": "ἀναφέρειν",
-          "english": "to report",
+          "greek": "ἀνάφερε",
+          "english": "report",
           "dictionaryForm": "ἀναφέρω",
           "lemma": "ἀναφέρω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀναφέρειν"
+          "displayForm": "ἀνάφερε"
         },
         {
-          "greek": "λυποῦνται",
-          "english": "they grieve",
+          "greek": "λυπῇ",
+          "english": "you grieve",
           "dictionaryForm": "λυπέομαι",
           "lemma": "λυπέομαι",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "λυποῦνται"
+          "displayForm": "λυπῇ"
         }
       ]
     },
@@ -6981,13 +6981,13 @@
       "category": "Nouns",
       "items": [
         {
-          "greek": "κατηγορίαι",
-          "english": "accusations",
+          "greek": "κατηγορίας",
+          "english": "accusation",
           "dictionaryForm": "κατηγορία, κατηγορίας, ἡ",
           "lemma": "κατηγορία",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "κατηγορίαι"
+          "displayForm": "κατηγορίας"
         },
         {
           "greek": "βλάβην",
@@ -6999,13 +6999,13 @@
           "displayForm": "βλάβην"
         },
         {
-          "greek": "μαντικὴν",
+          "greek": "μαντικῇ",
           "english": "divination",
           "dictionaryForm": "μαντική, μαντικῆς, ἡ",
           "lemma": "μαντική",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "μαντικὴν"
+          "displayForm": "μαντικῇ"
         },
         {
           "greek": "ἰατρῷ",
@@ -7027,7 +7027,7 @@
         },
         {
           "greek": "ὁμολογίαν",
-          "english": "agreement",
+          "english": "admission",
           "dictionaryForm": "ὁμολογία, ὁμολογίας, ἡ",
           "lemma": "ὁμολογία",
           "status": "required vocabulary",
@@ -7035,13 +7035,13 @@
           "displayForm": "ὁμολογίαν"
         },
         {
-          "greek": "ἐπιστήμης",
+          "greek": "ἐπιστήμῃ",
           "english": "expertise",
           "dictionaryForm": "ἐπιστήμη, ἐπιστήμης, ἡ",
           "lemma": "ἐπιστήμη",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἐπιστήμης"
+          "displayForm": "ἐπιστήμῃ"
         }
       ]
     },
@@ -7097,17 +7097,17 @@
       "category": "Verbs",
       "items": [
         {
-          "greek": "ἀναμιμνῄσκεσθαι",
-          "english": "to recall",
+          "greek": "ἀνεμνήσθη",
+          "english": "he recalled",
           "dictionaryForm": "ἀναμιμνῄσκομαι",
           "lemma": "ἀναμιμνῄσκομαι",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀναμιμνῄσκεσθαι"
+          "displayForm": "ἀνεμνήσθη"
         },
         {
           "greek": "βεβαιοῖ",
-          "english": "confirms",
+          "english": "confirm",
           "dictionaryForm": "βεβαιόω",
           "lemma": "βεβαιόω",
           "status": "required vocabulary",
@@ -7115,40 +7115,40 @@
           "displayForm": "βεβαιοῖ"
         },
         {
-          "greek": "συνέχεεν",
-          "english": "he confused",
+          "greek": "συγχέῃς",
+          "english": "you confuse",
           "dictionaryForm": "συγχέω",
           "lemma": "συγχέω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "συνέχεεν"
+          "displayForm": "συγχέῃς"
         },
         {
-          "greek": "προστίθεμεν",
-          "english": "we attribute",
+          "greek": "προσέθηκεν",
+          "english": "he added",
           "dictionaryForm": "προστίθημι",
           "lemma": "προστίθημι",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "προστίθεμεν"
+          "displayForm": "προσέθηκεν"
         },
         {
-          "greek": "ἀλλάττειν",
-          "english": "to change",
+          "greek": "ἀλλάττει",
+          "english": "changes",
           "dictionaryForm": "ἀλλάττω",
           "lemma": "ἀλλάττω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀλλάττειν"
+          "displayForm": "ἀλλάττει"
         },
         {
-          "greek": "ἀριθμεῖ",
-          "english": "counts",
+          "greek": "ἀριθμῶμεν",
+          "english": "shall we count",
           "dictionaryForm": "ἀριθμέω",
           "lemma": "ἀριθμέω",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀριθμεῖ"
+          "displayForm": "ἀριθμῶμεν"
         }
       ]
     },
@@ -7156,13 +7156,13 @@
       "category": "Nouns",
       "items": [
         {
-          "greek": "ψυχὴ",
+          "greek": "ψυχὴν",
           "english": "soul, character",
           "dictionaryForm": "ψυχή, ψυχῆς, ἡ",
           "lemma": "ψυχή",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ψυχὴ"
+          "displayForm": "ψυχὴν"
         },
         {
           "greek": "προαίρεσιν",
@@ -7183,13 +7183,13 @@
           "displayForm": "μάθησις"
         },
         {
-          "greek": "γλώττης",
+          "greek": "γλώττῃ",
           "english": "language, tongue",
           "dictionaryForm": "γλῶττα, γλώττης, ἡ",
           "lemma": "γλῶττα",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "γλώττης"
+          "displayForm": "γλώττῃ"
         },
         {
           "greek": "ἀθανασίας",
@@ -7201,13 +7201,13 @@
           "displayForm": "ἀθανασίας"
         },
         {
-          "greek": "καταλήξεις",
-          "english": "endings",
+          "greek": "κατάληξις",
+          "english": "ending",
           "dictionaryForm": "κατάληξις, καταλήξεως, ἡ",
           "lemma": "κατάληξις",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "καταλήξεις"
+          "displayForm": "κατάληξις"
         }
       ]
     },
@@ -7215,31 +7215,31 @@
       "category": "Adjectives",
       "items": [
         {
-          "greek": "εὐσεβὴς",
+          "greek": "εὐσεβῆ",
           "english": "pious",
           "dictionaryForm": "εὐσεβής, εὐσεβές",
           "lemma": "εὐσεβής",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "εὐσεβὴς"
+          "displayForm": "εὐσεβῆ"
         },
         {
-          "greek": "ἀκριβὴς",
+          "greek": "ἀκριβές",
           "english": "precise",
           "dictionaryForm": "ἀκριβής, ἀκριβές",
           "lemma": "ἀκριβής",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "ἀκριβὴς"
+          "displayForm": "ἀκριβές"
         },
         {
-          "greek": "εὐπρεπεῖς",
+          "greek": "εὐπρεπής",
           "english": "plausible, attractive",
           "dictionaryForm": "εὐπρεπής, εὐπρεπές",
           "lemma": "εὐπρεπής",
           "status": "required vocabulary",
           "audioPlaceholder": true,
-          "displayForm": "εὐπρεπεῖς"
+          "displayForm": "εὐπρεπής"
         }
       ]
     },

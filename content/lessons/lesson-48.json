@@ -209,240 +209,288 @@
     "title": "Πῶς κρίνωμεν βίον καὶ πόλιν;",
     "audioPlaceholder": "Reading audio has not yet been recorded.",
     "introduction": [
-      "Xenophon, Memorabilia 4.8.1–11; brief return to Hellenica 2.4.43. 425 Greek words in 8 paragraphs.",
-      "A final connected course adaptation drawing on Memorabilia 4.8.1–11 and, in a separately marked comparison, Hellenica 2.4.43. The closing synthesis and questions are course compositions. “Soul” concerns character and ethical life here, not an attribution to Xenophon of Plato’s immortality arguments.",
+      "Xenophon, Memorabilia 4.8.1–11; Apology 23, 27–28 and Hellenica 2.4.43. 425 Greek words in 8 paragraphs.",
+      "The meeting and shared loaf are invented. The young man from the trial hears about Socrates’ character and the help he gave his friends in Memorabilia 4.8.1–11. The smile and escape story draw on Apology 23, 27–28. The civic oath comes from Hellenica 2.4.43. The last question recalls Lesson 5.",
       "Read once for the argument, then translate paragraph by paragraph. Attempt a complete first translation with uncertainties marked, consult glosses, then revise the sustained passage. Submit your connected English translation using the reading submission box.",
       "The vocabulary panel separates new required entries from review words. Paragraph glosses supply additional reading support; a gloss alone does not make a word or an advanced construction a production requirement."
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν ἐν τέλει τῶν Ἀπομνημονευμάτων τὸν Σωκράτους βίον ἐξετάζει. οὐ μόνον τὸν θάνατον διηγεῖται, ἀλλὰ πῶς ὁ ἀνὴρ ἔζη καὶ πῶς τοὺς συνόντας ὠφέλει. ἔγραφεν ὅτι ὁ Σωκράτης εὐσεβὴς καὶ δίκαιος εἴη, καὶ τῶν ἡδονῶν ἐγκρατὴς γένοιτο. ταῦτα ἐπαίνου λόγοι εἰσίν· τὸν δὲ ἀναγιγνώσκοντα δεῖ καὶ τὰ τεκμήρια τῆς κρίσεως ἀναμιμνῄσκεσθαι.",
+        "greek": "Πολλοῖς δ᾽ ἔτεσιν ὕστερον ὁ τότε τῷ πατρὶ τὰ λεγόμενα ἀπαγγέλλων παρὰ τῷ Ξενοφῶντι ἐκάθητο. ἀναγιγνώσκοντος δ᾽ αὐτοῦ ἃ περὶ τῆς δίκης ἐγεγράφει, «ποῦ σύ,» ἔφη, «εἱστήκεις ὥστε τὸ πρόσωπον τοῦ Σωκράτους ὁρᾶν ὅτε τῆς ψήφου ἤκουσεν;» ὁ δὲ τὸν κάλαμον κατέθηκεν. «πόρρω τῶν Ἀθηνῶν· σὺ γὰρ ἐγγυτέρω ἦσθα ἢ ἐγώ.» «ἀλλ᾽ ἐγὼ τότε ὑπὸ δακρύων μόλις αὐτὸν ἑώρων.» «εὐπρεπής γε ὁ λόγος, πρὶν ἄν τις ἀκριβές τι ἔρηται. πάλιν οὖν ἀρξώμεθα.»",
         "gloss": [
           {
-            "greek": "εὐσεβὴς",
-            "english": "pious"
+            "greek": "ἀπαγγέλλων",
+            "english": "reporting"
           },
           {
-            "greek": "εἴη",
-            "english": "was; oblique optative"
+            "greek": "ἀναγιγνώσκοντος",
+            "english": "as he read aloud"
           },
           {
-            "greek": "ἐγκρατὴς",
-            "english": "self-controlled"
+            "greek": "ἐγεγράφει",
+            "english": "had written"
           },
           {
-            "greek": "γένοιτο",
-            "english": "had become; aorist optative"
+            "greek": "εἱστήκεις",
+            "english": "you were standing"
           },
           {
-            "greek": "ἐπαίνου",
-            "english": "praise"
+            "greek": "ψήφου",
+            "english": "verdict"
           },
           {
-            "greek": "ἀναμιμνῄσκεσθαι",
-            "english": "to recall"
+            "greek": "κάλαμον",
+            "english": "reed pen"
+          },
+          {
+            "greek": "εὐπρεπής",
+            "english": "plausible"
+          },
+          {
+            "greek": "ἀκριβές",
+            "english": "precise"
           }
         ]
       },
       {
-        "greek": "Περὶ τῆς πρὸ τῆς δίκης συνουσίας ὁ Ἑρμογένης αὐτῷ διηγήσατο. ἔλεγεν ὅτι ὁ Σωκράτης οὐκ ἀγνοοίη τὸν κίνδυνον, ἀλλὰ τὸν βίον ἱκανὴν ἀπολογίαν νομίζοι. ὁ Ἑρμογένης ἠρώτησε πῶς οὕτως ἔχοι καὶ εἰ τῶν δικαστῶν ἐπιμελοῖτο. ὁ δὲ Σωκράτης ἀπεκρίνατο ὅτι περὶ τούτων ἤδη ἐσκεμμένος εἴη. τὸν λόγον τοῦ φίλου ὁ συγγραφεὺς παρέλαβεν.",
+        "greek": "Ἑρμογένης γὰρ αὐτῷ διηγήσατο ὅτι ἐκ τοῦ δικαστηρίου Σωκράτης ἐξῄει ὥσπερ εἰώθει βαδίζων, ἰδὼν δὲ τοὺς φίλους δακρύοντας ἤρετο εἰ ἄρτι μεμαθήκοιεν ὅτι δεῖ αὐτὸν ἀποθανεῖν. Ἀπολλόδωρος δ᾽ ἔφη χαλεπώτατα φέρειν ὅτι αὐτὸν ὁρῴη ἀδίκως ἀποθνῄσκοντα. ἔφη δὲ ὁ Ἑρμογένης τὸν Σωκράτη καταψήσαντα αὐτοῦ τὴν κεφαλὴν ἐρέσθαι εἰ μᾶλλον ἂν βούλοιτο ὁ φίλτατος Ἀπολλόδωρος δικαίως αὐτὸν ἀποθνῄσκοντα ὁρᾶν. καὶ ἅμα ἐρωτῶντα μειδιᾶν ἔφη ὁ Ἑρμογένης.",
         "gloss": [
           {
             "greek": "διηγήσατο",
             "english": "related"
           },
           {
-            "greek": "ἀγνοοίη",
-            "english": "was unaware; optative"
+            "greek": "ἐξῄει",
+            "english": "was going out"
           },
           {
-            "greek": "νομίζοι",
-            "english": "regarded; optative"
+            "greek": "εἰώθει",
+            "english": "was accustomed"
           },
           {
-            "greek": "ἔχοι",
-            "english": "was the case; optative"
+            "greek": "μεμαθήκοιεν",
+            "english": "they had learned, perfect optative"
           },
           {
-            "greek": "ἐπιμελοῖτο",
-            "english": "was taking account; optative"
+            "greek": "ὁρῴη",
+            "english": "he saw, optative in a report"
           },
           {
-            "greek": "ἐσκεμμένος εἴη",
-            "english": "had considered; periphrastic perfect optative"
+            "greek": "καταψήσαντα",
+            "english": "having stroked"
+          },
+          {
+            "greek": "ἐρέσθαι",
+            "english": "to have asked"
+          },
+          {
+            "greek": "μειδιᾶν",
+            "english": "to smile"
           }
         ]
       },
       {
-        "greek": "Ἐν δὲ τῷ λόγῳ οὐ πάντα τὰ ῥήματα ἀλλάττειν ἀναγκαῖόν ἐστιν. ὁ συγγραφεὺς ἔλεγεν ὅτι ὁ Σωκράτης δίκαιός ἐστιν· ὁ συγγραφεὺς ἔλεγεν ὅτι ὁ Σωκράτης δίκαιος εἴη. ἀμφότεροι οἱ λόγοι δυνατοί, ἀλλὰ τὴν μορφὴν διαφέρουσιν. τὸ δὲ ἔλεγεν αὐτὸν δίκαιον εἶναι οὐ τῷ αὐτῷ τρόπῳ μεταβάλλεται. τὸ εἶναι τὸν αὐτὸν χρόνον πρὸς τὸ λέγειν δηλοῖ.",
+        "greek": "«τοῦτο γράψον· μικροῦ γὰρ ἐπελάθου τοῦ μειδιάματος.» ὁ δὲ ὀλίγα γράψας προσέθηκεν ὅτι ὕστερον τῶν φίλων βουλομένων αὐτὸν ἐκκλέψαι ἤρετο ὁ Σωκράτης εἴ τινα εἰδεῖεν τόπον ἔξω τῆς Ἀττικῆς ἔνθα ὁ θάνατος αὐτὸν οὐχ εὑρήσει.",
         "gloss": [
           {
-            "greek": "ἀλλάττειν",
-            "english": "to change"
+            "greek": "μικροῦ",
+            "english": "almost"
           },
           {
-            "greek": "ἀναγκαῖόν",
-            "english": "necessary"
+            "greek": "μειδιάματος",
+            "english": "smile"
           },
           {
-            "greek": "ἀμφότεροι",
-            "english": "both"
+            "greek": "προσέθηκεν",
+            "english": "added"
           },
           {
-            "greek": "μορφὴν",
-            "english": "in form; accusative of respect"
+            "greek": "ἐκκλέψαι",
+            "english": "to smuggle out"
           },
           {
-            "greek": "μεταβάλλεται",
-            "english": "is changed"
+            "greek": "εἰδεῖεν",
+            "english": "they knew, optative"
           },
           {
-            "greek": "δηλοῖ",
-            "english": "indicates"
+            "greek": "ἔνθα",
+            "english": "where"
           }
         ]
       },
       {
-        "greek": "Ὁ Ξενοφῶν ἔλεγεν τὸν Σωκράτη τοὺς φίλους ὠφεληκέναι. ἡ ὠφέλεια πρὸ τοῦ λόγου γέγονεν, τὸ δὲ ἔργον ἔτι πρὸς τὴν κρίσιν διαφέρει. ἔγραφεν αὐτὸν μετὰ τὴν κρίσιν θαρροῦντα φαίνεσθαι. ἐνταῦθα δεῖ σκοπεῖν τίς ὠφέλησε, τίς ἔγραψε, καὶ πρὸς τίνα χρόνον ἕκαστον λέγεται. ὁ ἀκριβὴς ἀναγιγνώσκων οὐ τὰς καταλήξεις μόνον ἀριθμεῖ, ἀλλὰ τὰς πράξεις συνάπτει.",
+        "greek": "«περὶ δὲ τῆς ἀθανασίας τῆς ψυχῆς τί ἔλεγεν;» «ταῦτα μὲν ἐκεῖνον ἐρωτητέον ὅστις αὐτοῦ περὶ τούτων ἤκουσεν. οἵαν δὲ ψυχὴν εἶχεν, ἐρῶ ἃ αὐτὸς εἶδον. ᾔδειν αὐτὸν εὐσεβῆ ὄντα καὶ τῶν ἐπιθυμιῶν ἐγκρατῆ. πολλάκις εἶδον ὅλην ἡμέραν φίλῳ συνόντα ὃς οὐδὲν εἶχεν ἀντιδοῦναι. ὅταν οὖν δίκαιον αὐτὸν καλῶ, ἐρώτα ποῖα ἔργα βεβαιοῖ τὸν λόγον.»",
         "gloss": [
-          {
-            "greek": "ὠφεληκέναι",
-            "english": "to have benefited; perfect infinitive"
-          },
-          {
-            "greek": "γέγονεν",
-            "english": "has occurred"
-          },
-          {
-            "greek": "διαφέρει",
-            "english": "matters here"
-          },
-          {
-            "greek": "θαρροῦντα",
-            "english": "being confident"
-          },
-          {
-            "greek": "καταλήξεις",
-            "english": "endings"
-          },
-          {
-            "greek": "ἀριθμεῖ",
-            "english": "counts"
-          }
-        ]
-      },
-      {
-        "greek": "Ἐκ τούτου πρὸς ἕτερον τοῦ Ξενοφῶντος βιβλίον τρεπόμεθα. ἐν τοῖς Ἑλληνικοῖς περὶ τῆς τῶν Ἀθηναίων διαλλαγῆς ἔγραψεν. ἔλεγεν ὅτι οἱ πολῖται τοῖς ὅρκοις ἐμμένοιεν. οὐκ ἔλεγεν ὅτι οὐδεὶς πρότερον ἠδικήκει, ἀλλὰ ὅτι κοινῇ ζῆν ἐπειρῶντο. οὕτω καὶ βίον καὶ πόλιν κρίνοντες ζητοῦμεν ποῖα ἔργα τὴν πίστιν βεβαιοῖ καὶ ποῖοι λόγοι μόνον εὐπρεπεῖς φαίνονται.",
-        "gloss": [
-          {
-            "greek": "διαλλαγῆς",
-            "english": "reconciliation"
-          },
-          {
-            "greek": "ἐμμένοιεν",
-            "english": "abided; optative"
-          },
-          {
-            "greek": "ἠδικήκει",
-            "english": "had done wrong; pluperfect"
-          },
-          {
-            "greek": "πίστιν",
-            "english": "trust"
-          },
-          {
-            "greek": "βεβαιοῖ",
-            "english": "confirms"
-          },
-          {
-            "greek": "εὐπρεπεῖς",
-            "english": "plausible, attractive"
-          }
-        ]
-      },
-      {
-        "greek": "Ὁ Κῦρος τὸ χρήσιμον τῷ δικαίῳ συνέχεεν· οἱ κύριοι τῆς οἰκίας τὴν ἐπιμέλειαν ἐζήτουν· οἱ στρατιῶται τὸν στρατηγὸν ἔκρινον. ἐν τῇ πόλει ὁ μὲν νόμος φυλακὴν παρεῖχεν, ὁ δὲ φόβος αὐτὴν ἀφῄρει. ταῦτα οὐ μία ἱστορία ἐστίν, ἀλλὰ πολλὰ παραδείγματα ἐκ διαφόρων βιβλίων. ἕκαστον δεῖ πρὸς τὸν τόπον καὶ τὸν χρόνον καὶ τὸν λέγοντα ἀναφέρειν.",
-        "gloss": [
-          {
-            "greek": "συνέχεεν",
-            "english": "confused"
-          },
-          {
-            "greek": "παρεῖχεν",
-            "english": "provided"
-          },
-          {
-            "greek": "ἀφῄρει",
-            "english": "removed"
-          },
-          {
-            "greek": "διαφόρων",
-            "english": "different"
-          },
-          {
-            "greek": "ἀναφέρειν",
-            "english": "to relate"
-          }
-        ]
-      },
-      {
-        "greek": "Τί οὖν περὶ τῆς ψυχῆς λέγομεν; ἐνταῦθα τὸν τρόπον καὶ τὴν προαίρεσιν ἐξετάζομεν, οὐ λόγους περὶ ἀθανασίας τῷ Ξενοφῶντι προστίθεμεν. ἡ ψυχὴ ἐν ταῖς πράξεσιν ἐξετάζεται· πῶς χρώμεθα τῇ δυνάμει, τίνα ἀκούομεν, καὶ ποίας αἰτίας δεχόμεθα; εἰ μὲν μόνον τοὺς φίλους ἐπαινοῖμεν, οὐκ ἂν δικαίως κρίνοιμεν. ἐὰν δὲ τὰ τεκμήρια σκοπῶμεν, βελτίους κριταὶ γενησόμεθα.",
-        "gloss": [
-          {
-            "greek": "προαίρεσιν",
-            "english": "choice"
-          },
           {
             "greek": "ἀθανασίας",
             "english": "immortality"
           },
           {
-            "greek": "προστίθεμεν",
-            "english": "we add"
+            "greek": "ἐρωτητέον",
+            "english": "one must ask"
           },
           {
-            "greek": "ἐπαινοῖμεν",
-            "english": "were to praise; optative"
+            "greek": "ψυχὴν",
+            "english": "character"
           },
           {
-            "greek": "κρίνοιμεν",
-            "english": "would judge; with ἄν"
+            "greek": "εὐσεβῆ",
+            "english": "pious"
           },
           {
-            "greek": "γενησόμεθα",
-            "english": "we shall become"
+            "greek": "ἐγκρατῆ",
+            "english": "in control"
+          },
+          {
+            "greek": "ἀντιδοῦναι",
+            "english": "to give in return"
+          },
+          {
+            "greek": "βεβαιοῖ",
+            "english": "confirm"
           }
         ]
       },
       {
-        "greek": "Τέλος τὴν ἑαυτοῦ κρίσιν ὁ μαθητὴς γράφει. δύο παραδείγματα αἱρείσθω καὶ τὴν μαρτυρίαν ἀκριβῶς δηλούτω. οὐ δεῖ πάντα τῷ Ξενοφῶντι συγχωρεῖν, ἀλλὰ δεῖ πιστῶς ἀναφέρειν ἃ λέγει. οὕτως ὁ λόγος οὐ μόνον τῆς γλώττης ἄσκησις γίνεται, ἀλλὰ καὶ τῆς κρίσεως. ἡ μάθησις τελευτᾷ, ἡ δὲ ζήτησις τοῦ δικαίου ἔτι μένει.",
+        "greek": "«ἦ καὶ τὴν πόλιν δικαίαν καλεῖς;» ἀναβλέψας ὁ Ξενοφῶν «πάλιν,» ἔφη, «τὰς ψήφους ἀριθμῶμεν;» «ἀλλὰ τόδε λέγω. ἔφησθα γὰρ μετὰ τὴν στάσιν ὀμόσαι ἀμφοτέρους μὴ μνησικακήσειν, καὶ τὸν δῆμον ἐμμένειν τοῖς ὅρκοις. ὁ δ᾽ ἐμὸς πατὴρ ἔτι καὶ νῦν ἀλλάττει τὴν ὁδόν, ὅταν ἴδῃ τὸν ἡμᾶς ἐξελάσαντα. ποία τις αὕτη ἡ διαλλαγή;»",
         "gloss": [
           {
-            "greek": "αἱρείσθω",
-            "english": "let the learner choose"
+            "greek": "ἀριθμῶμεν",
+            "english": "shall we count"
           },
           {
-            "greek": "δηλούτω",
-            "english": "let the learner make clear"
+            "greek": "στάσιν",
+            "english": "civil strife"
           },
           {
-            "greek": "συγχωρεῖν",
-            "english": "to concede"
+            "greek": "ὀμόσαι",
+            "english": "to have sworn"
           },
           {
-            "greek": "γλώττης",
-            "english": "language"
+            "greek": "μὴ μνησικακήσειν",
+            "english": "not to hold past wrongs against others"
+          },
+          {
+            "greek": "ἐμμένειν",
+            "english": "to abide by"
+          },
+          {
+            "greek": "ἀλλάττει",
+            "english": "changes"
+          },
+          {
+            "greek": "διαλλαγή",
+            "english": "reconciliation"
+          }
+        ]
+      },
+      {
+        "greek": "«ἆρ᾽ ἔχει σοι πίστιν ὁ πατὴρ ὥστε τὸν σῖτον ἐπιτρέπειν πωλεῖν;» «νῦν γε.» «εἰ οὖν ἐκεῖνος πεινῶν ὠνησόμενος ἔλθοι, μηδενὸς ἄρχοντος ὁρῶντος, τί ἂν ποιοίης;» «ἀποδοίην ἂν αὐτῷ τὸ μέτρον.» «οὐκ ἀγνοῶν ὅστις ἐστίν;» «οὐ γὰρ ὤμοσα ἐπιλήσεσθαι τοῦ προσώπου.» «εὖ λέγεις. μὴ οὖν συγχέῃς τὴν λήθην τῶν κακῶν καὶ τὴν τοῦ ἐμμένειν τοῖς ὅρκοις προαίρεσιν.»",
+        "gloss": [
+          {
+            "greek": "πίστιν",
+            "english": "trust"
+          },
+          {
+            "greek": "ἐπιτρέπειν",
+            "english": "to entrust"
+          },
+          {
+            "greek": "ὠνησόμενος",
+            "english": "to buy"
+          },
+          {
+            "greek": "ἀποδοίην ἂν",
+            "english": "I would give him"
+          },
+          {
+            "greek": "ἀγνοῶν",
+            "english": "being unaware"
+          },
+          {
+            "greek": "συγχέῃς",
+            "english": "confuse"
+          },
+          {
+            "greek": "προαίρεσιν",
+            "english": "deliberate choice"
+          }
+        ]
+      },
+      {
+        "greek": "«καλὴ ἡ κατάληξις τοῦ λόγου.» «ῥᾴδιον μὲν τῇ γλώττῃ λέγειν· τί δέ σε ἡ μάθησις ἔργῳ ἤλλαξεν;» εἰσῆλθε παῖς ἄρτον φέρων. ἀνισταμένου δὲ τοῦ ξένου ἀνεμνήσθη ὁ Ξενοφῶν στενωποῦ καὶ βακτηρίας τὴν ὁδὸν ἀποκλειούσης καὶ ἐρωτήσεως ᾗ οὐκ εἶχεν ἀποκρίνασθαι.",
+        "gloss": [
+          {
+            "greek": "κατάληξις",
+            "english": "ending"
+          },
+          {
+            "greek": "γλώττῃ",
+            "english": "tongue"
           },
           {
             "greek": "μάθησις",
             "english": "learning"
+          },
+          {
+            "greek": "ἤλλαξεν",
+            "english": "changed"
+          },
+          {
+            "greek": "ἀνεμνήσθη",
+            "english": "recalled"
+          },
+          {
+            "greek": "στενωποῦ",
+            "english": "narrow lane"
+          },
+          {
+            "greek": "βακτηρίας",
+            "english": "staff"
+          }
+        ]
+      },
+      {
+        "greek": "«μεῖνον· ποῖ τις ἔρχεται ἄρτον ὠνησόμενος;» «τήμερον ὁ ἄρτος αὐτὸς ἥκει.» «ποῖ δέ, ὅπως ἀγαθὸς γένηται;» ὁ δὲ ἐπισχὼν ἔλαβε τὸν ἄρτον. «ὁ ἡμᾶς ἐξελάσας ἐγγὺς τοῦ πατρός μου οἰκεῖ. οἱ παῖδες αὐτοῦ τεθνᾶσιν. μόνος δειπνεῖ.» διακλάσας δὲ τὸν ἄρτον «ἴωμεν,» ἔφη, «κοινῇ;» λαβὼν τὸ ἥμισυ ὁ Ξενοφῶν «σὺ ἡγοῦ,» ἔφη.",
+        "gloss": [
+          {
+            "greek": "μεῖνον",
+            "english": "wait"
+          },
+          {
+            "greek": "ποῖ",
+            "english": "where to"
+          },
+          {
+            "greek": "τήμερον",
+            "english": "today"
+          },
+          {
+            "greek": "ἐπισχὼν",
+            "english": "after pausing"
+          },
+          {
+            "greek": "τεθνᾶσιν",
+            "english": "have died"
+          },
+          {
+            "greek": "διακλάσας",
+            "english": "breaking in two"
+          },
+          {
+            "greek": "κοινῇ",
+            "english": "together"
+          },
+          {
+            "greek": "ἡγοῦ",
+            "english": "lead the way"
           }
         ]
       }
     ],
-    "translation": "At the end of the Memorabilia Xenophon examines Socrates’ life. He tells not only of his death, but how the man lived and benefited his companions. He wrote that Socrates was pious and just and had become master of pleasures. These are words of praise; the reader must also recall the evidence for the judgment.\n\nHermogenes told him about the conversation before the trial. He said that Socrates was not unaware of the danger, but regarded his life as a sufficient defense. Hermogenes asked how this could be and whether he was taking the jurors into account. Socrates replied that he had already considered these matters. The writer received his friend’s account.\n\nIn reporting, it is not necessary to change every verb. The writer said that Socrates is just; the writer said that Socrates was just, with an optative. Both reports are possible, but differ in form. “He said that he was just,” using an infinitive, does not change in the same way. The infinitive indicates time simultaneous with the reporting.\n\nXenophon said that Socrates had benefited his friends. The benefit occurred before the report, and the deed still matters for the judgment. He wrote that Socrates appeared confident after the verdict. Here we must consider who benefited others, who wrote, and to what time each statement refers. A careful reader does not merely count endings, but connects actions.\n\nFrom this we turn to another work of Xenophon. In the Hellenica he wrote about the Athenians’ reconciliation. He said that the citizens abided by their oaths. He did not say that no one had previously done wrong, but that they were trying to live together. Thus, in judging both a life and a city, we ask which deeds confirm trust and which statements merely look attractive.\n\nCyrus confused usefulness with justice; household owners sought careful management; soldiers judged their general. In the city law offered protection, but fear removed it. These are not a single history, but many examples from different works. Each must be related to its setting, time, and speaker.\n\nWhat, then, do we say about the soul? Here we examine character and choice; we do not add arguments about immortality to Xenophon. Character is examined through actions: how do we use power, whom do we hear, and what explanations do we accept? If we praised only our friends, we would not judge justly. If we examine the evidence, we shall become better judges.\n\nFinally the learner writes a judgment of their own. Let them choose two examples and make the evidence clear. One need not concede everything to Xenophon, but must report faithfully what he says. Thus the account becomes an exercise not only in language but in judgment. The course ends, but the inquiry into justice remains.\n",
-    "sourceCitation": "Xenophon, Memorabilia 4.8.1–11; brief return to Hellenica 2.4.43. Independently composed course adaptation, not a verbatim quotation. https://www.gutenberg.org/files/1177/1177-h/1177-h.htm",
-    "notesMarkdown": "A final connected course adaptation drawing on Memorabilia 4.8.1–11 and, in a separately marked comparison, Hellenica 2.4.43. The closing synthesis and questions are course compositions. “Soul” concerns character and ethical life here, not an attribution to Xenophon of Plato’s immortality arguments."
+    "translation": "Years later the young man who had listened for his father sat beside Xenophon. As Xenophon read aloud his account of the trial, his visitor stopped him. “Where were you standing that you could see Socrates’ face when he heard the sentence?” Xenophon laid down his pen. “I was a long way from Athens. You were closer than I was.” “By then I could hardly see him for the tears in my eyes.” “Well, a tale can sound plausible enough until someone asks a precise question. Let us begin again.”\n\nHermogenes had told him that, as they left the court, Socrates walked with his usual easy step. When he saw his friends in tears, he asked whether they had only just learned that he must die. Apollodorus said that what grieved him most was to see Socrates put to death unjustly. Socrates stroked his head. Would his dear Apollodorus have preferred to see him put to death justly? And as he asked it, Hermogenes said, he smiled.\n\n“Put that down,” the young man said. “You nearly left out the smile.” Xenophon wrote a few words. He added that when his friends later offered to help him escape, Socrates had asked whether they knew of any place beyond the borders of Attica where death could not find him.\n\n“And what did he say about the immortality of the soul?” “On that subject you must ask someone who heard him speak of it. I can tell you what I saw of his character. I knew a pious man who could master his own desires. I saw him give whole days to a friend who could give him nothing in return. When I call him just, I want you to ask what deeds confirm my judgment.”\n\n“And would you call Athens just?” Xenophon looked up. “Shall we count the votes again?” “I mean this. You told me that after the fighting the two sides swore to let old grievances rest. You said the people had kept their oath. My father still changes his path when he sees the man who drove us into exile. What kind of reconciliation is that?”\n\n“Does your father trust you to sell his grain?” “He does now.” “Suppose that man came to buy some. You have the grain. He is hungry. No magistrate is watching. What will you do?” “Give him his measure.” “Even if you remember his face?” “I never promised to forget his face.” “Precisely. Take care lest you confuse forgetting a wrong with choosing to keep an oath.”\n\nThe young man looked down at the page. “That makes a fine ending.” “The words come easily to your tongue,” said Xenophon. “Has all this learning changed what you do?” A boy came in with bread for their supper. The young man rose, and Xenophon remembered a narrow lane, a staff across his path, and a question he had been unable to answer.\n\n“Wait a moment. Where does a man go to get bread?” “Today, it seems, the bread comes to him.” “And where does he go to become a good man?” The young man stood thinking. Then he picked up the loaf. “The man who drove us out lives near my father. His sons are dead. He eats alone.” He broke the loaf in two. “Shall we go together?” Xenophon took half the bread. “You lead the way.”\n",
+    "sourceCitation": "Xenophon, Memorabilia 4.8.1–11; Apology 23, 27–28 and Hellenica 2.4.43. Independently composed course adaptation, not a verbatim quotation. https://www.gutenberg.org/files/1177/1177-h/1177-h.htm",
+    "notesMarkdown": "The meeting and shared loaf are invented. The young man from the trial hears about Socrates’ character and the help he gave his friends in Memorabilia 4.8.1–11. The smile and escape story draw on Apology 23, 27–28. The civic oath comes from Hellenica 2.4.43. The last question recalls Lesson 5."
   },
   "wordStudy": {
     "label": "Word Study — Character and evidence",

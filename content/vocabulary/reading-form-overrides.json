@@ -620,34 +620,60 @@
     },
     "κοινη": null
   },
+  "45": {
+    "αποφευγω": {
+      "form": "ἀποφυγόντας",
+      "english": "having been acquitted"
+    },
+    "καταστασισ": {
+      "form": "καταστάσει",
+      "english": "condition"
+    }
+  },
   "46": {
     "πασχω": {
-      "form": "πεπόνθει",
-      "english": "he had suffered"
+      "form": "πεπόνθαμεν",
+      "english": "we have suffered"
+    },
+    "μεμφομαι": {
+      "form": "ἐμέμφου",
+      "english": "you used to criticize"
+    },
+    "οιομαι": {
+      "form": "ᾤμην",
+      "english": "I supposed"
+    },
+    "οιδα": {
+      "form": "οἶδα",
+      "english": "I know"
     }
   },
   "47": {
     "λυπεομαι": {
-      "form": "λυποῦνται",
-      "english": "they grieve"
+      "form": "λυπῇ",
+      "english": "you grieve"
     },
     "κατηγορια": {
-      "form": "κατηγορίαι",
-      "english": "accusations"
+      "form": "κατηγορίας",
+      "english": "accusation"
     },
     "ομολογια": {
       "form": "ὁμολογίαν",
-      "english": "agreement"
+      "english": "admission"
     }
   },
   "48": {
     "προστιθημι": {
-      "form": "προστίθεμεν",
-      "english": "we attribute"
+      "form": "προσέθηκεν",
+      "english": "he added"
     },
     "συγχεω": {
-      "form": "συνέχεεν",
-      "english": "he confused"
+      "form": "συγχέῃς",
+      "english": "you confuse"
+    },
+    "αναμιμνησκομαι": {
+      "form": "ἀνεμνήσθη",
+      "english": "he recalled"
     }
   }
 }

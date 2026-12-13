@@ -209,215 +209,271 @@
     "title": "Τί ἴσμεν περὶ τοῦ Σωκράτους;",
     "audioPlaceholder": "Reading audio has not yet been recorded.",
     "introduction": [
-      "Xenophon, Apology 20–23; contextual comparison with Memorabilia 1.2.9–12. 350 Greek words in 7 paragraphs.",
-      "Based on Apology 20–23 with a separately labeled comparison to Memorabilia 1.2.9–12. Associations with Critias and Alcibiades are context, not substitute formal charges or proof of individual jurors’ motives. Reporting and perfect-system examples are course compositions.",
+      "Xenophon, Apology 14–18; contextual comparison with Memorabilia 1.2.9–12. 399 Greek words in 7 paragraphs.",
+      "The fictional father and son hear the uproar in Xenophon’s Apology 14–18. Their quarrel draws separately on Memorabilia 1.2.9–12. One family’s losses cannot tell us why every juror voted as he did.",
       "Read once for the argument, then translate paragraph by paragraph. Attempt a complete first translation with uncertainties marked, consult glosses, then revise the sustained passage. Submit your connected English translation using the reading submission box.",
       "The vocabulary panel separates new required entries from review words. Paragraph glosses supply additional reading support; a gloss alone does not make a word or an advanced construction a production requirement."
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Σωκράτης ἐν τῇ τοῦ Ξενοφῶντος ἀπολογίᾳ περὶ τοῦ βίου μεγάλους λόγους λέγει. οὐ πάντες οἱ ἀκούοντες ἥδονται· τινὲς γὰρ θορυβοῦσιν. ὁ δὲ συγγραφεὺς ζητεῖ διὰ τί ὁ ἀνὴρ οὕτως εἴρηκεν. οὐκ ἀρκεῖ φάναι ὅτι οἱ δικασταὶ κακοὶ ἦσαν. δεῖ τὰ λεγόμενα, τὴν τοῦ λέγοντος γνώμην καὶ τὴν τῶν ἀκουόντων ἀπόκρισιν χωρὶς ἐξετάζειν.",
+        "greek": "Τῇ δὲ τῆς δίκης ἡμέρᾳ νεανίας τις πρὸ τοῦ δικαστηρίου ἐντυγχάνει τῷ πατρί. «ἥκεις ἄρα καὶ σύ, ὦ πάτερ.» «βούλομαι γὰρ ἀκοῦσαι τούτου τοῦ ἀνδρὸς ὃς τὸν ἐμὸν υἱὸν δεδίδαχε πρὸς πᾶν ὅ τι ἂν λέγω ἀντερωτᾶν.» «ἐγγὺς τοίνυν αὐτοῦ σοι στατέον· ἤδη γὰρ χαλεπῶς ἀκούεις.» «τοῦτό γε ἤκουσα.»",
         "gloss": [
           {
-            "greek": "ἥδονται",
-            "english": "are pleased"
+            "greek": "πρὸ τοῦ δικαστηρίου",
+            "english": "outside the court"
           },
           {
-            "greek": "θορυβοῦσιν",
-            "english": "make an uproar"
+            "greek": "ἐντυγχάνει",
+            "english": "meets"
           },
           {
-            "greek": "εἴρηκεν",
-            "english": "has spoken; perfect active"
+            "greek": "δεδίδαχε",
+            "english": "has taught"
           },
           {
-            "greek": "φάναι",
-            "english": "to say; infinitive of φημί"
+            "greek": "ὅ τι ἂν λέγω",
+            "english": "whatever I say"
           },
           {
-            "greek": "χωρὶς",
-            "english": "separately"
+            "greek": "ἀντερωτᾶν",
+            "english": "to ask a question in return"
+          },
+          {
+            "greek": "στατέον",
+            "english": "one must stand"
           }
         ]
       },
       {
-        "greek": "Ὁ Σωκράτης τὴν ἑαυτοῦ ἐλευθερίαν καὶ σωφροσύνην προβάλλει. τῶν γὰρ ἐπιθυμιῶν κεκρατηκέναι φησίν, καὶ οὐ χρήματα παρὰ τῶν συνόντων εἰληφέναι. ὅσα δὲ λέγει οἱ ἀκούοντες οὐ πάντες ὁμοίως δέχονται. ὁ μὲν νομίζει τοῦτο τεκμήριον ἀρετῆς εἶναι, ὁ δὲ μέμφεται τῇ μεγαληγορίᾳ. ἡ αὐτὴ φωνὴ δύναται διαφόρους κρίσεις κινεῖν.",
+        "greek": "μόλις δὲ χώραν ἐν τοῖς τελευταίοις εὑρίσκουσιν. ὁ μὲν παῖς πολλάκις ἑώρακε τὸν Σωκράτη ἐν τῇ ἀγορᾷ, ὁ δὲ πατὴρ οὐδεπώποτε. «τίς οὖν ἐστιν;» «ὁ τῷ Ἑρμογένει διαλεγόμενος.» «ἐκεῖνος ὁ μικρός; ἐγὼ δὲ τῆς μητρός σου ἀκούων ὅσον δύναται παρὰ σοὶ διπλάσιον αὐτὸν ᾤμην εἶναι.»",
         "gloss": [
           {
-            "greek": "προβάλλει",
-            "english": "puts forward"
+            "greek": "μόλις",
+            "english": "with difficulty"
           },
           {
-            "greek": "κεκρατηκέναι",
-            "english": "to have mastered; perfect infinitive"
+            "greek": "ἐν τοῖς τελευταίοις",
+            "english": "among those at the back"
           },
           {
-            "greek": "συνόντων",
-            "english": "associates"
+            "greek": "ἑώρακε",
+            "english": "has seen"
           },
           {
-            "greek": "εἰληφέναι",
-            "english": "to have taken; perfect infinitive"
+            "greek": "οὐδεπώποτε",
+            "english": "never yet"
           },
           {
-            "greek": "μέμφεται",
-            "english": "criticizes; with dative"
+            "greek": "διπλάσιον",
+            "english": "twice as large"
           },
           {
-            "greek": "κινεῖν",
-            "english": "to stir"
+            "greek": "ᾤμην",
+            "english": "I supposed"
           }
         ]
       },
       {
-        "greek": "Ἐν ἑτέρῳ δὲ βιβλίῳ, τοῖς Ἀπομνημονεύμασιν, ὁ Ξενοφῶν περὶ Κριτίου καὶ Ἀλκιβιάδου γράφει. οὗτοι τῷ Σωκράτει συνεγένοντο, ἔπειτα δὲ πολλὰ κακὰ τῇ πόλει ἐποίησαν. ὁ κατηγορῶν τὴν συνουσίαν αἰτίαν ποιεῖται· ὁ δὲ Ξενοφῶν ἀπολογεῖται καὶ ἐξετάζει πῶς ἐχρῶντο τῇ παιδείᾳ. οὐ τὸν αὐτὸν λόγον ἐν τοῖς δύο βιβλίοις ἀναγιγνώσκομεν.",
+        "greek": "παύεται δὲ γελῶν ὁ πατήρ. «ἆρά ποτε Κριτίαν εἶδες αὐτῷ συνόντα;» «οὐκ ἔγωγε. ὅτε γὰρ πρῶτον Σωκράτει ἐνέτυχον, ἤδη ἐτεθνήκει Κριτίας.» «ἐγὼ δ᾽ ᾔδη πολλοὺς οὓς Κριτίας καὶ οἱ τριάκοντα ἐκ τῆς πατρίδος ἐξήλασαν. εἷς δ᾽ ἦν καὶ ὁ ἐμὸς ἀδελφός. μηνὸς δ᾽ ὕστερον καὶ ἡμεῖς ἐφύγομεν. ἆρ᾽ ἐπιλέλησαι ἃ πεπόνθαμεν; καὶ μὴν καὶ ἀκήκοας οἷά ἐστιν ἃ Ἀλκιβιάδης δέδρακε. ἀμφοτέροις δὲ συνουσία πρὸς Σωκράτη ἐγένετο. τί οὖν θαυμαστὸν εἰ συνάπτω τὰ τούτων ὀνόματα τῷ ἐκείνου;»",
         "gloss": [
           {
-            "greek": "Ἀπομνημονεύμασιν",
-            "english": "Memorabilia"
+            "greek": "συνόντα",
+            "english": "associating with"
           },
           {
-            "greek": "συνεγένοντο",
-            "english": "associated; aorist"
+            "greek": "ἐτεθνήκει",
+            "english": "had died"
           },
           {
-            "greek": "συνουσίαν",
+            "greek": "ᾔδη",
+            "english": "I knew"
+          },
+          {
+            "greek": "ἐξήλασαν",
+            "english": "drove out"
+          },
+          {
+            "greek": "ἐπιλέλησαι",
+            "english": "have you forgotten"
+          },
+          {
+            "greek": "πεπόνθαμεν",
+            "english": "we have suffered"
+          },
+          {
+            "greek": "δέδρακε",
+            "english": "has done"
+          },
+          {
+            "greek": "συνουσία",
             "english": "association"
           },
           {
-            "greek": "αἰτίαν ποιεῖται",
-            "english": "makes an accusation"
-          },
-          {
-            "greek": "ἐχρῶντο",
-            "english": "used; with dative"
-          },
-          {
-            "greek": "παιδείᾳ",
-            "english": "education"
+            "greek": "συνάπτω",
+            "english": "I connect"
           }
         ]
       },
       {
-        "greek": "Πρὸ τῆς δίκης ἡ πόλις πολλὰ πεπόνθει. πόλεμος καὶ ἧττα καὶ στάσις τοὺς πολίτας ἐβεβλάφεσαν. τινὲς φίλους ἀπολωλέκεσαν, ἄλλοι ἐκ τῆς πατρίδος ἔφυγον. ἀλλὰ ταῦτα μνημονεύειν οὐ ταὐτόν ἐστι τῷ εἰδέναι τί ἕκαστος τῶν δικαστῶν ἐνόμιζεν. τὸ παρεληλυθὸς τὴν δίκην φωτίζει, οὐ μὴν ἀντὶ μαρτυρίας περὶ πάσης γνώμης ἐστίν.",
+        "greek": "«ὦ πάτερ, ὁ θεῖος κατελθὼν τί οἴκαδε ἤνεγκεν;» «ἱμάτιον. τί δή;» «φεύγων δὲ τί εἰλήφει;» «ἱμάτιον καὶ ἀργύριον ὀλίγον καὶ τοὺς αὐλούς.» «πολλάκις αὐτῷ ἐμέμφου ὅτι τοὺς αὐλοὺς ἀπέδοτο. τίς δ᾽ αὐτὸν αὐλεῖν ἐδίδαξεν;» «ἐγώ.» «τίς δὲ πωλεῖν;»",
         "gloss": [
           {
-            "greek": "πεπόνθει",
-            "english": "had suffered; pluperfect"
+            "greek": "θεῖος",
+            "english": "uncle"
           },
           {
-            "greek": "ἐβεβλάφεσαν",
-            "english": "had harmed; pluperfect"
+            "greek": "κατελθὼν",
+            "english": "on returning from exile"
           },
           {
-            "greek": "ἀπολωλέκεσαν",
-            "english": "had lost; pluperfect active"
+            "greek": "εἰλήφει",
+            "english": "had taken"
           },
           {
-            "greek": "πατρίδος",
-            "english": "homeland"
+            "greek": "αὐλούς",
+            "english": "pipes"
           },
           {
-            "greek": "παρεληλυθὸς",
-            "english": "past; perfect participle"
+            "greek": "ἐμέμφου",
+            "english": "you used to criticize"
           },
           {
-            "greek": "φωτίζει",
-            "english": "illuminates"
+            "greek": "ἀπέδοτο",
+            "english": "sold"
+          },
+          {
+            "greek": "αὐλεῖν",
+            "english": "to play the pipes"
           }
         ]
       },
       {
-        "greek": "Ἐρωτῶμεν οὖν τί ἴσμεν καὶ τί οἰόμεθα. οἶδα ὅτι ὁ Ξενοφῶν τοῦτο γέγραφεν· οὐκ οἶδα ὅτι πᾶς δικαστὴς διὰ τὴν αὐτὴν αἰτίαν ὠργίσθη. ἴσμεν τὰ ἐν τῷ βιβλίῳ γεγραμμένα, ἀλλὰ δεῖ τὴν ἀπόδειξιν περὶ τοῦ πράγματος ζητεῖν. τὸ οἶδα μορφὴν παρακειμένου ἔχει, νῦν δὲ γνῶσιν δηλοῖ. τὸ δὲ ᾔδειν γνῶσιν ἐν παρελθόντι χρόνῳ.",
-        "gloss": [
-          {
-            "greek": "ἴσμεν",
-            "english": "we know"
-          },
-          {
-            "greek": "οἶδα",
-            "english": "I know"
-          },
-          {
-            "greek": "γέγραφεν",
-            "english": "has written"
-          },
-          {
-            "greek": "ὠργίσθη",
-            "english": "became angry"
-          },
-          {
-            "greek": "γνῶσιν",
-            "english": "knowledge"
-          },
-          {
-            "greek": "ᾔδειν",
-            "english": "I knew"
-          }
-        ]
-      },
-      {
-        "greek": "Συγκρίνωμεν τρεῖς λόγους. ὁ κατήγορος εἶπεν· ὁ κατήγορος εἴρηκεν· ὁ κατήγορος ἤδη εἰρήκει πρὶν τὸν ἄλλον ἀποκρίνασθαι. ὁ μὲν πρῶτος τὴν πρᾶξιν διηγεῖται, ὁ δὲ δεύτερος τὸν εἰρημένον λόγον πρὸς τὸ νῦν συνάπτει, ὁ δὲ τρίτος πρὸς χρόνον ἤδη παρελθόντα. οὐ πᾶσα τοιαύτη διαφορὰ ἐν μιᾷ ἀγγλικῇ λέξει φαίνεται.",
+        "greek": "ταῦτα μὲν εἰρήκει ὁ νεανίας, ὁ δὲ πατὴρ τέως μὲν σιγᾷ, ἔπειτα δέ φησιν· «εὖ γε ταύτην τὴν τέχνην μεμάθηκας. ἀλλὰ μετὰ τῆς αὐτῆς ἀκριβείας ἀπόκριναί μοι. εἰ τἀλλότρια πωλεῖν ἐδίδαξα αὐτόν, ἆρ᾽ ἂν ἔτι ὑπὲρ ἐμοῦ ἔλεγες;» «οὐ δῆτα. ἀλλ᾽ ἆρα Σωκράτης ἐκείνους ταῦτα ποιεῖν δεδίδαχεν;» «οὐκ οἶδα. ἀκούω μὲν αὐτὸν πολλοὺς πεπαιδευκέναι, ἀλλ᾽ ἄλλο ἀκοῦσαι καὶ ἄλλο εἰδέναι. τὸν μὲν ἀδελφὸν γιγνώσκω· τὰ δ᾽ ἐκείνων διάφορα. τῶν γὰρ ἐκείνοις πρὸς Σωκράτη εἰρημένων οὐδεμίαν γνῶσιν ἔχω. διὰ τοῦτο καὶ ἦλθον.»",
         "gloss": [
           {
             "greek": "εἰρήκει",
             "english": "had spoken"
           },
           {
-            "greek": "ἀποκρίνασθαι",
-            "english": "to reply"
+            "greek": "τέως",
+            "english": "for a while"
           },
           {
-            "greek": "εἰρημένον",
-            "english": "spoken; perfect passive participle"
+            "greek": "μεμάθηκας",
+            "english": "you have learned"
           },
           {
-            "greek": "συνάπτει",
-            "english": "connects"
+            "greek": "ἀκριβείας",
+            "english": "precision"
           },
           {
-            "greek": "παρελθόντα",
-            "english": "past"
+            "greek": "τἀλλότρια",
+            "english": "other people’s property"
           },
           {
-            "greek": "ἀγγλικῇ",
-            "english": "English; course terminology"
+            "greek": "οὐκ οἶδα",
+            "english": "I do not know"
+          },
+          {
+            "greek": "διάφορα",
+            "english": "different"
+          },
+          {
+            "greek": "γνῶσιν",
+            "english": "knowledge"
+          },
+          {
+            "greek": "πεπαιδευκέναι",
+            "english": "to have educated"
           }
         ]
       },
       {
-        "greek": "Ἡ δὲ δικαιοσύνη τῆς κρίσεως καὶ ἀκρίβειαν τῶν λόγων αἰτεῖ. ἄλλο «ὁ ἀνὴρ τούτοις συνῆν», ἄλλο «ὁ ἀνὴρ πάντα τὰ ἐκείνων ἔργα δεδίδαχεν». τὸ δεύτερον πλείονος ἀποδείξεως δεῖται. οὕτω καὶ τὸν Σωκράτη καὶ τοὺς ἀντιλέγοντας ἀκούομεν, μὴ τὴν φιλίαν ἀντὶ τοῦ τεκμηρίου τιθέντες μηδὲ τὴν ὀργὴν ἀντὶ τοῦ λόγου.",
+        "greek": "«ὁμοίως τοίνυν κρῖνε κἀκεῖνον καὶ σαυτόν. τεκμήριον ζήτει· τοῦτο γὰρ πλείονος ἀποδείξεως δεῖται.» πρὶν δὲ τὸν πατέρα ἀποκρίνασθαι σιγὴ γίγνεται. χρόνον μέν τινα ὁ πατὴρ συνίησιν ἃ λέγει Σωκράτης. ἐπεὶ δὲ λέγει ὅσα ὁ θεὸς αὐτῷ σεσήμαγκεν, ἅμα πολλοὶ θορυβοῦσιν. μόλις δὲ ἀκούει τοῦ Ἀπόλλωνος τοὔνομα. «τί φησιν;» «ἐρομένου Χαιρεφῶντος ἐν Δελφοῖς ἀνελεῖν φησι τὸν θεὸν μηδένα εἶναι ἑαυτοῦ ἐλευθεριώτερον μηδὲ δικαιότερον μηδὲ σωφρονέστερον.»",
         "gloss": [
           {
-            "greek": "ἀκρίβειαν",
-            "english": "precision"
+            "greek": "πλείονος ἀποδείξεως δεῖται",
+            "english": "needs more proof"
           },
           {
-            "greek": "αἰτεῖ",
-            "english": "demands"
+            "greek": "ὁμοίως",
+            "english": "in the same way"
           },
           {
-            "greek": "συνῆν",
-            "english": "associated with"
+            "greek": "κἀκεῖνον",
+            "english": "that man too"
           },
           {
-            "greek": "δεδίδαχεν",
-            "english": "has taught"
+            "greek": "συνίησιν",
+            "english": "understands"
           },
           {
-            "greek": "ἀντιλέγοντας",
-            "english": "those objecting"
+            "greek": "σεσήμαγκεν",
+            "english": "has indicated"
           },
           {
-            "greek": "τιθέντες",
-            "english": "putting"
+            "greek": "θορυβοῦσιν",
+            "english": "raise an uproar"
+          },
+          {
+            "greek": "τοὔνομα",
+            "english": "the name"
+          },
+          {
+            "greek": "ἐρομένου Χαιρεφῶντος",
+            "english": "when Chaerephon asked"
+          },
+          {
+            "greek": "ἀνελεῖν",
+            "english": "to have given an oracular answer"
+          }
+        ]
+      },
+      {
+        "greek": "διπλάσιος ὁ θόρυβος γίγνεται. «ἐλευθερίαν δὲ πόσην ἡμῖν τοσαῦτα πεπονθόσι κατέλιπεν ὁ τούτου μαθητὴς Κριτίας;» βοᾷ ὁ πατήρ. ἐπιστρέφεται ὁ υἱός· ὑπὸ γὰρ ὀργῆς ὁ γέρων τῇ ἑαυτοῦ φωνῇ κεκράτηκε τῆς τοῦ Σωκράτους. «ὦ πάτερ, βούλει ἀκούειν ἃ λέγει;» κατανεύει ὁ γέρων. «ἔα τοίνυν ἐμὲ ἀκούειν.»",
+        "gloss": [
+          {
+            "greek": "ἐλευθερίαν",
+            "english": "freedom"
+          },
+          {
+            "greek": "πεπονθόσι",
+            "english": "having suffered"
+          },
+          {
+            "greek": "κατέλιπεν",
+            "english": "left"
+          },
+          {
+            "greek": "ἐπιστρέφεται",
+            "english": "turns round"
+          },
+          {
+            "greek": "ὑπὸ γὰρ ὀργῆς",
+            "english": "in anger"
+          },
+          {
+            "greek": "φωνῇ",
+            "english": "voice"
+          },
+          {
+            "greek": "κεκράτηκε",
+            "english": "has overpowered"
+          },
+          {
+            "greek": "κατανεύει",
+            "english": "nods assent"
+          },
+          {
+            "greek": "ἔα",
+            "english": "allow"
           }
         ]
       }
     ],
-    "translation": "Socrates makes lofty claims about his life in Xenophon’s Apology. Not all the listeners are pleased: some make an uproar. The writer asks why the man has spoken this way. It is not enough to say that the jurors were bad. We must examine separately what was said, the speaker’s intention, and the listeners’ response.\n\nSocrates puts forward his own freedom and moderation. He says that he has mastered his desires and has not taken money from his associates. The listeners do not all receive what he says in the same way. One considers it evidence of virtue; another criticizes the lofty speech. The same utterance can provoke different judgments.\n\nIn another work, the Memorabilia, Xenophon writes about Critias and Alcibiades. These two associated with Socrates and later did much harm to the city. The accuser makes their association an accusation; Xenophon defends Socrates and examines how they used their education. We are not reading the same argument in the two works.\n\nBefore the trial the city had suffered much. War, defeat, and civil conflict had harmed the citizens. Some had lost friends; others went into exile from their homeland. Remembering these things is not the same as knowing what each juror thought. The past illuminates the trial, but it is not testimony about every opinion.\n\nWe therefore ask what we know and what we suppose. I know that Xenophon has written this; I do not know that every juror became angry for the same reason. We know what is written in the book, but must seek evidence concerning the event. Oida has perfect form but expresses present knowledge. Ēidein expresses knowledge at a past time.\n\nLet us compare three statements. The accuser spoke; the accuser has spoken; the accuser had already spoken before the other replied. The first narrates the act, the second connects the utterance with the present, and the third with a past reference time. Not every such difference appears in a single English word.\n\nJustice in judgment also demands precision in statements. “The man associated with them” is one thing; “The man has taught all their actions” another. The second needs more evidence. In this way we listen both to Socrates and to his opponents, putting neither friendship in place of evidence nor anger in place of argument.\n",
-    "sourceCitation": "Xenophon, Apology 20–23; contextual comparison with Memorabilia 1.2.9–12. Independently composed course adaptation, not a verbatim quotation. https://www.gutenberg.org/files/1171/1171-h/1171-h.htm",
-    "notesMarkdown": "Based on Apology 20–23 with a separately labeled comparison to Memorabilia 1.2.9–12. Associations with Critias and Alcibiades are context, not substitute formal charges or proof of individual jurors’ motives. Reporting and perfect-system examples are course compositions."
+    "translation": "On the day of the trial a young man finds his father outside the court. “You have come after all!” “I want to hear the man who has taught my son to question every word I say.” “Then you must stand close to him, Father. You have already lost much of your hearing.” “I heard that.”\n\nThey find a place near the back. The son has often seen Socrates in the marketplace. His father has never seen him. “Which is he?” “The one talking to Hermogenes.” “That little man? From what your mother says about his power over you, I supposed him to be twice that size.”\n\nThe smile leaves the father’s face. “Did you ever see Critias with him?” “No. By the time I first met Socrates, Critias was dead.” “I knew men whom Critias and the Thirty drove from their homeland. Your uncle was one. We followed him a month later. Have you forgotten what we have suffered? And you have heard what Alcibiades did. Both men kept company with Socrates. Is it so strange that I connect their names with his?”\n\n“Father, what did my uncle bring back when he came home?” “His cloak. Why?” “And what had he taken with him?” “A cloak, a little money, and his flute.” “You have often criticized him for selling the flute. Who taught him to play?” “I did.” “And who taught him to sell it?”\n\nWhen the young man had said this, his father was silent for a moment. “You have learned that trick very well. Now answer me with equal precision. If I had taught him to sell what belonged to another man, would you still defend me?” “No. Did Socrates teach those two to do what they did?” “I hear he has educated many people, but hearing and knowing are two different things. I know my brother. Those two are a different matter. I have no knowledge of what passed between them and Socrates. That is why I wanted to come.”\n\n“Then judge him in the same way you want me to judge you. Ask for evidence. That claim needs more proof.” Before the father can reply, the court falls silent. For a time the father can follow the defense. Then Socrates speaks of the signs he has received from the god. Several voices rise together. Above the uproar the old man hears the name of Apollo. “What does he say?” “That Chaerephon asked at Delphi, and the god answered that no one was freer, more just, or more self-controlled than Socrates.”\n\nThe uproar doubles. “And how much freedom did his pupil Critias leave us after all we suffered?” the father cries. His son turns. In his anger the old man has drowned out the answer. “Father, do you want to hear him?” The old man nods. “Then let me listen.”\n",
+    "sourceCitation": "Xenophon, Apology 14–18; contextual comparison with Memorabilia 1.2.9–12. Independently composed course adaptation, not a verbatim quotation. https://www.gutenberg.org/files/1171/1171-h/1171-h.htm",
+    "notesMarkdown": "The fictional father and son hear the uproar in Xenophon’s Apology 14–18. Their quarrel draws separately on Memorabilia 1.2.9–12. One family’s losses cannot tell us why every juror voted as he did."
   },
   "wordStudy": {
     "label": "Word Study — Knowing and supposing",

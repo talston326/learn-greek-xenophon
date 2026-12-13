@@ -1404,5 +1404,27 @@
     "necessity": "Necessary rendering correction; no Greek or scoring change",
     "production_status": "Released; production readback and rendering checks passed",
     "production_commit": "b3d14c4c6ca11ae8d33c5048c3d646c1c67f8fe5"
+  },
+  {
+    "id": "N45-48",
+    "batch": "2026-12-13",
+    "title": "Dramatize the defense, trial and recollection of Socrates",
+    "scope": "Lessons 45–48, all 29 reading paragraphs, English models and 219 glosses",
+    "necessity": "Approved narrative rewrite",
+    "correction_status": "Prepared and reviewed in context for authorized release",
+    "decision": "Preserve requirements and assessments. Separate invented family dialogue from the Apology, Memorabilia and Hellenica. Align vocabulary forms and source notes.",
+    "production_status": "See 0052 and release verification",
+    "production_commit": "",
+    "coverage": [
+      "45. Hermogenes examines the preparation of a defense. Perfect and pluperfect passive, dative of agent, participle and infinitive.",
+      "46. Hearing, knowing and experience. Active perfects, pluperfects and forms of οἶδα. Retain A15 genitive.",
+      "47. The son reports present courtroom speech, including embedded subjects and negation. Adapt B10 to second-person singular and U03 to the actual substantival participles.",
+      "48. Hermogenes’ past report uses optatives, retained indicative and nonfinite time. Genitive absolute for reading aloud. Reconciliation and the Lesson 5 callback are a dramatic synthesis."
+    ],
+    "validation": [
+      "Generator parity, 375/399/400/425 words, all 55 card lemmas and dictionary forms retained, unchanged nonreading lesson data",
+      "Module IV, gloss and focused Attic regression checks, site build and eight desktop/mobile render checks",
+      "Guarded 0052 executed twice in a rolled-back transaction. Preserve existing gloss slots and archive prior overrides. No independent philological sign-off."
+    ]
   }
 ]

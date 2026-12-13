@@ -209,26 +209,59 @@
     "title": "Τί φησιν ὁ Σωκράτης;",
     "audioPlaceholder": "Reading audio has not yet been recorded.",
     "introduction": [
-      "Xenophon, Apology 10–26, selected connected passages. 369 Greek words in 7 paragraphs.",
-      "A connected teaching adaptation of Xenophon’s Apology 10–26. Present reporting frames and transitions are composed for instruction. Plato’s courtroom speeches and proposed penalties are not inserted. The death scene belongs to the separate Culture/History discussion of Plato’s Phaedo.",
+      "Xenophon, Apology 10–26, selected connected passages. 400 Greek words in 7 paragraphs.",
+      "The son retells earlier testimony before the exchange with Meletus in Xenophon’s Apology 10–26. The family conversation and the example of a guide on a journey are invented.",
       "Read once for the argument, then translate paragraph by paragraph. Attempt a complete first translation with uncertainties marked, consult glosses, then revise the sustained passage. Submit your connected English translation using the reading submission box.",
       "The vocabulary panel separates new required entries from review words. Paragraph glosses supply additional reading support; a gloss alone does not make a word or an advanced construction a production requirement."
     ],
     "paragraphs": [
       {
-        "greek": "Ὁ Ξενοφῶν τὴν τοῦ Σωκράτους ἀπολογίαν διηγεῖται καὶ τὰς αἰτίας προτίθησιν. ὁ κατήγορος φησὶ τὸν Σωκράτη τοὺς μὲν τῆς πόλεως θεοὺς οὐ νομίζειν, καινὰ δὲ δαιμόνια εἰσφέρειν καὶ τοὺς νέους διαφθείρειν. ταῦτα κατηγορίαι εἰσίν, οὐχ ὑπὸ τοῦ ἀναγιγνώσκοντος ἤδη ὁμολογούμενα. πρῶτον οὖν ἀκριβῶς ἀκούσωμεν τί ἕκαστος λέγει, ἔπειτα δὲ πῶς ἀποκρίνεται ὁ Σωκράτης.",
+        "greek": "Ὁ νεανίας προσκύπτει πρὸς τὸ οὖς τοῦ πατρὸς ᾧ ἄμεινον ἀκούει. «φησὶ χρῆναι ἡμᾶς σκοπεῖν εἰ ἀληθῆ ὁ θεὸς περὶ αὐτοῦ εἴρηκεν.» «ἀλλ᾽ ἄνωθεν ἄρξαι,» ὑποφθέγγεται ὁ πατήρ· «οὐδὲ γὰρ τὰ ἡμίση τῆς κατηγορίας ἤκουσα. πιστῶς οὖν μοι ἀνάφερε ἃ ἑκάτερος λέγει· ἃ δὲ αὐτὸς οἴει, ταῦτα ἐρεῖς ἐπειδὰν οἴκαδε ἔλθωμεν.»",
         "gloss": [
           {
-            "greek": "προτίθησιν",
-            "english": "sets out"
+            "greek": "προσκύπτει",
+            "english": "leans close"
           },
           {
-            "greek": "νομίζειν",
-            "english": "to acknowledge, recognize here"
+            "greek": "οὖς",
+            "english": "ear"
+          },
+          {
+            "greek": "ἄνωθεν",
+            "english": "from the beginning"
+          },
+          {
+            "greek": "ὑποφθέγγεται",
+            "english": "says quietly"
+          },
+          {
+            "greek": "τὰ ἡμίση",
+            "english": "half"
+          },
+          {
+            "greek": "κατηγορίας",
+            "english": "accusation"
+          },
+          {
+            "greek": "πιστῶς",
+            "english": "faithfully"
+          },
+          {
+            "greek": "ἀνάφερε",
+            "english": "report"
+          }
+        ]
+      },
+      {
+        "greek": "«Μέλητος μὲν τοίνυν φησὶ Σωκράτη οὓς ἡ πόλις νομίζει θεοὺς οὐ νομίζειν, ἕτερα δὲ δαιμόνια καινὰ εἰσφέρειν καὶ τοὺς νέους διαφθείρειν. ὁ δὲ Σωκράτης ἐρωτᾷ πῶς ἂν λέγοι Μέλητος αὐτὸν τοὺς θεοὺς οὐ τιμᾶν, ἐπεὶ τοσοῦτοι ἑωράκασιν αὐτὸν ἐπὶ τῶν δημοσίων βωμῶν καὶ ἐν τοῖς κοινοῖς ἱεροῖς θύοντα. καὶ αὐτῷ φησι Μελήτῳ ἐξεῖναι τότε ἰδεῖν αὐτὸν θύοντα.»",
+        "gloss": [
+          {
+            "greek": "νομίζει",
+            "english": "acknowledges"
           },
           {
             "greek": "δαιμόνια",
-            "english": "divine things"
+            "english": "divine beings"
           },
           {
             "greek": "εἰσφέρειν",
@@ -239,17 +272,12 @@
             "english": "to corrupt"
           },
           {
-            "greek": "ὁμολογούμενα",
-            "english": "accepted"
-          }
-        ]
-      },
-      {
-        "greek": "Ὁ Σωκράτης ἀποκρίνεται ὅτι τοῖς θεοῖς θύει καὶ ἐν τοῖς κοινοῖς ἱεροῖς. λέγει δὲ πολλοὺς αὐτὸν θύοντα ἑωρακέναι. οὐκ ἀρκεῖ μόνον φάναι «θεοὺς νομίζω», ἀλλὰ τὰ ἔργα μάρτυρας παρέχει. περὶ δὲ τοῦ δαιμονίου σημεῖου τὴν μαντικὴν παραβάλλει. καὶ οἱ ἄλλοι γὰρ διὰ φωνῶν καὶ ὀρνίθων σημεῖα παρὰ τῶν θεῶν ζητοῦσιν.",
-        "gloss": [
+            "greek": "ἑωράκασιν",
+            "english": "have seen"
+          },
           {
-            "greek": "θύει",
-            "english": "sacrifices"
+            "greek": "βωμῶν",
+            "english": "altars"
           },
           {
             "greek": "ἱεροῖς",
@@ -257,79 +285,95 @@
           },
           {
             "greek": "θύοντα",
-            "english": "sacrificing; participle after perception"
-          },
+            "english": "sacrificing"
+          }
+        ]
+      },
+      {
+        "greek": "«τί δὲ περὶ τῆς φωνῆς ἧς ἀκούει;» «φησὶ τοὺς τῇ μαντικῇ χρωμένους νομίζειν ὅτι οἱ θεοὶ διὰ τῶν ὀρνίθων αὐτοῖς σημαίνουσιν ἃ χρὴ ποιεῖν. τί δή ποτε οὖν, ἐρωτᾷ, τῷ μὲν ὄρνιθος ἀκούσαντι πιστεύουσιν ὅταν λέγῃ ὅτι ὁ θεὸς αὐτὸν ἀποτρέπει, τοῦ δὲ φωνῆς ἀκούσαντος κατηγοροῦσιν ὡς καινὸν δαιμόνιον εἰσφέροντος;» μέλλει τι ἀποκρίνεσθαι ὁ πατήρ, ὁ δὲ τὸν δάκτυλον πρὸς τὰ χείλη προσφέρει. «σῖγα· νῦν γὰρ Μέλητον ἐρωτᾷ.»",
+        "gloss": [
           {
-            "greek": "ἑωρακέναι",
-            "english": "to have seen; perfect infinitive"
-          },
-          {
-            "greek": "μαντικὴν",
+            "greek": "μαντικῇ",
             "english": "divination"
+          },
+          {
+            "greek": "χρωμένους",
+            "english": "those who practice"
           },
           {
             "greek": "ὀρνίθων",
             "english": "birds"
+          },
+          {
+            "greek": "σημαίνουσιν",
+            "english": "give signs"
+          },
+          {
+            "greek": "ἀποτρέπει",
+            "english": "warns off"
+          },
+          {
+            "greek": "κατηγοροῦσιν",
+            "english": "they accuse"
+          },
+          {
+            "greek": "χείλη",
+            "english": "lips"
+          },
+          {
+            "greek": "σῖγα",
+            "english": "be quiet"
           }
         ]
       },
       {
-        "greek": "Ὁ μὲν κατήγορος καινὰ εἰσφέρειν αὐτὸν λέγει, ὁ δὲ Σωκράτης τὴν ἑαυτοῦ πρᾶξιν ταῖς τῶν ἄλλων συγκρίνει. ἐνταῦθα δεῖ τὸν ἀναγιγνώσκοντα δύο φωνὰς διακρίνειν. ὁ Ξενοφῶν γράφει ὅτι ὁ Σωκράτης φησὶ τοὺς θεοὺς αὐτῷ σημαίνειν. ὁ συγγραφεὺς τὸν λόγον παραδίδωσιν· ὁ Σωκράτης τὴν ἀπόκρισιν ποιεῖται· οἱ θεοὶ τῆς ἐν τῇ ἀποκρίσει πράξεως ὑποκείμενόν εἰσιν.",
+        "greek": "ἐνταῦθα δὴ πάντα σαφῶς ἀκούει ὁ γέρων. «εἰπὲ δή μοι, ὦ Μέλητε, τίνα τῶν νέων ἐκ χρηστοῦ πονηρὸν πεποίηκα; τίνα πλείω τοῦ δέοντος πίνειν ἐδίδαξα; τίνα ἀργὸν πεποίηκα;» «ἀλλ᾽ οἶδα τούτους,» φησὶν ὁ Μέλητος, «οὓς πέπεικας σοὶ μᾶλλον ἢ τοῖς γονεῦσι πείθεσθαι.» λαμβάνεται τοῦ καρποῦ τοῦ παιδὸς ὁ πατήρ. «τοῦτ᾽ ἐκεῖνο.»",
         "gloss": [
           {
             "greek": "ἐνταῦθα",
-            "english": "here"
+            "english": "at this point"
           },
           {
-            "greek": "σημαίνειν",
-            "english": "to give signs"
-          },
-          {
-            "greek": "παραδίδωσιν",
-            "english": "transmits"
-          },
-          {
-            "greek": "ὑποκείμενόν",
-            "english": "subject; supported grammatical term"
-          },
-          {
-            "greek": "ἀποκρίσει",
-            "english": "response"
-          }
-        ]
-      },
-      {
-        "greek": "Περὶ δὲ τῶν νέων ὁ Σωκράτης τὸν Μέλητον ἐρωτᾷ. φησὶ δεῖν δηλοῦν τίνα αὐτὸς ἐκ χρηστοῦ πονηρὸν πεποίηκεν. οὐ γὰρ τὴν συνουσίαν μόνον ἀλλὰ τὴν βλάβην ἀποδεικτέον εἶναι. ὁ δὲ Μέλητος λέγει τοὺς νέους αὐτῷ μᾶλλον πείθεσθαι ἢ τοῖς γονεῦσιν. ὁ Σωκράτης οὖν περὶ παιδείας καὶ ἐπιστήμης ἀποκρίνεται, οὐ τὴν ἐρώτησιν σιωπῇ παρέρχεται.",
-        "gloss": [
-          {
-            "greek": "Μέλητον",
-            "english": "Meletus"
-          },
-          {
-            "greek": "χρηστοῦ",
-            "english": "good"
+            "greek": "ἐκ χρηστοῦ",
+            "english": "from being upright"
           },
           {
             "greek": "πονηρὸν",
             "english": "bad"
           },
           {
-            "greek": "πεποίηκεν",
-            "english": "has made"
+            "greek": "τοῦ δέοντος",
+            "english": "than is proper"
           },
           {
-            "greek": "βλάβην",
-            "english": "harm"
+            "greek": "ἀργὸν",
+            "english": "idle"
           },
           {
-            "greek": "ἀποδεικτέον",
-            "english": "must be demonstrated"
+            "greek": "πέπεικας",
+            "english": "you have persuaded"
+          },
+          {
+            "greek": "πείθεσθαι",
+            "english": "to obey"
+          },
+          {
+            "greek": "καρποῦ",
+            "english": "wrist"
           }
         ]
       },
       {
-        "greek": "Ὅταν γὰρ περὶ ὑγιείας ζητῶμεν, τῷ ἰατρῷ πειθόμεθα· περὶ δὲ πορείας τῷ τὴν ὁδὸν ἐπισταμένῳ. οὐ διὰ τοῦτο τοὺς γονέας ἀτιμάζομεν. οὕτως ὁ Σωκράτης ἀξιοῖ τὴν παιδείαν κρίνεσθαι. ὁ δὲ ἀναγιγνώσκων ἐξετάζει εἰ τὸ παράδειγμα πάντα τὰ περὶ τῶν νέων λύει. τὸν λόγον πιστῶς ἀναφέρειν δεῖ, καὶ ὅταν μὴ πάντα αὐτῷ συγχωρῶμεν.",
+        "greek": "«ὁμολογεῖ,» φησὶν ὁ παῖς· «ἀλλὰ περίμενον· περὶ παιδείας μόνης φησὶ τὴν ὁμολογίαν εἶναι. ἐρωτᾷ γὰρ ὁποτέρῳ μᾶλλον πείθῃ, ὅταν περὶ τῆς ὑγιείας κινδυνεύῃς, τῷ πατρὶ ἢ τῷ ἰατρῷ.» «τῷ ἰατρῷ δήπου.» «καὶ ἐν ὁδῷ τῷ τὴν ὁδὸν εἰδότι. ἆρ᾽ οὖν τῇ τοῦ ἰατροῦ ἐπιστήμῃ πιστεύων ἀτιμάζεις τὸν πατέρα;» ἀφίησι τὴν χεῖρα ὁ γέρων. «τοῦτο μὲν συγχωρῶ. ἡδέως δ᾽ ἂν πυθοίμην τίς τοῦτον τῶν υἱέων ἰατρὸν κατέστησεν.»",
         "gloss": [
+          {
+            "greek": "ὁμολογίαν",
+            "english": "admission"
+          },
+          {
+            "greek": "ὁποτέρῳ",
+            "english": "which of the two"
+          },
           {
             "greek": "ὑγιείας",
             "english": "health"
@@ -339,85 +383,97 @@
             "english": "doctor"
           },
           {
-            "greek": "ἐπισταμένῳ",
-            "english": "knowing"
+            "greek": "εἰδότι",
+            "english": "one who knows"
           },
           {
-            "greek": "ἀτιμάζομεν",
-            "english": "we dishonor"
+            "greek": "ἐπιστήμῃ",
+            "english": "expertise"
           },
           {
-            "greek": "πιστῶς",
-            "english": "faithfully"
+            "greek": "ἀτιμάζεις",
+            "english": "you dishonor"
           },
           {
-            "greek": "συγχωρῶμεν",
-            "english": "concede; subjunctive"
+            "greek": "συγχωρῶ",
+            "english": "I concede"
+          },
+          {
+            "greek": "κατέστησεν",
+            "english": "appointed"
           }
         ]
       },
       {
-        "greek": "Οἱ δικασταὶ οὐ πάντες πείθονται, καὶ ὁ Σωκράτης κατακρίνεται. ὁ Ξενοφῶν διηγεῖται ὅτι ὁ ἀνὴρ οὐκ ἐθέλει τιμὴν ἑαυτῷ θανάτου ἀντιτιμᾶσθαι· νομίζει γὰρ τοῦτο ὁμολογίαν ἀδικίας εἶναι. τὸν τοῦ Ξενοφῶντος λόγον ἐνταῦθα ἀναγιγνώσκομεν. ἄλλα βιβλία ἄλλους λόγους παραδίδωσιν, καὶ οὐ δεῖ αὐτοὺς εἰς μίαν ἀπολογίαν ἄνευ σημείου συνάπτειν.",
+        "greek": "λέγουσι καὶ ἄλλοι ὑπὲρ Σωκράτους. ψηφίζονται οἱ δικασταί· ἁλίσκεται Σωκράτης. περιίστανται αὐτὸν οἱ φίλοι. ἐρωτᾷ ὁ πατὴρ ὅτου ἀντιτιμῶνται. «οὐκ ἐᾷ αὐτούς,» φησὶν ὁ παῖς· «εἰ γὰρ αὐτός τινος ἀντιτιμῷτο, ὁμολογεῖν ἄν φησιν ἠδικηκέναι.» πάλιν ψηφίζονται οἱ δικασταί· θανάτου τιμῶσιν.",
         "gloss": [
           {
-            "greek": "κατακρίνεται",
+            "greek": "ψηφίζονται",
+            "english": "vote"
+          },
+          {
+            "greek": "ἁλίσκεται",
             "english": "is convicted"
           },
           {
-            "greek": "τιμὴν",
-            "english": "penalty assessment here"
+            "greek": "περιίστανται",
+            "english": "gather around"
           },
           {
-            "greek": "ἀντιτιμᾶσθαι",
-            "english": "to propose a counterpenalty"
+            "greek": "ὅτου ἀντιτιμῶνται",
+            "english": "what alternative penalty they propose"
           },
           {
-            "greek": "ὁμολογίαν",
-            "english": "admission"
+            "greek": "οὐκ ἐᾷ",
+            "english": "he does not allow"
           },
           {
-            "greek": "ἀδικίας",
-            "english": "wrongdoing"
+            "greek": "ἠδικηκέναι",
+            "english": "to have done wrong"
           },
           {
-            "greek": "συνάπτειν",
-            "english": "to join"
+            "greek": "θανάτου τιμῶσιν",
+            "english": "they impose the death penalty"
           }
         ]
       },
       {
-        "greek": "Οἱ φίλοι λυποῦνται, ὁ δὲ Σωκράτης τὴν ἑαυτοῦ γνώμην διαφυλάττει. ὁ συγγραφεὺς δείκνυσιν αὐτὸν οὐ τὸ ζῆν μόνον ἀλλὰ τὸ καλῶς ζῆν προτιμῶντα. ἡμεῖς δὲ τὸν λόγον ἀναφέροντες μὴ λανθάνωμεν τὸν ἀκούοντα περὶ τοῦ τίς λέγει. ὁ κατήγορος αἰτιᾶται, ὁ Σωκράτης ἀποκρίνεται, ὁ Ξενοφῶν ἐξηγεῖται, ὁ δὲ ἀναγιγνώσκων κρίνει. ἐν τούτῳ καὶ ἡ γραμματικὴ καὶ ἡ δικαιοσύνη ἀκρίβειαν αἰτοῦσιν.",
+        "greek": "ἐξιόντων δὲ τῶν ἄλλων μένει ὁ νεανίας. «τί λυπῇ, ὦ πάτερ; ᾤμην γάρ σε χαρήσεσθαι.» «ἤκουσάς ποτε ἐμοῦ λέγοντος ὅτι βούλομαι αὐτὸν ἀποθανεῖν;» «οὐ δῆτα.» «μέμνησαι οὖν ἃ Μέλητος περὶ υἱέων καὶ πατέρων ἔλεγεν;» ὁ παῖς θαυμάζων ἀναβλέπει. «ὅλην τὴν ἡμέραν περιέμενον πότε μοι δείξει Μέλητος τίνα σοι βλάβην οὗτος ὁ ἀνὴρ πεποίηκεν. σὺ δὲ παρ᾽ ἐμοὶ ὅλην τὴν ἡμέραν εἱστήκεις ἐπιμελούμενος ὅπως ὁ πατήρ σου ἀκούσεται.»",
         "gloss": [
           {
-            "greek": "λυποῦνται",
-            "english": "grieve"
+            "greek": "ἐξιόντων",
+            "english": "as they go out"
           },
           {
-            "greek": "διαφυλάττει",
-            "english": "maintains"
+            "greek": "λυπῇ",
+            "english": "you grieve"
           },
           {
-            "greek": "προτιμῶντα",
-            "english": "preferring"
+            "greek": "χαρήσεσθαι",
+            "english": "would be glad"
           },
           {
-            "greek": "λανθάνωμεν",
-            "english": "escape notice; subjunctive"
+            "greek": "μέμνησαι",
+            "english": "do you remember"
           },
           {
-            "greek": "αἰτιᾶται",
-            "english": "alleges"
+            "greek": "βλάβην",
+            "english": "harm"
           },
           {
-            "greek": "αἰτοῦσιν",
-            "english": "demand"
+            "greek": "εἱστήκεις",
+            "english": "you stood"
+          },
+          {
+            "greek": "ἐπιμελούμενος",
+            "english": "taking care"
           }
         ]
       }
     ],
-    "translation": "Xenophon narrates Socrates’ defense and sets out the accusations. The accuser says that Socrates does not acknowledge the city’s gods, introduces new divine things, and corrupts the young. These are accusations, not matters already accepted by the reader. Let us therefore first hear precisely what each person says, and then how Socrates replies.\n\nSocrates replies that he sacrifices to the gods, including at public sanctuaries. He says that many have seen him sacrificing. He does not merely say “I acknowledge gods,” but supplies deeds as witnesses. Concerning the divine sign, he draws a comparison with divination. Other people too seek signs from the gods through voices and birds.\n\nThe accuser says that he introduces novelties, while Socrates compares his own practice with that of others. Here the reader must distinguish two voices. Xenophon writes that Socrates says that the gods give him signs. The writer transmits the account; Socrates makes the response; the gods are the subject of the action within that response.\n\nConcerning the young, Socrates questions Meletus. He says that it must be made clear whom he has turned from good to bad. The harm, not simply the association, must be demonstrated. Meletus says that the young obey Socrates more than their parents. Socrates therefore responds about education and expertise; he does not pass over the question in silence.\n\nWhenever we investigate health, we obey the doctor; concerning a journey, we follow someone who knows the road. We do not thereby dishonor our parents. Socrates asks that education be judged in this way. The reader examines whether the example resolves every question concerning the young. We must report the argument faithfully even when we do not concede everything to it.\n\nNot all the jurors are persuaded, and Socrates is convicted. Xenophon relates that Socrates is unwilling to propose a counterpenalty in place of death: he considers this an admission of wrongdoing. We are reading Xenophon’s account here. Other works transmit other speeches, and we should not join them into a single defense without indicating the change.\n\nThe friends grieve, but Socrates maintains his own judgment. The writer depicts him as preferring not merely living but living well. When we report the argument, let us not leave the listener unaware of who is speaking. The accuser alleges, Socrates replies, Xenophon explains, and the reader judges. Here both grammar and justice demand precision.\n",
+    "translation": "The young man leans close to his father’s good ear. “He says we ought to examine what the god said about him.” “Begin further back,” his father whispers. “I missed half the accusation. Tell me faithfully what each man says. Leave your own opinions until we get home.”\n\n“Meletus says that Socrates does not acknowledge the gods of the city, that he introduces new divine beings, and that he corrupts the young. Socrates asks how Meletus can say that he does not honor the gods when so many people have seen him sacrifice at the public altars and in the common sanctuaries. He says Meletus himself could have seen him there.”\n\n“And the voice he hears?” “He says that people who practice divination believe the gods give them signs through birds. He asks why anyone who hears a bird should be believed when he reports a warning from a god, while a man who hears a voice is accused of introducing a new divinity.” His father opens his mouth. The son puts a finger to his lips. “Quiet! Now he is asking Meletus a question.”\n\nFor once the old man hears every word. “Name one young man, Meletus, whom I have turned from a good man into a bad one. Whom have I taught to drink too much? Whom have I made idle?” Meletus answers, “I know young men whom you have persuaded to obey you in preference to their parents.” The father grips his son’s wrist. “There!”\n\n“He admits it,” says the son. “Wait. He says his admission concerns education. When your health is in danger, he asks, whose advice do you follow? Your father’s or the doctor’s?” “The doctor’s, of course.” “And on a journey you follow someone who knows the road. Do you dishonor your father when you trust the doctor’s expertise?” The old man loosens his grip. “I concede that. I should still like to know who made this man a doctor of sons.”\n\nOthers speak in Socrates’ defense. The judges cast their votes. Socrates is found guilty. His friends gather round him, and the father asks what penalty they propose. “He won’t let them propose one,” the son tells him. “He says that if he proposed a penalty himself he would be admitting that he had done wrong.” The judges vote again. The sentence is death.\n\nThe young man stays where he is as the court empties. “Why do you grieve, Father? I thought you would be pleased.” “Did you hear me ask for his death?” “No.” “Do you remember what Meletus said about sons and their fathers?” The young man looks up. “All day I have been waiting for Meletus to show me the harm this man has done you. And all day you have stood here, making sure your father could hear.”\n",
     "sourceCitation": "Xenophon, Apology 10–26, selected connected passages. Independently composed course adaptation, not a verbatim quotation. https://www.gutenberg.org/files/1171/1171-h/1171-h.htm",
-    "notesMarkdown": "A connected teaching adaptation of Xenophon’s Apology 10–26. Present reporting frames and transitions are composed for instruction. Plato’s courtroom speeches and proposed penalties are not inserted. The death scene belongs to the separate Culture/History discussion of Plato’s Phaedo."
+    "notesMarkdown": "The son retells earlier testimony before the exchange with Meletus in Xenophon’s Apology 10–26. The family conversation and the example of a guide on a journey are invented."
   },
   "wordStudy": {
     "label": "Word Study — Judgment and defense",
