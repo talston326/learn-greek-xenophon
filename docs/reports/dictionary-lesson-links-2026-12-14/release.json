@@ -1,0 +1,17 @@
+{
+  "status": "published and live verified",
+  "commit": "030f788025b426ce60631a7aa18a6e9502d3a991",
+  "deploy": "6b20299fbb901fc1d1f3501b",
+  "publishedAt": "2026-12-14T17:39:16.661Z",
+  "liveLessonsChecked": 48,
+  "liveVocabularyLinksChecked": 688,
+  "localDictionaryEntriesChecked": 713,
+  "representativeLiveDictionaryEntriesChecked": 13,
+  "liveJavaScriptAndCSS": "All five assets exactly match validated build",
+  "fontSize": "Unchanged against prior span markup in all 48 rendered vocabulary lists; desktop and mobile confirmed",
+  "returnPosition": "Zero measured difference at 1440px, 390px and 320px; browser Back verified at 1440px",
+  "browserErrors": 0,
+  "externalLearnerWrites": 0,
+  "databaseWrites": 0,
+  "note": "Synthetic account/progress/site settings; live public lesson and dictionary GETs; all non-GET API requests intercepted."
+}

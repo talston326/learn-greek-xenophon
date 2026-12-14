@@ -1470,15 +1470,20 @@
     "title": "Link lesson vocabulary citations to full dictionary entries with return navigation",
     "scope": "All 48 lesson vocabulary lists; 688 dictionary citations",
     "classification": "User-requested navigation and presentation change",
-    "status": "Validated for publication",
+    "status": "Released and live verified",
     "decision": "Preserve citation text and font size; resolve exact dictionary identities and unambiguous aliases; provide Return to Lesson and restore vocabulary position after banner/font layout. Preserve existing dictionary fields and omit course examples.",
     "coverage": "All 688 rendered citations and computed typography; desktop and mobile explicit return/browser Back, search, related links, reload/retry, invalid return URLs and storage-cleared fallback. No instructional Greek or database changes.",
     "validation": [
       "docs/reports/dictionary-lesson-links-2026-12-14/README.md",
       "docs/reports/dictionary-lesson-links-2026-12-14/local-navigation.json",
-      "scripts/verify-lesson-dictionary-links.mjs"
+      "scripts/verify-lesson-dictionary-links.mjs",
+      "docs/reports/dictionary-lesson-links-2026-12-14/live-navigation.json",
+      "docs/reports/dictionary-lesson-links-2026-12-14/live-dictionary.json",
+      "docs/reports/dictionary-lesson-links-2026-12-14/release.json"
     ],
     "authorization": "User requested lesson dictionary links and easy return; existing explicit commit/push/live dictionary publication authorization continues.",
-    "production_status": "Pending authorized main-branch publication"
+    "production_status": "All 48 lessons/688 citations and desktop/mobile return behavior verified live; font sizes preserved",
+    "production_commit": "030f788025b426ce60631a7aa18a6e9502d3a991",
+    "production_deploy": "6b20299fbb901fc1d1f3501b"
   }
 ]

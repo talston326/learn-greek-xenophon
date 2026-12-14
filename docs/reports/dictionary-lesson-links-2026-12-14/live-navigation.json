@@ -1,0 +1,38 @@
+{
+  "base": "https://learn-greek-xenophon.netlify.app",
+  "mode": "live static assets, dictionary and lesson GETs",
+  "lessons": 48,
+  "citations": 688,
+  "errors": [],
+  "interceptedLearnerRequests": 58,
+  "externalWrites": 0,
+  "return1440": {
+    "positionDifference": 0,
+    "old": "20.0448px",
+    "current": "20.0448px",
+    "weight": "700",
+    "oldWeight": "700"
+  },
+  "return1440BrowserBack": {
+    "positionDifference": 0,
+    "old": "20.0448px",
+    "current": "20.0448px",
+    "weight": "700",
+    "oldWeight": "700"
+  },
+  "return390": {
+    "positionDifference": 0,
+    "old": "13.7808px",
+    "current": "13.7808px",
+    "weight": "700",
+    "oldWeight": "700"
+  },
+  "return320": {
+    "positionDifference": 0,
+    "old": "13.7808px",
+    "current": "13.7808px",
+    "weight": "700",
+    "oldWeight": "700"
+  },
+  "status": "passed"
+}
