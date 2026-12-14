@@ -8553,3 +8553,7 @@
 .classical-quotation blockquote { margin: 0; }
 .classical-quotation .greek-text { font-size: clamp(1.25rem, 2.4vw, 1.8rem); line-height: 1.6; }
 .classical-quotation figcaption { margin-top: 1rem; font-size: .95rem; }
+
+/* Keep the lesson dictionary citation's existing typography. */
+.vocab-entry__dictionary-link { color: inherit; text-decoration: underline; text-underline-offset: .14em; }
+.vocab-entry__dictionary-link:hover { color: var(--usc-garnet); }

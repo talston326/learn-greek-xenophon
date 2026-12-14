@@ -26,6 +26,31 @@
   let resultsScroll = 0;
   let lastSelectedLink = null;
 
+  function readLessonReturn() {
+    const value = new URL(location.href).searchParams.get('returnTo');
+    if (!value) return null;
+    try {
+      const url = new URL(value, location.href);
+      const number = (url.searchParams.get('lesson') || '1').replace(/^lesson-/, '');
+      if (url.origin !== location.origin || !/^\/lesson(?:\.html)?$/.test(url.pathname) || !/^\d+$/.test(number) || Number(number) < 1) return null;
+      return {url: url.href, label: `← Return to Lesson ${Number(number)}`};
+    } catch { return null; }
+  }
+  const lessonReturn = readLessonReturn();
+  let lessonReturnBar = null;
+  function lessonReturnLink() {
+    const link = element('a', lessonReturn.label, 'secondary-button');
+    link.href = lessonReturn.url;
+    link.dataset.dictionaryReturnLesson = '';
+    return link;
+  }
+  if (lessonReturn) {
+    lessonReturnBar = element('nav', null, 'dictionary-detail-actions');
+    lessonReturnBar.setAttribute('aria-label', 'Return to lesson');
+    lessonReturnBar.appendChild(lessonReturnLink());
+    root.prepend(lessonReturnBar);
+  }
+
   function element(tag, text, className, lang) {
     const el = document.createElement(tag);
     if (text !== undefined && text !== null) el.textContent = text;
@@ -69,13 +94,16 @@
   }
   function detailHeader() {
     detail.replaceChildren();
+    const actions = element('div', null, 'dictionary-detail-actions');
+    if (lessonReturn) actions.appendChild(lessonReturnLink());
     const back = element('button', '← Back to results', 'secondary-button');
     back.type = 'button'; back.dataset.dictionaryBack = '';
-    back.addEventListener('click', () => showResults(true)); detail.appendChild(back);
+    back.addEventListener('click', () => showResults(true)); actions.appendChild(back); detail.appendChild(actions);
   }
   function showResults(push = false, restoreFocus = true) {
     detailController?.abort(); selectedKey = null;
     detail.hidden = true; tableWrap.hidden = false; paginationEl.hidden = false;
+    if (lessonReturnBar) lessonReturnBar.hidden = false;
     if (push) history.pushState({}, '', stateURL(null));
     render();
     if (restoreFocus) {
@@ -147,6 +175,7 @@
     const controller = detailController; selectedKey = key;
     if (push) history.pushState({}, '', stateURL(key));
     tableWrap.hidden = true; paginationEl.hidden = true; detail.hidden = false;
+    if (lessonReturnBar) lessonReturnBar.hidden = true;
     detailHeader(); const loading = element('p', 'Loading full entry…'); loading.role = 'status'; detail.appendChild(loading);
     detail.scrollIntoView({block: 'start', behavior: 'instant'});
     try {

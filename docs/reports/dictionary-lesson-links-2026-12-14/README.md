@@ -1,0 +1,13 @@
+# Lesson vocabulary dictionary links — December 14, 2026
+
+The existing small Dictionary citation beneath each lesson vocabulary item now opens the complete Greek–English dictionary entry. The citation text and typography are preserved. Underlining identifies the link. The dictionary provides Return to Lesson N alongside Back to results, and retains that lesson context during searches, related-entry navigation, reload and retry.
+
+Return links carry the lesson/page and vocabulary row anchor. Session storage records the row’s viewport position; restoration waits for fonts and the lesson banner. Browser Back also returns to the row. If storage is unavailable or the viewport changes, the anchor provides a centered fallback. External or nonlesson return URLs are ignored. No dictionary course examples are displayed.
+
+The build generates a public index of exact NFC dictionary keys and unambiguous citation/lexical aliases. It retains accents, diaereses and iota subscripts for identity, resolves all 688 vocabulary citations across 48 lessons, and fails if a citation cannot resolve. Special cases include ἕπομαι → ἕπεται, ὑλακτέω → ὑλακτεῖ, χαίρω → χαίρει, and σκευοφόρον → σκευοφόρα. Exact dictionary keys take priority over aliases, including τις versus τίς.
+
+Validation: JavaScript syntax, assembled site build, vocabulary reconciliation, clean diff, and rendered navigation checks for all 48 lessons/688 citations. The browser compares every rendered citation with the authored text and confirms its destination exists; it compares computed link font size and weight with the prior span markup on all lessons. Desktop 1440px and mobile 390px/320px return checks restore the row with zero measured position difference. Explicit return, browser Back, reload, dictionary search, related links, transient failure/retry, both dictionary directions and invalid-return handling are covered. A fresh deep link with storage cleared restores focus to the vocabulary link. Full dictionary rendering regression covers all 713 entries.
+
+Account/progress/site-policy APIs use synthetic fixtures. Local lesson and dictionary APIs use course/previously verified API fixtures; live verification allows real lesson/dictionary GETs. All non-GET API requests are intercepted, so no learner records are changed. These checks establish navigation/rendering behavior, not a new linguistic review. No instructional Greek, source lexical records, historical migrations, grading or database content changes are included.
+
+Publication uses the existing authorized main-branch Netlify workflow. Live verification and release identifiers will be recorded after publication.

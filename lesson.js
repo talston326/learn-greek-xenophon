@@ -18,6 +18,7 @@
   let isEditMode = false;
   let editorVersions = null;
   let practiceReturnPadding = null;
+  let dictionaryReturnRestored = false;
 
   if (!shell) {
     return;
@@ -378,6 +379,59 @@
     `;
   }
 
+  function dictionaryCitation(item, groupIndex, itemIndex) {
+    const normalize = value => String(value || "").normalize("NFC").trim().replace(/\s+/g, " ").toLocaleLowerCase("el-GR");
+    const head = value => normalize(value).split(",")[0].replace(/^(ὁ|ἡ|τό|τὸ|οἱ|αἱ|τά|τὰ)\s+/, "").trim();
+    const citation = item.dictionaryForm || item.lemma || item.greek;
+    const index = window.xenophonDictionaryEntryIndex || {};
+    const candidate = [item.lemma, head(citation), head(item.greek)].map(normalize).find(value => Object.hasOwn(index, value));
+    const returnURL = new URL(window.location.href);
+    returnURL.searchParams.set("lesson", String(lesson.number));
+    returnURL.searchParams.set("page", String(page.page));
+    returnURL.hash = `dictionary-vocabulary-${groupIndex}-${itemIndex}`;
+    const query = new URLSearchParams({returnTo: returnURL.pathname + returnURL.search + returnURL.hash});
+    if (candidate) query.set("entry", index[candidate]);
+    else query.set("search", item.lemma || head(citation));
+    return `<a class="greek-text vocab-entry__dictionary-link" lang="grc" data-dictionary-vocabulary-link href="greek-english-vocabulary.html?${escapeHtml(query.toString())}" title="Open full dictionary entry">${escapeHtml(citation)}</a>`;
+  }
+
+  function bindDictionaryVocabularyLinks() {
+    shell.querySelectorAll('[data-dictionary-vocabulary-link]').forEach(link => {
+      const rememberPosition = () => {
+        const returnTo = new URL(link.href).searchParams.get('returnTo');
+        const row = link.closest('li');
+        dictionaryReturnRestored = false;
+        try {
+          sessionStorage.setItem('xenophon-dictionary-return:' + returnTo, JSON.stringify({top: row.getBoundingClientRect().top, width: window.innerWidth}));
+        } catch { /* The return anchor also works when storage is unavailable. */ }
+        try { history.replaceState(history.state, '', returnTo); } catch { /* Native link navigation remains available. */ }
+      };
+      link.addEventListener('click', rememberPosition);
+      link.addEventListener('auxclick', rememberPosition);
+    });
+  }
+
+  function restoreDictionaryVocabularyPosition() {
+    if (dictionaryReturnRestored || !/^#dictionary-vocabulary-\d+-\d+$/.test(location.hash)) return;
+    const row = document.getElementById(location.hash.slice(1));
+    if (!row) return;
+    let saved;
+    try { saved = JSON.parse(sessionStorage.getItem('xenophon-dictionary-return:' + location.pathname + location.search + location.hash)); } catch { /* Use the anchor below. */ }
+    const restore = () => requestAnimationFrame(() => {
+      if (!row.isConnected) return;
+      dictionaryReturnRestored = true;
+      if (saved && Number.isFinite(saved.top) && saved.width === window.innerWidth) {
+        window.scrollTo({top: row.getBoundingClientRect().top + window.scrollY - saved.top, behavior: 'instant'});
+      } else row.scrollIntoView({block: 'center', behavior: 'instant'});
+      row.querySelector('[data-dictionary-vocabulary-link]')?.focus({preventScroll: true});
+    });
+    const bannerReady = [...shell.querySelectorAll('.lesson-hero img')].map(image => image.complete ? Promise.resolve() : new Promise(resolve => {
+      image.addEventListener('load', resolve, {once: true});
+      image.addEventListener('error', resolve, {once: true});
+    }));
+    Promise.all([document.fonts?.ready, ...bannerReady]).then(restore);
+  }
+
   function renderVocabulary() {
     const vocabularyGroups = (lesson.vocabulary || []).filter((group) => group.items?.length);
 
@@ -392,12 +446,12 @@
           <a class="lesson-flashcard-link secondary-button" href="${activityUrl("vocab-flashcards", 1)}">Vocabulary Flashcards</a>
         </div>
         <div class="vocab-document">
-          ${vocabularyGroups.map((group) => `
+          ${vocabularyGroups.map((group, groupIndex) => `
             <section class="vocab-group">
               <h3>${escapeHtml(group.category)}</h3>
               <ul>
-                ${group.items.map((item) => `
-                  <li>
+                ${group.items.map((item, itemIndex) => `
+                  <li id="dictionary-vocabulary-${groupIndex}-${itemIndex}">
                     <span class="vocab-entry__term">
                       <strong class="greek-text" lang="grc">${escapeHtml(item.greek)}</strong>
                       ${item.audioUrl ? `<button class="vocab-audio-button" type="button" data-vocab-audio="${escapeHtml(item.audioUrl)}" aria-label="Hear ${escapeHtml(item.greek)}">Play audio</button>` : ""}
@@ -405,7 +459,7 @@
                     </span>
                     <span class="vocab-entry__dash" aria-hidden="true">—</span>
                     <span class="vocab-entry__gloss">${escapeHtml(item.english)}</span>
-                    <span class="vocab-entry__dictionary">Dictionary: <span class="greek-text" lang="grc">${escapeHtml(item.dictionaryForm || item.lemma || item.greek)}</span></span>
+                    <span class="vocab-entry__dictionary">Dictionary: ${dictionaryCitation(item, groupIndex, itemIndex)}</span>
                   </li>
                 `).join("")}
               </ul>
@@ -1871,6 +1925,7 @@
     if (!isEditMode) {
       updateGateControls();
       bindVocabularyAudio();
+      bindDictionaryVocabularyLinks();
       bindLessonNavigation();
       window.xenophonReadingTranslation?.bind(shell, lesson);
     }
@@ -2036,6 +2091,7 @@
 
     scrollAfterPractice();
     window.xenophonRestoreFeedbackLocation?.();
+    restoreDictionaryVocabularyPosition();
 
     if (lesson && page) {
       window.xenophonLessonProgress?.markSegment({
@@ -2048,5 +2104,7 @@
   }
 
   window.addEventListener('hashchange', scrollAfterPractice);
+  window.addEventListener('hashchange', restoreDictionaryVocabularyPosition);
+  window.addEventListener('pageshow', restoreDictionaryVocabularyPosition);
   init();
 }());

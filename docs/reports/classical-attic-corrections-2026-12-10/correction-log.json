@@ -1464,5 +1464,21 @@
     ],
     "production_commit": "a07898ff1b03b65c9f83981bd069885f200855c0",
     "production_deploy": "6b2021856b33169f5ee6222c"
+  },
+  {
+    "id": "D03",
+    "title": "Link lesson vocabulary citations to full dictionary entries with return navigation",
+    "scope": "All 48 lesson vocabulary lists; 688 dictionary citations",
+    "classification": "User-requested navigation and presentation change",
+    "status": "Validated for publication",
+    "decision": "Preserve citation text and font size; resolve exact dictionary identities and unambiguous aliases; provide Return to Lesson and restore vocabulary position after banner/font layout. Preserve existing dictionary fields and omit course examples.",
+    "coverage": "All 688 rendered citations and computed typography; desktop and mobile explicit return/browser Back, search, related links, reload/retry, invalid return URLs and storage-cleared fallback. No instructional Greek or database changes.",
+    "validation": [
+      "docs/reports/dictionary-lesson-links-2026-12-14/README.md",
+      "docs/reports/dictionary-lesson-links-2026-12-14/local-navigation.json",
+      "scripts/verify-lesson-dictionary-links.mjs"
+    ],
+    "authorization": "User requested lesson dictionary links and easy return; existing explicit commit/push/live dictionary publication authorization continues.",
+    "production_status": "Pending authorized main-branch publication"
   }
 ]
