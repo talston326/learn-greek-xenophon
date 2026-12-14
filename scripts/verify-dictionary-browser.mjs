@@ -35,6 +35,8 @@ async function open(key){
   await page.evaluate(key=>{const url=new URL(location.href);url.searchParams.set('entry',key);history.replaceState({},'',url);window.dispatchEvent(new PopStateEvent('popstate'));},key);
   await page.locator('[data-dictionary-detail] h2').filter({hasText:fixture.entries[key].lemma}).waitFor();
   assert.equal(await page.locator('[data-dictionary-detail] h2').textContent(),fixture.entries[key].lemma);
+  assert.equal(await page.locator('.dictionary-example').count(),0,key+' has no course examples');
+  assert.equal(await page.getByRole('heading',{name:'Examples from the course',exact:true}).count(),0,key+' course-example heading removed');
   assert.equal(await page.locator('.dictionary-principal-parts tbody tr').count(),fixture.entries[key].partOfSpeech==='verb'?6:0,key);
 }
 try{
@@ -50,7 +52,7 @@ try{
   await page.locator('[data-dictionary-search]').fill('');
   await page.getByRole('button',{name:'Next',exact:true}).click();assert.match(await page.locator('.dictionary-pagination').innerText(),/Page 2 of/);
   await page.locator('.dictionary-table [data-entry-key]').first().click();await page.locator('[data-dictionary-detail] h2').waitFor();await page.locator('[data-dictionary-back]').click();assert.match(await page.locator('.dictionary-pagination').innerText(),/Page 2 of/);
-  const keys=live?['ἀναφέρω','πόλις','καλός','οἶδα','τις','τίς','ὑλακτεῖ','χρή','Ἐρχία','Γρύλλος','βλέπω','βλέπει']:Object.keys(fixture.entries);
+  const keys=live?['ἄγει','ἀναφέρω','πόλις','καλός','οἶδα','τις','τίς','ὑλακτεῖ','χρή','Ἐρχία','Γρύλλος','βλέπω','βλέπει']:Object.keys(fixture.entries);
   for(const key of keys){await open(key);report.entries++;if(report.entries%100===0)console.log('Rendered dictionary entries:',report.entries);}
   await page.goto(base+'/english-greek-vocabulary.html?search=report');await page.locator('[data-entry-key="ἀναφέρω"]').first().waitFor();await page.locator('[data-entry-key="ἀναφέρω"]').first().click();await page.locator('.dictionary-principal-parts').waitFor();
   await page.setViewportSize({width:390,height:844});

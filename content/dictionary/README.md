@@ -6,6 +6,12 @@ usage/construction notes, selected principal parts for 213 verb entries, related
 course words, and attributed lexical references. 667 records also include an
 unchanged course reading paragraph and its aligned English translation.
 
+Course examples are no longer displayed in dictionary entries, at the user’s
+request. The existing source records are retained as historical authoring data.
+The old selector could match an auxiliary from a multiword inflection rather
+than the target word; these associations must receive fresh contextual review
+before any future reuse.
+
 The 892 underlying lesson vocabulary rows, their IDs, their lesson links, their
 short contextual glosses, and every learner record remain independent of these
 entries. Reading-form entries such as λέγει remain searchable and explicitly link

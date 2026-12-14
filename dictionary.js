@@ -117,17 +117,6 @@
     paragraphs(section('Etymology and word formation'), entry.etymology);
     paragraphs(section('Grammar'), entry.grammar);
     if (entry.usageNotes?.length) paragraphs(section('Usage and constructions'), entry.usageNotes);
-    if (entry.examples?.length) {
-      const s = section('Examples from the course');
-      for (const example of entry.examples) {
-        const block = element('div', null, 'dictionary-example');
-        block.appendChild(safeLink(`${example.lessonLabel}, paragraph ${example.paragraph}`, `lesson.html?lesson=${example.lessonSlug.replace('lesson-', '')}&page=1`));
-        block.appendChild(element('p', example.greek, 'dictionary-greek', 'grc'));
-        if (example.english) block.appendChild(element('p', example.english));
-        else if (example.glosses?.length) paragraphs(block, example.glosses.map(g => `${g.greek} — ${g.english}`));
-        const note = element('details'); note.append(element('summary', 'About this course passage'), element('p', example.sourceNote, 'dictionary-source-note')); block.appendChild(note); s.appendChild(block);
-      }
-    }
     if (entry.relatedWords?.length) {
       const s = section('Related words'); const links = element('div', null, 'dictionary-related');
       for (const related of entry.relatedWords) { const link = entryLink(related); link.title = related.meaning; links.appendChild(link); } s.appendChild(links);

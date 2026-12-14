@@ -1,0 +1,8 @@
+{
+  "base": "http://127.0.0.1:8793",
+  "mode": "assembled dist; database-verified API fixture",
+  "entries": 713,
+  "errors": [],
+  "externalWrites": 0,
+  "status": "passed"
+}
