@@ -1,0 +1,20 @@
+{
+  "mode": "apply",
+  "entries": 713,
+  "revision": "dictionary-2026-12-14-v1",
+  "entryFileSha256": "1491596a6e79ff2fb1e93e123bd66e7689e033c664d5fd441d452f4450a9dd2f",
+  "targetHost": "ep-crimson-cloud-am8xg5xt.c-5.us-east-1.aws.neon.tech",
+  "preservedBefore": {
+    "vocabulary_items": {
+      "count": 1025,
+      "hash": "a54dc65bba8814ad1541863f9a069cfecabcc9aa985b124456588f09c14301e7"
+    },
+    "lesson_vocabulary": {
+      "count": 1061,
+      "hash": "540a8747db0064c080e020b32f479f90e6702f8c87a0e9e38b58129ff7a71044"
+    }
+  },
+  "changedEntries": 623,
+  "status": "passed",
+  "protectedVocabularyUnchanged": true
+}

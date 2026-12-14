@@ -1,0 +1,1176 @@
+{
+  "etymology": {
+    "ἀκροατής": "From ἀκροάομαι (listen to), with the agent-noun suffix -τής: a person who listens, a hearer.",
+    "ἀντίρρησις": "Formed from the ἀντιλέγω / ἀντεῖπον word family: ἀντί (against, in reply) and the speech stem ῥη-/ἐρ-. The noun in -σις names the act of speaking against or objecting.",
+    "ἀποσπάω": "ἀπό (away, off) + σπάω (draw, pull): pull or tear away.",
+    "ἀρχαιρεσία": "A compound relating ἀρχή (office, magistracy) to αἵρεσις (choosing, election): election to public office. LSJ explicitly connects it with αἵρεσις.",
+    "βούλευμα": "From βουλεύω (deliberate, plan), with -μα marking a result: a plan, resolution, or decision reached by deliberation.",
+    "διάβασις": "διά (across, through) + the βαίνω / βάσις family (go, step): a crossing, passage, or place of crossing.",
+    "διαλλαγή": "From διαλλάσσω (exchange, reconcile), as explicitly noted by LSJ; the noun denotes an exchange or a reconciliation.",
+    "διδασκαλεῖον": "From the διδάσκω / διδάσκαλος family (teach, teacher), with a place-forming ending: a place for teaching, a school.",
+    "εἰσφέρω": "εἰς (into) + φέρω (carry, bring): bring in, introduce, or contribute.",
+    "ἐξαίφνης": "An adverb related to αἴφνης (suddenly), with ἐξ- (out, from). The deeper derivation of αἴφνης is uncertain; the compound should be learned as meaning suddenly, not translated mechanically.",
+    "ἐξαλείφω": "ἐκ / ἐξ (out, away) + ἀλείφω (smear, anoint): wipe or smear out, hence erase or obliterate.",
+    "εὐνομία": "εὖ / εὐ- (well, good) + νόμος (law, custom), with the abstract-noun ending -ία: good order under law.",
+    "ἡμιόλιος": "ἡμι- (half) + the ὅλος family (whole): one whole plus a half, or one and a half times as much. LSJ explicitly associates the word with ὅλος.",
+    "θεά": "The feminine noun corresponding to θεός (god). It means goddess; the deeper history of the θεός family is disputed.",
+    "θορυβέω": "From θόρυβος (noise, uproar, disturbance), with the verb ending -έω: make an uproar or cause a disturbance.",
+    "ἱππικόν": "The substantivized neuter of ἱππικός (of horses), from ἵππος (horse). With the article, τὸ ἱππικόν denotes the cavalry as a body.",
+    "καρτερέω": "From καρτερός (strong, steadfast), related to κράτος (strength): be steadfast, persist, or endure.",
+    "καρτερία": "From the καρτερός / καρτερέω family (steadfast; endure), with -ία forming an abstract noun: steadfast endurance or perseverance.",
+    "κατορθόω": "κατά + ὀρθόω (make straight, set upright), from ὀρθός (straight, right): set right, accomplish successfully.",
+    "κοινῇ": "The feminine dative singular of κοινός (common, shared), used adverbially: in common, jointly, or publicly.",
+    "μακρόθεν": "μακρός (long, distant) + the adverbial suffix -θεν (from): from a distance, from afar.",
+    "μεγαληγορία": "Related to μεγαληγορέω and μεγαλήγορος: μεγάλος / μέγας (great) + the ἀγορεύω family (speak publicly). It denotes lofty speech or boastful, grand speaking according to context.",
+    "μέγεθος": "From μέγας (great, large), with an abstract-noun formation: greatness, magnitude, or size. LSJ explicitly connects the noun to μέγας.",
+    "μνησικακέω": "From μνησίκακος (remembering wrongs), combining the μνήμη / μιμνῄσκομαι family (memory, remember) and κακός (bad, harmful): remember injuries, bear a grudge.",
+    "ὁμόνοια": "ὁμός (same, common) + the νόος / νοῦς family (mind), with -ία: agreement of mind, concord.",
+    "πάντοτε": "παντ-, the stem of πᾶς (all), + τότε (then): at all times, always.",
+    "περιλαμβάνω": "περί (around) + λαμβάνω (take, grasp): take or grasp around, embrace, surround, or include.",
+    "σκευοφόρα": "Neuter plural of σκευοφόρος: σκεῦος (equipment, baggage) + -φόρος (carrying), from φέρω. Used substantivally in the course for baggage-carrying animals.",
+    "στενωπός": "στενός (narrow) + ὀπή (opening), as explicitly recorded by LSJ: narrow in passage; substantivally, a narrow passage or lane.",
+    "συγκρίνω": "σύν (together), assimilated to συγ- before κ, + κρίνω (separate, judge): combine or bring together for judgment, hence compare or distinguish by comparison.",
+    "συγχέω": "σύν (together), assimilated to συγ- before χ, + χέω (pour): pour or mix together, hence confuse or confound.",
+    "συναινέω": "σύν (with, together) + αἰνέω (approve, praise): agree with, assent, or consent.",
+    "σφενδονήτης": "From σφενδόνη (sling), with the agent-noun ending -της: a person who uses a sling, a slinger.",
+    "φιλοτιμία": "From φιλότιμος (loving honor), combining φιλο- (loving, fond of) and τιμή (honor), with -ία: love of honor, ambition, or eagerness for distinction.",
+    "Λύκιος": "As an ethnic adjective, from Λυκία (Lycia): Lycian. In the course it is also a man's personal name, Lycius; a personal name and an ethnic description should be distinguished by context.",
+    "Ἀβροκόμας": "Proper name. A secure historical derivation is not established in the references used for this entry; no speculative root analysis is presented.",
+    "Ἐπύαξα": "Proper name. A secure historical derivation is not established in the references used for this entry; no speculative root analysis is presented.",
+    "Ἐρχία": "Proper name. A secure historical derivation is not established in the references used for this entry; no speculative root analysis is presented.",
+    "Θάψακος": "Proper name. A secure historical derivation is not established in the references used for this entry; no speculative root analysis is presented.",
+    "Κελαιναί": "Proper name. A secure historical derivation is not established in the references used for this entry; no speculative root analysis is presented.",
+    "Κλεόκριτος": "Proper name. A secure historical derivation is not established in the references used for this entry; no speculative root analysis is presented.",
+    "Λάχης": "Proper name. A secure historical derivation is not established in the references used for this entry; no speculative root analysis is presented.",
+    "Μουνυχία": "Proper name. A secure historical derivation is not established in the references used for this entry; no speculative root analysis is presented.",
+    "Παρνασσός": "Proper name. A secure historical derivation is not established in the references used for this entry; no speculative root analysis is presented.",
+    "ἡσύχιος": "From ἥσυχος (quiet, still), with the adjective-forming ending -ιος. The deeper derivation of the ἡσυχ- family is uncertain.",
+    "Γρύλλος": "A Greek personal name. A secure historical derivation of this name is not established by the selected references."
+  },
+  "definitions": {
+    "ἀκροατής": [
+      "A listener or hearer, especially someone attending a speech or teaching; also a pupil or disciple."
+    ],
+    "ἀντίρρησις": [
+      "An objection, contradiction, or answer made against another person's statement; opposition expressed in speech."
+    ],
+    "ἀποσπάω": [
+      "Pull, tear, or drag away; separate a person or thing from something, often with ἀπό or a genitive of separation."
+    ],
+    "ἀρχαιρεσία": [
+      "Election to public office; the election of magistrates, commonly expressed in the plural."
+    ],
+    "βούλευμα": [
+      "A plan, intention, resolution, or decision reached through deliberation; also a design or scheme."
+    ],
+    "διάβασις": [
+      "The act of crossing or passing over; also a crossing-place, ford, or means of passage."
+    ],
+    "διαλλαγή": [
+      "An exchange or change; especially reconciliation, settlement of a quarrel, or restoration of friendly relations."
+    ],
+    "διδασκαλεῖον": [
+      "A place where teaching takes place: a school or schoolroom."
+    ],
+    "εἰσφέρω": [
+      "Bring or carry in; introduce a person, proposal, or new practice; contribute money or resources."
+    ],
+    "ἐξαίφνης": [
+      "Suddenly, unexpectedly, or all at once; marks an abrupt change or event."
+    ],
+    "ἐξαλείφω": [
+      "Wipe, rub, or smear out; erase writing or a name; figuratively obliterate or remove from memory."
+    ],
+    "Ἐρχία": [
+      "Erchia, an Attic deme associated with Xenophon. A place name, rather than an ordinary noun with a general English definition."
+    ],
+    "εὐνομία": [
+      "Good order in a community, especially order secured by good laws and observance of law; orderly government."
+    ],
+    "ἡμιόλιος": [
+      "One and a half times as much or as large; half as much again. For pay, an increase from one unit to one and a half units."
+    ],
+    "θορυβέω": [
+      "Make a noise or uproar, especially in a crowd or assembly; shout approval or disapproval; disturb or throw into confusion."
+    ],
+    "ἱππικόν": [
+      "The cavalry, considered as a military body or arm; substantivized neuter of the adjective ἱππικός, relating to horses or horsemanship."
+    ],
+    "καρτερέω": [
+      "Remain steadfast, persist, or persevere; endure hardship patiently; hold out against difficulty or temptation."
+    ],
+    "καρτερία": [
+      "Steadfast endurance, perseverance, or patient resistance to hardship; firmness of purpose."
+    ],
+    "κατορθόω": [
+      "Set upright or put right; carry something through successfully, achieve a purpose, or succeed."
+    ],
+    "Κλεόκριτος": [
+      "Cleocritus, a personal name. In the course's account of the restored democracy, the herald who addresses his fellow citizens after the fighting at Munychia; see Xenophon, Hellenica 2.4.20–22."
+    ],
+    "Λάχης": [
+      "Laches, a masculine personal name. The Athenian general is a speaker in Plato's dialogue Laches, in which courage is examined."
+    ],
+    "μακρόθεν": [
+      "From far away, from a distance, or at a distance. The ending emphasizes distance from a point of reference."
+    ],
+    "μεγαληγορία": [
+      "Grand or lofty speaking; an elevated manner of speech, sometimes implying boastfulness. In Xenophon's Apology it characterizes Socrates' manner of speaking in his defense."
+    ],
+    "μνησικακέω": [
+      "Remember past injuries against someone, bear malice, or hold a grudge; refuse to let an earlier wrong go."
+    ],
+    "ὁμόνοια": [
+      "Agreement of mind, concord, or unity of purpose, especially among fellow citizens."
+    ],
+    "πάντοτε": [
+      "Always, at all times, or on every occasion."
+    ],
+    "περιλαμβάνω": [
+      "Grasp or embrace; surround or enclose; include or comprehend within a larger whole or statement."
+    ],
+    "σκευοφόρα": [
+      "Baggage-carrying animals in a marching army; a substantivized neuter plural referring to animals carrying equipment and supplies."
+    ],
+    "στενωπός": [
+      "A narrow passage, lane, or street. The related adjective means narrow in passage."
+    ],
+    "συγκρίνω": [
+      "Bring together or combine; compare things with one another and judge their relationship; distinguish through comparison."
+    ],
+    "συγχέω": [
+      "Pour or mix together; confuse, confound, or disturb; blur distinctions or throw arrangements into disorder."
+    ],
+    "συναινέω": [
+      "Agree with someone, assent to a proposal, or consent; express approval or support."
+    ],
+    "σφενδονήτης": [
+      "A slinger: a soldier who throws stones or other missiles with a sling."
+    ],
+    "φιλοτιμία": [
+      "Love of honor or distinction; ambition, eagerness to excel, or rivalry for recognition. Its approval or criticism depends on context."
+    ],
+    "ἡσύχιος": [
+      "Quiet, still, or at rest; peaceful or undisturbed, describing people, places, or circumstances."
+    ],
+    "Γρύλλος": [
+      "Gryllus, a masculine personal name. In the opening course story, Gryllus is Xenophon’s father; the same name was also borne by Xenophon’s son."
+    ]
+  },
+  "principalParts": {
+    "ἀναφέρω": [
+      "ἀναφέρω",
+      "ἀνοίσω",
+      "ἀνήνεγκα / ἀνήνεγκον",
+      "ἀνενήνοχα",
+      "ἀνενήνεγμαι",
+      "ἀνηνέχθην"
+    ],
+    "ἀκούω": [
+      "ἀκούω",
+      "ἀκούσομαι",
+      "ἤκουσα",
+      "ἀκήκοα",
+      "—",
+      "ἠκούσθην"
+    ],
+    "ἄγω": [
+      "ἄγω",
+      "ἄξω",
+      "ἤγαγον",
+      "ἦχα",
+      "ἦγμαι",
+      "ἤχθην"
+    ],
+    "ἀγνοέω": [
+      "ἀγνοέω",
+      "ἀγνοήσω / ἀγνοήσομαι",
+      "ἠγνόησα",
+      "ἠγνόηκα",
+      "ἠγνόημαι",
+      "ἠγνοήθην"
+    ],
+    "ἀγωνίζομαι": [
+      "ἀγωνίζομαι",
+      "ἀγωνιοῦμαι",
+      "ἠγωνισάμην",
+      "—",
+      "ἠγώνισμαι",
+      "—"
+    ],
+    "ἀδικέω": [
+      "ἀδικέω",
+      "ἀδικήσω",
+      "ἠδίκησα",
+      "ἠδίκηκα",
+      "ἠδίκημαι",
+      "ἠδικήθην"
+    ],
+    "αἱρέομαι": [
+      "αἱρέομαι",
+      "αἱρήσομαι",
+      "εἱλόμην",
+      "—",
+      "ᾕρημαι",
+      "ᾑρέθην"
+    ],
+    "αἰσχύνομαι": [
+      "αἰσχύνομαι",
+      "αἰσχυνοῦμαι",
+      "ᾐσχυνάμην",
+      "—",
+      "—",
+      "ᾐσχύνθην"
+    ],
+    "ἀλλάττω": [
+      "ἀλλάττω",
+      "ἀλλάξω",
+      "ἤλλαξα",
+      "ἤλλαχα",
+      "ἤλλαγμαι",
+      "ἠλλάγην / ἠλλάχθην"
+    ],
+    "ἁμαρτάνω": [
+      "ἁμαρτάνω",
+      "ἁμαρτήσομαι",
+      "ἥμαρτον",
+      "ἡμάρτηκα",
+      "ἡμάρτημαι",
+      "ἡμαρτήθην"
+    ],
+    "ἀμύνω": [
+      "ἀμύνω",
+      "ἀμυνῶ",
+      "ἤμυνα",
+      "—",
+      "—",
+      "—"
+    ],
+    "ἀναβαίνω": [
+      "ἀναβαίνω",
+      "ἀναβήσομαι",
+      "ἀνέβην",
+      "ἀναβέβηκα",
+      "—",
+      "—"
+    ],
+    "ἀναγιγνώσκω": [
+      "ἀναγιγνώσκω",
+      "ἀναγνώσομαι",
+      "ἀνέγνων",
+      "ἀνέγνωκα",
+      "ἀνέγνωσμαι",
+      "ἀνεγνώσθην"
+    ],
+    "ἀναμιμνῄσκομαι": [
+      "ἀναμιμνῄσκομαι",
+      "ἀναμνήσομαι",
+      "ἀνεμνησάμην",
+      "—",
+      "ἀναμέμνημαι",
+      "ἀνεμνήσθην"
+    ],
+    "ἀντιλέγω": [
+      "ἀντιλέγω",
+      "ἀντερῶ",
+      "ἀντεῖπον",
+      "ἀντείρηκα",
+      "ἀντείρημαι",
+      "ἀντερρήθην"
+    ],
+    "ἀπέρχομαι": [
+      "ἀπέρχομαι",
+      "ἄπειμι / ἀπελεύσομαι",
+      "ἀπῆλθον",
+      "ἀπελήλυθα",
+      "—",
+      "—"
+    ],
+    "ἀποθνῄσκω": [
+      "ἀποθνῄσκω",
+      "ἀποθανοῦμαι",
+      "ἀπέθανον",
+      "τέθνηκα",
+      "—",
+      "—"
+    ],
+    "ἀποκρίνομαι": [
+      "ἀποκρίνομαι",
+      "ἀποκρινοῦμαι",
+      "ἀπεκρινάμην",
+      "—",
+      "ἀποκέκριμαι",
+      "—"
+    ],
+    "ἀπολογέομαι": [
+      "ἀπολογέομαι",
+      "ἀπολογήσομαι",
+      "ἀπελογησάμην",
+      "—",
+      "ἀπολελόγημαι",
+      "—"
+    ],
+    "ἀποσπάω": [
+      "ἀποσπάω",
+      "ἀποσπάσω",
+      "ἀπέσπασα",
+      "ἀπέσπακα",
+      "ἀπέσπασμαι",
+      "ἀπεσπάσθην"
+    ],
+    "ἀποφεύγω": [
+      "ἀποφεύγω",
+      "ἀποφεύξομαι",
+      "ἀπέφυγον",
+      "ἀποπέφευγα",
+      "—",
+      "—"
+    ],
+    "ἁρμόττω": [
+      "ἁρμόττω",
+      "ἁρμόσω",
+      "ἥρμοσα",
+      "ἥρμοκα",
+      "ἥρμοσμαι",
+      "ἡρμόσθην"
+    ],
+    "ἀφαιρέω": [
+      "ἀφαιρέω",
+      "ἀφαιρήσω",
+      "ἀφεῖλον",
+      "ἀφῄρηκα",
+      "ἀφῄρημαι",
+      "ἀφῃρέθην"
+    ],
+    "ἀφίημι": [
+      "ἀφίημι",
+      "ἀφήσω",
+      "ἀφῆκα",
+      "ἀφεῖκα",
+      "ἀφεῖμαι",
+      "ἀφείθην"
+    ],
+    "ἀφίστημι": [
+      "ἀφίστημι",
+      "ἀποστήσω",
+      "ἀπέστησα / ἀπέστην",
+      "ἀφέστηκα",
+      "ἀφέσταμαι",
+      "ἀπεστάθην"
+    ],
+    "βαδίζω": [
+      "βαδίζω",
+      "βαδιοῦμαι",
+      "ἐβάδισα",
+      "βεβάδικα",
+      "—",
+      "—"
+    ],
+    "βαίνω": [
+      "βαίνω",
+      "βήσομαι",
+      "ἔβην",
+      "βέβηκα",
+      "—",
+      "—"
+    ],
+    "βουλεύομαι": [
+      "βουλεύομαι",
+      "βουλεύσομαι",
+      "ἐβουλευσάμην",
+      "—",
+      "βεβούλευμαι",
+      "ἐβουλεύθην"
+    ],
+    "βούλομαι": [
+      "βούλομαι",
+      "βουλήσομαι",
+      "—",
+      "—",
+      "βεβούλημαι",
+      "ἐβουλήθην"
+    ],
+    "γίγνομαι": [
+      "γίγνομαι",
+      "γενήσομαι",
+      "ἐγενόμην",
+      "γέγονα",
+      "γεγένημαι",
+      "—"
+    ],
+    "γιγνώσκω": [
+      "γιγνώσκω",
+      "γνώσομαι",
+      "ἔγνων",
+      "ἔγνωκα",
+      "ἔγνωσμαι",
+      "ἐγνώσθην"
+    ],
+    "δεῖ": [
+      "δεῖ",
+      "δεήσει",
+      "ἐδέησε(ν)",
+      "δεδέηκε(ν)",
+      "—",
+      "—"
+    ],
+    "διαλέγομαι": [
+      "διαλέγομαι",
+      "διαλέξομαι",
+      "διελεξάμην",
+      "—",
+      "διείλεγμαι",
+      "διελέχθην"
+    ],
+    "δύναμαι": [
+      "δύναμαι",
+      "δυνήσομαι",
+      "—",
+      "—",
+      "δεδύνημαι",
+      "ἐδυνήθην / ἠδυνήθην"
+    ],
+    "εἶμι": [
+      "εἶμι",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    "εἰσφέρω": [
+      "εἰσφέρω",
+      "εἰσοίσω",
+      "εἰσήνεγκα",
+      "εἰσενήνοχα",
+      "εἰσενήνεγμαι",
+      "εἰσηνέχθην"
+    ],
+    "ἐξαλείφω": [
+      "ἐξαλείφω",
+      "ἐξαλείψω",
+      "ἐξήλειψα",
+      "—",
+      "ἐξαλήλιμμαι",
+      "ἐξηλείφθην"
+    ],
+    "ἔρχομαι": [
+      "ἔρχομαι",
+      "εἶμι / ἐλεύσομαι",
+      "ἦλθον",
+      "ἐλήλυθα",
+      "—",
+      "—"
+    ],
+    "ἐπανέρχομαι": [
+      "ἐπανέρχομαι",
+      "ἐπάνειμι / ἐπανελεύσομαι",
+      "ἐπανῆλθον",
+      "ἐπανελήλυθα",
+      "—",
+      "—"
+    ],
+    "ἔχω": [
+      "ἔχω",
+      "ἕξω / σχήσω",
+      "ἔσχον",
+      "ἔσχηκα",
+      "ἔσχημαι",
+      "—"
+    ],
+    "ἐσθίω": [
+      "ἐσθίω",
+      "ἔδομαι",
+      "ἔφαγον",
+      "ἐδήδοκα",
+      "ἐδήδεσμαι",
+      "—"
+    ],
+    "ἐπίσταμαι": [
+      "ἐπίσταμαι",
+      "ἐπιστήσομαι",
+      "—",
+      "—",
+      "—",
+      "ἠπιστήθην"
+    ],
+    "εὑρίσκω": [
+      "εὑρίσκω",
+      "εὑρήσω",
+      "ηὗρον / εὗρον",
+      "ηὕρηκα / εὕρηκα",
+      "ηὕρημαι / εὕρημαι",
+      "ηὑρέθην / εὑρέθην"
+    ],
+    "θορυβέω": [
+      "θορυβέω",
+      "θορυβήσω",
+      "ἐθορύβησα",
+      "τεθορύβηκα",
+      "τεθορύβημαι",
+      "ἐθορυβήθην"
+    ],
+    "καίω": [
+      "καίω",
+      "καύσω",
+      "ἔκαυσα",
+      "κέκαυκα",
+      "κέκαυμαι",
+      "ἐκαύθην"
+    ],
+    "κάμνω": [
+      "κάμνω",
+      "καμοῦμαι",
+      "ἔκαμον",
+      "κέκμηκα",
+      "—",
+      "—"
+    ],
+    "καρτερέω": [
+      "καρτερέω",
+      "καρτερήσω",
+      "ἐκαρτέρησα",
+      "κεκαρτέρηκα",
+      "κεκαρτέρημαι",
+      "—"
+    ],
+    "κατορθόω": [
+      "κατορθόω",
+      "κατορθώσω",
+      "κατώρθωσα",
+      "κατώρθωκα",
+      "κατώρθωμαι",
+      "κατωρθώθην"
+    ],
+    "κεῖμαι": [
+      "κεῖμαι",
+      "κείσομαι",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    "λαμβάνω": [
+      "λαμβάνω",
+      "λήψομαι",
+      "ἔλαβον",
+      "εἴληφα",
+      "εἴλημμαι",
+      "ἐλήφθην"
+    ],
+    "λέγω": [
+      "λέγω",
+      "ἐρῶ / λέξω",
+      "εἶπον / ἔλεξα",
+      "εἴρηκα",
+      "εἴρημαι",
+      "ἐρρήθην / ἐλέχθην"
+    ],
+    "μανθάνω": [
+      "μανθάνω",
+      "μαθήσομαι",
+      "ἔμαθον",
+      "μεμάθηκα",
+      "—",
+      "—"
+    ],
+    "μέλλω": [
+      "μέλλω",
+      "μελλήσω",
+      "ἐμέλλησα",
+      "—",
+      "—",
+      "—"
+    ],
+    "μνησικακέω": [
+      "μνησικακέω",
+      "μνησικακήσω",
+      "ἐμνησικάκησα",
+      "—",
+      "—",
+      "—"
+    ],
+    "οἶδα": [
+      "οἶδα",
+      "εἴσομαι",
+      "—",
+      "οἶδα",
+      "—",
+      "—"
+    ],
+    "οἴομαι": [
+      "οἴομαι",
+      "οἰήσομαι",
+      "—",
+      "—",
+      "—",
+      "ᾠήθην"
+    ],
+    "ὁράω": [
+      "ὁράω",
+      "ὄψομαι",
+      "εἶδον",
+      "ἑόρακα / ἑώρακα",
+      "ἑώραμαι / ὦμμαι",
+      "ὤφθην"
+    ],
+    "παλαίω": [
+      "παλαίω",
+      "παλαίσω",
+      "ἐπάλαισα",
+      "πεπάλαικα",
+      "—",
+      "—"
+    ],
+    "πάσχω": [
+      "πάσχω",
+      "πείσομαι",
+      "ἔπαθον",
+      "πέπονθα",
+      "—",
+      "—"
+    ],
+    "περιλαμβάνω": [
+      "περιλαμβάνω",
+      "περιλήψομαι",
+      "περιέλαβον",
+      "περιείληφα",
+      "περιείλημμαι",
+      "περιελήφθην"
+    ],
+    "πίνω": [
+      "πίνω",
+      "πίομαι",
+      "ἔπιον",
+      "πέπωκα",
+      "πέπομαι",
+      "ἐπόθην"
+    ],
+    "πίπτω": [
+      "πίπτω",
+      "πεσοῦμαι",
+      "ἔπεσον",
+      "πέπτωκα",
+      "—",
+      "—"
+    ],
+    "πορεύομαι": [
+      "πορεύομαι",
+      "πορεύσομαι",
+      "—",
+      "—",
+      "πεπόρευμαι",
+      "ἐπορεύθην"
+    ],
+    "πράττω": [
+      "πράττω",
+      "πράξω",
+      "ἔπραξα",
+      "πέπραχα / πέπραγα",
+      "πέπραγμαι",
+      "ἐπράχθην"
+    ],
+    "προσέχω": [
+      "προσέχω",
+      "προσέξω / προσσχήσω",
+      "προσέσχον",
+      "προσέσχηκα",
+      "—",
+      "—"
+    ],
+    "προστάττω": [
+      "προστάττω",
+      "προστάξω",
+      "προσέταξα",
+      "προστέταχα",
+      "προστέταγμαι",
+      "προσετάχθην"
+    ],
+    "σκοπέω": [
+      "σκοπέω",
+      "σκέψομαι",
+      "ἐσκεψάμην",
+      "—",
+      "ἔσκεμμαι",
+      "—"
+    ],
+    "σπεύδω": [
+      "σπεύδω",
+      "σπεύσω",
+      "ἔσπευσα",
+      "ἔσπευκα",
+      "—",
+      "—"
+    ],
+    "συγκρίνω": [
+      "συγκρίνω",
+      "συγκρινῶ",
+      "συνέκρινα",
+      "—",
+      "συγκέκριμαι",
+      "συνεκρίθην"
+    ],
+    "συγχέω": [
+      "συγχέω",
+      "συγχέω",
+      "συνέχεα",
+      "συγκέχυκα",
+      "συγκέχυμαι",
+      "συνεχύθην"
+    ],
+    "συναινέω": [
+      "συναινέω",
+      "συναινέσω",
+      "συνῄνεσα",
+      "—",
+      "—",
+      "—"
+    ],
+    "τίθημι": [
+      "τίθημι",
+      "θήσω",
+      "ἔθηκα",
+      "τέθηκα",
+      "τέθειμαι",
+      "ἐτέθην"
+    ],
+    "τρέχω": [
+      "τρέχω",
+      "δραμοῦμαι / θρέξομαι",
+      "ἔδραμον",
+      "δεδράμηκα",
+      "—",
+      "—"
+    ],
+    "ὑλακτέω": [
+      "ὑλακτέω",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    "ὑποπτεύω": [
+      "ὑποπτεύω",
+      "ὑποπτεύσω",
+      "ὑπώπτευσα",
+      "—",
+      "—",
+      "ὑπωπτεύθην"
+    ],
+    "φέρω": [
+      "φέρω",
+      "οἴσω",
+      "ἤνεγκα / ἤνεγκον",
+      "ἐνήνοχα",
+      "ἐνήνεγμαι",
+      "ἠνέχθην"
+    ],
+    "φεύγω": [
+      "φεύγω",
+      "φεύξομαι",
+      "ἔφυγον",
+      "πέφευγα",
+      "—",
+      "—"
+    ],
+    "φημί": [
+      "φημί",
+      "φήσω",
+      "ἔφησα",
+      "—",
+      "—",
+      "—"
+    ],
+    "χαίρω": [
+      "χαίρω",
+      "χαιρήσω",
+      "—",
+      "κεχάρηκα",
+      "—",
+      "ἐχάρην"
+    ],
+    "χρή": [
+      "χρή",
+      "χρὴ ἔσται",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    "φυλάττω": [
+      "φυλάττω",
+      "φυλάξω",
+      "ἐφύλαξα",
+      "πεφύλαχα",
+      "πεφύλαγμαι",
+      "ἐφυλάχθην"
+    ],
+    "ἀγαπάω": [
+      "ἀγαπάω",
+      "ἀγαπήσω",
+      "ἠγάπησα",
+      "ἠγάπηκα",
+      "ἠγάπημαι",
+      "ἠγαπήθην"
+    ],
+    "ἀγγέλλω": [
+      "ἀγγέλλω",
+      "ἀγγελῶ",
+      "ἤγγειλα",
+      "ἤγγελκα",
+      "ἤγγελμαι",
+      "ἠγγέλθην"
+    ],
+    "ἀφικνέομαι": [
+      "ἀφικνέομαι",
+      "ἀφίξομαι",
+      "ἀφικόμην",
+      "—",
+      "ἀφῖγμαι",
+      "—"
+    ],
+    "βάλλω": [
+      "βάλλω",
+      "βαλῶ",
+      "ἔβαλον",
+      "βέβληκα",
+      "βέβλημαι",
+      "ἐβλήθην"
+    ],
+    "βεβαιόω": [
+      "βεβαιόω",
+      "βεβαιώσω",
+      "ἐβεβαίωσα",
+      "βεβεβαίωκα",
+      "βεβεβαίωμαι",
+      "ἐβεβαιώθην"
+    ],
+    "γελάω": [
+      "γελάω",
+      "γελάσομαι",
+      "ἐγέλασα",
+      "—",
+      "γεγέλασμαι",
+      "—"
+    ],
+    "δειπνέω": [
+      "δειπνέω",
+      "δειπνήσω",
+      "ἐδείπνησα",
+      "δεδείπνηκα",
+      "—",
+      "—"
+    ],
+    "διάγω": [
+      "διάγω",
+      "διάξω",
+      "διήγαγον",
+      "—",
+      "—",
+      "διήχθην"
+    ],
+    "διακρίνω": [
+      "διακρίνω",
+      "διακρινῶ",
+      "διέκρινα",
+      "διακέκρικα",
+      "διακέκριμαι",
+      "διεκρίθην"
+    ],
+    "ἐξετάζω": [
+      "ἐξετάζω",
+      "ἐξετάσω / ἐξετῶ",
+      "ἐξήτασα",
+      "ἐξήτακα",
+      "ἐξήτασμαι",
+      "ἐξητάσθην"
+    ],
+    "ἕπομαι": [
+      "ἕπομαι",
+      "ἕψομαι",
+      "ἑσπόμην",
+      "—",
+      "—",
+      "—"
+    ],
+    "ἐράω": [
+      "ἐράω",
+      "ἐρασθήσομαι",
+      "—",
+      "—",
+      "—",
+      "ἠράσθην"
+    ],
+    "ἑρμηνεύω": [
+      "ἑρμηνεύω",
+      "ἑρμηνεύσω",
+      "ἡρμήνευσα",
+      "—",
+      "ἡρμήνευμαι",
+      "ἡρμηνεύθην"
+    ],
+    "θεάομαι": [
+      "θεάομαι",
+      "θεάσομαι",
+      "ἐθεασάμην",
+      "—",
+      "τεθέαμαι",
+      "ἐθεάθην"
+    ],
+    "ἵστημι": [
+      "ἵστημι",
+      "στήσω",
+      "ἔστησα / ἔστην",
+      "ἕστηκα / ἕστακα",
+      "ἕσταμαι",
+      "ἐστάθην"
+    ],
+    "καθίστημι": [
+      "καθίστημι",
+      "καταστήσω",
+      "κατέστησα / κατέστην",
+      "καθέστηκα / καθέστακα",
+      "καθέσταμαι",
+      "κατεστάθην"
+    ],
+    "καλέω": [
+      "καλέω",
+      "καλῶ",
+      "ἐκάλεσα",
+      "κέκληκα",
+      "κέκλημαι",
+      "ἐκλήθην"
+    ],
+    "καταλείπω": [
+      "καταλείπω",
+      "καταλείψω",
+      "κατέλιπον",
+      "καταλέλοιπα",
+      "καταλέλειμμαι",
+      "κατελείφθην"
+    ],
+    "λυπέομαι": [
+      "λυπέομαι",
+      "λυπήσομαι / λυπηθήσομαι",
+      "—",
+      "—",
+      "λελύπημαι",
+      "ἐλυπήθην"
+    ],
+    "μαρτυρέω": [
+      "μαρτυρέω",
+      "μαρτυρήσω",
+      "ἐμαρτύρησα",
+      "μεμαρτύρηκα",
+      "μεμαρτύρημαι",
+      "ἐμαρτυρήθην"
+    ],
+    "νήθω": [
+      "νήθω",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    "ὄμνυμι": [
+      "ὄμνυμι",
+      "ὀμοῦμαι",
+      "ὤμοσα",
+      "ὀμώμοκα",
+      "ὀμώμοσμαι",
+      "ὠμόθην"
+    ],
+    "παραδίδωμι": [
+      "παραδίδωμι",
+      "παραδώσω",
+      "παρέδωκα",
+      "παραδέδωκα",
+      "παραδέδομαι",
+      "παρεδόθην"
+    ],
+    "παραλείπω": [
+      "παραλείπω",
+      "παραλείψω",
+      "παρέλιπον",
+      "παραλέλοιπα",
+      "παραλέλειμμαι",
+      "παρελείφθην"
+    ],
+    "παρασκευάζω": [
+      "παρασκευάζω",
+      "παρασκευάσω",
+      "παρεσκεύασα",
+      "παρεσκεύακα",
+      "παρεσκεύασμαι",
+      "παρεσκευάσθην"
+    ],
+    "σῴζω": [
+      "σῴζω",
+      "σώσω",
+      "ἔσωσα",
+      "σέσωκα",
+      "σέσῳσμαι",
+      "ἐσώθην"
+    ],
+    "τάττω": [
+      "τάττω",
+      "τάξω",
+      "ἔταξα",
+      "τέταχα",
+      "τέταγμαι",
+      "ἐτάχθην"
+    ],
+    "βλέπω": [
+      "βλέπω",
+      "βλέψομαι",
+      "ἔβλεψα",
+      "—",
+      "—",
+      "—"
+    ]
+  },
+  "notes": {
+    "ἀναφέρω": "The future, aorist, and perfect use different stems inherited from φέρω. In Lesson 47, ἀνάφερε is a present active imperative, second person singular: “report!”",
+    "αἱρέομαι": "The middle means choose or select; the corresponding active αἱρέω means take or capture. The third principal part shown here is middle, εἱλόμην.",
+    "ἀποκρίνομαι": "For answering in Classical Attic, learn the middle aorist ἀπεκρινάμην. Passive-shaped ἀπεκρίθην is not used here as the ordinary Attic answer paradigm.",
+    "ἀναμιμνῄσκομαι": "Middle/passive form meaning recall or remember. The reference source prints ἀναμιμνήσκω without iota subscript; the course citation with ῄ is preserved as its own spelling. Active forms of the verb mean remind.",
+    "ἀφίστημι": "Transitive ἀπέστησα means made someone withdraw; intransitive ἀπέστην means withdrew or revolted. The perfect ἀφέστηκα normally has an intransitive sense.",
+    "βούλομαι": "Middle/passive forms have the active English sense wish or want. ἐβουλήθην is passive in form but means wished, not was wished.",
+    "γίγνομαι": "γέγονα and γεγένημαι are different perfect formations. The aorist ἐγενόμην means became or came into being.",
+    "δεῖ": "Impersonal: the citation is third person singular, not first person. Usually takes an infinitive; an accusative can name the person who needs to act. The principal parts here retain impersonal third-person forms.",
+    "δύναμαι": "Middle/passive forms mean be able. The aorist ἐδυνήθην / ἠδυνήθην is passive in form with an active English meaning.",
+    "εἶμι": "Present in form and normally future in meaning in Attic prose: I shall go. Its imperfect is ᾖα / ᾔειν. Keep it distinct from εἰμί, I am; the absence of a separate future slot here does not mean that it lacks future meaning.",
+    "ἔρχομαι": "Attic prose often uses εἶμι for the future, while ἐλεύσομαι is also an ancient future form. The aorist ἦλθον and perfect ἐλήλυθα are active in form.",
+    "ἐπίσταμαι": "Middle/passive in form, usually active in English: know, understand, know how to. ἠπιστήθην is an aorist form with that meaning.",
+    "οἶδα": "Perfect in form with present meaning: I know. The same form appears in the citation and perfect slots for that reason. Its pluperfect ᾔδη / ᾔδειν has the past meaning I knew.",
+    "οἴομαι": "Often appears as οἶμαι. The aorist ᾠήθην is passive in form but means thought or supposed.",
+    "πορεύομαι": "Middle/passive forms mean travel, go, or march. The passive-form aorist ἐπορεύθην has this active English meaning.",
+    "πράττω": "Attic present spelling corresponding to πράσσω in broader Greek. πέπραχα is associated with doing or accomplishing; πέπραγα can mean have fared. Preserve the distinction by context.",
+    "σκοπέω": "In ordinary Attic usage, forms from σκέπτομαι commonly supply the future and aorist: σκέψομαι, ἐσκεψάμην. They are shown here for the course sense examine or consider.",
+    "χρή": "Impersonal: it is necessary, one must. χρὴ ἔσται is a periphrastic future. Past expressions include χρῆν / ἐχρῆν. The word does not have a regular six-part personal paradigm; the reference preserves other historical formations.",
+    "φυλάττω": "The course uses the Attic spelling φυλάττω. Broader reference works also list φυλάσσω; this is a spelling variant, not a direction to replace σσ with ττ in unrelated words. The reference cites the passive aorist ἐφυλάχθην in later Greek (Lucian); it is displayed for recognition and is not an assigned Classical production form.",
+    "τις": "Indefinite and normally enclitic: someone, something, a certain. Keep it distinct from interrogative τίς, who? what?",
+    "τίς": "Interrogative: who? what? Keep it distinct from enclitic indefinite τις, someone or something.",
+    "σῷος": "Safe, sound, unharmed. Historical references record σῶς, σῶος, and other forms; preserve the course citation σῷος and consult the source for their distribution.",
+    "μετά + genitive": "This search entry teaches μετά with the genitive: with, in company with. The accusative construction usually means after.",
+    "πρός + accusative": "This search entry teaches πρός with the accusative: toward, to, or in relation to. Other cases have other uses; see the full reference entry.",
+    "νήθω": "The source supplies present and imperfect uses. Other principal parts are not manufactured from the spelling. LSJ discusses the disputed Attic status while citing Plato, Statesman 289c; the existing course word is preserved.",
+    "ὑλακτεῖ": "ὑλακτεῖ is third-person singular present active indicative of ὑλακτέω: barks. LSJ limits early use to present and imperfect; its cited aorist ὑλάκτησα is in Lucian, a later author, and is not included in the selected Attic paradigm.",
+    "ἵστημι": "Transitive ἔστησα means made stand or set up; intransitive ἔστην means stood. ἕστηκα normally means stand or am standing, while ἕστακα is a transitive perfect.",
+    "καθίστημι": "Transitive κατέστησα means established or appointed; intransitive κατέστην means became established or came into a state. καθέστηκα is normally intransitive, καθέστακα transitive.",
+    "λυπέομαι": "The middle/passive means be grieved or distressed. The aorist ἐλυπήθην is passive in form; the active λυπέω means cause grief to someone.",
+    "ἄγει": "ἄγει is third-person singular present active indicative of ἄγω. Its principal-part table belongs to that dictionary verb.",
+    "βαδίζει": "βαδίζει is third-person singular present active indicative of βαδίζω. Its principal-part table belongs to that dictionary verb.",
+    "βλέπει": "βλέπει is third-person singular present active indicative of βλέπω. Its principal-part table belongs to that dictionary verb. The selected Classical teaching paradigm supplies present, future, and aorist. Perfect and passive forms found in broader historical references are not supplied as ordinary Attic principal parts here.",
+    "θεραπεύει": "θεραπεύει is third-person singular present active indicative of θεραπεύω. Its principal-part table belongs to that dictionary verb.",
+    "ἔχει": "ἔχει is third-person singular present active indicative of ἔχω. Its principal-part table belongs to that dictionary verb.",
+    "καλεῖ": "καλεῖ is third-person singular present active indicative of καλέω. Its principal-part table belongs to that dictionary verb.",
+    "λέγει": "λέγει is third-person singular present active indicative of λέγω. Its principal-part table belongs to that dictionary verb.",
+    "μένει": "μένει is third-person singular present active indicative of μένω. Its principal-part table belongs to that dictionary verb.",
+    "οἰκεῖ": "οἰκεῖ is third-person singular present active indicative of οἰκέω. Its principal-part table belongs to that dictionary verb.",
+    "ποιεῖ": "ποιεῖ is third-person singular present active indicative of ποιέω. Its principal-part table belongs to that dictionary verb.",
+    "φέρει": "φέρει is third-person singular present active indicative of φέρω. Its principal-part table belongs to that dictionary verb.",
+    "χαίρει": "χαίρει is third-person singular present active indicative of χαίρω. Its principal-part table belongs to that dictionary verb.",
+    "ἕπεται": "ἕπεται is third-person singular present middle/passive indicative of ἕπομαι: follows. The Greek voice form has an active English meaning.",
+    "χρήματα": "Neuter nominative/accusative plural of χρῆμα. In the plural, the word commonly denotes property, goods, or money.",
+    "ὅπλα": "Neuter nominative/accusative plural of ὅπλον. In military contexts it commonly denotes arms or equipment collectively.",
+    "πρέσβεις": "Nominative plural of πρέσβυς, used for ambassadors or envoys; distinguish the contextual sense from an older man.",
+    "ἐπιτήδεια": "Substantivized neuter plural of ἐπιτήδειος: necessities or provisions, especially food and supplies.",
+    "ψιλοί": "Substantivized masculine nominative plural of ψιλός: light-armed troops, named from their lighter equipment.",
+    "βλέπω": "The selected Classical teaching paradigm supplies present, future, and aorist. Perfect and passive forms found in broader historical references are not supplied as ordinary Attic principal parts here."
+  },
+  "partOfSpeech": {
+    "ἀκροατής": "noun",
+    "ἀντίρρησις": "noun",
+    "ἀποσπάω": "verb",
+    "ἀρχαιρεσία": "noun",
+    "βούλευμα": "noun",
+    "διάβασις": "noun",
+    "διαλλαγή": "noun",
+    "διδασκαλεῖον": "noun",
+    "εἰσφέρω": "verb",
+    "ἐξαίφνης": "adverb",
+    "ἐξαλείφω": "verb",
+    "Ἐρχία": "proper noun",
+    "εὐνομία": "noun",
+    "ἡμιόλιος": "adjective",
+    "θορυβέω": "verb",
+    "ἱππικόν": "noun",
+    "καρτερέω": "verb",
+    "καρτερία": "noun",
+    "κατορθόω": "verb",
+    "Κλεόκριτος": "proper noun",
+    "Λάχης": "proper noun",
+    "μακρόθεν": "adverb",
+    "μεγαληγορία": "noun",
+    "μνησικακέω": "verb",
+    "ὁμόνοια": "noun",
+    "πάντοτε": "adverb",
+    "περιλαμβάνω": "verb",
+    "σκευοφόρα": "noun",
+    "στενωπός": "noun",
+    "συγκρίνω": "verb",
+    "συγχέω": "verb",
+    "συναινέω": "verb",
+    "σφενδονήτης": "noun",
+    "φιλοτιμία": "noun",
+    "ἄρχων": "noun",
+    "ἱερόν": "noun",
+    "ὅπλα": "noun",
+    "χρήματα": "noun",
+    "ψιλοί": "noun",
+    "ἐπιτήδεια": "noun",
+    "ποτόν": "noun",
+    "μαντική": "noun",
+    "κοινῇ": "adverb",
+    "πρῶτον": "adverb",
+    "κάλλιστα": "adverb",
+    "μόνον": "adverb",
+    "πότερον": "particle",
+    "θεά": "noun",
+    "χρυσοῦς": "adjective",
+    "λάθρᾳ": "adverb",
+    "ἧττον": "adverb",
+    "λῷον": "adjective",
+    "Τὸ μὲν φῶς": "noun",
+    "πρός": "preposition",
+    "πρός + accusative": "preposition",
+    "χωρίς": "preposition",
+    "ὅπως": "conjunction",
+    "ὡς": "conjunction",
+    "οὗτος": "pronoun",
+    "ἐκεῖνος": "pronoun",
+    "ὅδε": "pronoun",
+    "ἕκαστος": "pronoun",
+    "πᾶς": "pronoun",
+    "ποῖος": "pronoun",
+    "ἀμφότεροι": "pronoun",
+    "ἡσύχιος": "adjective",
+    "Γρύλλος": "proper noun",
+    "Λύκιος": "proper noun"
+  },
+  "sources": {
+    "Ἐρχία": {
+      "title": "Attic Inscriptions Online: Erchia, deme of Xenophon",
+      "url": "https://www.atticinscriptions.com/inscription/AgoraXVII/126",
+      "license": "Reference citation"
+    },
+    "Κλεόκριτος": {
+      "title": "Xenophon, Hellenica 2.4.20–22; Greek text",
+      "url": "https://plato-scroll.netlify.app/s/hellenica-b/",
+      "license": "Reference citation"
+    },
+    "Λάχης": {
+      "title": "Plato, Laches; persons and dialogue",
+      "url": "https://plato-scroll.netlify.app/s/lach-c/",
+      "license": "Reference citation"
+    },
+    "Γρύλλος": {
+      "title": "Diogenes Laertius, Life of Xenophon 2.48 and following",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/2/Xenophon%2A.html",
+      "license": "Reference citation"
+    }
+  }
+}

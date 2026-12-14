@@ -1,0 +1,4645 @@
+{
+  "entries": [
+    {
+      "key": "ἀβροκόμας",
+      "lessonSlugs": [
+        "lesson-18"
+      ]
+    },
+    {
+      "key": "ἀγαθός",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2",
+        "lesson-5",
+        "lesson-9"
+      ]
+    },
+    {
+      "key": "ἀγαπάω",
+      "lessonSlugs": [
+        "lesson-9"
+      ]
+    },
+    {
+      "key": "ἀγγελία",
+      "lessonSlugs": [
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "ἀγγέλλω",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "ἄγγελος",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-21",
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "ἄγει",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἀγνοέω",
+      "lessonSlugs": [
+        "lesson-23",
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "ἀγορά",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "ἄγραφος",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "ἀγρός",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2",
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "ἄγω",
+      "lessonSlugs": [
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "ἀγών",
+      "lessonSlugs": [
+        "lesson-15",
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "ἀγωνίζομαι",
+      "lessonSlugs": [
+        "lesson-15",
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "ἀδελφή",
+      "lessonSlugs": [
+        "lesson-7",
+        "lesson-8"
+      ]
+    },
+    {
+      "key": "ἀδικέω",
+      "lessonSlugs": [
+        "lesson-31",
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "ἀδικία",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "ἀθανασία",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "ἀθῆναι",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἀθηναῖος",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἀθλητής",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "ἆθλον",
+      "lessonSlugs": [
+        "lesson-15",
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "αἱρέομαι",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "αἰσχύνομαι",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "αἰτέω",
+      "lessonSlugs": [
+        "lesson-15",
+        "lesson-18",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "αἰτία",
+      "lessonSlugs": [
+        "lesson-24",
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "αἴτιος",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "αἰχμάλωτος",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "ἀκολουθέω",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "ἀκούω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-5",
+        "lesson-9",
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "ἀκρίβεια",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "ἀκριβής",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "ἀκροατής",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "ἀκρόπολις",
+      "lessonSlugs": [
+        "lesson-36",
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "ἀλήθεια",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ἀληθής",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "ἀλλά",
+      "lessonSlugs": [
+        "lesson-9"
+      ]
+    },
+    {
+      "key": "ἀλλαγή",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "ἀλλάττω",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "ἄλλοθι",
+      "lessonSlugs": [
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "ἄλλος",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "ἅμα",
+      "lessonSlugs": [
+        "lesson-22",
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "ἅμαξα",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "ἁμαρτάνω",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "ἀμείνων",
+      "lessonSlugs": [
+        "lesson-27",
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "ἀμύνω",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "ἀμφότεροι",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "ἀναβαίνω",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "ἀναγιγνώσκω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "ἀναγκαῖος",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "ἀναμιμνῄσκομαι",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "ἀναφέρω",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "ἀνδρεία",
+      "lessonSlugs": [
+        "lesson-17",
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "ἀνδρεῖος",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "ἄνευ",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "ἀνήρ",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἄνθρωπος",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "ἄνομος",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "ἀντιλέγω",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "ἀντίρρησις",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "ἀξιόω",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "ἀπειλή",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "ἀπέρχομαι",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "ἀπόδειξις",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "ἀποθνῄσκω",
+      "lessonSlugs": [
+        "lesson-21",
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "ἀποκρίνομαι",
+      "lessonSlugs": [
+        "lesson-10",
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "ἀπόκρισις",
+      "lessonSlugs": [
+        "lesson-11",
+        "lesson-35",
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "ἀπόλλων",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "ἀπολογέομαι",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "ἀπολογία",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "ἀπορία",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "ἀποσπάω",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ἀποφεύγω",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "ἀρετή",
+      "lessonSlugs": [
+        "lesson-9",
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ἀριθμέω",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "ἄριστος",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "ἀρκέω",
+      "lessonSlugs": [
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "ἁρμόττω",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "ἄρτος",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "ἀρχαιρεσία",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "ἀρχή",
+      "lessonSlugs": [
+        "lesson-23",
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "ἄρχω",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "ἄρχων",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "ἀσθενής",
+      "lessonSlugs": [
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "ἀσκέω",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "ἄσκησις",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "ἀσπίς",
+      "lessonSlugs": [
+        "lesson-4",
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "ἄστυ",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "ἀσφάλεια",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ἀταξία",
+      "lessonSlugs": [
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "ἀτιμάζω",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "αὐλή",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "αὐξάνω",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "αὔξω",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "αὔριον",
+      "lessonSlugs": [
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "ἀφαιρέω",
+      "lessonSlugs": [
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "ἀφίημι",
+      "lessonSlugs": [
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "ἀφικνέομαι",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "ἀφίστημι",
+      "lessonSlugs": [
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "ἀφροσύνη",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "βαβυλών",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "βαδίζει",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "βαδίζω",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-5",
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "βαθύς",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "βαίνω",
+      "lessonSlugs": [
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "βακτηρία",
+      "lessonSlugs": [
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "βάλλω",
+      "lessonSlugs": [
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "βαρύς",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "βασιλεύς",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "βέβαιος",
+      "lessonSlugs": [
+        "lesson-19",
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "βεβαιόω",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "βέλος",
+      "lessonSlugs": [
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "βία",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-31",
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "βιβλίον",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "βίος",
+      "lessonSlugs": [
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "βλάβη",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "βλάπτω",
+      "lessonSlugs": [
+        "lesson-34",
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "βλέπει",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "βλέπω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-5",
+        "lesson-7",
+        "lesson-8"
+      ]
+    },
+    {
+      "key": "βοήθεια",
+      "lessonSlugs": [
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "βοηθός",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "βούλευμα",
+      "lessonSlugs": [
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "βουλεύομαι",
+      "lessonSlugs": [
+        "lesson-19",
+        "lesson-23",
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "βουλευτής",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "βουλή",
+      "lessonSlugs": [
+        "lesson-21",
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "βούλομαι",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "βοῦς",
+      "lessonSlugs": [
+        "lesson-18"
+      ]
+    },
+    {
+      "key": "βραδύς",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "βωμός",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "γελάω",
+      "lessonSlugs": [
+        "lesson-9",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "γέφυρα",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "γεωργός",
+      "lessonSlugs": [
+        "lesson-2"
+      ]
+    },
+    {
+      "key": "γῆ",
+      "lessonSlugs": [
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "γῆρας",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "γίγνομαι",
+      "lessonSlugs": [
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "γιγνώσκω",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-23",
+        "lesson-29",
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "γλῶττα",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "γνώμη",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "γνῶσις",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "γράμμα",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-10",
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "γράφω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-10",
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "γρύλλος",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2"
+      ]
+    },
+    {
+      "key": "γυμνάζω",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "γυμνάσιον",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "γυμνός",
+      "lessonSlugs": [
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "γυνή",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "δακρύω",
+      "lessonSlugs": [
+        "lesson-18"
+      ]
+    },
+    {
+      "key": "δαπάνη",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "δεῖ",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "δείκνυμι",
+      "lessonSlugs": [
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "δειλός",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "δειπνέω",
+      "lessonSlugs": [
+        "lesson-2"
+      ]
+    },
+    {
+      "key": "δεῖπνον",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2",
+        "lesson-9",
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "δελφοί",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "δεσπότης",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "δεῦρο",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "δεύτερος",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "δέχομαι",
+      "lessonSlugs": [
+        "lesson-11",
+        "lesson-23",
+        "lesson-27",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "δηλόω",
+      "lessonSlugs": [
+        "lesson-30",
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "διάβασις",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "διάγω",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "διακρίνω",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "διαλέγομαι",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "διαλλαγή",
+      "lessonSlugs": [
+        "lesson-36",
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "διάνοια",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "διαφθείρω",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "διαφορά",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "διάφορος",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "διδασκαλεῖον",
+      "lessonSlugs": [
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "διδάσκαλος",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "διδάσκω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-25",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "δίδωμι",
+      "lessonSlugs": [
+        "lesson-34",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "διήγησις",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "δικαιοσύνη",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "δικαστήριον",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "δικαστής",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "διώκω",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "δίωξις",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "δοκιμάζω",
+      "lessonSlugs": [
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "δόλος",
+      "lessonSlugs": [
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "δούλη",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "δοῦλος",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-29",
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "δύναμαι",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "δύναμις",
+      "lessonSlugs": [
+        "lesson-29",
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "δυνατός",
+      "lessonSlugs": [
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "δῶρον",
+      "lessonSlugs": [
+        "lesson-7",
+        "lesson-16",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "ἑαυτοῦ",
+      "lessonSlugs": [
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "ἐγκράτεια",
+      "lessonSlugs": [
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "ἐγκρατής",
+      "lessonSlugs": [
+        "lesson-35",
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "ἐγώ",
+      "lessonSlugs": [
+        "lesson-7",
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "ἐθέλω",
+      "lessonSlugs": [
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "εἴθε",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "εἶμι",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "εἰσφέρω",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "εἶτα",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "ἕκαστος",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "ἐκεῖ",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "ἐκεῖνος",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ἐκκλησία",
+      "lessonSlugs": [
+        "lesson-18"
+      ]
+    },
+    {
+      "key": "ἐκτείνω",
+      "lessonSlugs": [
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "ἑκών",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "ἐλάττων",
+      "lessonSlugs": [
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "ἐλέγχω",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "ἐλευθερία",
+      "lessonSlugs": [
+        "lesson-19",
+        "lesson-35",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "ἐλεύθερος",
+      "lessonSlugs": [
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "ἐλπίς",
+      "lessonSlugs": [
+        "lesson-23",
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ἐμαυτοῦ",
+      "lessonSlugs": [
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "ἐμμένω",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "ἐμός",
+      "lessonSlugs": [
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "ἐμπειρία",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "ἔμπορος",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "ἐν",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἐναντίος",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ἐνιαυτός",
+      "lessonSlugs": [
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "ἔνοπλος",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ἐνταῦθα",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "ἐξαίφνης",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ἐξαλείφω",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ἐξετάζω",
+      "lessonSlugs": [
+        "lesson-15",
+        "lesson-17",
+        "lesson-26",
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "ἐξουσία",
+      "lessonSlugs": [
+        "lesson-33",
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "ἔξω",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "ἑορτή",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "ἐπαγγελία",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ἐπαινέω",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "ἐπανέρχομαι",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "ἕπεται",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἐπί",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἐπιθυμία",
+      "lessonSlugs": [
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "ἐπιμέλεια",
+      "lessonSlugs": [
+        "lesson-29",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "ἐπιμελέομαι",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-24",
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "ἐπιμελής",
+      "lessonSlugs": [
+        "lesson-4",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "ἐπίσταμαι",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "ἐπιστήμη",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "ἐπιτήδεια",
+      "lessonSlugs": [
+        "lesson-18"
+      ]
+    },
+    {
+      "key": "ἔπος",
+      "lessonSlugs": [
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "ἐπύαξα",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "ἐράω",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "ἐργάζομαι",
+      "lessonSlugs": [
+        "lesson-2"
+      ]
+    },
+    {
+      "key": "ἐργασία",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "ἔργον",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-8",
+        "lesson-9"
+      ]
+    },
+    {
+      "key": "ἔριον",
+      "lessonSlugs": [
+        "lesson-8"
+      ]
+    },
+    {
+      "key": "ἑρμηνεύω",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "ἐρχία",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἔρχομαι",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-11",
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "ἐρωτάω",
+      "lessonSlugs": [
+        "lesson-9",
+        "lesson-10",
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "ἐσθίω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "ἑσπέρα",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "ἑταῖρος",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "εὐδαιμονία",
+      "lessonSlugs": [
+        "lesson-28",
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "εὐδαίμων",
+      "lessonSlugs": [
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "εὐεργεσία",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "εὐθύδημος",
+      "lessonSlugs": [
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "εὐθύς",
+      "lessonSlugs": [
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "εὐμενῶς",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "εὔνοια",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "εὐνομία",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "εὐπρεπής",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "εὑρίσκω",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "εὐσεβής",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "εὐφράτης",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "εὔχομαι",
+      "lessonSlugs": [
+        "lesson-11",
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "ἔχει",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἔχω",
+      "lessonSlugs": [
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "ζημία",
+      "lessonSlugs": [
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "ζητέω",
+      "lessonSlugs": [
+        "lesson-7",
+        "lesson-9",
+        "lesson-14",
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "ζήτησις",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "ζῷον",
+      "lessonSlugs": [
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "ἡγεμών",
+      "lessonSlugs": [
+        "lesson-14",
+        "lesson-18",
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "ἡδέως",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "ἡδονή",
+      "lessonSlugs": [
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "ἡδύς",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "ἡμεῖς",
+      "lessonSlugs": [
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "ἡμέρα",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "ἡμιόλιος",
+      "lessonSlugs": [
+        "lesson-18"
+      ]
+    },
+    {
+      "key": "ἡσυχάζω",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ἡσυχία",
+      "lessonSlugs": [
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "ἡσύχιος",
+      "lessonSlugs": [
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "ἧττα",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ἧττον",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "θάλαττα",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "θαυμάζω",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "θάψακος",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "θεά",
+      "lessonSlugs": [
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "θεάομαι",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "θεός",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "θεραπεύει",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "θεραπεύω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "θέρος",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "θεωρέω",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "θηβαῖος",
+      "lessonSlugs": [
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "θορυβέω",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "θυγάτηρ",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "θύρα",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "θυσία",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "θύω",
+      "lessonSlugs": [
+        "lesson-11",
+        "lesson-12",
+        "lesson-36",
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "θώραξ",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "ἰατρός",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "ἴδιος",
+      "lessonSlugs": [
+        "lesson-20",
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "ἰδιώτης",
+      "lessonSlugs": [
+        "lesson-6",
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "ἱερόν",
+      "lessonSlugs": [
+        "lesson-11",
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "ἵημι",
+      "lessonSlugs": [
+        "lesson-36",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "ἱκανός",
+      "lessonSlugs": [
+        "lesson-14",
+        "lesson-27",
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "ἱμάτιον",
+      "lessonSlugs": [
+        "lesson-8",
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "ἱππεύς",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-4",
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "ἱππικόν",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἵππος",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2",
+        "lesson-3",
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "ἴσος",
+      "lessonSlugs": [
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "ἵστημι",
+      "lessonSlugs": [
+        "lesson-29",
+        "lesson-35",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "ἰσχυρός",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ἰωνία",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "καθαίρω",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "καθίστημι",
+      "lessonSlugs": [
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "καινός",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "καίω",
+      "lessonSlugs": [
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "κακία",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "καλεῖ",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "καλέω",
+      "lessonSlugs": [
+        "lesson-10",
+        "lesson-22",
+        "lesson-23",
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "κάλλιστα",
+      "lessonSlugs": [
+        "lesson-12"
+      ]
+    },
+    {
+      "key": "καλός",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-5",
+        "lesson-8",
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "καλῶς",
+      "lessonSlugs": [
+        "lesson-8",
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "κάμνω",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "κανών",
+      "lessonSlugs": [
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "καρτερέω",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "καρτερία",
+      "lessonSlugs": [
+        "lesson-17",
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "κατακρίνω",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "καταλείπω",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "κατάληξις",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "κατάλογος",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "κατάστασις",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "καταφεύγω",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "κατηγορία",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "κατήγορος",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "κατορθόω",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "κεῖμαι",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "κελαιναί",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "κελεύω",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-12",
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "κέρδος",
+      "lessonSlugs": [
+        "lesson-29",
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "κῆπος",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "κῆρυξ",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "κίνδυνος",
+      "lessonSlugs": [
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "κινέω",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "κλεόκριτος",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "κλίνη",
+      "lessonSlugs": [
+        "lesson-9"
+      ]
+    },
+    {
+      "key": "κλοπή",
+      "lessonSlugs": [
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "κοινῇ",
+      "lessonSlugs": [
+        "lesson-44",
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "κοινός",
+      "lessonSlugs": [
+        "lesson-17",
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "κολάζω",
+      "lessonSlugs": [
+        "lesson-33",
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "κομίζω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "κοσμέω",
+      "lessonSlugs": [
+        "lesson-41",
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "κράνος",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "κρατέω",
+      "lessonSlugs": [
+        "lesson-25",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "κρατήρ",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "κραυγή",
+      "lessonSlugs": [
+        "lesson-19",
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "κρίνω",
+      "lessonSlugs": [
+        "lesson-12",
+        "lesson-20",
+        "lesson-24",
+        "lesson-28",
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "κρίσις",
+      "lessonSlugs": [
+        "lesson-36",
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "κτῆμα",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "κύκλωψ",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "κύριος",
+      "lessonSlugs": [
+        "lesson-35",
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "κῦρος",
+      "lessonSlugs": [
+        "lesson-10",
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "κύων",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "κωλύω",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-32",
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "λάθρᾳ",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "λαμβάνω",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-21",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "λάχης",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "λέγει",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "λέγω",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-9",
+        "lesson-22",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "λίθος",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "λογίζομαι",
+      "lessonSlugs": [
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "λόγος",
+      "lessonSlugs": [
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "λόγχη",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "λούομαι",
+      "lessonSlugs": [
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "λόφος",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "λοχαγός",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-19",
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "λύκιος",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "λυπέομαι",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "λῷον",
+      "lessonSlugs": [
+        "lesson-12"
+      ]
+    },
+    {
+      "key": "μάθησις",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "μακρόθεν",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "μανθάνω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-5",
+        "lesson-21",
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "μαντεία",
+      "lessonSlugs": [
+        "lesson-12"
+      ]
+    },
+    {
+      "key": "μαντεῖον",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "μαντεύομαι",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "μαντική",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "μαρτυρέω",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "μαρτυρία",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "μάρτυς",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "μάχη",
+      "lessonSlugs": [
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "μεγαληγορία",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "μέγας",
+      "lessonSlugs": [
+        "lesson-8",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "μέγεθος",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "μείζων",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "μέλλω",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "μέμφομαι",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "μένει",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "μένω",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-5",
+        "lesson-7",
+        "lesson-12",
+        "lesson-17",
+        "lesson-20",
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "μετά + genitive",
+      "lessonSlugs": [
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "μεταβάλλω",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "μεταμέλεια",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "μέτρον",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "μήν",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "μήτηρ",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2",
+        "lesson-3",
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "μικρός",
+      "lessonSlugs": [
+        "lesson-2"
+      ]
+    },
+    {
+      "key": "μισθός",
+      "lessonSlugs": [
+        "lesson-15",
+        "lesson-16",
+        "lesson-18",
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "μῖσος",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "μνᾶ",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "μνήμη",
+      "lessonSlugs": [
+        "lesson-32",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "μνημονεύω",
+      "lessonSlugs": [
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "μνησικακέω",
+      "lessonSlugs": [
+        "lesson-36",
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "μόλυβδος",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "μόνον",
+      "lessonSlugs": [
+        "lesson-9"
+      ]
+    },
+    {
+      "key": "μόνος",
+      "lessonSlugs": [
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "μουνυχία",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "μουσική",
+      "lessonSlugs": [
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "μῦθος",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "μύστης",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "ναός",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "ναυάγιον",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "ναυμαχία",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "ναῦς",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "ναύτης",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "νεανίας",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-8"
+      ]
+    },
+    {
+      "key": "νεκρός",
+      "lessonSlugs": [
+        "lesson-20",
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "νέμω",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "νέος",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-3",
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "νήθω",
+      "lessonSlugs": [
+        "lesson-8"
+      ]
+    },
+    {
+      "key": "νίκαρχος",
+      "lessonSlugs": [
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "νίκη",
+      "lessonSlugs": [
+        "lesson-19",
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "νικίας",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "νομίζω",
+      "lessonSlugs": [
+        "lesson-19",
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "νόμιμος",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "νόσος",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "νῦν",
+      "lessonSlugs": [
+        "lesson-8"
+      ]
+    },
+    {
+      "key": "ξένος",
+      "lessonSlugs": [
+        "lesson-10",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "ξενοφῶν",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ξηρός",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "ξύλον",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "ὅδε",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ὁδός",
+      "lessonSlugs": [
+        "lesson-7",
+        "lesson-8",
+        "lesson-10",
+        "lesson-11",
+        "lesson-12",
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "οἶδα",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "οἴκαδε",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "οἰκεῖ",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "οἰκέω",
+      "lessonSlugs": [
+        "lesson-2"
+      ]
+    },
+    {
+      "key": "οἴκημα",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "οἰκία",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-8",
+        "lesson-9",
+        "lesson-23",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "οἶκος",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2"
+      ]
+    },
+    {
+      "key": "οἶνος",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-32",
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "οἴομαι",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "ὀλιγαρχία",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ὀλίγος",
+      "lessonSlugs": [
+        "lesson-8",
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "ὅμηρος",
+      "lessonSlugs": [
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "ὄμνυμι",
+      "lessonSlugs": [
+        "lesson-36",
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "ὁμοίως",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "ὁμολογέω",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "ὁμολογία",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "ὁμόνοια",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "ὅμως",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "ὄναρ",
+      "lessonSlugs": [
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "ὄνομα",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "ὄνος",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "ὄπισθεν",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "ὅπλα",
+      "lessonSlugs": [
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "ὅπλον",
+      "lessonSlugs": [
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "ὅπως",
+      "lessonSlugs": [
+        "lesson-12"
+      ]
+    },
+    {
+      "key": "ὁράω",
+      "lessonSlugs": [
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "ὀργή",
+      "lessonSlugs": [
+        "lesson-36",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "ὀργίζομαι",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "ὀρθῶς",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "ὁρισμός",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "ὅρκος",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "ὁρμάω",
+      "lessonSlugs": [
+        "lesson-12"
+      ]
+    },
+    {
+      "key": "ὅς",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "οὐ",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "οὐκέτι",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "οὔπω",
+      "lessonSlugs": [
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "οὗτος",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-10",
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ὀφείλω",
+      "lessonSlugs": [
+        "lesson-15",
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "ὄψις",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "παγκράτιον",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "πάθος",
+      "lessonSlugs": [
+        "lesson-29",
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "παιδαγωγός",
+      "lessonSlugs": [
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "παιδεία",
+      "lessonSlugs": [
+        "lesson-20",
+        "lesson-26",
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "παιδεύω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "παιδονόμος",
+      "lessonSlugs": [
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "παῖς",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2",
+        "lesson-3",
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "παίω",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "παλαιός",
+      "lessonSlugs": [
+        "lesson-10",
+        "lesson-31",
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "παλαίω",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "πάλη",
+      "lessonSlugs": [
+        "lesson-6"
+      ]
+    },
+    {
+      "key": "πάλιν",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-24",
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "πανταχοῦ",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "πάντοτε",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "παράδειγμα",
+      "lessonSlugs": [
+        "lesson-17",
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "παράδεισος",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "παραδίδωμι",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "παραλείπω",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "παρασκευάζομαι",
+      "lessonSlugs": [
+        "lesson-15",
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "παρασκευάζω",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-13",
+        "lesson-19",
+        "lesson-28",
+        "lesson-33",
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "παρασκευή",
+      "lessonSlugs": [
+        "lesson-14",
+        "lesson-15",
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "παρέχω",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "παρνασσός",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "πᾶς",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "πάσχω",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "πατήρ",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2",
+        "lesson-3",
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "πατρίς",
+      "lessonSlugs": [
+        "lesson-10",
+        "lesson-20",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "παύομαι",
+      "lessonSlugs": [
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "πείθω",
+      "lessonSlugs": [
+        "lesson-16",
+        "lesson-31",
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "πεῖνα",
+      "lessonSlugs": [
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "πελταστής",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "πέμπω",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "πένης",
+      "lessonSlugs": [
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "πενία",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "πέντε",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "πέπλος",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "περί",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "περιλαμβάνω",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "πίναξ",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "πίνω",
+      "lessonSlugs": [
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "πίπτω",
+      "lessonSlugs": [
+        "lesson-21",
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "πιστεύω",
+      "lessonSlugs": [
+        "lesson-22",
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "πίστις",
+      "lessonSlugs": [
+        "lesson-9",
+        "lesson-22",
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "πιστός",
+      "lessonSlugs": [
+        "lesson-10",
+        "lesson-25",
+        "lesson-44",
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "πιστῶς",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "πλείων",
+      "lessonSlugs": [
+        "lesson-27",
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "πλῆθος",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "πληρόω",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "πλοῖον",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "πλούσιος",
+      "lessonSlugs": [
+        "lesson-19",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "πόθεν",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ποιεῖ",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ποιέω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-8",
+        "lesson-12",
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "ποιμήν",
+      "lessonSlugs": [
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "ποῖος",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "πολέμιος",
+      "lessonSlugs": [
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "πόλεμος",
+      "lessonSlugs": [
+        "lesson-4",
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "πόλις",
+      "lessonSlugs": [
+        "lesson-10",
+        "lesson-18"
+      ]
+    },
+    {
+      "key": "πολιτεία",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "πολίτης",
+      "lessonSlugs": [
+        "lesson-8",
+        "lesson-20",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "πολλάκις",
+      "lessonSlugs": [
+        "lesson-6",
+        "lesson-15",
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "πολύς",
+      "lessonSlugs": [
+        "lesson-8",
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "πομπή",
+      "lessonSlugs": [
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "πονέω",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "πονηρός",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "πόνος",
+      "lessonSlugs": [
+        "lesson-14",
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "πορεία",
+      "lessonSlugs": [
+        "lesson-24",
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "πορεύομαι",
+      "lessonSlugs": [
+        "lesson-10",
+        "lesson-11",
+        "lesson-12",
+        "lesson-15",
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "ποταμός",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "πότερον",
+      "lessonSlugs": [
+        "lesson-12"
+      ]
+    },
+    {
+      "key": "πότερος",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ποτήριον",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "ποτόν",
+      "lessonSlugs": [
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "ποῦ",
+      "lessonSlugs": [
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "πούς",
+      "lessonSlugs": [
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "πρᾶγμα",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "πράττω",
+      "lessonSlugs": [
+        "lesson-23",
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "πρέσβεις",
+      "lessonSlugs": [
+        "lesson-18"
+      ]
+    },
+    {
+      "key": "πρέσβυς",
+      "lessonSlugs": [
+        "lesson-36"
+      ]
+    },
+    {
+      "key": "προαίρεσις",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "προθύμως",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "πρόξενος",
+      "lessonSlugs": [
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "πρός",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-12"
+      ]
+    },
+    {
+      "key": "πρός + accusative",
+      "lessonSlugs": [
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "προσέχω",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "προστάττω",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "προστίθημι",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "προτιμάω",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "πρύτανις",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "πρῶτον",
+      "lessonSlugs": [
+        "lesson-9"
+      ]
+    },
+    {
+      "key": "πρῶτος",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "πύλη",
+      "lessonSlugs": [
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "πυνθάνομαι",
+      "lessonSlugs": [
+        "lesson-12"
+      ]
+    },
+    {
+      "key": "πῦρ",
+      "lessonSlugs": [
+        "lesson-23",
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "πῶς",
+      "lessonSlugs": [
+        "lesson-28"
+      ]
+    },
+    {
+      "key": "ῥᾳδίως",
+      "lessonSlugs": [
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "ῥήτωρ",
+      "lessonSlugs": [
+        "lesson-14",
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "ῥόδιος",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "σάρδεις",
+      "lessonSlugs": [
+        "lesson-12",
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "σαφής",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "σῆμα",
+      "lessonSlugs": [
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "σημαίνω",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "σημεῖον",
+      "lessonSlugs": [
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "σῖτος",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-7",
+        "lesson-8",
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "σιωπάω",
+      "lessonSlugs": [
+        "lesson-31",
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "σιωπή",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "σκέπτομαι",
+      "lessonSlugs": [
+        "lesson-11",
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "σκεῦος",
+      "lessonSlugs": [
+        "lesson-32",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "σκευοφόρα",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "σκοπέω",
+      "lessonSlugs": [
+        "lesson-3",
+        "lesson-27",
+        "lesson-35",
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "σκοπός",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "σκύθαι",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "σός",
+      "lessonSlugs": [
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "σοφία",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "σοφός",
+      "lessonSlugs": [
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "σπεύδω",
+      "lessonSlugs": [
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "σπονδαί",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "στάσις",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "στενός",
+      "lessonSlugs": [
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "στενωπός",
+      "lessonSlugs": [
+        "lesson-5"
+      ]
+    },
+    {
+      "key": "στέφανος",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "στλεγγίς",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "στράτευμα",
+      "lessonSlugs": [
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "στρατηγός",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "στρατιώτης",
+      "lessonSlugs": [
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "στρατόπεδον",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "σύ",
+      "lessonSlugs": [
+        "lesson-7",
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "συγγένεια",
+      "lessonSlugs": [
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "συγκρίνω",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "συγχέω",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "συγχωρέω",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "συέννεσις",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "συλλέγω",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "συμβουλεύω",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "συμβουλή",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "συμπότης",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "συμφορά",
+      "lessonSlugs": [
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "συμφωνία",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "σύν",
+      "lessonSlugs": [
+        "lesson-12"
+      ]
+    },
+    {
+      "key": "συναινέω",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "συνάπτω",
+      "lessonSlugs": [
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "συνουσία",
+      "lessonSlugs": [
+        "lesson-16",
+        "lesson-34",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "σφενδόνη",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "σφενδονήτης",
+      "lessonSlugs": [
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "σῴζω",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "σῶμα",
+      "lessonSlugs": [
+        "lesson-6",
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "σῷος",
+      "lessonSlugs": [
+        "lesson-11"
+      ]
+    },
+    {
+      "key": "σωτηρία",
+      "lessonSlugs": [
+        "lesson-20",
+        "lesson-21",
+        "lesson-33",
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "σωφροσύνη",
+      "lessonSlugs": [
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "σώφρων",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "ταμία",
+      "lessonSlugs": [
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "τάξις",
+      "lessonSlugs": [
+        "lesson-14",
+        "lesson-17",
+        "lesson-21",
+        "lesson-32",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "τάττω",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "ταχέως",
+      "lessonSlugs": [
+        "lesson-8"
+      ]
+    },
+    {
+      "key": "ταχύς",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "τεκμήριον",
+      "lessonSlugs": [
+        "lesson-30",
+        "lesson-45",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "τελευτή",
+      "lessonSlugs": [
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "τέτταρες",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "τίθημι",
+      "lessonSlugs": [
+        "lesson-34",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "τιμάω",
+      "lessonSlugs": [
+        "lesson-9",
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "τιμωρία",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "τις",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "τίς",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "τισσαφέρνης",
+      "lessonSlugs": [
+        "lesson-22"
+      ]
+    },
+    {
+      "key": "τὸ μὲν φῶς",
+      "lessonSlugs": [
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "τοξότης",
+      "lessonSlugs": [
+        "lesson-15",
+        "lesson-24"
+      ]
+    },
+    {
+      "key": "τραῦμα",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "τρεῖς",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "τρέχω",
+      "lessonSlugs": [
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "τροφή",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-29",
+        "lesson-33",
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "τύραννος",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "ὑγίεια",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "ὕδωρ",
+      "lessonSlugs": [
+        "lesson-1",
+        "lesson-2",
+        "lesson-3",
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "υἱός",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ὑλακτεῖ",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "ὑμεῖς",
+      "lessonSlugs": [
+        "lesson-7"
+      ]
+    },
+    {
+      "key": "ὑπηρέτης",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "ὑπισχνέομαι",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "ὕπνος",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "ὑπόδημα",
+      "lessonSlugs": [
+        "lesson-33"
+      ]
+    },
+    {
+      "key": "ὑποζύγιον",
+      "lessonSlugs": [
+        "lesson-18",
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "ὑποπτεύω",
+      "lessonSlugs": [
+        "lesson-18"
+      ]
+    },
+    {
+      "key": "ὕποπτος",
+      "lessonSlugs": [
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "ὑπόσχεσις",
+      "lessonSlugs": [
+        "lesson-19"
+      ]
+    },
+    {
+      "key": "ὑποχωρέω",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "ὕστερον",
+      "lessonSlugs": [
+        "lesson-8",
+        "lesson-29",
+        "lesson-36",
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "ὑφαίνω",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-8"
+      ]
+    },
+    {
+      "key": "φέρει",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "φέρω",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-5",
+        "lesson-7",
+        "lesson-8"
+      ]
+    },
+    {
+      "key": "φεύγω",
+      "lessonSlugs": [
+        "lesson-17",
+        "lesson-21"
+      ]
+    },
+    {
+      "key": "φημί",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "φιλέω",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3"
+      ]
+    },
+    {
+      "key": "φιλία",
+      "lessonSlugs": [
+        "lesson-9",
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "φίλος",
+      "lessonSlugs": [
+        "lesson-5",
+        "lesson-9",
+        "lesson-10"
+      ]
+    },
+    {
+      "key": "φιλοτιμία",
+      "lessonSlugs": [
+        "lesson-41"
+      ]
+    },
+    {
+      "key": "φοβέομαι",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "φοβέω",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "φόβος",
+      "lessonSlugs": [
+        "lesson-16",
+        "lesson-23"
+      ]
+    },
+    {
+      "key": "φρόνησις",
+      "lessonSlugs": [
+        "lesson-17"
+      ]
+    },
+    {
+      "key": "φροντίζω",
+      "lessonSlugs": [
+        "lesson-23",
+        "lesson-45"
+      ]
+    },
+    {
+      "key": "φρυγία",
+      "lessonSlugs": [
+        "lesson-15"
+      ]
+    },
+    {
+      "key": "φυλακή",
+      "lessonSlugs": [
+        "lesson-43"
+      ]
+    },
+    {
+      "key": "φύλαξ",
+      "lessonSlugs": [
+        "lesson-13",
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "φυλάττω",
+      "lessonSlugs": [
+        "lesson-2",
+        "lesson-3",
+        "lesson-13",
+        "lesson-31",
+        "lesson-38"
+      ]
+    },
+    {
+      "key": "φυτόν",
+      "lessonSlugs": [
+        "lesson-34"
+      ]
+    },
+    {
+      "key": "φωνή",
+      "lessonSlugs": [
+        "lesson-20",
+        "lesson-31",
+        "lesson-46"
+      ]
+    },
+    {
+      "key": "χαίρει",
+      "lessonSlugs": [
+        "lesson-1"
+      ]
+    },
+    {
+      "key": "χαλκός",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "χαράδρα",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "χάρις",
+      "lessonSlugs": [
+        "lesson-42"
+      ]
+    },
+    {
+      "key": "χειμών",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "χείρ",
+      "lessonSlugs": [
+        "lesson-16"
+      ]
+    },
+    {
+      "key": "χιτών",
+      "lessonSlugs": [
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "χιών",
+      "lessonSlugs": [
+        "lesson-29"
+      ]
+    },
+    {
+      "key": "χορός",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "χρεία",
+      "lessonSlugs": [
+        "lesson-9",
+        "lesson-25"
+      ]
+    },
+    {
+      "key": "χρή",
+      "lessonSlugs": [
+        "lesson-12",
+        "lesson-20"
+      ]
+    },
+    {
+      "key": "χρῆμα",
+      "lessonSlugs": [
+        "lesson-27"
+      ]
+    },
+    {
+      "key": "χρήματα",
+      "lessonSlugs": [
+        "lesson-14"
+      ]
+    },
+    {
+      "key": "χρήσιμος",
+      "lessonSlugs": [
+        "lesson-6",
+        "lesson-9",
+        "lesson-14",
+        "lesson-30",
+        "lesson-37"
+      ]
+    },
+    {
+      "key": "χρηστός",
+      "lessonSlugs": [
+        "lesson-47"
+      ]
+    },
+    {
+      "key": "χρόνος",
+      "lessonSlugs": [
+        "lesson-31"
+      ]
+    },
+    {
+      "key": "χρυσοῦς",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "χώρα",
+      "lessonSlugs": [
+        "lesson-7",
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "χωρίς",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "ψευδής",
+      "lessonSlugs": [
+        "lesson-39"
+      ]
+    },
+    {
+      "key": "ψῆφος",
+      "lessonSlugs": [
+        "lesson-40"
+      ]
+    },
+    {
+      "key": "ψήχω",
+      "lessonSlugs": [
+        "lesson-4"
+      ]
+    },
+    {
+      "key": "ψιλοί",
+      "lessonSlugs": [
+        "lesson-13"
+      ]
+    },
+    {
+      "key": "ψυχή",
+      "lessonSlugs": [
+        "lesson-48"
+      ]
+    },
+    {
+      "key": "ψῦχος",
+      "lessonSlugs": [
+        "lesson-26"
+      ]
+    },
+    {
+      "key": "ψυχρός",
+      "lessonSlugs": [
+        "lesson-32"
+      ]
+    },
+    {
+      "key": "ὥρα",
+      "lessonSlugs": [
+        "lesson-35"
+      ]
+    },
+    {
+      "key": "ὡς",
+      "lessonSlugs": [
+        "lesson-30"
+      ]
+    },
+    {
+      "key": "ὠφέλεια",
+      "lessonSlugs": [
+        "lesson-20",
+        "lesson-44"
+      ]
+    },
+    {
+      "key": "ὠφελέω",
+      "lessonSlugs": [
+        "lesson-9",
+        "lesson-37"
+      ]
+    }
+  ],
+  "sources": {
+    "lsj": {
+      "repository": "https://github.com/helmadik/LSJLogeion",
+      "commit": "5ba260a7803f19e5fd53b7b2c2a62210f4846e1b",
+      "license": "CC BY-SA 4.0",
+      "credit": "Perseus, Tufts University; Helma Dik / Logeion"
+    },
+    "wiktionary": {
+      "url": "https://kaikki.org/dictionary/Ancient%20Greek/kaikki.org-dictionary-AncientGreek.jsonl",
+      "dump": "2026-10-01",
+      "sha256": "35266c9e5b785153c875c16184b8b3b66e1a29787bbfad5a8d9a71a24dc220be",
+      "license": "CC BY-SA 4.0",
+      "credit": "Wiktionary contributors; Tatu Ylonen / Wiktextract; Kaikki.org"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "entries": 713,
+  "apiDetailComparisons": 713,
+  "browserEntryRenders": 713,
+  "verbParadigms": 213,
+  "sourceFidelity": "All unmodified source etymologies retain source text and reconstructed vowel lengths.",
+  "restrictedParadigms": [
+    "βλέπω",
+    "βλέπει",
+    "γίγνομαι",
+    "ὑλακτεῖ",
+    "εἶμι",
+    "χρή"
+  ],
+  "assembledPrivateDataExcluded": true,
+  "entryFileSha256": "1491596a6e79ff2fb1e93e123bd66e7689e033c664d5fd441d452f4450a9dd2f",
+  "existingDictionaryCitationCheck": "passed",
+  "existingVocabularyCheck": "688 unique cards across 48 lessons; all reading-attested",
+  "existingFocusedAtticRegressions": "passed; all 2,000 ancient Apology tokens unchanged",
+  "sourceRebuild": "Final entries reproduced byte-for-byte from the pinned extracts, editorial selections and current lesson readings."
+}

@@ -1427,5 +1427,22 @@
       "Guarded 0052 executed twice in a rolled-back transaction. Preserve existing gloss slots and archive prior overrides. No independent philological sign-off.",
       "2026-12-13: All four static reading objects, canonical_database API reading objects and vocabulary groups matched. Desktop 1440 and mobile 390 Chrome renders matched every Greek paragraph with no page overflow. Synthetic session, no learner writes."
     ]
+  },
+  {
+    "id": "D01",
+    "title": "Expand all 713 dictionary entries and add selectable full definitions",
+    "scope": "Greek–English and English–Greek dictionary; 713 stable keys and 213 verb entries",
+    "classification": "Source-backed lexical reference expansion",
+    "status": "Validated; all 713 production database entries imported and read back",
+    "decision": "Preserve lesson glosses and stable vocabulary/learner IDs. Add separate structured full entries with attributed sources, grammatical labels, etymology or uncertainty, selected principal parts and course context. Retain reviewed restricted paradigms and label historical reference scope. Preserve the vowel-length marks in reconstructed etymological roots and Latin transliterations.",
+    "source_evidence": "content/dictionary/source-summary.json; content/dictionary/editorial-overrides.json; full attributed references per entry",
+    "coverage": "All 713 entry records; 213 six-slot reference paradigms; 667 unchanged course examples; all-entry API readback and browser rendering. Full historical source quotations and every period-specific form have not been independently collated against Greek editions.",
+    "validation": [
+      "docs/reports/dictionary-expansion-2026-12-14/README.md",
+      "scripts/verify-dictionary-entries.mjs",
+      "scripts/verify-dictionary-browser.mjs"
+    ],
+    "authorization": "User explicitly requested the expanded dictionary, commit, push and live publication on December 14, 2026.",
+    "production_status": "Database imported; website publication pending"
   }
 ]
