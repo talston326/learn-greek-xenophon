@@ -62,6 +62,6 @@ in the imported reference works.
 ## Release
 
 The user explicitly requested the full dictionary update, commit, push and live
-publication on December 14, 2026. Production import and deployment receipts are
-added after the final verified release. Publication uses the existing main-branch
-Netlify workflow, not a separate manual deployment.
+publication on December 14, 2026. Production import completed with all 713 records read back and protected vocabulary hashes unchanged. Commit `7ec45d66bf4421ba3c65326c4b7baee759287ad2` was pushed to main and published as Netlify deploy `6b20181fb656f2dd509fcb25` at 11:24 a.m. EST. Publication used the existing Git workflow.
+
+`live-verification.json` confirms all 713 summaries, 22 complete public API responses, unchanged course glosses/lesson links, exact JS/CSS bytes and hosting-normalized HTML, and 404s for authoring extracts. `live-browser/results.json` confirms 12 live entry views, both directions, return/history navigation, errors/retry, and mobile widths without JavaScript errors or learner writes. The live mobile screenshot was visually inspected. `release.json` records the deploy identity. No release steps remain.

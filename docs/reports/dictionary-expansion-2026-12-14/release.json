@@ -1,0 +1,15 @@
+{
+  "status": "published and live verified",
+  "commit": "7ec45d66bf4421ba3c65326c4b7baee759287ad2",
+  "deployId": "6b20181fb656f2dd509fcb25",
+  "publishedAtUTC": "2026-12-14T16:24:42.924Z",
+  "publishedAtNewYork": "December 14, 2026, 11:24 a.m. EST",
+  "site": "https://learn-greek-xenophon.netlify.app",
+  "fullEntries": 713,
+  "verbEntries": 213,
+  "publicApiDetailSamples": 22,
+  "liveBrowserSamples": 12,
+  "liveBrowserErrors": 0,
+  "learnerWrites": 0,
+  "notes": "JS/CSS bytes match the validated build. HTML matches after normalizing the observed Netlify hosting comment and equivalent pretty profile URL."
+}

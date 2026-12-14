@@ -1,0 +1,57 @@
+{
+  "base": "https://learn-greek-xenophon.netlify.app",
+  "commit": "7ec45d66bf4421ba3c65326c4b7baee759287ad2",
+  "deploy": "6b20181fb656f2dd509fcb25",
+  "checkedAt": "2026-12-14T16:26:49.989Z",
+  "assets": [
+    {
+      "file": "dictionary.js",
+      "sha256": "c2d4af34c926c421fd27178a541f5e1fa08602878ad0b9bc3350f1a08edaed0b",
+      "transformation": null
+    },
+    {
+      "file": "dictionary.css",
+      "sha256": "46b83e9cd370443ce8a9e5c007ff4d0042ee3240cd8cffdf4c71692d142f854e",
+      "transformation": null
+    },
+    {
+      "file": "greek-english-vocabulary.html",
+      "sha256": "3aed52e4c60c4862496fe6b601b52bff89f313a8ca6a31332fdf08e3ab75a53c",
+      "transformation": "Netlify hosting comment and pretty profile URL normalized; all remaining HTML bytes identical"
+    },
+    {
+      "file": "english-greek-vocabulary.html",
+      "sha256": "2fc18a90e354fb7897d9db0a38e6458a8eb82d6f68c64ed2543bc4f72601052a",
+      "transformation": "Netlify hosting comment and pretty profile URL normalized; all remaining HTML bytes identical"
+    }
+  ],
+  "entryKeys": [
+    "ἀναφέρω",
+    "πόλις",
+    "οὗτος",
+    "πολλάκις",
+    "καλός",
+    "πρός",
+    "τίς",
+    "βλέπει",
+    "ὑλακτεῖ",
+    "βλέπω",
+    "γρύλλος",
+    "τις",
+    "οἶδα",
+    "σαφής",
+    "χρή",
+    "τὸ μὲν φῶς",
+    "σῴζω",
+    "πρός + accusative",
+    "αὔξω",
+    "ἐλάττων",
+    "μετά + genitive",
+    "ἐρχία"
+  ],
+  "status": "passed",
+  "listEntries": 713,
+  "fullEntries": 713,
+  "originalCourseGlossesAndLessonLinks": "unchanged",
+  "externalWrites": 0
+}
