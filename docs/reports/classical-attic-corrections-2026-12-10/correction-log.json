@@ -1452,14 +1452,17 @@
     "title": "Remove course-example section from dictionary entries",
     "scope": "All 713 dictionary entry displays; both dictionary directions",
     "classification": "User-requested presentation change following an incorrect example association",
-    "status": "Validated: course-example section absent from all 713 entry views",
+    "status": "Released and live verified",
     "decision": "Remove Examples from the course globally. Preserve lexical definitions, grammar, principal parts, etymology, references and lesson links. No database or learner-record changes.",
     "evidence": "The ἄγει entry displayed Lesson 1 paragraph 1, selected by ὦ from the periphrastic source form ἠγμένος ὦ; this paragraph does not contain a form of ἄγω. The user then explicitly requested omitting the course-example section.",
     "coverage": "Check all 713 rendered entries and representative live desktop/mobile views, including ἄγει. Historical example associations are retained only as source data and are not independently verified for reuse.",
-    "production_status": "Pending publication",
+    "production_status": "Section removed globally; 713 assembled views and 13 representative live views verified",
     "authorization": "Current user request removes the section; the existing authorization to commit, push and publish dictionary updates continues.",
     "validation": [
-      "docs/reports/dictionary-course-examples-removal-2026-12-14/local-browser.json"
-    ]
+      "docs/reports/dictionary-course-examples-removal-2026-12-14/local-browser.json",
+      "docs/reports/dictionary-course-examples-removal-2026-12-14/live-browser.json"
+    ],
+    "production_commit": "a07898ff1b03b65c9f83981bd069885f200855c0",
+    "production_deploy": "6b2021856b33169f5ee6222c"
   }
 ]

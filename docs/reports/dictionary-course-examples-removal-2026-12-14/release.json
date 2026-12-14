@@ -1,0 +1,12 @@
+{
+  "status": "published and live verified",
+  "commit": "a07898ff1b03b65c9f83981bd069885f200855c0",
+  "deploy": "6b2021856b33169f5ee6222c",
+  "publishedAt": "2026-12-14T17:04:36.029Z",
+  "localEntriesChecked": 713,
+  "liveEntriesChecked": 13,
+  "liveScriptBytes": "exact match",
+  "browserErrors": 0,
+  "learnerWrites": 0,
+  "databaseWrites": 0
+}
