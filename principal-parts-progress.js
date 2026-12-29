@@ -64,7 +64,6 @@
         icon: "ῥ",
         type: "review",
         title: "Opened Principal Parts resource",
-        xp: 5
       });
     });
   }
@@ -80,7 +79,6 @@
         icon: "ῥ",
         type: "review",
         title: `Studied principal parts: ${displayLemma}`,
-        xp: 2
       });
     });
   }
@@ -90,7 +88,6 @@
     const correct = Math.max(0, Number(session?.correct || 0));
     const scorePercent = total ? Math.round((correct / total) * 100) : 0;
     const perfect = total > 0 && correct === total;
-    const xp = 8 + correct * 3 + (perfect ? 10 : 0);
     const irregularCorrectIds = Array.isArray(session?.irregularCorrectIds)
       ? Array.from(new Set(session.irregularCorrectIds))
       : [];
@@ -98,20 +95,20 @@
     return updateRecord((record) => {
       record.practiceSessions ||= [];
       const saved = {
+        awardRecorded: Boolean(window.xenophonAwards),
         total,
         correct,
         scorePercent,
         perfect,
-        xp,
         irregularCorrectIds,
         completedAt: new Date().toISOString()
       };
       record.practiceSessions.push(saved);
+      if (total===5) window.xenophonAwards?.record({kind:"principal",total});
       addEvent(record, {
         icon: "ῥ",
         type: "exercise",
         title: `Principal Parts practice: ${correct}/${total}`,
-        xp
       });
     });
   }
@@ -141,9 +138,6 @@
     const studiedVerbIds = Array.isArray(record.studiedVerbIds) ? record.studiedVerbIds : [];
     const practiceSessions = Array.isArray(record.practiceSessions) ? record.practiceSessions : [];
     const events = Array.isArray(record.events) ? record.events : [];
-    const introXp = record.viewedIntro ? 5 : 0;
-    const studyXp = studiedVerbIds.length * 2;
-    const practiceXp = practiceSessions.reduce((sum, session) => sum + Number(session.xp || 0), 0);
     const irregularCorrect = new Set();
 
     practiceSessions.forEach((session) => {
@@ -152,7 +146,6 @@
 
     return {
       hasActivity: Boolean(record.viewedIntro || studiedVerbIds.length || practiceSessions.length),
-      xp: introXp + studyXp + practiceXp,
       viewedIntro: Boolean(record.viewedIntro),
       studiedVerbCount: studiedVerbIds.length,
       studiedVerbIds,
@@ -164,7 +157,6 @@
         type: event.type || "review",
         title: event.title,
         when: getRelativeWhen(event.when),
-        xp: Number(event.xp || 0)
       }))
     };
   }

@@ -1,3 +1,4 @@
+import {rosterAwards} from "./_shared/awards.mts";
 import "dotenv/config";
 import pg from "pg";
 
@@ -20,9 +21,6 @@ type StudentRow = {
   name: string;
   email: string;
   photo_url: string | null;
-  level_number: number | null;
-  level_label: string | null;
-  xp: number | null;
   current_lesson_slug: string | null;
   current_lesson_label: string | null;
   current_lesson_title: string | null;
@@ -128,8 +126,6 @@ function buildStudents(rows: StudentRow[]) {
       progress,
       currentLessonId: row.current_lesson_slug || "intro-1",
       currentLesson: lessonTitle(row),
-      level: row.level_label || "Novice",
-      levelNumber: row.level_number || 0,
       averageGrade: averageGradeNumber == null ? "N/A" : `${averageGradeNumber}%`,
       completedLessonTestsCount: row.grade_count || 0,
       lastActivity: relativeWhen(row.last_activity_at),
@@ -253,9 +249,6 @@ export default async (request: Request) => {
           u.name,
           u.email::text AS email,
           up.photo_url,
-          sp.level_number,
-          sp.level_label,
-          sp.xp,
           current_lesson.slug AS current_lesson_slug,
           current_lesson.number_label AS current_lesson_label,
           current_lesson.title AS current_lesson_title,
@@ -280,7 +273,11 @@ export default async (request: Request) => {
       [course.id]
     );
 
-    const students = buildStudents(studentsResult.rows);
+    const awards = await rosterAwards(client,studentsResult.rows.map(row=>row.user_id),course.id);
+    const students = buildStudents(studentsResult.rows).map((student,i)=>{
+      const {practiceSessions} = awards.get(studentsResult.rows[i].user_id)!;
+      return {...student, awardMetrics: {practiceSessions}};
+    });
     const activeThisWeek = studentsResult.rows.filter((row) => daysSince(row.last_activity_at) <= 7).length;
     const averageCompletion = students.length
       ? Math.round(students.reduce((sum, student) => sum + student.progress, 0) / students.length)

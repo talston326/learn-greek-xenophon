@@ -1,3 +1,4 @@
+import {readAwards} from "./awards.mts";
 import "dotenv/config";
 import {CURRENT_LIST_GRADE,STATE_KIND,GENERAL_STATE_KIND,IS_LIST_GRADE} from "./translation-list-state.mts";
 import {translationPracticePolicy} from "./translation-practice-policy.mts";
@@ -25,7 +26,6 @@ declare const process: {
 type ActivityRow = {
   event_type: string;
   title: string;
-  xp_delta: number;
   occurred_at: string;
 };
 
@@ -33,11 +33,6 @@ type GateActivityRow = {
   lesson_slug: string | null;
   activity_type: string | null;
   activity_revision: string | null;
-};
-
-type AchievementEarnedRow = {
-  slug: string;
-  earned_at: string;
 };
 
 type ProgressMetricsRow = {
@@ -124,18 +119,6 @@ function buildCompletedExercises(lessonSlugs: string[]) {
   return Object.fromEntries(lessonSlugs.map((slug) => [slug, ["reading", "practice", "quiz"]]));
 }
 
-function nextLevelLabel(currentLabel?: string | null) {
-  if (currentLabel === "Novice") {
-    return "Apprentice";
-  }
-
-  if (currentLabel === "Apprentice") {
-    return "Student";
-  }
-
-  return "Master of Greek";
-}
-
 export async function buildProgress(
   client: InstanceType<typeof Client>,
   userId: string,
@@ -155,10 +138,6 @@ export async function buildProgress(
   const progressResult = await client.query(
     `
       SELECT
-        sp.level_number,
-        sp.level_label,
-        sp.xp,
-        sp.next_level_xp,
         sp.weekly_goal_lessons,
         current_lesson.slug AS current_lesson_slug,
         current_segment.slug AS current_segment_slug
@@ -186,11 +165,11 @@ export async function buildProgress(
 
   const activitiesResult = await client.query<ActivityRow>(
     `
-      SELECT event_type, title, xp_delta, occurred_at
+      SELECT event_type, title, occurred_at
       FROM public.activity_events
       WHERE user_id = $1
         AND course_id = $2
-        AND metadata->>'kind' IS DISTINCT FROM '${STATE_KIND}' AND metadata->>'kind' IS DISTINCT FROM '${GENERAL_STATE_KIND}'
+        AND metadata->>'kind' IS DISTINCT FROM 'awards-v1' AND metadata->>'kind' IS DISTINCT FROM '${STATE_KIND}' AND metadata->>'kind' IS DISTINCT FROM '${GENERAL_STATE_KIND}'
       ORDER BY occurred_at DESC
       LIMIT 5
     `,
@@ -209,18 +188,6 @@ export async function buildProgress(
         AND event_type IN ('exercise_completed', 'quiz_passed')
         AND metadata->>'passed' = 'true'
         AND (NOT (${IS_LIST_GRADE}) OR ${CURRENT_LIST_GRADE})
-    `,
-    [userId, courseId]
-  );
-
-  const achievementsResult = await client.query<AchievementEarnedRow>(
-    `
-      SELECT a.slug, ua.earned_at
-      FROM public.user_achievements ua
-      JOIN public.achievements a ON a.id = ua.achievement_id
-      WHERE ua.user_id = $1
-        AND ua.course_id = $2
-      ORDER BY ua.earned_at, a.label
     `,
     [userId, courseId]
   );
@@ -250,16 +217,7 @@ export async function buildProgress(
     [userId, courseId]
   );
 
-  const vocabularyMasteredResult = await client.query(
-    `
-      SELECT count(*)::int AS mastered
-      FROM public.flashcard_reviews
-      WHERE user_id = $1
-        AND course_id = $2
-        AND confidence_level >= 4
-    `,
-    [userId, courseId]
-  );
+  const awards = await readAwards(client,userId,courseId);
 
   const lessonTestGradesResult = await client.query<LessonTestGradeRow>(
     `
@@ -301,7 +259,6 @@ export async function buildProgress(
   const currentLessonId = progress?.current_lesson_slug || lessonsResult.rows[0]?.slug || "intro-1";
   const completedLessonsCount = completedLessons.length;
   const totalLessonsCount = lessonsResult.rows.length || 51;
-  const nextLevelXp = progress?.next_level_xp || 100;
   const completedExercises = buildCompletedExercises(completedLessons);
   const passedQuizzes = new Set(completedLessons);
   const passedQuizRevisions: Record<string, string[]> = {};
@@ -340,14 +297,6 @@ export async function buildProgress(
     }
   });
 
-  const practiceCompleted = Object.values(completedExercises).reduce(
-    (total, exerciseIds) => total + exerciseIds.length,
-    0
-  );
-  const xp = progress?.xp || 0;
-  const computedLevel = achievementTools.getLevelForXp(xp);
-  const computedNextLevel = achievementTools.getNextLevelForXp(xp);
-  const maxLevelReached = computedNextLevel.number === computedLevel.number && xp >= computedLevel.xpRequired;
   const lessonTestGrades = lessonTestGradesResult.rows.map((grade) => ({
     lessonId: grade.lesson_slug,
     lessonLabel: grade.lesson_label || grade.lesson_slug,
@@ -367,26 +316,16 @@ export async function buildProgress(
       )
     : null;
   const storedMetrics = progressMetricsResult.rows[0]?.progress_metrics || {};
-  const earnedAtBySlug = Object.fromEntries(
-    achievementsResult.rows.map((achievement) => [achievement.slug, achievement.earned_at])
-  );
   const progressMetrics = {
     ...storedMetrics,
-    completedLessons,
     lessonsCompleted: completedLessonsCount,
     completionPercent: Math.round((completedLessonsCount / totalLessonsCount) * 100),
     quizzesPassed:
       Number((storedMetrics as { quizzesPassed?: unknown }).quizzesPassed) || passedQuizzes.size,
-    vocabularyMastered: Math.max(
-      vocabularyMasteredResult.rows[0]?.mastered || 0,
-      Number((storedMetrics as { vocabularyMastered?: unknown }).vocabularyMastered) || 0
-    ),
-    practiceSessions:
-      Number((storedMetrics as { practiceSessions?: unknown }).practiceSessions) || practiceCompleted,
+    ...awards,
     lessonTestsCompleted: completedLessonTestsCount,
     activityEvents:
       Number((storedMetrics as { activityEvents?: unknown }).activityEvents) || activitiesResult.rows.length,
-    earnedAtBySlug,
   };
   const earnedAchievements = achievementTools.computeEarnedAchievements(progressMetrics);
   const lockedAchievements = achievementTools.getLockedAchievements(progressMetrics);
@@ -405,14 +344,6 @@ export async function buildProgress(
     completedLessonsCount: displayCompletedLessonsCount,
     totalLessonsCount,
     completionPercent: displayCompletionPercent,
-    level: computedLevel.number,
-    levelLabel: computedLevel.label,
-    xp,
-    nextLevelXp: maxLevelReached
-      ? Math.max(xp, computedLevel.xpRequired)
-      : computedNextLevel.xpRequired || nextLevelXp,
-    nextLevelLabel: maxLevelReached ? "" : computedNextLevel.label || nextLevelLabel(computedLevel.label),
-    maxLevelReached,
     currentCourseGradePercent,
     completedLessonTestsCount,
     lessonTestGrades,
@@ -424,7 +355,6 @@ export async function buildProgress(
       ...activityIcon(activity.event_type),
       title: activity.title,
       when: relativeWhen(activity.occurred_at),
-      xp: activity.xp_delta,
     })),
     metrics: progressMetrics,
     achievements: earnedAchievements,

@@ -10,6 +10,10 @@ await db.exec(`CREATE TABLE translation_checks(id uuid PRIMARY KEY DEFAULT gen_r
 CREATE TABLE lesson_segments(id uuid,lesson_id uuid,sort_order int);CREATE TABLE lesson_content_blocks(segment_id uuid,content jsonb,sort_order int);CREATE TABLE lesson_content_overrides(lesson_id uuid,content jsonb);
 CREATE TABLE modules(id uuid,course_id uuid,sort_order int);CREATE TABLE lessons(id uuid,module_id uuid,slug text,title text,sort_order int);
 CREATE TABLE activity_events(user_id uuid,course_id uuid,id uuid DEFAULT gen_random_uuid(),event_type text,title text,xp_delta int,metadata jsonb,occurred_at timestamptz);
+CREATE TABLE user_roles(user_id uuid,role_id text);
+CREATE TABLE flashcard_reviews(user_id uuid,course_id uuid,vocabulary_item_id uuid,last_reviewed_at timestamptz,confidence_level int);
+CREATE TABLE vocabulary_items(id uuid,lemma text);
+CREATE TABLE user_reading_translations(lesson_slug text,user_id uuid,submitted_at timestamptz);
 CREATE TABLE lesson_progress(user_id uuid,lesson_id uuid,status text,started_at timestamptz,completed_at timestamptz,xp_awarded int,UNIQUE(user_id,lesson_id));`);
 await db.exec(fs.readFileSync('db/migrations/0049_ai_translation_usage.sql','utf8'));
 await db.exec(fs.readFileSync('db/migrations/0050_translation_content_cache_version.sql','utf8'));
@@ -89,6 +93,10 @@ try{
  assert.equal(projections.rows.length,46,'Each saved list grade matches its own retained checkpoint');
  const dashboardClient={query:(sql,args)=>/FROM public\.(activity_events|lessons|lesson_progress)\b/.test(sql)?db.query(sql,args):Promise.resolve({rows:[]})};
  const dashboard=await buildProgress(dashboardClient,oldUser,course);
+ assert.equal(dashboard.practiceCompleted,46,'One coin per legacy combined exercise');
+ const current=await buildProgress(dashboardClient,user,course);
+ assert.equal(current.practiceCompleted,92,'Count separate grammar and translation sets even after restart');
+ assert.ok(current.achievements.some(item=>item.slug==='first-translation'));
  for(let n=3;n<=48;n++){const p=translationPracticePolicy(`lesson-${n}`);assert.ok(dashboard.completedExerciseRevisions[p.slug].includes(p.grammarRevision));assert.ok(dashboard.completedExerciseRevisions[p.slug].includes(p.practiceRevision));}
  assert.ok(!dashboard.recentActivity.some(a=>a.title==='Translation Exercises checkpoint'),'Checkpoints stay out of dashboard activity');
  const p2=translationPracticePolicy('lesson-2'),q2=translationBank('lesson-2').activities['translation-practice'][0],fixtureUser=randomUUID(),legacy={kind:'lesson2-translation-list-state',lessonSlug:'lesson-2',activityRevision:'lesson-2-translation-list-v2',attemptId:randomUUID(),version:1,revealed:1,entries:{[q2.id]:{text:'Previously saved Lesson 2 draft',token:'existing-token'}}};

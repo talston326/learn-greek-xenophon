@@ -12,6 +12,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="manifest" href="site.webmanifest" />
   <link rel="stylesheet" href="styles.css?v=admin-workspace-20261005">
+  <link rel="stylesheet" href="awards.css?v=1">
 </head>
 <body class="landing-active">
   <main class="landing" data-landing>
@@ -251,7 +252,7 @@
         <dl class="start-metrics" aria-label="Beginning course progress">
           <div><dt>Lessons completed</dt><dd data-start-lessons>0</dd></div>
           <div><dt>Vocabulary mastered</dt><dd data-start-vocabulary>0</dd></div>
-          <div><dt>Practice completed</dt><dd data-start-practice>0</dd></div>
+          <div><dt>Drachmas earned</dt><dd data-start-practice>0</dd></div>
         </dl>
         <div class="start-action">
           <p data-start-next-step>Suggested next step: Read the course introduction, then begin Unit 0.</p>
@@ -272,25 +273,6 @@
           </div>
         </article>
 
-        <article class="card" data-level-card>
-          <h3>Current Level</h3>
-          <div class="level-box">
-            <div class="laurel">
-              <strong data-current-level>0</strong>
-              <span class="laurel-label" data-current-level-label>Novice</span>
-            </div>
-            <div style="flex:1;">
-              <div class="xp-summary" data-xp-summary>
-                <span>Experience points toward next level</span>
-                <strong>0 / 100</strong>
-              </div>
-              <div class="xp-bar"><span data-xp-bar></span></div>
-              <div class="muted" data-next-level>Next Level: Apprentice</div>
-              <a class="cta" href="#">See Rewards <span>→</span></a>
-            </div>
-          </div>
-        </article>
-
         <article class="card" data-course-grade-card>
           <h3>Current Course Grade</h3>
           <div class="grade-card-body">
@@ -302,6 +284,8 @@
           </div>
         </article>
       </section>
+
+      <section id="awards" data-student-dashboard aria-label="My awards"></section>
 
       <section class="grid-main" data-student-dashboard>
         <article class="card path-card">
@@ -317,11 +301,6 @@
             <a class="cta" href="#">View All Activity <span>→</span></a>
           </article>
 
-          <article class="card">
-            <h3>Achievements</h3>
-            <div class="achievement-row" data-achievement-list></div>
-            <a class="cta" href="#achievements" data-achievements-open>View all achievements <span>→</span></a>
-          </article>
         </div>
       </section>
 
@@ -340,9 +319,10 @@
   </div>
   <script src="auth.js"></script>
   <script src="profile-data.js"></script>
-  <script src="principal-parts-progress.js"></script>
-  <script src="achievement-catalog.js"></script>
+  <script src="principal-parts-progress.js?v=awards-1"></script>
+  <script src="achievement-catalog.js?v=awards-1"></script>
   <script src="site-policy.js?v=admin-workspace-20261005"></script>
-  <script src="script.js?v=module3-20261014"></script>
+  <script src="awards.js?v=1"></script>
+  <script src="script.js?v=awards-1"></script>
 </body>
 </html>

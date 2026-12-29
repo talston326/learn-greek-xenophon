@@ -91,7 +91,9 @@
       throw new Error(data.error || "Progress could not be saved.");
     }
 
-    if (data.user) {
+    if (data.user && readSession()?.email === email) {
+      try { window.xenophonAwards?.saved(payload, data.user.progress); }
+      catch { console.warn("Awards will refresh on the dashboard."); }
       saveReturnedUser(data.user);
     }
 
@@ -124,12 +126,12 @@
     }
   }
 
-  async function recordActivityResult({ lessonSlug, activityType, activityMode, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds, answerStateVersion, answerAttemptId }) {
+  async function recordActivityResult({ lessonSlug, activityType, activityMode, practiceRound, activityRevision, score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds, answerStateVersion, answerAttemptId }) {
     let savedRevisionedQuiz = null;
     if (["lesson-quiz", "module-exam", "translation-practice"].includes(activityType) && activityRevision || (activityType === "grammar-exercises" && activityRevision === `${lessonSlug}-grammar-separate-v1`) || (activityType === "grammar-exercises" && (translationCheckId || translationCheckIds?.length))) {
       try {
         savedRevisionedQuiz = await postProgress({
-          action: "activity_passed", lessonSlug, activityType, activityMode, activityRevision,
+          action: "activity_passed", lessonSlug, activityType, activityMode, practiceRound, activityRevision,
           score, passed, pointsEarned, pointsPossible, categoryScores, answers, translationCheckId, translationCheckIds, answerStateVersion, answerAttemptId
         });
       } catch (error) {
@@ -185,6 +187,7 @@
         lessonSlug,
         activityType,
         activityMode,
+        practiceRound,
         activityRevision,
         score,
         passed,

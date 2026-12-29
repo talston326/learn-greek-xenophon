@@ -5,8 +5,6 @@ const achievementTools = window.xenophonAchievements || {
   computeEarnedAchievements: () => [],
   getLockedAchievements: () => [],
   resolveAchievementImagePath: (achievement) => achievement?.imagePath || "",
-  getLevelForXp: (xp) => ({ number: xp >= 2300 ? 9 : xp >= 1850 ? 8 : xp >= 1450 ? 7 : xp >= 1100 ? 6 : xp >= 800 ? 5 : xp >= 550 ? 4 : xp >= 350 ? 3 : xp >= 200 ? 2 : xp >= 100 ? 1 : 0, label: xp >= 2300 ? "Master of Greek" : xp >= 1850 ? "Companion of Socrates" : xp >= 1450 ? "Xenophontic Reader" : xp >= 1100 ? "Philologian" : xp >= 800 ? "Scholar" : xp >= 550 ? "Grammarian" : xp >= 350 ? "Reader" : xp >= 200 ? "Student" : xp >= 100 ? "Apprentice" : "Novice", xpRequired: 0 }),
-  getNextLevelForXp: (xp) => ({ number: xp >= 2300 ? 9 : xp >= 1850 ? 9 : xp >= 1450 ? 8 : xp >= 1100 ? 7 : xp >= 800 ? 6 : xp >= 550 ? 5 : xp >= 350 ? 4 : xp >= 200 ? 3 : xp >= 100 ? 2 : 1, label: xp >= 2300 ? "Master of Greek" : xp >= 1850 ? "Master of Greek" : xp >= 1450 ? "Companion of Socrates" : xp >= 1100 ? "Xenophontic Reader" : xp >= 800 ? "Philologian" : xp >= 550 ? "Scholar" : xp >= 350 ? "Grammarian" : xp >= 200 ? "Reader" : xp >= 100 ? "Student" : "Apprentice", xpRequired: xp >= 2300 ? xp : xp >= 1850 ? 2300 : xp >= 1450 ? 1850 : xp >= 1100 ? 1450 : xp >= 800 ? 1100 : xp >= 550 ? 800 : xp >= 350 ? 550 : xp >= 200 ? 350 : xp >= 100 ? 200 : 100 }),
   normalizeProgressMetrics: (progress) => progress?.metrics || {}
 };
 
@@ -190,7 +188,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "new.student@example.edu",
     roles: ["student"],
     currentLessonId: "intro-1",
-    xp: 0,
     weeklyGoal: 3,
     completedDisplayCount: 0,
     metrics: { startedUnit0: true, lessonsCompleted: 0, quizzesPassed: 0, vocabularySetsCompleted: 0, practiceSessions: 0, activityEvents: 1 },
@@ -201,7 +198,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "codex.student@example.edu",
     roles: ["student"],
     currentLessonId: "lesson-1",
-    xp: 40,
     weeklyGoal: 3,
     metrics: { startedUnit0: true, lessonsCompleted: 1, quizzesPassed: 0, vocabularySetsCompleted: 0, practiceSessions: 0, activityEvents: 2 },
     summary: "Unit 0 complete; Lesson 1 starting"
@@ -211,7 +207,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "jdoe@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-2",
-    xp: 120,
     weeklyGoal: 4,
     metrics: { quizzesPassed: 1, vocabularySetsCompleted: 1, vocabularyMastered: 18, practiceSessions: 1, activityEvents: 4 }
   },
@@ -220,7 +215,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "sdoe@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-3",
-    xp: 205,
     weeklyGoal: 4,
     metrics: { quizzesPassed: 2, vocabularySetsCompleted: 2, vocabularyMastered: 32, practiceSessions: 3, translationExercisesPassed: 1, activityEvents: 5 }
   },
@@ -229,7 +223,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "mcontrary@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-4",
-    xp: 300,
     weeklyGoal: 4,
     metrics: { quizzesPassed: 3, vocabularySetsCompleted: 3, vocabularyMastered: 44, practiceSessions: 5, translationExercisesPassed: 1, perfectScoreCount: 1, perfectQuizCount: 1, activityEvents: 7 }
   },
@@ -238,7 +231,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "skim@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-6",
-    xp: 490,
     weeklyGoal: 5,
     metrics: { quizzesPassed: 5, vocabularySetsCompleted: 5, vocabularyMastered: 70, practiceSessions: 7, translationExercisesPassed: 2, perfectScoreCount: 1, perfectQuizCount: 1, activityEvents: 9 }
   },
@@ -247,7 +239,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "jdavis@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-8",
-    xp: 650,
     weeklyGoal: 5,
     metrics: { quizzesPassed: 7, vocabularySetsCompleted: 7, vocabularyMastered: 88, practiceSessions: 9, streakDays: 7, translationExercisesPassed: 2, perfectScoreCount: 1, perfectQuizCount: 2, audioItemsCompleted: 7, audioLessonsCompleted: 4, activityEvents: 11 }
   },
@@ -256,7 +247,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "achen@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-10",
-    xp: 800,
     weeklyGoal: 5,
     metrics: { quizzesPassed: 9, vocabularySetsCompleted: 9, vocabularyMastered: 110, practiceSessions: 12, streakDays: 8, translationExercisesPassed: 3, perfectScoreCount: 1, perfectQuizCount: 3, audioItemsCompleted: 11, audioLessonsCompleted: 5, activityEvents: 14 }
   },
@@ -265,7 +255,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "mlopez@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-12",
-    xp: 940,
     weeklyGoal: 5,
     metrics: { quizzesPassed: 11, vocabularySetsCompleted: 11, vocabularyMastered: 128, practiceSessions: 16, streakDays: 9, translationExercisesPassed: 4, parsingExercisesPassed: 5, readingsCompleted: 10, perfectScoreCount: 1, perfectQuizCount: 4, audioItemsCompleted: 12, audioLessonsCompleted: 6, activityEvents: 18 }
   },
@@ -274,7 +263,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "tclay@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-13",
-    xp: 1030,
     weeklyGoal: 5,
     metrics: { quizzesPassed: 12, vocabularySetsCompleted: 12, vocabularyMastered: 142, practiceSessions: 18, streakDays: 7, translationExercisesPassed: 5, parsingExercisesPassed: 6, readingsCompleted: 12, perfectScoreCount: 2, perfectQuizCount: 5, audioItemsCompleted: 14, audioLessonsCompleted: 7, activityEvents: 20 }
   },
@@ -283,7 +271,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "nioannidis@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-15",
-    xp: 1180,
     weeklyGoal: 5,
     metrics: { quizzesPassed: 14, vocabularySetsCompleted: 14, vocabularyMastered: 160, practiceSessions: 22, streakDays: 8, translationExercisesPassed: 6, parsingExercisesPassed: 7, readingsCompleted: 13, perfectScoreCount: 2, perfectQuizCount: 6, audioItemsCompleted: 15, audioLessonsCompleted: 8, activityEvents: 24 }
   },
@@ -292,7 +279,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "phomer@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-18",
-    xp: 1390,
     weeklyGoal: 5,
     metrics: { quizzesPassed: 17, vocabularySetsCompleted: 17, vocabularyMastered: 178, practiceSessions: 24, streakDays: 9, translationExercisesPassed: 7, parsingExercisesPassed: 8, readingsCompleted: 15, perfectScoreCount: 2, perfectQuizCount: 7, audioItemsCompleted: 17, audioLessonsCompleted: 9, activityEvents: 27 }
   },
@@ -301,7 +287,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "ahomer@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-20",
-    xp: 1550,
     weeklyGoal: 6,
     metrics: { quizzesPassed: 19, vocabularySetsCompleted: 19, vocabularyMastered: 195, practiceSessions: 27, streakDays: 10, translationExercisesPassed: 8, parsingExercisesPassed: 9, readingsCompleted: 17, perfectScoreCount: 2, perfectQuizCount: 8, audioItemsCompleted: 19, audioLessonsCompleted: 10, activityEvents: 30 }
   },
@@ -310,7 +295,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "dlaertius@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-23",
-    xp: 1740,
     weeklyGoal: 6,
     metrics: { quizzesPassed: 22, vocabularySetsCompleted: 22, vocabularyMastered: 220, practiceSessions: 29, streakDays: 11, translationExercisesPassed: 9, parsingExercisesPassed: 10, readingsCompleted: 20, perfectScoreCount: 2, perfectQuizCount: 9, audioItemsCompleted: 21, audioLessonsCompleted: 11, activityEvents: 33 }
   },
@@ -319,7 +303,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "paristocles@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-25",
-    xp: 1950,
     weeklyGoal: 6,
     metrics: { quizzesPassed: 24, vocabularySetsCompleted: 24, vocabularyMastered: 240, practiceSessions: 31, streakDays: 12, translationExercisesPassed: 10, parsingExercisesPassed: 11, readingsCompleted: 24, perfectScoreCount: 3, perfectQuizCount: 10, audioItemsCompleted: 24, audioLessonsCompleted: 12, activityEvents: 36 }
   },
@@ -328,7 +311,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "apapadopoulos@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-27",
-    xp: 2075,
     weeklyGoal: 6,
     metrics: { quizzesPassed: 26, vocabularySetsCompleted: 26, vocabularyMastered: 260, practiceSessions: 34, streakDays: 13, translationExercisesPassed: 11, parsingExercisesPassed: 12, readingsCompleted: 26, perfectScoreCount: 3, perfectQuizCount: 11, audioItemsCompleted: 26, audioLessonsCompleted: 13, activityEvents: 39 }
   },
@@ -337,7 +319,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "tpalston@email.sc.edu",
     roles: ["administrator", "professor", "student"],
     currentLessonId: "lesson-29",
-    xp: 2050,
     weeklyGoal: 5,
     completedDisplayCount: 31,
     completionPercent: 61,
@@ -349,7 +330,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "BECKMA@mailbox.sc.edu",
     roles: ["professor", "student"],
     currentLessonId: "lesson-32",
-    xp: 2220,
     weeklyGoal: 5,
     metrics: { quizzesPassed: 31, vocabularySetsCompleted: 31, vocabularyMastered: 215, practiceSessions: 26, streakDays: 8, translationExercisesPassed: 10, parsingExercisesPassed: 10, readingsCompleted: 21, perfectScoreCount: 2, perfectQuizCount: 8, audioItemsCompleted: 22, audioLessonsCompleted: 11, activityEvents: 32 },
     summary: "Module III · Lesson 32 · Purpose and infinitives"
@@ -359,7 +339,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "agreat@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-39",
-    xp: 2520,
     weeklyGoal: 6,
     metrics: { quizzesPassed: 38, vocabularySetsCompleted: 38, vocabularyMastered: 320, practiceSessions: 42, streakDays: 14, translationExercisesPassed: 16, parsingExercisesPassed: 16, readingsCompleted: 34, perfectScoreCount: 4, perfectQuizCount: 12, audioItemsCompleted: 34, audioLessonsCompleted: 17, activityEvents: 48 }
   },
@@ -368,7 +347,6 @@ const STUDENT_PROGRESS_PLAN = [
     email: "dgeorgiou@email.sc.edu",
     roles: ["student"],
     currentLessonId: "lesson-48",
-    xp: 3000,
     weeklyGoal: 6,
     courseComplete: true,
     metrics: { fullCourseCompleted: true, quizzesPassed: 48, vocabularySetsCompleted: 48, vocabularyMastered: 430, practiceSessions: 60, streakDays: 21, translationExercisesPassed: 24, parsingExercisesPassed: 24, readingsCompleted: 48, perfectScoreCount: 10, perfectQuizCount: 14, audioItemsCompleted: 60, audioLessonsCompleted: 30, activityEvents: 70 },
@@ -479,7 +457,6 @@ function buildRecentActivityForPlan(plan, progress, metrics) {
         ? "Completed: Lesson 48 — Justice and the Soul"
         : `Current: ${currentLesson.number} — ${currentLesson.title}`,
       when: "Today",
-      xp: plan.courseComplete ? 60 : 20
     }
   ];
 
@@ -489,7 +466,6 @@ function buildRecentActivityForPlan(plan, progress, metrics) {
       type: "exercise",
       title: `Passed Quiz: ${currentLesson.number}`,
       when: "Yesterday",
-      xp: 30
     });
   }
 
@@ -499,7 +475,6 @@ function buildRecentActivityForPlan(plan, progress, metrics) {
       type: "review",
       title: `Reviewed vocabulary set ${Math.max(1, Math.min(metrics.vocabularySetsCompleted, 48))}`,
       when: "2 days ago",
-      xp: 15
     });
   }
 
@@ -509,7 +484,6 @@ function buildRecentActivityForPlan(plan, progress, metrics) {
       type: "exercise",
       title: "Completed Exercise: translation drill",
       when: "3 days ago",
-      xp: 25
     });
   }
 
@@ -519,7 +493,6 @@ function buildRecentActivityForPlan(plan, progress, metrics) {
       type: "book",
       title: `${metrics.streakDays}-day study streak active`,
       when: "This week",
-      xp: 10
     });
   }
 
@@ -547,9 +520,6 @@ function decorateAchievements(progress) {
 
 function buildProgressFromPlan(plan) {
   const completedLessons = getCompletedLessonIdsForPlan(plan);
-  const level = achievementTools.getLevelForXp(plan.xp);
-  const nextLevel = achievementTools.getNextLevelForXp(plan.xp);
-  const maxLevelReached = nextLevel.number === level.number && plan.xp >= level.xpRequired;
   const lessonTestGrades = buildLessonTestGradesForPlan(plan);
   const completedLessonTestsCount = lessonTestGrades.length;
   const currentCourseGradePercent = completedLessonTestsCount
@@ -574,6 +544,9 @@ function buildProgressFromPlan(plan) {
     fullCourseCompleted: Boolean(plan.courseComplete),
     ...plan.metrics
   };
+  if (plan.roles.length === 1 && plan.roles[0] === "student" && achievementTools.mockDrachmas) {
+    metrics.practiceSessions = achievementTools.mockDrachmas(completedLessons);
+  }
   metrics.lessonTestsCompleted = completedLessonTestsCount;
   const completedDisplayCount = plan.completedDisplayCount ?? completedLessons.length;
   const totalLessonsCount = COURSE_LESSONS.length;
@@ -589,12 +562,6 @@ function buildProgressFromPlan(plan) {
     completedLessonsCount: completedDisplayCount,
     totalLessonsCount,
     completionPercent,
-    level: level.number,
-    levelLabel: level.label,
-    xp: plan.xp,
-    nextLevelXp: maxLevelReached ? Math.max(plan.xp, level.xpRequired) : nextLevel.xpRequired,
-    nextLevelLabel: maxLevelReached ? "" : nextLevel.label,
-    maxLevelReached,
     currentCourseGradePercent,
     completedLessonTestsCount,
     lessonTestGrades,
@@ -649,8 +616,7 @@ function buildProfessorDashboardFallback() {
         currentLesson: progress.fullCourseCompleted
           ? "Course complete"
           : `${currentLesson.number} — ${currentLesson.title}`,
-        level: progress.levelLabel,
-        levelNumber: progress.level,
+        awardMetrics: progress.metrics,
         averageGrade: averageGrade == null ? "N/A" : `${averageGrade}%`,
         completedLessonTestsCount: progress.completedLessonTestsCount || 0,
         lastActivity: progress.recentActivity[0]?.when || "No activity",
@@ -1212,7 +1178,10 @@ function buildPreviewProgress(student) {
   const seededUser = findUserByEmail(student.email);
 
   if (seededUser?.progress) {
-    return seededUser.progress;
+    return student.awardMetrics ? {
+      ...seededUser.progress, ...student.awardMetrics,
+      metrics: {...seededUser.progress.metrics,...student.awardMetrics}
+    } : seededUser.progress;
   }
 
   const currentLessonId = normalizeLessonId(student.currentLessonId);
@@ -1221,10 +1190,6 @@ function buildPreviewProgress(student) {
     .slice(0, Math.max(0, currentIndex))
     .map((lesson) => lesson.id);
   const completedLessonsCount = Math.round((student.progress / 100) * COURSE_LESSONS.length);
-  const xp = Math.round(student.progress * 25);
-  const level = achievementTools.getLevelForXp(xp);
-  const nextLevel = achievementTools.getNextLevelForXp(xp);
-  const maxLevelReached = nextLevel.number === level.number && xp >= level.xpRequired;
   const gradePercent = Number.parseInt(student.averageGrade, 10);
 
   return {
@@ -1236,12 +1201,6 @@ function buildPreviewProgress(student) {
     completedLessonsCount,
     totalLessonsCount: COURSE_LESSONS.length,
     completionPercent: student.progress,
-    level: level.number,
-    levelLabel: level.label,
-    xp,
-    nextLevelXp: maxLevelReached ? Math.max(xp, level.xpRequired) : nextLevel.xpRequired,
-    nextLevelLabel: maxLevelReached ? "" : nextLevel.label,
-    maxLevelReached,
     currentCourseGradePercent: Number.isNaN(gradePercent) ? null : gradePercent,
     completedLessonTestsCount: Number.isNaN(gradePercent) ? 0 : 1,
     lessonTestGrades: [],
@@ -1253,10 +1212,11 @@ function buildPreviewProgress(student) {
         type: "book",
         title: `Current: ${student.currentLesson}`,
         when: student.lastActivity,
-        xp: 30
       }
     ],
-    achievements: []
+    achievements: [],
+    ...student.awardMetrics,
+    metrics: student.awardMetrics || {}
   };
 }
 
@@ -1336,6 +1296,7 @@ const ROLE_DASHBOARDS = {
       ["Ξ", "Introduction", "course-introduction.html"],
       ["📖", "Lessons", "lessons.html"],
       ["Αα", "Flashcards", "flashcards.html"],
+      ["❧", "Awards", "index.html#awards"],
       ["🗺️", "Maps", "maps.html"],
       ["📁", "Resources", "resources.html"],
       ["📓", "Notebook", "notebook.html"],
@@ -1369,8 +1330,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 61,
       currentLessonId: "lesson-29",
       currentLesson: "Lesson 29 — Working with Purpose",
-      level: "Erudite",
-      levelNumber: 8,
       averageGrade: "91%",
       lastActivity: "Today",
       status: "Active"
@@ -1381,8 +1340,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 69,
       currentLessonId: "lesson-33",
       currentLesson: "Lesson 33 — Training the Self",
-      level: "Erudite",
-      levelNumber: 9,
       averageGrade: "93%",
       lastActivity: "Today",
       status: "Active"
@@ -1393,8 +1350,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 20,
       currentLessonId: "lesson-8",
       currentLesson: "Lesson 8 — A Household Finds a Way",
-      level: "Apprentice",
-      levelNumber: 3,
       averageGrade: "68%",
       lastActivity: "6 days ago",
       status: "Needs Attention"
@@ -1405,8 +1360,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 35,
       currentLessonId: "lesson-16",
       currentLesson: "Lesson 16 — If They Fight",
-      level: "Apprentice",
-      levelNumber: 5,
       averageGrade: "78%",
       lastActivity: "3 days ago",
       status: "At Risk"
@@ -1417,8 +1370,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 45,
       currentLessonId: "lesson-21",
       currentLesson: "Lesson 21 — The Army Without Leaders",
-      level: "Erudite",
-      levelNumber: 6,
       averageGrade: "94%",
       lastActivity: "Yesterday",
       status: "Active"
@@ -1429,8 +1380,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 41,
       currentLessonId: "lesson-19",
       currentLesson: "Lesson 19 — Those Who Stand Firm",
-      level: "Erudite",
-      levelNumber: 6,
       averageGrade: "82%",
       lastActivity: "2 days ago",
       status: "Active"
@@ -1441,8 +1390,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 51,
       currentLessonId: "lesson-24",
       currentLesson: "Lesson 24 — Courage Under Fire",
-      level: "Erudite",
-      levelNumber: 7,
       averageGrade: "95%",
       lastActivity: "Today",
       status: "Active"
@@ -1453,8 +1400,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 47,
       currentLessonId: "lesson-22",
       currentLesson: "Lesson 22 — Do Not Fear!",
-      level: "Erudite",
-      levelNumber: 7,
       averageGrade: "89%",
       lastActivity: "Yesterday",
       status: "Active"
@@ -1465,8 +1410,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 39,
       currentLessonId: "lesson-18",
       currentLesson: "Lesson 18 — The Battle Begins",
-      level: "Apprentice",
-      levelNumber: 5,
       averageGrade: "86%",
       lastActivity: "2 days ago",
       status: "Active"
@@ -1477,8 +1420,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 37,
       currentLessonId: "lesson-17",
       currentLesson: "Lesson 17 — Fear and Courage",
-      level: "Apprentice",
-      levelNumber: 5,
       averageGrade: "81%",
       lastActivity: "4 days ago",
       status: "At Risk"
@@ -1489,8 +1430,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 27,
       currentLessonId: "lesson-11",
       currentLesson: "Lesson 11 — The Question at Delphi",
-      level: "Apprentice",
-      levelNumber: 4,
       averageGrade: "79%",
       lastActivity: "3 days ago",
       status: "At Risk"
@@ -1501,8 +1440,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 43,
       currentLessonId: "lesson-20",
       currentLesson: "Lesson 20 — Victory Won",
-      level: "Erudite",
-      levelNumber: 6,
       averageGrade: "88%",
       lastActivity: "Today",
       status: "Active"
@@ -1513,8 +1450,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 16,
       currentLessonId: "lesson-6",
       currentLesson: "Lesson 6 — Strength of Body and Mind",
-      level: "Novice",
-      levelNumber: 2,
       averageGrade: "72%",
       lastActivity: "8 days ago",
       status: "Needs Attention"
@@ -1525,8 +1460,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 49,
       currentLessonId: "lesson-23",
       currentLesson: "Lesson 23 — So Brave That...",
-      level: "Erudite",
-      levelNumber: 7,
       averageGrade: "92%",
       lastActivity: "Today",
       status: "Active"
@@ -1537,8 +1470,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 31,
       currentLessonId: "lesson-14",
       currentLesson: "Lesson 14 — Trust in Leadership",
-      level: "Apprentice",
-      levelNumber: 4,
       averageGrade: "80%",
       lastActivity: "4 days ago",
       status: "At Risk"
@@ -1549,8 +1480,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 33,
       currentLessonId: "lesson-15",
       currentLesson: "Lesson 15 — Hope and Expectation",
-      level: "Apprentice",
-      levelNumber: 4,
       averageGrade: "85%",
       lastActivity: "2 days ago",
       status: "Active"
@@ -1561,8 +1490,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 29,
       currentLessonId: "lesson-13",
       currentLesson: "Lesson 13 — The General Leads",
-      level: "Apprentice",
-      levelNumber: 4,
       averageGrade: "77%",
       lastActivity: "5 days ago",
       status: "At Risk"
@@ -1573,8 +1500,6 @@ const PROFESSOR_DASHBOARD_DATA = {
       progress: 43,
       currentLessonId: "lesson-20",
       currentLesson: "Lesson 20 — Victory Won",
-      level: "Erudite",
-      levelNumber: 6,
       averageGrade: "90%",
       lastActivity: "Yesterday",
       status: "Active"
@@ -1942,11 +1867,6 @@ const unit0OverallProgressEl = document.querySelector("[data-unit0-overall-progr
 const progressRingEl = document.querySelector("[data-progress-ring]");
 const progressHeadingEl = document.querySelector("[data-progress-heading]");
 const progressSummaryEl = document.querySelector("[data-progress-summary]");
-const currentLevelEl = document.querySelector("[data-current-level]");
-const currentLevelLabelEl = document.querySelector("[data-current-level-label]");
-const xpSummaryEl = document.querySelector("[data-xp-summary]");
-const xpBarEl = document.querySelector("[data-xp-bar]");
-const nextLevelEl = document.querySelector("[data-next-level]");
 const courseGradeEl = document.querySelector("[data-course-grade]");
 const courseGradeNoteEl = document.querySelector("[data-course-grade-note]");
 const viewGradesLinkEl = document.querySelector("[data-view-grades-link]");
@@ -1959,7 +1879,7 @@ const startNextStepEl = document.querySelector("[data-start-next-step]");
 const startCourseLinkEl = document.querySelector("[data-start-course-link]");
 const learningPathEl = document.querySelector("[data-learning-path]");
 const activityListEl = document.querySelector("[data-activity-list]");
-const achievementListEl = document.querySelector("[data-achievement-list]");
+
 const lessonsListEl = document.querySelector("[data-lessons-list]");
 const lessonPageTitleEl = document.querySelector("[data-lesson-page-title]");
 const lessonPageSummaryEl = document.querySelector("[data-lesson-page-summary]");
@@ -2025,6 +1945,13 @@ function normalizeForLettersOnly(value) {
     .normalize("NFC");
 }
 
+// Legacy Unit 0 progress was device-wide. Leave the original intact and
+// scope new attempts by account. Never assign unowned attempts as coins.
+function unitProgressKey() {
+  const user = readSession();
+  return user?.email ? UNIT0_STORAGE_KEY + ":" + (user.professorPreview ? "preview:" : "") + user.email.toLowerCase() : UNIT0_STORAGE_KEY;
+}
+
 function readUnit0Progress() {
   const base = {
     sections: {},
@@ -2033,7 +1960,8 @@ function readUnit0Progress() {
   };
 
   try {
-    const stored = JSON.parse(window.localStorage.getItem(UNIT0_STORAGE_KEY) || "{}");
+    const key = unitProgressKey();
+    const stored = JSON.parse(window.localStorage.getItem(key) || window.localStorage.getItem(UNIT0_STORAGE_KEY) || "{}");
     return {
       ...base,
       ...stored,
@@ -2052,7 +1980,7 @@ function writeUnit0Progress(progress) {
   };
 
   try {
-    window.localStorage.setItem(UNIT0_STORAGE_KEY, JSON.stringify(nextProgress));
+    window.localStorage.setItem(unitProgressKey(), JSON.stringify(nextProgress));
   } catch (error) {
     // Progress remains usable during the current page view even if storage is blocked.
   }
@@ -2130,7 +2058,10 @@ function markUnit0SectionViewed(sectionId) {
     ...current,
     viewed: true
   };
-
+  if (!current.awardViewed && UNIT0_SECTIONS.some(s=>s.id===sectionId && s.pageType==="learn")) {
+    window.xenophonAwards?.record({kind:"unit",section:sectionId,mastered:true});
+    progress.sections[sectionId].awardViewed = true;
+  }
   writeUnit0Progress(progress);
 }
 
@@ -2782,6 +2713,7 @@ function bindUnit0MatchingControls(root, section) {
               passed: true,
               skillResults
             });
+            window.xenophonAwards?.record({kind:"unit",section:section.id,mastered:true});
             renderUnit0ProgressStrip(readUnit0Progress(), section.id);
             if (feedback) {
               feedback.textContent = "Complete. All pairs matched.";
@@ -2857,8 +2789,13 @@ function bindUnit0SectionControls(root, section) {
     button.addEventListener("click", () => renderUnit0Section(section.id));
   });
 
+  let roundRecorded = false, masteryRecorded = false;
   root.querySelector("[data-unit0-submit]")?.addEventListener("click", () => {
     const questionEls = [...root.querySelectorAll("[data-unit0-question]")];
+    if (questionEls.some(question => !getUnit0AnswerValue(question).trim())) {
+      root.querySelector("[data-unit0-result]").textContent = "Answer all questions to finish this round.";
+      return;
+    }
     let score = 0;
     const skillResults = {};
 
@@ -2875,6 +2812,11 @@ function bindUnit0SectionControls(root, section) {
     const total = questionEls.length;
     const passed = score >= section.checkpoint.passing;
     const nextProgress = recordUnit0Attempt(section, { score, total, passed, skillResults });
+    if (!roundRecorded) {
+      window.xenophonAwards?.record({kind:"unit",section:section.id,mastered:passed});
+      roundRecorded = true;
+    } else if (passed && !masteryRecorded) window.xenophonAwards?.record({kind:"mastery",section:section.id});
+    masteryRecorded ||= passed;
     const resultEl = root.querySelector("[data-unit0-result]");
     const record = getUnit0SectionRecord(nextProgress, section.id);
 
@@ -2940,8 +2882,6 @@ function findLesson(lessonId) {
 
 function hydrateProgress(progress = {}) {
   const completedLessons = Array.isArray(progress.completedLessons) ? progress.completedLessons : [];
-  const level = achievementTools.getLevelForXp(progress.xp || 0);
-  const nextLevel = achievementTools.getNextLevelForXp(progress.xp || 0);
   const hydrated = {
     currentLessonId: progress.currentLessonId || "intro-1",
     currentSegmentId: progress.currentSegmentId || "lesson-start",
@@ -2956,12 +2896,6 @@ function hydrateProgress(progress = {}) {
       : COURSE_LESSONS.length
       ? Math.round((completedLessons.length / COURSE_LESSONS.length) * 100)
       : 0,
-    level: progress.level || level.number,
-    levelLabel: progress.levelLabel || level.label,
-    xp: progress.xp || 0,
-    nextLevelXp: progress.nextLevelXp || nextLevel.xpRequired,
-    nextLevelLabel: progress.nextLevelLabel || nextLevel.label,
-    maxLevelReached: Boolean(progress.maxLevelReached),
     currentCourseGradePercent:
       typeof progress.currentCourseGradePercent === "number" ? progress.currentCourseGradePercent : null,
     completedLessonTestsCount:
@@ -2979,87 +2913,12 @@ function hydrateProgress(progress = {}) {
   const principalPartsSummary = window.xenophonPrincipalPartsProgress?.getSummary?.();
 
   if (principalPartsSummary?.hasActivity) {
-    const metrics = {
-      ...hydrated.metrics
-    };
-    const practiceSessions = Number(metrics.practiceSessions || hydrated.practiceCompleted || 0);
-    const activityEvents = Number(metrics.activityEvents || hydrated.recentActivity.length || 0);
-    const perfectScoreCount = Number(metrics.perfectScoreCount || 0);
-
-    metrics.practiceSessions = practiceSessions + principalPartsSummary.practiceSessions;
-    metrics.activityEvents = activityEvents + principalPartsSummary.recentActivity.length;
-    metrics.perfectScoreCount = perfectScoreCount + principalPartsSummary.perfectSessions;
-    metrics.principalPartsIntroViewed = principalPartsSummary.viewedIntro;
-    metrics.principalPartsVerbsStudied = principalPartsSummary.studiedVerbCount;
-    metrics.principalPartsPracticeSessions = principalPartsSummary.practiceSessions;
-    metrics.principalPartsPerfectSessions = principalPartsSummary.perfectSessions;
-    metrics.principalPartsIrregularCorrectCount = principalPartsSummary.irregularCorrectCount;
-
-    hydrated.metrics = metrics;
-    hydrated.practiceCompleted = metrics.practiceSessions;
-    hydrated.xp += principalPartsSummary.xp;
     hydrated.recentActivity = [
       ...principalPartsSummary.recentActivity,
       ...hydrated.recentActivity
     ].slice(0, 5);
-
-    const resourceLevel = achievementTools.getLevelForXp(hydrated.xp);
-    const resourceNextLevel = achievementTools.getNextLevelForXp(hydrated.xp);
-    hydrated.level = resourceLevel.number;
-    hydrated.levelLabel = resourceLevel.label;
-    hydrated.nextLevelXp = resourceNextLevel.xpRequired;
-    hydrated.nextLevelLabel = resourceNextLevel.number === resourceLevel.number ? "" : resourceNextLevel.label;
-    hydrated.maxLevelReached = resourceNextLevel.number === resourceLevel.number && hydrated.xp >= resourceLevel.xpRequired;
   }
-
-  const catalog = achievementTools.getAchievementCatalog();
-  const legacyAchievementAliases = new Map([
-    ["Grammar Novice", "parsing-apprentice"],
-    ["Diligent Learner", "seven-day-streak"],
-    ["Word Collector", "one-hundred-words-mastered"],
-    ["Sophos", ""]
-  ]);
-  const computedEarned = achievementTools.computeEarnedAchievements(hydrated);
-  const earnedFromPayload = Array.isArray(progress.achievements) && progress.achievements.length
-    ? progress.achievements
-      .map((achievement) => {
-        const aliasSlug = legacyAchievementAliases.get(achievement.label);
-        const canonical = catalog.find((item) =>
-          item.slug === achievement.slug ||
-          item.slug === aliasSlug ||
-          item.label === achievement.label
-        );
-
-        if (!canonical) {
-          return null;
-        }
-
-        return {
-          ...canonical,
-          earnedAt: achievement.earnedAt || null,
-          imagePath: achievement.imagePath || achievementTools.resolveAchievementImagePath(canonical),
-          earned: true
-        };
-      })
-      .filter(Boolean)
-    : [];
-  const earnedBySlug = new Map(computedEarned.map((achievement) => [achievement.slug, achievement]));
-
-  earnedFromPayload.forEach((achievement) => {
-    earnedBySlug.set(achievement.slug, {
-      ...earnedBySlug.get(achievement.slug),
-      ...achievement
-    });
-  });
-
-  hydrated.achievements = Array.from(earnedBySlug.values());
-  hydrated.lockedAchievements = Array.isArray(progress.lockedAchievements)
-    ? progress.lockedAchievements
-    : achievementTools.getLockedAchievements(hydrated);
-  hydrated.achievementCatalog = Array.isArray(progress.achievementCatalog)
-    ? progress.achievementCatalog
-    : catalog;
-
+  hydrated.achievements = achievementTools.computeEarnedAchievements(hydrated);
   return hydrated;
 }
 
@@ -3224,6 +3083,12 @@ function bindMobilePracticeControls(shell) {
         const isCorrect = button.dataset.mobileDrillAnswer === "correct";
         button.classList.add(isCorrect ? "is-correct" : "is-wrong");
 
+        drill.dataset.answered = "true";
+        const drills = [...shell.querySelectorAll("[data-mobile-drill]")];
+        if (!shell.dataset.rewarded && drills.length===3 && drills.every(d=>d.dataset.answered)) {
+          shell.dataset.rewarded = "true";
+          window.xenophonAwards?.record({kind:"quick",total:3});
+        }
         if (feedback) {
           feedback.textContent = isCorrect ? "Correct." : "Review this one again.";
         }
@@ -3662,33 +3527,6 @@ function renderProgressCards(progress) {
     progressSummaryEl.innerHTML = `You’ve completed<br>${displayCompletedLessonsCount} of ${totalLessonsCount} lessons.`;
   }
 
-  if (currentLevelEl) {
-    currentLevelEl.textContent = progress.level;
-  }
-
-  if (currentLevelLabelEl) {
-    currentLevelLabelEl.textContent = progress.levelLabel;
-  }
-
-  if (xpSummaryEl) {
-    xpSummaryEl.innerHTML = progress.maxLevelReached
-      ? `<span>Total experience points</span><strong>${progress.xp} XP</strong>`
-      : `<span>Experience points toward next level</span><strong>${progress.xp} / ${progress.nextLevelXp} XP</strong>`;
-  }
-
-  if (xpBarEl) {
-    const xpPercent = progress.maxLevelReached
-      ? 100
-      : Math.min(100, Math.round((progress.xp / Math.max(1, progress.nextLevelXp)) * 100));
-    xpBarEl.style.width = `${xpPercent}%`;
-  }
-
-  if (nextLevelEl) {
-    nextLevelEl.textContent = progress.maxLevelReached
-      ? "Max Level Reached"
-      : `Next Level: ${progress.nextLevelLabel}`;
-  }
-
   if (courseGradeEl) {
     courseGradeEl.textContent = progress.completedLessonTestsCount
       ? `${progress.currentCourseGradePercent}%`
@@ -3792,10 +3630,6 @@ function renderStartSummary(session, progress) {
   const firstName = String(session?.name || "Student").trim().split(/\s+/)[0] || "Student";
   const currentLesson = findLesson(progress.currentLessonId);
   const unit0Overview = getUnit0Overview();
-  const unit0Attempts = Object.values(readUnit0Progress().sections || {}).reduce(
-    (total, record) => total + (record.attempts || 0),
-    0
-  );
   const isAtBeginning = (progress.completedLessonsCount || 0) === 0 || currentLesson.id === "intro-1";
   const masteredText = unit0Overview.mastered.length
     ? `Mastered: ${unit0Overview.mastered.map((section) => section.shortTitle).join(", ")}.`
@@ -3826,7 +3660,7 @@ function renderStartSummary(session, progress) {
   }
 
   if (startPracticeEl) {
-    startPracticeEl.textContent = getPracticeCompletedCount(progress) + unit0Attempts;
+    startPracticeEl.textContent = getPracticeCompletedCount(progress);
   }
 
   if (startNextStepEl) {
@@ -3999,227 +3833,10 @@ function renderActivity(progress) {
         <h4>${activity.title}</h4>
         <p class="muted">${activity.when}</p>
       </div>
-      <div class="xp"><strong>+${activity.xp}</strong><span>points earned</span></div>
+
     `;
     activityListEl.appendChild(item);
   });
-}
-
-function formatAchievementDate(value) {
-  if (!value) {
-    return "";
-  }
-
-  const date = new Date(value);
-
-  if (Number.isNaN(date.getTime())) {
-    return "";
-  }
-
-  return date.toLocaleDateString(undefined, {
-    month: "short",
-    day: "numeric",
-    year: "numeric"
-  });
-}
-
-function canonicalAchievement(achievement) {
-  const catalog = achievementTools.getAchievementCatalog();
-  const bySlug = catalog.find((item) => item.slug === achievement.slug);
-  const byLabel = catalog.find((item) => item.label === achievement.label);
-  return {
-    ...(bySlug || byLabel || achievement),
-    ...achievement
-  };
-}
-
-function renderAchievementImage(achievement, className = "achievement-icon") {
-  const resolved = canonicalAchievement(achievement);
-  const imagePath = resolved.imageFilename
-    ? achievementTools.resolveAchievementImagePath(resolved)
-    : resolved.imagePath;
-  const altText = `${resolved.label} achievement badge`;
-
-  return `
-    <span class="${className}">
-      <img src="${imagePath}" alt="${altText}" width="72" height="72" loading="lazy" decoding="async" data-achievement-image="${resolved.slug || resolved.label}">
-    </span>
-  `;
-}
-
-function bindAchievementImageFallbacks(root) {
-  root.querySelectorAll("[data-achievement-image]").forEach((image) => {
-    image.addEventListener("error", () => {
-      const label = image.getAttribute("alt") || "Achievement badge";
-      console.warn(`Missing achievement asset: ${image.getAttribute("src")}`);
-      image.closest(".achievement-icon")?.classList.add("achievement-icon--missing");
-      image.replaceWith(document.createTextNode(label.slice(0, 1)));
-    }, { once: true });
-  });
-}
-
-function getAchievementStates(progress) {
-  const hydrated = hydrateProgress(progress);
-  const earnedBySlug = new Map(
-    hydrated.achievements.map((achievement) => {
-      const canonical = canonicalAchievement(achievement);
-      return [canonical.slug, { ...canonical, ...achievement, earned: true }];
-    })
-  );
-
-  return achievementTools.getAchievementCatalog().map((achievement) => {
-    const earned = earnedBySlug.get(achievement.slug);
-    return {
-      ...achievement,
-      ...(earned || {}),
-      imagePath: achievementTools.resolveAchievementImagePath(achievement),
-      earned: Boolean(earned),
-      earnedAt: earned?.earnedAt || null
-    };
-  });
-}
-
-function createAchievementPreviewCard(achievement) {
-  const card = document.createElement("article");
-  const resolved = canonicalAchievement(achievement);
-  card.className = "achievement-card achievement-card--earned";
-  card.innerHTML = `
-    ${renderAchievementImage(resolved)}
-    <div class="achievement-card-copy">
-      <strong>${resolved.label}</strong>
-      <span>${resolved.tier || "Award"}</span>
-    </div>
-  `;
-  bindAchievementImageFallbacks(card);
-  return card;
-}
-
-function ensureAchievementDialog() {
-  let dialog = document.querySelector("[data-achievements-dialog]");
-
-  if (dialog) {
-    return dialog;
-  }
-
-  dialog = document.createElement("section");
-  dialog.className = "achievement-dialog";
-  dialog.hidden = true;
-  dialog.setAttribute("role", "dialog");
-  dialog.setAttribute("aria-modal", "true");
-  dialog.setAttribute("aria-labelledby", "achievements-title");
-  dialog.tabIndex = -1;
-  dialog.dataset.achievementsDialog = "true";
-  dialog.innerHTML = `
-    <div class="achievement-dialog-backdrop" data-achievements-close></div>
-    <div class="achievement-dialog-panel" role="document">
-      <div class="achievement-dialog-heading">
-        <div>
-          <p class="eyebrow">Course Awards</p>
-          <h2 id="achievements-title">Achievements</h2>
-        </div>
-        <button class="achievement-dialog-close" type="button" data-achievements-close aria-label="Close achievements">×</button>
-      </div>
-      <div class="achievement-tier-list" data-achievement-catalog></div>
-    </div>
-  `;
-  document.body.appendChild(dialog);
-  return dialog;
-}
-
-function renderAchievementCatalog(progress) {
-  const dialog = ensureAchievementDialog();
-  const catalogEl = dialog.querySelector("[data-achievement-catalog]");
-  const achievements = getAchievementStates(progress);
-  const tiers = [
-    ["bronze", "Bronze"],
-    ["silver", "Silver"],
-    ["gold", "Gold"]
-  ];
-
-  catalogEl.textContent = "";
-
-  tiers.forEach(([tier, label]) => {
-    const section = document.createElement("section");
-    section.className = "achievement-tier";
-    section.setAttribute("aria-labelledby", `achievement-tier-${tier}`);
-    section.innerHTML = `
-      <h3 id="achievement-tier-${tier}">${label}</h3>
-      <div class="achievement-grid">
-        ${achievements
-          .filter((achievement) => achievement.tier === tier)
-          .map((achievement) => {
-            const earnedDate = formatAchievementDate(achievement.earnedAt);
-            return `
-              <article class="achievement-card ${achievement.earned ? "achievement-card--earned" : "achievement-card--locked"}">
-                ${renderAchievementImage(achievement, `achievement-icon${achievement.earned ? "" : " achievement-icon--locked"}`)}
-                <div class="achievement-card-copy">
-                  <div class="achievement-title-row">
-                    <strong>${achievement.label}</strong>
-                    ${achievement.earned ? "" : `<span class="achievement-lock-label">Locked</span>`}
-                  </div>
-                  <p>${achievement.description}</p>
-                  <span>${achievement.earned
-                    ? earnedDate ? `Earned ${earnedDate}` : "Earned"
-                    : `How to earn: ${achievement.lockedDescription}`}</span>
-                </div>
-              </article>
-            `;
-          }).join("")}
-      </div>
-    `;
-    catalogEl.appendChild(section);
-  });
-
-  bindAchievementImageFallbacks(dialog);
-}
-
-function openAchievementDialog(progress) {
-  const dialog = ensureAchievementDialog();
-  renderAchievementCatalog(progress);
-  dialog.hidden = false;
-  document.body.classList.add("achievement-dialog-open");
-  dialog.querySelector("[data-achievements-close]")?.focus();
-}
-
-function closeAchievementDialog() {
-  const dialog = document.querySelector("[data-achievements-dialog]");
-
-  if (!dialog || dialog.hidden) {
-    return;
-  }
-
-  dialog.hidden = true;
-  document.body.classList.remove("achievement-dialog-open");
-  document.querySelector("[data-achievements-open]")?.focus();
-}
-
-function renderAchievements(progress) {
-  if (!achievementListEl) {
-    return;
-  }
-
-  achievementListEl.textContent = "";
-
-  if (!progress.achievements.length) {
-    const empty = document.createElement("p");
-    empty.className = "empty-state";
-    empty.textContent = "No achievements yet.";
-    achievementListEl.appendChild(empty);
-    return;
-  }
-
-  progress.achievements
-    .map(canonicalAchievement)
-    .sort((first, second) => {
-      const catalog = achievementTools.getAchievementCatalog();
-      const firstIndex = catalog.findIndex((achievement) => achievement.slug === first.slug);
-      const secondIndex = catalog.findIndex((achievement) => achievement.slug === second.slug);
-      return firstIndex - secondIndex;
-    })
-    .slice(0, 6)
-    .forEach((achievement) => {
-      achievementListEl.appendChild(createAchievementPreviewCard(achievement));
-    });
 }
 
 function renderDashboardProgress(session) {
@@ -4228,7 +3845,7 @@ function renderDashboardProgress(session) {
   renderProgressCards(progress);
   renderLearningPath(progress);
   renderActivity(progress);
-  renderAchievements(progress);
+  window.xenophonAwards?.connect(session);
 }
 
 function renderLessonsPage(session) {
@@ -4742,7 +4359,7 @@ function renderProfessorDashboard(data = activeProfessorDashboardData, state = {
                 <th>Student</th>
                 <th>Progress</th>
                 <th>Current Lesson</th>
-                <th>Level</th>
+                <th>Drachmas</th>
                 <th>Avg Grade</th>
                 <th>Last Activity</th>
                 <th>Status</th>
@@ -4755,7 +4372,7 @@ function renderProfessorDashboard(data = activeProfessorDashboardData, state = {
                   <td>${renderProfessorStudentCell(student)}</td>
                   <td>${renderProfessorProgressBar(student.progress)}</td>
                   <td>${student.currentLesson}</td>
-                  <td>${student.level}</td>
+                  <td>${student.awardMetrics?.practiceSessions ?? 0}</td>
                   <td>${student.averageGrade}</td>
                   <td>${student.lastActivity}</td>
                   <td><span class="status-badge ${statusClass(student.status)}">${student.status}</span></td>
@@ -5209,56 +4826,6 @@ authOpenButtons.forEach((button) => {
     document.querySelector("#login")?.scrollIntoView({ behavior: "smooth", block: "center" });
     setAuthMode(mode, true);
   });
-});
-
-document.addEventListener("click", (event) => {
-  const openLink = event.target.closest("[data-achievements-open]");
-  const closeButton = event.target.closest("[data-achievements-close]");
-
-  if (openLink) {
-    event.preventDefault();
-    openAchievementDialog(getUserProgress(readSession()));
-    return;
-  }
-
-  if (closeButton) {
-    event.preventDefault();
-    closeAchievementDialog();
-  }
-});
-
-document.addEventListener("keydown", (event) => {
-  const dialog = document.querySelector("[data-achievements-dialog]");
-
-  if (event.key === "Escape") {
-    closeAchievementDialog();
-    return;
-  }
-
-  if (event.key !== "Tab" || !dialog || dialog.hidden) {
-    return;
-  }
-
-  const focusable = Array.from(dialog.querySelectorAll("a[href], button:not([disabled]), [tabindex]:not([tabindex='-1'])"));
-
-  if (!focusable.length) {
-    event.preventDefault();
-    return;
-  }
-
-  const first = focusable[0];
-  const last = focusable[focusable.length - 1];
-
-  if (event.shiftKey && document.activeElement === first) {
-    event.preventDefault();
-    last.focus();
-    return;
-  }
-
-  if (!event.shiftKey && document.activeElement === last) {
-    event.preventDefault();
-    first.focus();
-  }
 });
 
 registerForm?.addEventListener("submit", (event) => {

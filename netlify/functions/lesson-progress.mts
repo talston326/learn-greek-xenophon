@@ -20,6 +20,7 @@ type LessonProgressRequest = {
   page?: number;
   activityType?: string;
   activityMode?: string;
+  practiceRound?: string;
   activityRevision?: string;
   score?: number;
   pointsEarned?: number;
@@ -345,12 +346,14 @@ export default async (request: Request) => {
           passed
             ? `Passed ${String(body.activityType || "activity").replaceAll("-", " ")}`
             : `Attempted ${String(body.activityType || "activity").replaceAll("-", " ")}`,
-          passed ? 10 : 0,
+          0,
           JSON.stringify({
             lessonSlug,
             lessonId: lesson.id,
             activityType: body.activityType,
             activityRevision: body.activityRevision,
+            ...(typeof body.practiceRound === "string" && /^(incomplete|[a-f0-9-]{36})$/i.test(body.practiceRound)
+              ? {practiceRound:body.practiceRound} : {}),
             score,
             passed,
             pointsEarned,
@@ -449,12 +452,11 @@ export default async (request: Request) => {
       await client.query(
         `
           INSERT INTO public.lesson_progress (user_id, lesson_id, status, started_at, completed_at, xp_awarded)
-          VALUES ($1, $2, 'completed', now(), now(), 40)
+          VALUES ($1, $2, 'completed', now(), now(), 0)
           ON CONFLICT (user_id, lesson_id) DO UPDATE
           SET status = 'completed',
               started_at = COALESCE(public.lesson_progress.started_at, now()),
-              completed_at = COALESCE(public.lesson_progress.completed_at, now()),
-              xp_awarded = GREATEST(public.lesson_progress.xp_awarded, 40)
+              completed_at = COALESCE(public.lesson_progress.completed_at, now())
         `,
         [user.user_id, lesson.id]
       );
@@ -462,7 +464,7 @@ export default async (request: Request) => {
       await client.query(
         `
           INSERT INTO public.activity_events (user_id, course_id, event_type, title, xp_delta, metadata, occurred_at)
-          VALUES ($1, $2, 'lesson_completed', $3, 40, $4::jsonb, now())
+          VALUES ($1, $2, 'lesson_completed', $3, 0, $4::jsonb, now())
         `,
         [
           user.user_id,

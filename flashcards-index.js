@@ -18,6 +18,8 @@
         <div class="lesson-page-actions">
           <a class="primary-button" href="${base}vocab-flashcards">Vocabulary Flashcards</a>
           ${grammar}
+          ${lesson.activities?.['vocab-practice']?.questions?.length
+            ? `<a class="secondary-button" href="${base}vocab-practice">Vocabulary Practice</a>` : ''}
         </div>
       </article>`;
     }).join('');

@@ -9,6 +9,10 @@
   const topic = params.get("topic") || "";
   let returnTo = params.get("returnTo") || `lesson.html?lesson=${lesson?.number || 4}&page=1`;
   let flashcards = [];
+  let practiceRound;
+  // Keep the same ID across corrections, double submits and network retries.
+  function newRound() { practiceRound = crypto.randomUUID(); }
+  newRound();
   let currentCardIndex = 0;
   let flashcardMode = "greek-english";
   let flashcardSessionTotal = 0;
@@ -215,6 +219,7 @@
   }
 
   function normalizeFlashcards() {
+    newRound();
     flashcards = getFlashcardSource().map((card, index) => ({
       ...card,
       id: `${activityType}-${index}`
@@ -316,6 +321,8 @@
     });
 
     shell.querySelector("[data-flashcard-known]")?.addEventListener("click", async () => {
+      if (!flashcards.length) return;
+      if (activityType === "vocab-flashcards") window.xenophonAwards?.known(flashcards[currentCardIndex].dictionaryForm);
       flashcards.splice(currentCardIndex, 1);
       reviewedInMode += 1;
       if (currentCardIndex >= flashcards.length) {
@@ -323,9 +330,10 @@
       }
 
       if (!flashcards.length) {
+        shell.querySelectorAll("button").forEach(button=>button.disabled=true);
         await window.xenophonLessonProgress?.recordActivityResult({
           lessonSlug: lesson.id,
-          activityType,
+          activityType, practiceRound,
           score: 100,
           passed: true
         });
@@ -551,7 +559,7 @@
       if (nextOffset >= totalQuestions) {
         await window.xenophonLessonProgress?.recordActivityResult({
           lessonSlug: lesson.id,
-          activityType,
+          activityType, practiceRound,
           score: 100,
           passed: true
         });
@@ -865,6 +873,7 @@
       await window.xenophonLessonProgress?.recordActivityResult({
         lessonSlug: lesson.id,
         activityType: (lesson.activities?.[activityType]?.requiredTranslations || lesson.activities?.[activityType]?.requiredMainExercises) ? 'grammar-mode-practice' : activityType, activityMode:mode.type,
+        practiceRound: inputs.every(input=>input.value.trim()) ? practiceRound : "incomplete",
         activityRevision: lesson.activities?.[activityType]?.revision,
         score,
         passed
@@ -879,6 +888,7 @@
   }
 
   function renderGrammarExercises() {
+    newRound();
     const mode = getActiveGrammarExerciseMode();
 
     if (['matching', 'fill-in-the-blank', 'translation-builder'].includes(mode.type)) {
@@ -887,7 +897,7 @@
         bindModes: bindGrammarExerciseModeControls, shuffle: shuffleItems,
         threshold: lesson.activities['grammar-exercises'].threshold || 80, returnTo,
         recordResult: ({score, passed}) => window.xenophonLessonProgress?.recordActivityResult({
-          lessonSlug: lesson.id, activityType: (lesson.activities?.[activityType]?.requiredTranslations || lesson.activities?.[activityType]?.requiredMainExercises) ? 'grammar-mode-practice' : activityType, activityMode:mode.type, activityRevision: lesson.activities[activityType].revision, score, passed
+          lessonSlug: lesson.id, activityType: (lesson.activities?.[activityType]?.requiredTranslations || lesson.activities?.[activityType]?.requiredMainExercises) ? 'grammar-mode-practice' : activityType, activityMode:mode.type, practiceRound, activityRevision: lesson.activities[activityType].revision, score, passed
         })
       });
       return;
@@ -1030,9 +1040,15 @@
         const selected = form.querySelector(`input[name="question-${questionIndex}"]:checked`);
         return { questionId: question.id, choiceText: question.choices[Number(selected.value)].text };
       }) : undefined;
+      const completedRound = questions.length && questions.every(answered);
+      if (activityType === "module-review-practice" && completedRound) {
+        window.xenophonAwards?.record({kind:"refresher",total:questions.length});
+      }
       const savedResult = activityType === "module-review-practice" ? { score, passed } : await window.xenophonLessonProgress?.recordActivityResult({
         lessonSlug: lesson.id,
         activityType,
+        practiceRound: ["lesson-quiz","module-exam"].includes(activityType) ? undefined :
+          completedRound ? practiceRound : "incomplete",
         activityRevision: activity.revision,
         score,
         passed,

@@ -1,0 +1,101 @@
+/* The dashboard has two academic summaries and one full-width awards section. */
+.grid-top[data-student-dashboard] { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.grid-top[data-student-dashboard] > :last-child { grid-column:auto }
+#awards, .award-dialog, .award-toast {
+  --aw-line:#dfd5c6;
+  --aw-paper:#fffcf6;
+  --aw-sans:system-ui,-apple-system,sans-serif;
+  color:#312720;
+  font:17px/1.5 Georgia,serif;
+}
+#awards { margin:22px 0; container-type:inline-size; scroll-margin:15px; min-width:0 }
+#awards[hidden], .award-toast[hidden] { display:none!important }
+#awards h2,#awards h3,#awards p,.award-dialog h2 {margin:0;font-weight:normal}
+#awards h2 {font-size:clamp(30px,4cqw,44px);line-height:1.1}
+#awards h3,.award-dialog h2 {font-size:28px;line-height:1.2}
+#awards button,.award-dialog button {cursor:pointer;font:600 14px var(--aw-sans);color:var(--usc-garnet);border:none;background:transparent;padding:0}
+#awards button:focus-visible,.award-dialog button:focus-visible {outline:3px solid #297eac;outline-offset:3px}
+.aw-heading,.aw-tabs {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.aw-heading {margin:22px 0 15px}
+#awards [data-rules] {border-bottom:1px solid #bf9d96;padding:3px 0}
+.aw-k {font:700 11px/1.45 var(--aw-sans);letter-spacing:.13em;text-transform:uppercase;color:var(--usc-garnet)}
+.aw-hero {display:grid;grid-template-columns:48% 52%;border-radius:19px;overflow:hidden;background:var(--aw-paper);border:1px solid var(--aw-line);box-shadow:0 5px 17px #45270009}
+.aw-total,.aw-goal,.aw-final {display:flex;align-items:center;gap:2cqw;padding:3cqw;min-height:172px}
+.aw-total,.aw-final {background:radial-gradient(ellipse at 20% 25%,#922a30,transparent 65%),linear-gradient(120deg,#760511,#4b0008);color:white;position:relative;isolation:isolate}
+.aw-total:before,.aw-final:before {content:"";position:absolute;inset:8px;border:1px solid #deb67777;border-radius:12px;z-index:-1}
+.aw-total .aw-k,.aw-final .aw-k {color:#f3d89d}
+.aw-total p,.aw-final p {color:#f5e5dc;font-size:16px}
+.aw-amount {font-size:clamp(25px,3cqw,34px);line-height:1.1;margin:4px 0 9px}
+.aw-amount strong {font-size:clamp(39px,5.5cqw,60px);letter-spacing:-.03em;font-weight:400}
+#awards .aw-goal h3 {font-size:29px;margin:3px 0 7px}
+.aw-goal h3 i {font-size:20px;margin-left:5px;color:var(--muted)}
+.aw-goal p {font-size:16px}
+.aw-goal>div {flex:1}
+.aw-goal progress {display:block;width:100%;height:6px;margin:14px 0 8px;border:none;background:#e4d9c9;appearance:none;border-radius:5px;overflow:hidden}
+.aw-goal progress::-webkit-progress-bar {background:#e4d9c9}
+.aw-goal progress::-webkit-progress-value {background:var(--usc-garnet)}
+.aw-goal progress::-moz-progress-bar {background:var(--usc-garnet)}
+.aw-goal span,.aw-foot,.aw-tile span:last-child {font:14px/1.4 var(--aw-sans);color:#695f54}
+#awards img,.award-dialog img {display:block;flex-shrink:0;aspect-ratio:1;filter:drop-shadow(0 4px 4px #33180535);transition:transform .22s}
+.aw-total img {width:12cqw;max-width:138px}
+.aw-goal img {width:10cqw;max-width:115px}
+.aw-final {grid-column:1/-1;justify-content:center;gap:32px;padding:28px}
+.aw-final>img {width:164px}
+#awards .aw-final h3 {font-size:38px;color:#ffe2a0;margin:5px 0}
+.aw-total-small {font:15px var(--aw-sans);color:#ffe8c2;margin-top:10px;display:flex;align-items:center;gap:9px}
+.aw-total-small img {width:32px}
+.aw-tabs {background:#ede6db;border:1px solid var(--aw-line);padding:3px;border-radius:12px;gap:3px}
+#awards .aw-tabs button {padding:8px 16px;color:#65574c;border-radius:8px}
+#awards [aria-pressed=true] {background:white;color:var(--usc-garnet);box-shadow:0 1px 4px #38190020}
+.aw-list {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+#awards .aw-tile {padding:20px 7px 17px;background:var(--aw-paper);border-radius:15px;border:1px solid var(--aw-line);display:flex;flex-direction:column;align-items:center;gap:6px;color:inherit}
+.aw-tile .aw-k {font-size:10px;margin-top:9px}
+.aw-name {font:20px/1.2 Georgia,serif}
+#awards .aw-tile:hover {border-color:#a07b46;box-shadow:0 3px 13px #50300012}
+.aw-tile:hover img {transform:translateY(-4px) scale(1.045)}
+.aw-tile img {width:min(120px,85%)}
+.aw-empty {grid-column:1/-1;border:1px dashed #bba993;border-radius:15px;text-align:center;padding:23px 15px}
+.aw-foot {padding-top:15px;text-align:center}
+.award-dialog {width:min(500px,94vw);background:var(--aw-paper);border:1px solid #d7b97a;border-radius:20px;box-shadow:0 24px 65px #24040050;padding:0;margin:auto}
+.award-dialog::backdrop {background:#1e1010b8;backdrop-filter:blur(4px)}
+.award-dialog .aw-close {position:absolute;right:13px;top:12px;font:25px/1 var(--aw-sans);width:37px;height:37px}
+.aw-detail {text-align:center;padding:30px 26px}
+.aw-detail img {width:min(246px,56vw);margin:0 auto 20px}
+.aw-detail h2 {font-size:33px;margin:6px auto 10px}
+.aw-detail p {margin:8px 0}
+.aw-detail [lang=grc] {font-size:23px;color:var(--usc-garnet)}
+.award-dialog div button {background:var(--usc-garnet);color:white;padding:12px 22px;margin-top:12px;border-radius:9px}
+.aw-guide {padding:30px}
+.aw-guide p {margin:14px 0 4px;font-size:16px}
+.aw-guide b {color:var(--usc-garnet)}
+.award-toast {position:fixed;z-index:5000;bottom:24px;left:50%;transform:translateX(-50%);background:#282521;color:white;border-radius:14px;box-shadow:0 6px 24px #311b1233;max-width:94%;width:max-content;display:flex;align-items:center;gap:14px;padding:10px 22px 10px 14px;pointer-events:none}
+.award-toast img {width:54px}
+.award-toast b {color:#f4d799}
+@container(max-width:900px) {
+  .aw-list {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@container(max-width:720px) {
+  .aw-hero {grid-template-columns:1fr}
+  .aw-total,.aw-goal {min-height:0;padding:22px 18px;gap:15px}
+  .aw-total img,.aw-goal img {width:clamp(57px,20cqw,90px)}
+  .aw-total p,.aw-goal p {font-size:15px}
+  #awards .aw-goal h3 {font-size:23px}
+  .aw-goal h3 i {font-size:16px}
+  .aw-final {display:block;text-align:center;padding:25px 19px}
+  #awards .aw-final h3 {font-size:28px}
+  .aw-final>img {width:126px;margin:0 auto 10px}
+  .aw-total-small {justify-content:center}
+  #awards .aw-heading h3 {font-size:22px}
+  #awards .aw-tabs button {font-size:13px;padding:7px}
+  .aw-name {font-size:17px}
+  .aw-heading {gap:7px}
+}
+@container(max-width:510px) {
+  .aw-list {grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .aw-tile img {width:min(98px,85%)}
+}
+@media(max-width:760px) {
+  .grid-top[data-student-dashboard] {grid-template-columns:1fr}
+  body.dashboard-active .main>#awards:not([hidden]) {display:block!important;margin:12px auto;width:94%}
+}
+@media(prefers-reduced-motion:reduce) {#awards img {transition:none}}
