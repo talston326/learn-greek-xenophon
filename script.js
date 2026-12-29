@@ -546,6 +546,7 @@ function buildProgressFromPlan(plan) {
   };
   if (plan.roles.length === 1 && plan.roles[0] === "student" && achievementTools.mockDrachmas) {
     metrics.practiceSessions = achievementTools.mockDrachmas(completedLessons);
+    metrics.mockMedals = achievementTools.mockMedalCredit?.(metrics);
   }
   metrics.lessonTestsCompleted = completedLessonTestsCount;
   const completedDisplayCount = plan.completedDisplayCount ?? completedLessons.length;
@@ -1180,7 +1181,7 @@ function buildPreviewProgress(student) {
   if (seededUser?.progress) {
     return student.awardMetrics ? {
       ...seededUser.progress, ...student.awardMetrics,
-      metrics: {...seededUser.progress.metrics,...student.awardMetrics}
+      metrics: {...seededUser.progress.metrics, mockMedals:undefined, ...student.awardMetrics}
     } : seededUser.progress;
   }
 

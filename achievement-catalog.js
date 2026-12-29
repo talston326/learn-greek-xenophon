@@ -21,6 +21,12 @@
     }, 0);
   }
 
+  // The original practice records contain totals, not individual flashcards
+  // or reading submissions. Only use these totals to evaluate awards.
+  function mockMedalCredit(seed) {
+    return { words: Number(seed.vocabularyMastered) || 0, readings: Number(seed.readingsCompleted) || 0 };
+  }
+
   const AWARDS = [
     ["first-steps", "First Steps", "Bronze-1-First-Steps", "Unit 0", "Master all seven sections of Unit 0."],
     ["first-lesson", "First Lesson", "Bronze-2-First-Lesson", "Lesson 1", "Complete Lesson 1, Xenophon at Home."],
@@ -50,11 +56,17 @@
   function normalizeProgressMetrics(progress = {}) {
     const m = { ...progress.metrics, ...progress };
     const done = new Set(m.completedLessons || []);
+    if (m.mockMedals) {
+      m.vocabularyMastered = Math.max(m.vocabularyMastered || 0, m.mockMedals.words);
+      m.readingsSubmitted = Math.max(m.readingsSubmitted || 0, m.mockMedals.readings);
+      // Full two-way translation sets begin in Lesson 2.
+      m.fullTranslation ||= [...done].some(slug => /^lesson-([2-9]|[1-3][0-9]|4[0-8])$/.test(slug));
+    }
     const exam = !!m.moduleOneExamPassed || !!m.passedQuizRevisions?.["lesson-12"]?.includes("module-1-exam-v1");
     const blocks = modules.map((_, i) => {
       const missing = Array.from({ length: 12 }, (_, n) => i * 12 + n + 1)
         .filter(n => !done.has("lesson-" + n));
-      return { missing, complete: missing.length === 0 && (i !== 0 || exam) };
+      return { missing, complete: missing.length === 0 && (i !== 0 || exam || !!m.mockMedals) };
     });
     return { ...m, blocks, fullCourseCompleted: blocks.every(b => b.complete) };
   }
@@ -99,6 +111,7 @@
     computeEarnedAchievements,
     getLockedAchievements,
     mockDrachmas,
+    mockMedalCredit,
     normalizeProgressMetrics,
     meetsCriteria
   };

@@ -1,3 +1,4 @@
+import {summarizeAwards} from "../netlify/functions/_shared/awards.mts";
 import inventory from "../achievement-catalog.js";
 import fs from "node:fs";
 import { createRequire } from "node:module";
@@ -129,6 +130,31 @@ try {
   await page.waitForTimeout(500);
   assert([...receipts.values()].some(r=>r.kind==="principal"));
   assert([...receipts.values()].some(r=>r.kind==="words"));
+  // A mock graduate has no exam receipt. Check the student and professor
+  // views independently, including the next goal for a partial course.
+  for (const [n,width,count,next] of [[12,1280,5,"Courage"],[24,390,7,"Self-Control"],[48,1280,10,"Student of Socrates"]]) {
+    state=summarizeAwards([],[],[],Array.from({length:n+1},(_,i)=>({
+      slug:i?"lesson-"+i:"intro-1",at:new Date(Date.UTC(2026,8,i+1)).toISOString()
+    })),true,{vocabularyMastered:n*10,readingsCompleted:n});
+    await page.setViewportSize({width,height:900});
+    const user=session();
+    user.email="mock-"+n+"@example.invalid";
+    user.progress.passedQuizRevisions={};
+    await page.evaluate(user=>localStorage.setItem("learn-greek-session",JSON.stringify(user)),user);
+    await open("index.html?mock="+n+"#awards");
+    const check=async()=>{
+      assert.equal(await page.locator(".aw-tile").count(),count);
+      assert.equal(await page.locator(".aw-hero h3").textContent().then(t=>t.trim().startsWith(next)),true);
+      assert(await page.locator("#awards").evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+    };
+    await check();
+    await page.evaluate(awardMetrics=>{
+      const mock=buildStudentPreviewSession({email:"codex.student@example.edu",name:"Preview",awardMetrics});
+      window.xenophonAwards.connect(mock);
+    },state);
+    await check();
+    if(n===48) await snap("mock-graduate");
+  }
   assert.deepEqual(errors,[]);
   console.log("Verified dashboard, mobile, medals, flashcards, grammar, refresher, Unit 0 and Principal Parts. All API calls intercepted.");
 } finally {await browser.close()}

@@ -275,8 +275,8 @@ export default async (request: Request) => {
 
     const awards = await rosterAwards(client,studentsResult.rows.map(row=>row.user_id),course.id);
     const students = buildStudents(studentsResult.rows).map((student,i)=>{
-      const {practiceSessions} = awards.get(studentsResult.rows[i].user_id)!;
-      return {...student, awardMetrics: {practiceSessions}};
+      const metrics = awards.get(studentsResult.rows[i].user_id)!;
+      return {...student, awardMetrics: metrics.mockMedals ? metrics : {practiceSessions:metrics.practiceSessions}};
     });
     const activeThisWeek = studentsResult.rows.filter((row) => daysSince(row.last_activity_at) <= 7).length;
     const averageCompletion = students.length

@@ -38,7 +38,7 @@ export async function saveReceipts(client:pg.Client,user:string,course:string,re
 
 // Old rounds without an attempt key have one completed event per round. A
 // re-opened translation attempt retains its original ID across page loads.
-export function summarizeAwards(events:any[], reviews:any[], readings:any[], lessons:any[], mock=false) {
+export function summarizeAwards(events:any[], reviews:any[], readings:any[], lessons:any[], mock=false, seedMetrics = {}) {
   const coins = new Set<string>(), words = new Map<string,string>(), sections = new Set<string>();
   const dates:Record<string,string> = {};
   let exam:string|undefined;
@@ -73,10 +73,19 @@ export function summarizeAwards(events:any[], reviews:any[], readings:any[], les
   if (done.has("lesson-1")) dates["first-lesson"] = done.get("lesson-1")!;
   if (words.size >= 100) dates["one-hundred-words-mastered"] = [...words.values()].sort()[99];
   if (readings.length >= 24) dates["reader-of-greek"] = readings[23].at;
+  const fullTranslation = !!dates["first-translation"];
+  const mockMedals = mock ? catalog.mockMedalCredit(seedMetrics) : null;
+  if (mockMedals) {
+    const completed = [...done].filter(([slug,at]) => at && (slug === "lesson-1" || translationPracticePolicy(slug)))
+      .sort((a,b) => a[1].localeCompare(b[1]));
+    const translation = completed.find(([slug]) => slug !== "lesson-1")?.[1];
+    if (translation && (!dates["first-translation"] || translation < dates["first-translation"])) dates["first-translation"] = translation;
+    if (completed.length >= 24 && mockMedals.readings >= 24) dates["reader-of-greek"] ||= completed[23][1];
+  }
   const silver = ["wisdom","courage","self-control","justice"];
   silver.forEach((slug,i)=>{
     const times = Array.from({length:12},(_,j)=>done.get("lesson-"+(i*12+j+1)));
-    if (!i) times.push(exam);
+    if (!i && !mock) times.push(exam);
     if (times.every(Boolean)) dates[slug] = times.sort().at(-1)!;
   });
   if (silver.every(s=>dates[s])) dates["student-of-socrates"] = silver.map(s=>dates[s]).sort().at(-1)!;
@@ -85,19 +94,21 @@ export function summarizeAwards(events:any[], reviews:any[], readings:any[], les
   const baseline = mock ? catalog.mockDrachmas(lessons
     .filter(l => l.at && Date.parse(l.at) <= Date.parse("2026-12-29T00:09:11Z"))
     .map(l => l.slug)) : 0;
-  return {practiceSessions:coins.size + baseline, vocabularyMastered:words.size, readingsSubmitted:readings.length,
-    unitSections:done.has("intro-1") ? unit.length : sections.size, fullTranslation:!!dates["first-translation"], moduleOneExamPassed:!!exam,
+  return {...(mockMedals ? {mockMedals} : {}),
+    practiceSessions:coins.size + baseline, vocabularyMastered:words.size, readingsSubmitted:readings.length,
+    unitSections:done.has("intro-1") ? unit.length : sections.size, fullTranslation, moduleOneExamPassed:!!exam,
     completedLessons:[...done.keys()], earnedAtBySlug:dates};
 }
 
 export async function rosterAwards(client:pg.Client,users:string[],course:string) {
   const {rows} = await client.query(`
     SELECT member.uid,
-      (EXISTS (SELECT 1 FROM public.activity_events e WHERE e.user_id=member.uid AND e.course_id=$2
+      (SELECT e.metadata->'progressMetrics' FROM public.activity_events e WHERE e.user_id=member.uid AND e.course_id=$2
         AND e.metadata->>'seed_key'='xenophon-awards-v1' AND e.metadata ? 'progressMetrics'
-        AND e.occurred_at <= '2026-12-29T00:09:11Z')
+        AND e.occurred_at <= '2026-12-29T00:09:11Z'
         AND EXISTS (SELECT 1 FROM public.user_roles WHERE user_id=member.uid AND role_id='student')
-        AND NOT EXISTS (SELECT 1 FROM public.user_roles WHERE user_id=member.uid AND role_id<>'student')) AS mock,
+        AND NOT EXISTS (SELECT 1 FROM public.user_roles WHERE user_id=member.uid AND role_id<>'student')
+        ORDER BY e.occurred_at DESC LIMIT 1) AS mock_metrics,
       (SELECT json_agg(t ORDER BY t.at) FROM (
         SELECT id,occurred_at AS at,metadata->>'seed_key' AS seed,metadata->>'activityType' AS type,metadata->>'lessonSlug' AS lesson,
           metadata->>'activityRevision' AS revision,metadata->>'passed' AS passed,
@@ -122,7 +133,7 @@ export async function rosterAwards(client:pg.Client,users:string[],course:string
         WHERE p.user_id=member.uid AND m.course_id=$2 AND p.status='completed'
       ) t) AS lessons
     FROM unnest($1::uuid[]) AS member(uid)`,[users,course]);
-  return new Map(rows.map(data=>[data.uid,summarizeAwards(data.events||[], data.reviews||[], data.readings||[], data.lessons||[],data.mock)]));
+  return new Map(rows.map(data=>[data.uid,summarizeAwards(data.events||[], data.reviews||[], data.readings||[], data.lessons||[],!!data.mock_metrics,data.mock_metrics || {})]));
 }
 
 export async function readAwards(client:pg.Client,user:string,course:string) {

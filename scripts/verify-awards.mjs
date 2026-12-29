@@ -25,6 +25,25 @@ assert.equal(summarizeAwards([{seed:"example",type:"translation"}],[],[],mock,tr
 assert.equal(summarizeAwards([grammar],[],[],mock,true).practiceSessions,510);
 assert.equal(summarizeAwards([],[],[],mock,false).practiceSessions,0);
 assert.equal(summarizeAwards([],[],[],[{slug:"lesson-1",at:"2027-01-01"}],true).practiceSessions,0);
+const simulated=(n,words,readings)=>summarizeAwards([],[],[],mock.slice(0,n+1),true,
+  {vocabularyMastered:words,readingsCompleted:readings});
+for (const [n,words,readings,count] of [
+  [-1,0,0,0],[0,0,0,1],[1,18,0,2],[2,32,0,3],[7,99,0,3],[9,100,0,4],
+  [11,128,10,4],[12,142,12,5],[23,230,23,5],[24,240,24,7],
+  [35,300,30,7],[36,310,32,8],[47,400,40,8],[48,430,48,10]
+]) {
+  const row=simulated(n,words,readings);
+  assert.equal(earned(row).length,count,"Mock through lesson "+n);
+  assert.equal(row.moduleOneExamPassed,false);
+  assert.equal(row.passedQuizRevisions,undefined);
+}
+const graduate=simulated(48,430,48);
+assert.equal(earned(graduate)[0],"student-of-socrates");
+assert(graduate.earnedAtBySlug.wisdom);
+const gap={...graduate,completedLessons:graduate.completedLessons.filter(s=>s!=="lesson-4")};
+assert(!earned(gap).includes("wisdom") && !earned(gap).includes("student-of-socrates"));
+assert.deepEqual(earned({...graduate,mockMedals:undefined}).sort(),
+  ["courage","first-lesson","first-steps","justice","self-control"]);
 const receipt=(kind,fields)=>localReceipt({id:randomUUID(),kind,...fields});
 const sections=["letters","letters-practice","letters-matching","diphthongs","diphthongs-practice","consonants","consonants-practice"];
 const drills=sections.map(section=>receipt("unit",{section,mastered:true}));
@@ -62,6 +81,13 @@ if(process.argv.includes("--database")) {
     assert.equal(awards.vocabularyMastered,1);
     assert.equal((await readAwards(db,randomUUID(),course)).practiceSessions,0);
     assert.equal((await readAwards(db,user,randomUUID())).practiceSessions,0);
+    await db.query("insert into user_roles values ($1,'student')",[user]);
+    await db.query("insert into activity_events(id,user_id,course_id,metadata,occurred_at) values ($1,$2,$3,$4,$5)",
+      [randomUUID(),user,course,JSON.stringify({seed_key:"xenophon-awards-v1",progressMetrics:{vocabularyMastered:110}}),at]);
+    assert(earned(await readAwards(db,user,course)).includes("one-hundred-words-mastered"));
+    assert.equal((await readAwards(db,user,randomUUID())).mockMedals,undefined);
+    await db.query("insert into user_roles values ($1,'professor')",[user]);
+    assert.equal((await readAwards(db,user,course)).mockMedals,undefined);
     console.log("Postgres award storage, retry safety and account separation passed.");
   } finally {await db.close()}
 }
